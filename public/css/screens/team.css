@@ -171,7 +171,10 @@
 .team__fly-row.is-dead { opacity: .35; filter: grayscale(1); pointer-events: none; }
 
 /* each cell carries its own backing rather than the window doing it: the window has no fill, so the 卡池 spacer stays
-   fully transparent and reads as the divider between pools (owner request 2026-10-25). The 6px padding on both sides of
+   fully transparent and reads as the divider between pools (owner request 2026-10-25). An empty cell keeps the same
+   backing — the three columns must read as three boxes, so a seat with no operators on the field cannot lose its cell
+   edge (owner request 2026-11-13); the spacer is a separate element (.team__fly-pool) and never takes a cell backing.
+   The 6px padding on both sides of
    every cell keeps its icons off the cell edge (upstream's value, copied 2026-11-12; the compact list rows keep their own
    4px below). A cell is its own horizontal scroller (PR #922 review): the rows
    container clips its overflow, so the hover ring is drawn inside the square. Every cell is the square's height, so the
@@ -195,8 +198,6 @@
 }
 
 .team__fly-cell::-webkit-scrollbar { width: 0; height: 0; }
-
-.team__fly-cell.is-empty { padding: 0; background: none; }
 
 .team__fly-track { display: flex; align-items: center; gap: .1rem; width: max-content; min-width: 0; }
 

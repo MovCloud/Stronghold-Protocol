@@ -501,10 +501,12 @@ function BandPopup({ band, onClose }) {
   </div>`;
 }
 
-/** One cell of the flyout's row: a horizontally scrolling track, its own backing, and no backing when empty (so the
- *  卡池 spacer stays transparent and reads as the divider between pools — owner request 2026-10-25). */
+/** 浮窗一行的一个格子：横向滚动的轨道 + 自己的底色。空格**同样保留底色**（owner request 2026-11-13）—— 三列必须
+ *  读起来是三个盒子，某个座位没有干员时那一格不能塌成背景，否则展开后那一行只剩圆盘、格子边缘消失。
+ *  透明只属于卡池间隔（`.team__fly-pool`）：它是独立元素、本来就没有底色，靠的是窗口自身无填充，所以 spacer 仍读作
+ *  卡池之间的分隔线（owner request 2026-10-25：横着一条线就是同一个座位）。 */
 function cell(cls, body) {
-  return html`<div class=${cx('team__fly-cell', cls, !body && 'is-empty')}>
+  return html`<div class=${cx('team__fly-cell', cls)}>
     <div class="team__fly-track">${body}</div></div>`;
 }
 
