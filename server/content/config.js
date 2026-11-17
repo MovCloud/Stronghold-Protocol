@@ -1,16 +1,17 @@
-// server/contentConfig.js — the two runtime documents behind the 内容管理 panel (docs/CONTENT-ADMIN.md): which
+// server/content/config.js — the two runtime documents behind the 内容管理 panel (docs/CONTENT-ADMIN.md): which
 // versions the server enables, and the wild-mode selection. Both are read once at boot, so a change takes effect
 // after a restart — the panel says so. Everything here is data + rules: no HTTP, no audit, no file IO. The panel
 // (server/playerAdmin.js) owns the session, the atomic write and the audit log; the generator reads the documents.
 
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { t } from '../shared/i18n.js';
-import { payloadFingerprint } from './roomConfig.js';
-import { VERSIONS } from '../shared/versions.js';
-import { isSkinId } from '../shared/skins.js';
+import { t } from '../../shared/i18n.js';
+import { payloadFingerprint } from '../roomConfig.js';
+import { VERSIONS, officialVersions, versionById } from '../../shared/versions.js';
+import { isSkinId } from '../../shared/skins.js';
+import { identityByCanonicalId, identityForRecord, registry } from './identity.js';
 
-const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 
 /** runtime/ holds the admin's runtime configuration; the panel creates it on the first write. */
 export const RUNTIME_DIR = path.join(ROOT, 'runtime');
@@ -19,39 +20,59 @@ export const WILD_FILE = 'wild.json';
 /** 皮肤管理 (docs/CONTENT-ADMIN.md §9): the skins the admin has stopped offering. */
 export const SKINS_FILE = 'skins.json';
 
-export const SCHEMA_VERSION = 1;
+export const SCHEMA_VERSION = 3;
+/** 皮肤管理 (§9) has its own document version: the gate's shape did not change when the 主轴 moved the row keys, so an
+ *  existing runtime/skins.json must still read. Each runtime document versions itself (see roomConfig.js). */
+export const SKINS_SCHEMA_VERSION = 1;
 /** A pick is one of: the newest source that provides the row, the row is not in the wild set, or a given source. */
 export const PICK_AUTO = 'auto';
 export const PICK_OFF = 'off';
-/** The single-choice tables (§4.1). The operator matrix is not a pick table and has its own shape. */
-export const PICK_TYPES = Object.freeze(['bonds', 'bands', 'items']);
+/** The single-choice tables (§4.1). The operator matrix is not a pick table and has its own shape.
+ *  P2 (docs/identity-registry-plan.md §7): a row key is a canonicalId.
+ *  P4 (§7): effects is not a table of its own — an effect is read through the row that references it (§4.3), so it
+ *  follows that row instead of being selected separately. */
+export const PICK_TYPES = Object.freeze(['bonds', 'bands', 'items', 'tokens']);
 
 /** A version id may carry '@' (act2autochess@V2_1); a content id is a data key (bondId, bandId, charId). */
 const ID = /^[A-Za-z0-9_@-]{1,40}$/;
+/** A row key is the 主轴 canonicalId, or the identity key while the English name is still pending — that key is a
+ * 中文 display name and can carry punctuation, such as the quotes of `"炎佑"`. */
+const ROW_KEY = /^[^\s\x00-\x1f\x7f]{1,64}$/u;
 /** 皮肤管理 (§9): the gate's limits — the official table is 174 chars / 273 skins, the numbers leave room for packs. */
 export const SKIN_GATE_LIMITS = Object.freeze({ chars: 256, skins: 512 });
 
 export function registryIds(registered = VERSIONS) { return registered.map((v) => v.id); }
 
-/** No file = the default (§2): every registered version, in registry order (newest first). */
-export function defaultVersions(ids = registryIds()) {
-  return { schemaVersion: SCHEMA_VERSION, revision: 0, lastFingerprint: null, enabled: [...ids] };
+/** The ids a wild document can take as sources: the official versions. The synthesized version is never its own
+ * input, so it is not a source and never in the default documents (§8.7). */
+export function officialIds(registered = VERSIONS) { return officialVersions(registered).map((v) => v.id); }
+
+/** The ids a default document may name. The validation functions take the whole registry (the panel can enable wild),
+ * but nothing is on by default (§8.7), so a default never names a synthetic version even when the full registry is
+ * passed in. */
+function officialOnly(ids) { return ids.filter((id) => !versionById(id)?.synthetic); }
+
+/** No file = the default (§2): every official version, in registry order (newest first). The wild version is off
+ * until the panel turns it on, so it is not in this list. */
+export function defaultVersions(ids = officialIds()) {
+  return { schemaVersion: SCHEMA_VERSION, revision: 0, lastFingerprint: null, enabled: officialOnly(ids) };
 }
 
-/** No file = the default (§3): every registered version is a source and nothing is selected. */
-export function defaultWild(ids = registryIds()) {
-  return { schemaVersion: SCHEMA_VERSION, revision: 0, lastFingerprint: null, sources: [...ids],
-    picks: { bonds: {}, bands: {}, items: {} }, operators: {} };
+/** No file = the default (§3): every official version is a source and nothing is selected. */
+export function defaultWild(ids = officialIds()) {
+  return { schemaVersion: SCHEMA_VERSION, revision: 0, lastFingerprint: null, sources: officialOnly(ids),
+    picks: Object.fromEntries(PICK_TYPES.map((type) => [type, {}])), operators: {},
+    migratedFrom: {}, unresolved: {} };
 }
 
-function badId(value, what, errors) {
-  if (!ID.test(String(value ?? ''))) { errors.push(`${what} ${value}`); return false; }
+function badId(value, what, errors, pattern = ID) {
+  if (!pattern.test(String(value ?? ''))) { errors.push(`${what} ${value}`); return false; }
   return true;
 }
 
 export function validateVersions(doc, ids) {
   const errors = [];
-  if (doc.schemaVersion !== SCHEMA_VERSION) errors.push(t('内容配置的 schemaVersion 需为 1'));
+  if (doc.schemaVersion !== SCHEMA_VERSION) errors.push(t('内容配置的 schemaVersion 不受支持'));
   if (!Number.isInteger(doc.revision) || doc.revision < 0) errors.push(t('内容配置的 revision 需为非负整数'));
   if (!Array.isArray(doc.enabled)) { errors.push(t('启用的版本需为一个数组')); return errors; }
   if (!doc.enabled.length) errors.push(t('至少需要保留一个启用的版本'));
@@ -67,7 +88,7 @@ export function validateVersions(doc, ids) {
 
 export function validateWild(doc, ids, membership = null) {
   const errors = [];
-  if (doc.schemaVersion !== SCHEMA_VERSION) errors.push(t('内容配置的 schemaVersion 需为 1'));
+  if (doc.schemaVersion !== SCHEMA_VERSION) errors.push(t('内容配置的 schemaVersion 不受支持'));
   if (!Number.isInteger(doc.revision) || doc.revision < 0) errors.push(t('内容配置的 revision 需为非负整数'));
   if (!Array.isArray(doc.sources)) { errors.push(t('狂野模式的来源需为一个数组')); return errors; }
   if (!doc.sources.length) errors.push(t('狂野模式至少需要一个来源版本'));
@@ -75,6 +96,8 @@ export function validateWild(doc, ids, membership = null) {
   for (const id of doc.sources) {
     if (!badId(id, t('未知的版本'), errors)) continue;
     if (!ids.includes(id)) errors.push(`${t('未知的版本')} ${id}`);
+    // §8.7: the wild document is the input of the merge, so its own id cannot be one of its sources.
+    if (versionById(id)?.synthetic) errors.push(`${t('合成版本不能作为来源')} ${id}`);
     if (seen.has(id)) errors.push(`${t('狂野模式的来源中有重复')} ${id}`);
     seen.add(id);
   }
@@ -84,7 +107,7 @@ export function validateWild(doc, ids, membership = null) {
       if (!PICK_TYPES.includes(type)) { errors.push(`${t('未知的内容类型')} ${type}`); continue; }
       if (typeof table !== 'object' || table === null) { errors.push(`${type} ${t('需为一个对象')}`); continue; }
       for (const [rowId, pick] of Object.entries(table)) {
-        if (!badId(rowId, type, errors)) continue;
+        if (!badId(rowId, type, errors, ROW_KEY)) continue;
         if (pick !== PICK_AUTO && pick !== PICK_OFF && !seen.has(pick)) {
           errors.push(`${type} ${rowId} ${t('只能选自动、关闭或来源中的版本')}`);
           continue;
@@ -99,7 +122,7 @@ export function validateWild(doc, ids, membership = null) {
   if (typeof doc.operators !== 'object' || doc.operators === null) errors.push(t('operators 需为一个对象'));
   else {
     for (const [charId, row] of Object.entries(doc.operators)) {
-      if (!badId(charId, t('干员'), errors)) continue;
+      if (!badId(charId, t('干员'), errors, ROW_KEY)) continue;
       if (!Array.isArray(row?.off)) { errors.push(`operators ${charId} ${t('需为一个数组')}`); continue; }
       for (const cell of row.off) {
         const [versionId, bondId] = String(cell).split(':');
@@ -113,6 +136,56 @@ export function validateWild(doc, ids, membership = null) {
     }
   }
   return errors;
+}
+
+/**
+ * A schemaVersion 1 document keyed by official record ids (and charId) → the 主轴 canonicalId (P2). This runs on read,
+ * not on write: the original key is kept in `migratedFrom` so the change is auditable and reversible, and a key the
+ * 主轴 cannot resolve goes to `unresolved` instead of into `picks`, so validateWild needs no special case for it.
+ * Without the generated index there is nothing to resolve against, so the document is returned unchanged.
+ *
+ * P4 (§7) adds the second step: an effect is no longer a pick row, so a stored effect pick moves to the row that
+ * references it. The parent row's own pick wins, which is why the other types are resolved first and effects only
+ * fill a row that has none. An effect with no parent cannot be read through anything, so it stays in `unresolved`.
+ * @param {object} doc the wild document as read from runtime/wild.json
+ * @param {object|null} reg the 主轴 index
+ */
+export function migrateWild(doc, reg = registry()) {
+  if (!plainObject(doc) || !reg || doc.schemaVersion === SCHEMA_VERSION) return doc;
+  const out = { ...doc, schemaVersion: SCHEMA_VERSION, picks: {}, operators: {}, migratedFrom: {}, unresolved: {} };
+  for (const type of PICK_TYPES) {
+    out.picks[type] = {};
+    const from = {};
+    for (const [key, pick] of Object.entries(doc.picks?.[type] ?? {})) {
+      const ident = identityByCanonicalId(key, type, reg) ?? identityForRecord(type, key, null, reg);
+      if (!ident) { (out.unresolved[type] ??= {})[key] = pick; continue; }
+      const addr = String(ident.canonicalId || ident.key);
+      out.picks[type][addr] = pick;
+      if (addr !== key) from[key] = addr;
+    }
+    if (Object.keys(from).length) out.migratedFrom[type] = from;
+  }
+  const effectFrom = {};
+  for (const [key, pick] of Object.entries(doc.picks?.effects ?? {})) {
+    const ident = identityByCanonicalId(key, 'effects', reg) ?? identityForRecord('effects', key, null, reg);
+    if (!ident) { (out.unresolved.effects ??= {})[key] = pick; continue; }
+    const parent = ident.parent;
+    if (!parent) { (out.unresolved.effects ??= {})[key] = pick; continue; }
+    const addr = String(parent.canonicalId || parent.key);
+    effectFrom[key] = addr;
+    if (out.picks[parent.type][addr] === undefined) out.picks[parent.type][addr] = pick;
+  }
+  if (Object.keys(effectFrom).length) out.migratedFrom.effects = effectFrom;
+  const opFrom = {};
+  for (const [charId, row] of Object.entries(doc.operators ?? {})) {
+    const ident = identityByCanonicalId(charId, 'chess', reg) ?? identityForRecord('chess', charId, null, reg);
+    if (!ident) { (out.unresolved.operators ??= {})[charId] = row; continue; }
+    const addr = String(ident.canonicalId || ident.key);
+    out.operators[addr] = { off: [...(row?.off ?? [])] };
+    if (addr !== charId) opFrom[charId] = addr;
+  }
+  if (Object.keys(opFrom).length) out.migratedFrom.operators = opFrom;
+  return out;
 }
 
 /** The patch is applied to a copy: a null value removes the entry, which puts the row back to auto. */
@@ -220,7 +293,7 @@ function plainObject(v) {
 
 /** No file = the default (§9): every skin is offered. */
 export function defaultSkins() {
-  return { schemaVersion: SCHEMA_VERSION, revision: 0, lastFingerprint: null, disabled: {} };
+  return { schemaVersion: SKINS_SCHEMA_VERSION, revision: 0, lastFingerprint: null, disabled: {} };
 }
 
 /**
@@ -230,7 +303,7 @@ export function defaultSkins() {
  */
 export function validateSkins(doc) {
   const errors = [];
-  if (doc.schemaVersion !== SCHEMA_VERSION) errors.push(t('内容配置的 schemaVersion 需为 1'));
+  if (doc.schemaVersion !== SKINS_SCHEMA_VERSION) errors.push(t('内容配置的 schemaVersion 不受支持'));
   if (!Number.isInteger(doc.revision) || doc.revision < 0) errors.push(t('内容配置的 revision 需为非负整数'));
   if (!plainObject(doc.disabled)) { errors.push(t('皮肤停用表需为一个对象')); return errors; }
   let skins = 0;

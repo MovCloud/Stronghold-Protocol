@@ -1,15 +1,17 @@
-// server/contentMerge.js — the wild-mode synthesis (docs/CONTENT-ADMIN.md §5): the sources' data and the selection
+// server/content/merge.js — the wild-mode synthesis (docs/CONTENT-ADMIN.md §5): the sources' data and the selection
 // document in, one merged data set out. mergeWild() is pure rules (data in, data out) so the rules can be tested
 // without a server; writeWild() is the only IO, and synthesizeWild() is the boot wiring that reads runtime/wild.json.
-// Serving the result needs the 'wild' registry entry, which is P3.
+// Serving the result needs the 'wild' registry entry, which is landed (docs/CONTENT-ADMIN.md §8.7): the merged set is
+// served like any other version, but only while the admin has wild enabled.
 
 import fs from 'node:fs/promises';
 import path from 'node:path';
-import { t } from '../shared/i18n.js';
-import { PICK_AUTO, PICK_OFF, PICK_TYPES, RUNTIME_DIR, WILD_FILE, registryIds, validateWild } from './contentConfig.js';
-import { recencyOrder } from './contentCatalog.js';
-import { DATA_DIR, VERSION_DATA_FILES, getVersionData } from './data.js';
-import { validateReferences } from '../shared/plugins/validate.js';
+import { t } from '../../shared/i18n.js';
+import { PICK_AUTO, PICK_OFF, PICK_TYPES, RUNTIME_DIR, WILD_FILE, defaultWild, migrateWild, officialIds, validateWild } from './config.js';
+import { recencyOrder } from './catalog.js';
+import { identityByCanonicalId, identityForRecord, identityHome, identityOf, registry } from './identity.js';
+import { DATA_DIR, VERSION_DATA_FILES, getVersionData } from '../data.js';
+import { validateReferences } from '../../shared/plugins/validate.js';
 
 /** The version the merged set is registered as (P3), and where it is written. */
 export const WILD_ID = 'wild';
@@ -120,13 +122,14 @@ function hasRef(store, group, id) {
   return Boolean(mergedSection(store, group.target)?.[id] || (group.alt && mergedSection(store, group.alt)?.[id]));
 }
 
-/** A summon lives in `tokens.json` or in `backups.json`'s tokens, never both in the same source, so its home is fixed
- * per id by the newest source that has it — otherwise the union would put one id in both tables. */
+/** A summon lives in `tokens.json` or in `backups.json`'s tokens. One source never has the same id in both tables, but
+ * two sources can put one identity in different tables (§4.3), so a home is a table name, not just "the token". */
 const TOKEN_MAPS = new Set(['tokens', 'backups.tokens']);
 
-/** One source's record of an id, read from whichever table a token home names. */
+/** One source's record of an id. A token home names a table, so the record has to come from that table: reading the
+ * other table instead would carry the wrong variant set (the DIY pick variants only exist in `backups.tokens`), which
+ * is what made the merged set fail the DATA.md §18 checks. */
 function recordOf(data, name, id) {
-  if (TOKEN_MAPS.has(name)) return data.tokens?.[id] ?? data.backups?.tokens?.[id] ?? null;
   return sectionOf(data, name)?.[id] ?? null;
 }
 
@@ -137,13 +140,26 @@ function baseRecord(data, charId) {
 }
 
 /**
+ * The official ids a pick row is. A row is an identity (P2), so one row covers every official id that identity has in
+ * the sources; without the 主轴 the row is a single official record id, which is what it was before P2.
+ */
+function rowIds(reg, type, rowId) {
+  if (!reg) return { ident: null, ids: [rowId] };
+  // A pending row has no canonicalId, so its key is the 中文 display name: try the key lookup before the record lookup.
+  const ident = identityByCanonicalId(rowId, type, reg) ?? identityOf(type, rowId, reg) ?? identityForRecord(type, rowId, null, reg);
+  if (!ident) return { ident: null, ids: [rowId] };
+  return { ident, ids: [...new Set(ident.implementations.flatMap((i) => i.variants.map((v) => v.officialId)))] };
+}
+
+/**
  * Merge the sources into one data set.
  * @param {object} doc the wild document (sources, picks, operators)
  * @param {(id: string) => object} dataOf the data of one source version
  * @param {{ ids?: readonly string[], log?: any }} o
  * @returns {{ ok: boolean, errors: string[], data?: object, report?: object }}
  */
-export function mergeWild(doc, dataOf, { ids = registryIds(), log = console } = {}) {
+export function mergeWild(doc, dataOf, { ids = officialIds(), log = console } = {}) {
+  doc = migrateWild(doc, registry(log));
   const errors = validateWild(doc, ids);
   if (errors.length) return { ok: false, errors };
 
@@ -155,13 +171,43 @@ export function mergeWild(doc, dataOf, { ids = registryIds(), log = console } = 
     if (missing.length) return { ok: false, errors: [`${id} ${t('缺少数据文件')} ${missing.map((f) => `${f}.json`).join(', ')}`] };
   }
 
+  const reg = registry(log);
   const maps = unionMaps(sources);
   const owner = new Map(); // `map:id` -> the source version whose record the merged set uses
-  const tokenHome = (id) => order.map((v) => (sources[v].tokens?.[id] ? 'tokens' : sources[v].backups?.tokens?.[id] ? 'backups.tokens' : null)).find(Boolean);
-  const mixedHome = new Set(); // summon ids the sources keep in different tables
+  // A summon's home: the 主轴 records it per identity in the human layer (overrides.home), which is the decision the
+  // generator cannot make for the summons whose English name is still pending. The index records home per variant, so
+  // it cannot decide for a source that does not hold the id — without a recorded home the merge decides from the
+  // sources it actually has.
+  const tokenHome = (id) => {
+    const ident = reg ? (identityForRecord('tokens', id, null, reg) ?? identityOf('tokens', id, reg)) : null;
+    const override = ident ? identityHome('tokens', ident.key) : null;
+    if (override) return override;
+    return order.map((v) => (sources[v].tokens?.[id] ? 'tokens' : sources[v].backups?.tokens?.[id] ? 'backups.tokens' : null)).find(Boolean);
+  };
+  // §4.3 (P3): an identity whose variants span both tables is one game object shown in two places — the chess-granted
+  // summon and its stand-in token. Both records are kept and their variants unioned, because the runtime already merges
+  // the disjoint owner variants (DataSource.rawToken). Only an id the 主轴 cannot resolve, or one that two identities
+  // share, is a real conflict.
+  const sharedHome = new Set();
+  const conflictHome = new Set();
   for (const id of new Set(order.flatMap((v) => [...Object.keys(sources[v].tokens ?? {}), ...Object.keys(sources[v].backups?.tokens ?? {})]))) {
-    if (new Set(order.map((v) => (sources[v].tokens?.[id] ? 'tokens' : sources[v].backups?.tokens?.[id] ? 'backups.tokens' : null)).filter(Boolean)).size > 1) mixedHome.add(id);
+    const homes = new Set(order.flatMap((v) => [recordOf(sources[v], 'tokens', id) && 'tokens', recordOf(sources[v], 'backups.tokens', id) && 'backups.tokens']).filter(Boolean));
+    if (homes.size < 2) continue;
+    const ident = reg ? identityForRecord('tokens', id, null, reg) : null;
+    const recorded = ident ? new Set(ident.implementations.flatMap((i) => i.variants.map((x) => x.home))) : null;
+    if (recorded && recorded.size > 1) sharedHome.add(id); else conflictHome.add(id);
   }
+  /** The tables a record may live in: only a summon has more than one (§4.3). */
+  const homesFor = (type, officialId) => (TOKEN_MAPS.has(type) ? (sharedHome.has(officialId) ? [...TOKEN_MAPS] : [tokenHome(officialId)]) : [type]);
+  /** The table a reference resolves in. A shared identity is in both tables, so the referencing source's own table
+   * decides; otherwise the id has one home, and a record that references it from the other table is dangling (§4.3). */
+  const homeForRef = (group, refId, src) => {
+    if (!TOKEN_MAPS.has(group.target) && !TOKEN_MAPS.has(group.alt)) return recordOf(sources[src], group.target, refId) ? group.target : group.alt;
+    if (sharedHome.has(refId)) {
+      for (const t of [group.target, group.alt]) if (t && recordOf(sources[src], t, refId)) return t;
+    }
+    return tokenHome(refId);
+  };
   const put = (name, id, src) => {
     if (!id || !recordOf(sources[src], name, id)) return false;
     owner.set(`${name}:${id}`, src);
@@ -169,14 +215,27 @@ export function mergeWild(doc, dataOf, { ids = registryIds(), log = console } = 
   };
 
   // 1. The selection decides its own rows first, so provenance can follow it. `off` takes a row out entirely (§4.2),
-  //    so the union in step 4 must not put it back.
+  //    so the union in step 4 must not put it back. A pick row is an identity (P2), so `off` takes out every official
+  //    id that identity has; a pick applies to the ids the picked version provides, and an id only other versions
+  //    provide still follows the union rule in step 4 — that is how a new version joins without moving the row.
   const offRows = new Set();
-  for (const [type, row] of Object.entries(doc.picks ?? {})) for (const [id, pick] of Object.entries(row ?? {})) if (pick === PICK_OFF) offRows.add(`${type}:${id}`);
+  for (const [type, table] of Object.entries(doc.picks ?? {})) {
+    for (const [rowId, pick] of Object.entries(table ?? {})) {
+      if (pick !== PICK_OFF) continue;
+      const { ids } = rowIds(reg, type, rowId);
+      for (const officialId of ids) for (const home of homesFor(type, officialId)) offRows.add(`${home}:${officialId}`);
+    }
+  }
   for (const type of PICK_TYPES) {
     for (const [rowId, pick] of Object.entries(doc.picks?.[type] ?? {})) {
       if (pick === PICK_OFF) continue;
-      if (pick === PICK_AUTO) put(type, rowId, order.find((v) => sectionOf(sources[v], type)?.[rowId]));
-      else put(type, rowId, pick);
+      const { ids } = rowIds(reg, type, rowId);
+      for (const officialId of ids) {
+        for (const home of homesFor(type, officialId)) {
+          if (pick === PICK_AUTO) put(home, officialId, order.find((v) => recordOf(sources[v], home, officialId)));
+          else put(home, officialId, pick);
+        }
+      }
     }
   }
   // 2. An operator's main record is always the newest, most complete one (§4.4), and its elite form comes with it —
@@ -198,17 +257,18 @@ export function mergeWild(doc, dataOf, { ids = registryIds(), log = console } = 
     if (!rec || !EDGES[name]) continue;
     for (const group of EDGES[name](rec)) {
       for (const refId of group.ids) {
-        if (!refId || !hasRef(sources[src], group, refId)) continue; // this source does not have it: the union decides
-        const home = TOKEN_MAPS.has(group.target) || TOKEN_MAPS.has(group.alt)
-          ? tokenHome(refId)
-          : (recordOf(sources[src], group.target, refId) ? group.target : group.alt);
+        if (!refId) continue;
+        const home = homeForRef(group, refId, src);
+        // A shared identity resolves in the table this source has it in; otherwise the id has one home, and a record
+        // that references it from the other table is dangling (§4.3): the union decides, and step 7 counts the drop.
+        if (!home || !recordOf(sources[src], home, refId)) continue;
         const refKey = `${home}:${refId}`;
         if (!owner.has(refKey)) { owner.set(refKey, src); queue.push([refKey, src]); }
       }
     }
   }
-  // 4. Everything left is the newest source that has it. A summon has one home per id, so it is filled once instead of
-  //    once per table.
+  // 4. Everything left is the newest source that has it. A summon is filled once per home: one record per identity,
+  //    except a shared identity, which is filled in both tables (§4.3).
   for (const name of maps) {
     if (TOKEN_MAPS.has(name)) continue;
     const ids0 = new Set(order.flatMap((v) => Object.keys(sectionOf(sources[v], name) ?? {})));
@@ -220,9 +280,10 @@ export function mergeWild(doc, dataOf, { ids = registryIds(), log = console } = 
   }
   const summons = new Set(order.flatMap((v) => [...Object.keys(sources[v].tokens ?? {}), ...Object.keys(sources[v].backups?.tokens ?? {})]));
   for (const id of [...summons].sort()) {
-    const home = tokenHome(id);
-    if (!home || owner.has(`${home}:${id}`)) continue;
-    put(home, id, order.find((v) => recordOf(sources[v], home, id)));
+    for (const home of homesFor('tokens', id)) {
+      if (!home || owner.has(`${home}:${id}`) || offRows.has(`${home}:${id}`)) continue;
+      put(home, id, order.find((v) => recordOf(sources[v], home, id)));
+    }
   }
 
   // 5. Copy the records the owners picked.
@@ -263,6 +324,21 @@ export function mergeWild(doc, dataOf, { ids = registryIds(), log = console } = 
     }
   }
 
+  // 5c. A summon is one record per identity, but its variants are per (charId, statusKey) and the sources define
+  //     different variants for the same id. Union the variants and the owners that point at them, so a chess record from
+  //     any source still resolves its own variant (P3).
+  for (const name of TOKEN_MAPS) {
+    for (const [id, rec] of Object.entries(mergedSection(merged, name) ?? {})) {
+      for (const v of order) {
+        if (v === owner.get(`${name}:${id}`)) continue;
+        const u = sectionOf(sources[v], name)?.[id];
+        if (!u) continue;
+        for (const [key, variant] of Object.entries(u.variants ?? {})) if (!(rec.variants ??= {})[key]) rec.variants[key] = structuredClone(variant);
+        for (const [charId, key] of Object.entries(u.owners ?? {})) if (!(rec.owners ??= {})[charId]) rec.owners[charId] = key;
+      }
+    }
+  }
+
   // 6. The operator matrix: the union of the checked cells, minus the ones the panel turned off (§4.4).
   const off = new Set();
   for (const row of Object.values(doc.operators ?? {})) for (const cell of row?.off ?? []) off.add(cell);
@@ -293,25 +369,25 @@ export function mergeWild(doc, dataOf, { ids = registryIds(), log = console } = 
     }
   }
 
-  const referenceErrors = validateReferences(merged);
-  // A summon id the sources keep in different tables is two different game objects with the same id (a chess-granted
-  // summon in act1, a stand-in token in act2). validateReferences allows one home, so report the conflict once per id
-  // instead of every reference that cannot resolve.
+  const referenceErrors = validateReferences(merged, { sharedTokenOk: (id) => sharedHome.has(id) });
+  // Only a cross-identity same id is two different game objects with the same id (a chess-granted summon in act1, a
+  // stand-in token in act2); a shared identity is allowed in both tables (§4.3). Report the conflict once per id instead
+  // of every reference that cannot resolve.
   const conflictIds = new Set();
   const kept = [];
   for (const e of referenceErrors) {
     const id = e.match(/token_[0-9][0-9a-z_]*/)?.[0];
-    if (id && mixedHome.has(id)) conflictIds.add(id);
+    if (id && conflictHome.has(id)) conflictIds.add(id);
     else kept.push(e);
   }
   for (const id of [...conflictIds].sort()) {
-    const homes = [...new Set(order.map((v) => (sources[v].tokens?.[id] ? 'tokens.json' : sources[v].backups?.tokens?.[id] ? 'backups.json' : null)).filter(Boolean))];
+    const homes = [...new Set(order.flatMap((v) => [recordOf(sources[v], 'tokens', id) && 'tokens.json', recordOf(sources[v], 'backups.tokens', id) && 'backups.json']).filter(Boolean))];
     errors.push(`tokens ${id} ${t('在不同来源里属于不同的表')}: ${homes.join(' / ')}`);
   }
   errors.push(...kept);
   if (errors.length) return { ok: false, errors, dropped, data: merged, report: null };
 
-  const report = { sources: order, dropped: dropped.length, bySource: {}, rows: {} };
+  const report = { sources: order, dropped: dropped.length, bySource: {}, rows: {}, shared: [...sharedHome].sort() };
   for (const name of maps) {
     report.rows[name] = Object.keys(mergedSection(merged, name) ?? {}).length;
     for (const [key, src] of owner) {
@@ -330,15 +406,19 @@ export async function writeWild(data, dir = WILD_DIR, { log = console } = {}) {
   return dir;
 }
 
-/** Boot synthesis (docs/CONTENT-ADMIN.md §5): runtime/wild.json in, data/versions/wild/ out. No document means no wild
- * set; an unresolvable reference is reported and the caller refuses to start rather than serve half a data set. */
-export async function synthesizeWild({ dir = RUNTIME_DIR, ids = registryIds(), log = console, dataOf = (id) => getVersionData(id, { log }) } = {}) {
+/** Boot synthesis (docs/CONTENT-ADMIN.md §5 and §8.7): runtime/wild.json in, data/versions/wild/ out. Wild is off by
+ * default, so when it is not enabled there is nothing to synthesize; when it is enabled with no document the default
+ * document is used (every official version as a source, nothing selected) — the switch works on a fresh install. An
+ * unresolvable reference is reported and the caller refuses to start rather than serve half a data set. */
+export async function synthesizeWild({ dir = RUNTIME_DIR, ids = officialIds(), enabled = false, log = console,
+  dataOf = (id) => getVersionData(id, { log }) } = {}) {
+  if (!enabled) return null;
   let doc = null;
   try {
     doc = JSON.parse(await fs.readFile(path.join(dir, WILD_FILE), 'utf8'));
   } catch (e) {
-    if (e.code === 'ENOENT') return null;
-    return { ok: false, errors: [`${WILD_FILE} ${t('无法读取')}: ${e.message}`] };
+    if (e.code !== 'ENOENT') return { ok: false, errors: [`${WILD_FILE} ${t('无法读取')}: ${e.message}`] };
+    doc = defaultWild(ids);
   }
   const result = mergeWild(doc, dataOf, { ids, log });
   if (!result.ok) return result;
