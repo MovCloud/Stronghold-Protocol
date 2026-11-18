@@ -15,7 +15,7 @@ import assert from 'node:assert/strict';
 import { existsSync, mkdirSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { VERSIONS } from '../../shared/versions.js';
+import { officialVersions } from '../../shared/versions.js';
 import { textProblems } from '../e2e/text-fit.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
@@ -66,7 +66,7 @@ describe('干员调配 卡片视图 (real server, headless Chrome)', { skip: !EN
   };
   const escape = async (page) => { await page.keyboard.press('Escape'); await new Promise((r) => setTimeout(r, 120)); };
 
-  for (const touch of [false, true]) for (const version of VERSIONS) {
+  for (const touch of [false, true]) for (const version of officialVersions()) {
     test(`#811: ${version.label} ${touch ? 'phones' : 'desktop'} — promotion icons, five languages, text sizes and UI scales`, { timeout: 180000 }, async () => {
       let checked = 0;
       const { ctx, page, problems } = await open(touch ? { w: 844, h: 390, touch } : {});

@@ -4,7 +4,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { mkdirSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
-import { VERSIONS, versionSlug } from '../../shared/versions.js';
+import { officialVersions, versionSlug } from '../../shared/versions.js';
 import { Client, hasChrome, problemsOf, sleep } from '../e2e/client.mjs';
 
 const enabled = process.env.SP_E2E === '1' && hasChrome();
@@ -33,7 +33,7 @@ async function close(c, selector) {
   await c.page.waitForSelector(selector, { hidden: true, timeout: 10000 });
 }
 
-for (const version of VERSIONS.filter((v) => v.dir)) test(`${version.label}: lobby pictures, real match and settlement`, {
+for (const version of officialVersions().filter((v) => v.dir)) test(`${version.label}: lobby pictures, real match and settlement`, {
   skip: !enabled, timeout: 9 * 60 * 1000,
 }, async (t) => {
   const { startServer } = await import('../../server/index.js');

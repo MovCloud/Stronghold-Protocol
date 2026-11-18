@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { createDataStore } from '../../public/js/data.js';
 import { makeData } from '../../public/js/render/app/host.js';
-import { VERSIONS } from '../../shared/versions.js';
+import { officialVersions } from '../../shared/versions.js';
 import { diyRecordOf } from '../../shared/diy.js';
 import { standInRecord } from '../../shared/standIn.js';
 import { garrisonTypeIconKey } from '../../public/js/ui/detailPanel.js';
@@ -24,7 +24,7 @@ test('warm record indexes and art helpers follow every version, then restore the
   } });
   await store.loadAll(...files);
   const view = makeData(store);
-  const sets = VERSIONS.filter(v => v.dir).map(v => ({ id: v.id,
+  const sets = officialVersions().filter(v => v.dir).map(v => ({ id: v.id,
     values: Object.fromEntries(files.map(name => [name, read(`data/${v.dir}`, name)])) }));
   for (const set of [null, ...sets, null, ...sets.toReversed(), null]) {
     store.setContent(set);

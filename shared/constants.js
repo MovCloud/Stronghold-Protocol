@@ -71,8 +71,8 @@ export const ROOM_MODES = Object.freeze(['solo', 'coop', 'versus']);
  * with no switch. The ids are the cards' `id`s in public/js/screens/arcade.js.
  */
 export const ARCADE_ADMIN_MODES = Object.freeze([
-  Object.freeze({ id: 'hunt2v2', name: '狩猎模拟 2V2' }),
-  Object.freeze({ id: 'alliancehunt', name: '同盟狩猎' }),
+  Object.freeze({ id: 'hunt2v2', name: N_('狩猎模拟 2V2') }),
+  Object.freeze({ id: 'alliancehunt', name: N_('同盟狩猎') }),
 ]);
 /** Players per team in a 'versus' room (2V2). */
 export const TEAM_SIZE = 2;

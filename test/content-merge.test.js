@@ -5,8 +5,8 @@
 
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { PICK_AUTO, PICK_OFF, defaultWild, registryIds } from '../server/contentConfig.js';
-import { mergeWild } from '../server/contentMerge.js';
+import { PICK_AUTO, PICK_OFF, defaultWild, officialIds } from '../server/content/config.js';
+import { mergeWild } from '../server/content/merge.js';
 import { getVersionData } from '../server/data.js';
 
 const NEW = 'act2autochess';
@@ -92,6 +92,22 @@ test("provenance: a record referenced by a pinned row comes from that row's sour
     'the newest source that happens to hold the same id is not the owner of a referenced record');
 });
 
+test('P4: an effect has no pick of its own, it is read through the row that references it (§7 P4, §4.3)', () => {
+  const docs = {
+    [NEW]: fixture(NEW, { bands: { band1: { bandId: 'band1', effectId: 'e1', bondIds: [], src: NEW } }, effects: { e1: { effectId: 'e1', src: NEW } } }),
+    [OLD]: fixture(OLD, { bands: { band1: { bandId: 'band1', effectId: 'e1', bondIds: [], src: OLD } }, effects: { e1: { effectId: 'e1', src: OLD } } }),
+  };
+  const refused = run(docs, { picks: { effects: { e1: PICK_OFF } } });
+  assert.equal(refused.ok, false, 'effects is no longer a pick table, so a document cannot key a pick by it');
+  assert.match(refused.errors.join('；'), /未知的内容类型 effects/);
+
+  // Turning the row off takes the row out; the effect it referenced has no selection, so it still follows the union.
+  const off = run(docs, { picks: { bands: { band1: PICK_OFF } } });
+  assert.ok(off.ok, `the row is out and nothing dangles: ${off.errors.join('; ')}`);
+  assert.equal(off.data.bands.band1, undefined, 'the row is out of the union');
+  assert.equal(off.data.effects.e1.src, NEW, 'with no pick of its own the newest source that has the effect wins');
+});
+
 test('an operator group stays one source: the base is the newest, its elite form comes with it', () => {
   const docs = {
     [NEW]: fixture(NEW, {
@@ -113,7 +129,7 @@ test('an operator group stays one source: the base is the newest, its elite form
   assert.deepEqual(off.bonds, ['bb'], 'an unchecked cell is taken out of the union');
 });
 
-test('a summon has one home per id: the merged set never puts it in both tables', () => {
+test('an id the 主轴 cannot resolve has one home: the merged set never puts it in both tables', () => {
   const docs = {
     [NEW]: fixture(NEW, { backups: { tokens: { tk1: token(NEW, 'tk1') }, diy: { slots: {}, prototypes: {}, locked: {}, ownedPool: {}, operators: {} } } }),
     [OLD]: fixture(OLD, {
@@ -126,6 +142,27 @@ test('a summon has one home per id: the merged set never puts it in both tables'
   assert.deepEqual(r.dropped, [{ name: 'chess', id: 'cx_old', target: 'tokens', refId: 'tk1' }]);
   assert.equal(Number(Boolean(r.data.tokens.tk1)) + Number(Boolean(r.data.backups.tokens.tk1)), 1);
   assert.equal(r.data.tokens.tk2.src, OLD, 'a row one table alone holds is not a conflict');
+  assert.deepEqual(r.report.shared, [], 'tk1 is not an identity the 主轴 records in both tables');
+});
+
+test('a shared identity is kept in both tables and its variants are unioned (§4.3)', () => {
+  // An id the 主轴 records in both tables is one game object shown in two places: the chess-granted summon and its
+  // stand-in token. The runtime merges the disjoint owner variants (DataSource.rawToken), so the merged set keeps both
+  // records, and variants are unioned per table (the same table in another source).
+  const SHARED = 'token_10029_slent2_protrb'; // 夜灯 / night_banisher
+  const docs = {
+    [NEW]: fixture(NEW, {
+      tokens: { [SHARED]: token(NEW, SHARED, { variants: { o1: { sources: ['x'] } } }) },
+      backups: { tokens: { [SHARED]: token(NEW, SHARED, { variants: { o3: { sources: ['z'] } } }) }, diy: { slots: {}, prototypes: {}, locked: {}, ownedPool: {}, operators: {} } }
+    }),
+    [OLD]: fixture(OLD, { tokens: { [SHARED]: token(OLD, SHARED, { variants: { o2: { sources: ['y'] } } }) } }),
+  };
+  const r = run(docs);
+  assert.ok(r.ok, `the shared identity is allowed in both tables: ${r.errors.join('; ')}`);
+  assert.deepEqual(r.report.shared, [SHARED]);
+  assert.ok(r.data.tokens[SHARED] && r.data.backups.tokens[SHARED], 'both records are kept');
+  assert.deepEqual(Object.keys(r.data.tokens[SHARED].variants).sort(), ['o1', 'o2'], 'the variant another source has in the same table is unioned in');
+  assert.deepEqual(Object.keys(r.data.backups.tokens[SHARED].variants).sort(), ['o3'], 'the other table keeps its own variant set');
 });
 
 test('config comes from the newest source and carries the wild stamp', () => {
@@ -141,21 +178,24 @@ test('a source missing a data file refuses the merge', () => {
   assert.match(r.errors.join('；'), /缺少数据文件 bosses\.json/);
 });
 
-test('the real data: same-act sources merge clean, all four report only the cross-table summons', () => {
-  const ids = registryIds();
+test('the real data: all four sources merge clean, the cross-table summons are shared identities (§4.3)', () => {
+  const ids = officialIds();
   const dataOf = (id) => getVersionData(id, { log: quiet });
   const runReal = (sources) => mergeWild({ ...defaultWild(ids), sources }, dataOf, { ids, log: quiet });
 
-  for (const subset of [[ids[0], ids[1]], [ids[2], ids[3]], [ids[0]], [ids[2]]]) {
+  for (const subset of [[ids[0], ids[1]], [ids[2], ids[3]], [ids[0]], [ids[2]], ids]) {
     const r = runReal(subset);
     assert.ok(r.ok, `${subset.join('+')} should merge clean: ${r.errors.join('; ')}`);
     assert.equal(r.dropped.length, 0, 'the same-act sources share their ids with identical content');
   }
 
+  // One source never has an id in both tables, so a shared identity only shows up when the sources disagree about the
+  // home. These 11 are the ids the 主轴 records in both tables; before P3 the merge refused them as conflicts.
   const all = runReal(ids);
-  assert.equal(all.ok, false, 'validateReferences allows one home per summon id');
-  assert.equal(all.errors.length, 3);
-  assert.ok(all.errors.every((e) => e.includes('不同的表')));
-  assert.deepEqual(all.errors.map((e) => e.match(/token_[0-9][0-9a-z_]*/)[0]).sort(),
-    ['token_10029_slent2_protrb', 'token_10032_jesca2_jckshd', 'token_10043_necras_skeltn']);
+  assert.deepEqual(all.report.shared, [
+    'token_10012_rosmon_shield', 'token_10015_dusk_drgn', 'token_10019_nearl2_sword', 'token_10028_vigil_wolf',
+    'token_10029_slent2_protrb', 'token_10032_jesca2_jckshd', 'token_10043_necras_skeltn',
+    'token_10057_svash2_eagle1', 'token_10057_svash2_eagle2', 'token_10057_svash2_eagle3', 'token_10058_sbell2_icetgt',
+  ]);
+  assert.ok(all.report.shared.every((id) => all.data.tokens[id] && all.data.backups.tokens[id]), 'both records survive in the merged set');
 });

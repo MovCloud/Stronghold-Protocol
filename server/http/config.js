@@ -24,7 +24,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { ROOM_CODE_LEN } from '../../shared/constants.js';
 
-import { DEFAULT_VERSION, VERSIONS, versionById } from '../../shared/versions.js';
+import { DEFAULT_VERSION, VERSIONS, officialVersions, versionById } from '../../shared/versions.js';
 
 /** Repository root. */
 export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
@@ -319,10 +319,11 @@ export function versionsFrom(opts, log = null) {
   const envList = String(process.env.SP_VERSIONS ?? '').trim();
   /** @type {unknown} */
   let wanted = o.enabled ?? (envList === '' ? null : (envList.toLowerCase() === 'all' ? 'all' : envList.split(',')));
-  // Nothing set: every official version (registry order). A set list, including one id, narrows it.
+  // Nothing set: every official version (registry order). A set list, including one id, narrows it. 'all' means the
+  // official versions only — the synthesized wild version is never enabled by 'all', it needs an explicit id.
   if (wanted == null) wanted = 'all';
   let ids;
-  if (wanted === 'all') ids = VERSIONS.map((v) => v.id);
+  if (wanted === 'all') ids = officialVersions().map((v) => v.id);
   else {
     const list = Array.isArray(wanted) ? wanted : [wanted];
     ids = [];
@@ -344,6 +345,15 @@ export function versionsFrom(opts, log = null) {
   if (!enabled.includes(def)) {
     log?.warn?.(`[versions] default version "${def}" is not enabled, using ${enabled[0]}`);
     def = enabled[0];
+  }
+  // A synthesized version is never the default: a room, a log or a page without a version means a built version, and
+  // wild only exists while the admin has it enabled.
+  if (versionById(def)?.synthetic) {
+    const firstOfficial = enabled.find((id) => !versionById(id)?.synthetic);
+    if (firstOfficial) {
+      log?.warn?.(`[versions] default version "${def}" is synthesized, using ${firstOfficial}`);
+      def = firstOfficial;
+    }
   }
   const nonDefault = enabled.filter((id) => id !== DEFAULT_VERSION).length;
   let maxHosts = Number.isSafeInteger(o.maxHosts) && /** @type {number} */ (o.maxHosts) >= 0 ? /** @type {number} */ (o.maxHosts)

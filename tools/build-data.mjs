@@ -3236,7 +3236,28 @@ function attachPotential(passes) {
 
 // ===== validation ===============================================================================
 
-function validateAll(f) {
+/** data/vanilla/backups.json parsed (DATA.md §18), or null when the file is absent. Only the default build reads it. */
+function vanillaOverlay() {
+  const file = join(ROOT, 'data', 'vanilla', 'backups.json');
+  return existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : null;
+}
+
+/**
+ * The owned picks that are not this build's own data: the preserved picks re-attached from data/vanilla/backups.json
+ * (DATA.md §18). Only the default build applies the overlay, so for a version build this set is empty. Integrity checks
+ * read the generated part only — a preserved record is the upstream 0.3.0 snapshot as
+ * it stands, and its blackboard rows are not the pinned version's official data. This is the scope the 'none'
+ * expectation covers, written out instead of implied by the order of main() (validateAll runs before
+ * reattachPreservedPicks); test/data-versions.test.js reads the same scope.
+ * @param {object} generated the generated backups.json object, before the re-attach
+ * @param {object | null} old data/vanilla/backups.json parsed
+ */
+function preservedPickIds(generated, old) {
+  const own = new Set(generated?.diy?.ownedPool ?? []);
+  return new Set((old?.diy?.ownedPool ?? []).filter((id) => !own.has(id)));
+}
+
+function validateAll(f, preserved = new Set()) {
   const errors = validateReferences(f);
   const err = m => errors.push(m);
   const { chess, bonds, bands, items, tokens, backups, stages } = f;
@@ -3249,13 +3270,16 @@ function validateAll(f) {
   // the deliberate trigger deviations (DESIGN §21.29, §22.10) still override an official TAKE_DAMAGE row, on the normal
   // chess and its elite alike (a DEFAULT one may resolve to the owner's ACTIVE_RANGE on top: 深巡 S2). A version without
   // the TANK row ('none': 上半) has no TAKE_DAMAGE row at all, so no deviation can apply there; 'present' (下半 V2_1)
-  // checks the entries of the operators the version has (雷蛇 joined with V2_2).
+  // checks the entries of the operators the version has (雷蛇 joined with V2_2). 'none' reads the generated units only:
+  // the preserved owned picks of data/vanilla/backups.json are the upstream snapshot, not this version's data, and four
+  // of them (char_416_zumama, char_1034_jesca2, char_4230_mcnist, char_4235_thumpy) carry TAKE_DAMAGE rows.
   const deviationHolds = (rule, trig) => trig.rawRule === 'TAKE_DAMAGE' && (trig.rule === rule || (ACTIVE_RANGE_OVER.has(rule) && trig.rule === 'ACTIVE_RANGE'));
   const checkDeviations = want.triggerDeviations === 'default' || want.triggerDeviations === 'present';
   const onlyPresent = want.triggerDeviations === 'present';
   if (!checkDeviations) {
     for (const c of Object.values(chess)) for (const s of c.skills || []) if (s.trigger?.rawRule === 'TAKE_DAMAGE') err(`chess ${c.chessId} ${s.skillId}: a TAKE_DAMAGE row in a version whose profile expects none`);
     for (const [id, u] of Object.entries(backups?.units || {})) {
+      if (preserved.has(id)) continue;
       for (const [key, form] of Object.entries(u.forms)) for (const s of form.skills) if (s.trigger?.rawRule === 'TAKE_DAMAGE') err(`unit ${id}@${key} ${s.skillId}: a TAKE_DAMAGE row in a version whose profile expects none`);
     }
   }
@@ -3330,15 +3354,14 @@ function validateAll(f) {
  * carries a collab pick (char_4182_oblvns 丰川祥子, picked by the owner on 2026-10-15) that the zh_CN cache this build
  * reads no longer ships. Regenerating from the cache alone would silently drop a unit the product keeps, so the vanilla
  * records are re-attached after the generated ones — the output stays complete and deterministic (same inputs, same
- * bytes). A missing record is a warning, never a hard failure: a fresh cache may simply not need the overlay.
+ * bytes). A missing record is a warning, never a hard failure: a fresh cache may simply not need the overlay. Only the
+ * default build calls this (main) — a version build keeps its own roster, so `old` is null there.
  * @param {object} backups the generated backups.json object (mutated)
+ * @param {object | null} old data/vanilla/backups.json parsed
  */
-function reattachPreservedPicks(backups) {
-  const file = join(ROOT, 'data', 'vanilla', 'backups.json');
-  if (!existsSync(file)) return backups;
-  const old = JSON.parse(readFileSync(file, 'utf8'));
-  for (const id of old.diy?.ownedPool ?? []) {
-    if (backups.diy.ownedPool.includes(id)) continue;
+function reattachPreservedPicks(backups, old) {
+  if (!old) return backups;
+  for (const id of preservedPickIds(backups, old)) {
     const unit = old.units?.[id];
     const operator = old.diy?.operators?.[id];
     if (!unit || !operator) { warn(`backups: preserved owned pick ${id} has no unit/operator record in data/vanilla`); continue; }
@@ -3384,9 +3407,15 @@ async function main() {
   const files = { config, chess, bonds, garrisons, items, bands, effects, choices, enemies, factions, waves, stages, bosses, tokens, backups };
 
   // the unit forms rebuild every PRESET chess at every rank (before the annotation: each pass as built)
-  const errors = [...validateAll(files), ...passes.flatMap((p) => checkUnitFormParity(p.ctx, p.chess).map((e) => `${e} (potential rank ${p.ctx.potRank})`))];
+  // The overlay applies to the default build only (maintainer, 2026-11-15): a version build keeps its own roster. The
+  // snapshot's preserved picks are the upstream 0.3.0 records, and a version can lack the form they need — V1_1's golden
+  // slot is module stage 2 while the 26 preserved records only have stage 1/3, so re-attaching them produced owned picks
+  // that could never be played (test/versions-keying.test.js). For a version build the overlay is null, which makes both
+  // the preserved set below and reattachPreservedPicks a no-op.
+  const overlay = IS_DEFAULT ? vanillaOverlay() : null;
+  const errors = [...validateAll(files, preservedPickIds(files.backups, overlay)), ...passes.flatMap((p) => checkUnitFormParity(p.ctx, p.chess).map((e) => `${e} (potential rank ${p.ctx.potRank})`))];
   errors.push(...attachPotential(passes));
-  reattachPreservedPicks(files.backups);
+  reattachPreservedPicks(files.backups, overlay);
   let total = 0;
   const sizes = {};
   const texts = {};

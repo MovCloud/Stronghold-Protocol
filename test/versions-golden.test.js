@@ -6,7 +6,7 @@ import { spawnSync } from 'node:child_process';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { VERSIONS, versionSlug } from '../shared/versions.js';
+import { officialVersions, versionSlug } from '../shared/versions.js';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
 const families = ['roster', 'bonds', 'fields', 'matches', 'standins', 'diy'];
@@ -34,7 +34,9 @@ function spawnGoldenList(versionId) {
   }
 }
 
-for (const version of VERSIONS.filter((v) => v.dir)) {
+// A synthesized version has no golden corpus: its result depends on the panel's selections, so it is not reproducible
+// from a pinned commit (docs/CONTENT-ADMIN.md §8.3, §8.7).
+for (const version of officialVersions().filter((v) => v.dir)) {
   test(`${version.id}: complete corpus has identity, supported modes and no recorded engine errors`, () => {
     const expected = [];
     for (const family of families) {

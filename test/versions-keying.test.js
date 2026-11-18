@@ -64,7 +64,10 @@ const DIRS = (() => {
   const vdir = path.join(ROOT, 'data', 'versions');
   if (existsSync(vdir)) {
     for (const e of readdirSync(vdir, { withFileTypes: true }).sort((a, b) => a.name.localeCompare(b.name))) {
-      if (e.isDirectory() && existsSync(path.join(vdir, e.name, 'chess.json'))) out.push(path.join(vdir, e.name));
+      // data/versions/wild/ is not a version snapshot: the synthesizer rewrites it on every startup from a server's
+      // selection document (docs/CONTENT-ADMIN.md §2, .gitignore), so its records come from several builds at once and
+      // there is nothing here that a run could pin. It is build output, and is skipped.
+      if (e.isDirectory() && e.name !== 'wild' && existsSync(path.join(vdir, e.name, 'chess.json'))) out.push(path.join(vdir, e.name));
     }
   }
   for (const d of String(process.env.SP_VERSION_DATA_DIRS || '').split(path.delimiter).filter(Boolean)) out.push(path.resolve(d));

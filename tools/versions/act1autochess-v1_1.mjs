@@ -18,6 +18,15 @@
 //             uniequip / battle_equip are the same at both commits. The client drag fix is not a build input.
 // adapters: the two 上半 schema adapters, and launchMilestones: the table lists all 60 功勋 levels, and levels 36–60 open
 // with V1_2 (availableTime 2025-11-25 16:00), so V1_1 has 35.
+// currentSpelling aligns the display name to the official spelling as it stands today: the pinned table writes 无暇 for
+// allybuff_select_18, every later commit writes 无瑕. The pin is not moved (a pin change would drag in the hotfix's other
+// changes), so the alignment is the adapter, not the data.
+// triggerDeviations stays 'none': the pinned chess data has no TAKE_DAMAGE row, and neither does this version's own
+// backups data. The vanilla overlay (DATA.md §18) is applied by the default build only (maintainer, 2026-11-15), so the
+// expectation covers the whole build. Before that decision the 26 preserved picks re-attached from
+// data/vanilla/backups.json made the scope narrower: four of them (char_416_zumama, char_1034_jesca2, char_4230_mcnist,
+// char_4235_thumpy) carried TAKE_DAMAGE rows, and none of the 26 had a form at V1_1's golden module stage, so they could
+// never be played (test/versions-keying.test.js).
 // The rest is as tools/versions/act1autochess.mjs.
 
 export default Object.freeze({
@@ -28,7 +37,7 @@ export default Object.freeze({
     activity: 'ea164ef70736ca2d1a356b3bf7b1cd7540960dc1',
     character: 'ea164ef70736ca2d1a356b3bf7b1cd7540960dc1',
   }),
-  adapters: Object.freeze(['bondActiveType', 'selfBackupPreset', 'launchMilestones']),
+  adapters: Object.freeze(['bondActiveType', 'selfBackupPreset', 'launchMilestones', 'currentSpelling']),
   research: 'docs/research/versions/act1autochess-v1_1/',
   tables: Object.freeze({ stock: null, shopDraft: null, tacticDraft: null, bountyDrafts: null }),
   pools: Object.freeze({ pool_chess_glady: Object.freeze(['char_263_skadi', 'char_143_ghost', 'char_218_cuttle']) }),

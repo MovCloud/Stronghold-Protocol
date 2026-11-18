@@ -738,6 +738,12 @@ operator (自选)").
 | `excluded[]` | `["char_456_ash","char_1029_yato2","char_1048_orchd2","char_4123_ela","char_4141_marcil","char_4182_oblvns","char_4217_makoto"]` | the 7 obtainable 6★ outside the pool that come from a 联动寻访 — a collab team in `mainPower` / `subPower` (`DIY_EXCLUDED_TEAMS`: rainbow, action4, mujica, sees, laios — 灰烬, 麒麟R夜刀, 艾拉, 玛露西尔, 丰川祥子, 结城理) or a collab series in `displayNumber` (`DIY_EXCLUDED_NUMBER_PREFIXES` MH / RS / AM / PS / DD — also 焰狐龙梓兰 MH05, whose team reserve6 names no collab): left out of the data and the pool by the owner's decision of 2026-10-05 (copyright); the excel does not exclude them |
 | `operators[charId]` | `{"name":"煌","rarity":6,"profession":"WARRIOR","subProfessionId":"centurion","obtainable":true,"powers":["rhodes","elite","yan","victoria"],"bonds":["yanShip","victoriaShip"]}` | every pick (owned pool + prototypes): `powers` = the `nationId` / `groupId` / `teamId` of `mainPower` and of every `subPower` (隐藏势力); `bonds` = the core bonds whose `powerIdList` meets them — one or several — else `economy.fallbackBondId` 协防干员 ("甄选加入的干员会根据其实际阵营所属分配核心盟约，若没有可匹配的则改为分配协防干员盟约"); every prototype gets `["emptyShip"]` |
 
+The default build's `diy.ownedPool` also holds the preserved picks re-attached from `data/vanilla/backups.json`, the exact
+upstream 0.3.0 snapshot: a collab pick (丰川祥子) that the current zh_CN cache no longer ships. A version build does not
+apply that overlay (maintainer, 2026-11-15) and keeps its own roster — a snapshot record can name a form the pinned
+version lacks (V1_1's golden slot is module stage 2, the snapshot's records have stage 1/3), which would leave the pick
+unplayable.
+
 `tokens[tokenId]` — the summons of the owned picks (38 tokens of 27 operators): a tokens.json record (§14: name, text,
 `placeable`, `ownerRange`, `abnormal`, `assets`) whose `variants` are keyed by the owner FORM `<charId>@<statusKey>`
 (`owners` = those keys; shared/diy.js `diyTokenOwner`) instead of a chess id — a DIY piece is a slot, and two players may
@@ -946,7 +952,9 @@ every file system and URL).
   `data/tuning.json` (a gameplay file `loadData` and the content hash read) [ASSUMED] the same tuning.
 - **`expect`**: the counts `validateAll` checks, and `triggerDeviations`: `'default'` checks every deliberate trigger
   deviation; `'present'` (V2_1) those of the operators the version has (雷蛇 joined with V2_2); `'none'` asserts that
-  no chess skill and no backups form has a `TAKE_DAMAGE` row (上半 has no TANK row).
+  no chess skill and no backups form has a `TAKE_DAMAGE` row (上半 has no TANK row). A version build reads its own data
+  whole: the vanilla overlay (§18) is applied by the default build only (maintainer, 2026-11-15).
+  `test/data-versions.test.js` reads the same scope.
 
 **Tables keyed by stable ids** (so a version that reuses an id for something else is never matched by it: 50 of 上半's
 100 chess ids name another operator in 下半; 72 of its 89 item records carry another effect in 下半 and 6 do not exist

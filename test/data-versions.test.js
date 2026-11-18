@@ -13,9 +13,9 @@ import { dirname, join } from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 
-import { DEFAULT_VERSION, VERSIONS, versionById, versionSlug, versionOfData } from '../shared/versions.js';
+import { DEFAULT_VERSION, VERSIONS, officialVersions, versionById, versionSlug, versionOfData } from '../shared/versions.js';
 import { loadProfile, pinGroupOf, pinnedShaOf } from '../tools/versions/profiles.mjs';
-import { bondActiveType, selfBackupPreset, launchModes, launchMilestones, applyAdapters } from '../tools/versions/adapters.mjs';
+import { bondActiveType, selfBackupPreset, launchModes, launchMilestones, currentSpelling, applyAdapters } from '../tools/versions/adapters.mjs';
 import { validateReferences } from '../shared/plugins/validate.js';
 import { DATA_DIR, VERSION_DATA_FILES, getData, getVersionData, loadData, resetVersionData, versionDataDir } from '../server/data.js';
 import { createStaticHandler, startServer } from '../server/index.js';
@@ -27,9 +27,16 @@ const EN = JSON.parse(readFileSync(join(ROOT, 'public', 'i18n', 'en.json'), 'utf
 /** The 15 files tools/build-data.mjs builds, plus the copy of data/tuning.json. */
 const BUILT = ['backups', 'bands', 'bonds', 'bosses', 'chess', 'choices', 'config', 'effects', 'enemies', 'factions', 'garrisons',
   'items', 'stages', 'tokens', 'waves'];
-const OTHERS = VERSIONS.filter((v) => v.id !== DEFAULT_VERSION);
-const REBUILD_ALL = `rebuild every version: ${VERSIONS.map((v) => `node tools/build-data.mjs --version ${v.id}`).join('; ')} `
+// The synthesized wild version is not a build: it has no profile, no committed directory and no golden corpus, so the
+// tests below walk the official registry only (docs/CONTENT-ADMIN.md §8.7).
+const OTHERS = officialVersions().filter((v) => v.id !== DEFAULT_VERSION);
+const REBUILD_ALL = `rebuild every version: ${officialVersions().map((v) => `node tools/build-data.mjs --version ${v.id}`).join('; ')} `
   + '(a version also reads data/assets.json, data/tuning.json and docs/research/*.json, so a default-side change to those can make it stale)';
+// data/vanilla/backups.json is the upstream 0.3.0 snapshot (DATA.md §18) and the default build alone re-attaches its
+// preserved owned picks (maintainer, 2026-11-15): a version build keeps its own roster, so a committed
+// data/versions/<id>/backups.json is entirely that version's generated data and the test validates it whole. Before this
+// decision the overlay dragged 26 snapshot records into 第一期上半, four of them with TAKE_DAMAGE rows and none with a
+// form at V1_1's golden module stage (test/versions-keying.test.js).
 /**
  * The expected counts of each non-default build, written out (DESIGN §35.22.3), independent of the
  * profile's `expect` / `config` that the build and validateAll read: a typo in a profile fails here. V2_1: 36 strategies,
@@ -62,6 +69,8 @@ test('registry: unique ids, one default with dir \'\', OS-safe unique dirs, msgi
   for (const v of VERSIONS) {
     assert.ok(EN[v.label], `public/i18n/en.json lacks the label ${v.label}`);
     assert.equal(versionById(v.id), v);
+    // A synthesized version has no build profile: its data is the other versions' data merged by the content panel.
+    if (v.synthetic) continue;
     assert.ok(existsSync(join(ROOT, 'tools', 'versions', `${versionSlug(v)}.mjs`)), `profile of ${v.id}`);
     const { entry, profile } = await loadProfile(v.id);
     assert.equal(entry, v);
@@ -74,7 +83,15 @@ test('registry: unique ids, one default with dir \'\', OS-safe unique dirs, msgi
   // the maintainer's names by period (2026-10-22): 第一期 = act1autochess, 第二期 = act2autochess, 上半 / 下半 = V*_1 / V*_2
   assert.deepEqual(Object.fromEntries(VERSIONS.map((v) => [v.id, v.label])), {
     act2autochess: '第二期下半', 'act2autochess@V2_1': '第二期上半', act1autochess: '第一期下半', 'act1autochess@V1_1': '第一期上半',
+    wild: '狂野模式',
   });
+  // the synthesized entry (docs/CONTENT-ADMIN.md §8.7): a registry entry like the others, but it is not a build, so
+  // officialVersions() — what 'all' means and what the default enables — leaves it out
+  const wild = versionById('wild');
+  assert.ok(wild.synthetic, 'wild is the synthesized version');
+  assert.equal(wild.dir, 'versions/wild/');
+  assert.equal(versionSlug(wild), 'wild');
+  assert.equal(officialVersions().find((v) => v.id === 'wild'), undefined);
   assert.equal(versionById('nope'), null);
   assert.equal(versionOfData({ config: { version: { id: 'act1autochess' } } }), 'act1autochess');
   assert.equal(versionOfData({ config: {} }), DEFAULT_VERSION);
@@ -114,7 +131,7 @@ test('profiles: the default is today\'s build; pins pick a commit per file group
     assert.equal(pinnedShaOf(v21, rel), '1457587e48fe65361f523821d24e6d14c3b91713', rel);
   }
   assert.deepEqual(v21.adapters, ['launchModes', 'launchMilestones']);
-  assert.deepEqual(v11.adapters, ['bondActiveType', 'selfBackupPreset', 'launchMilestones']);
+  assert.deepEqual(v11.adapters, ['bondActiveType', 'selfBackupPreset', 'launchMilestones', 'currentSpelling']);
   assert.deepEqual(v12.adapters, ['bondActiveType', 'selfBackupPreset'], 'V1_2 is the final state: all 60 功勋 levels');
   assert.equal(v21.research, 'docs/research/versions/act2autochess-v2_1/', 'V2_1 uses its own evidence');
   assert.equal(v21.tables, 'default', 'the 下半-measured tables apply by id / name');
@@ -203,14 +220,15 @@ for (const v of OTHERS) {
       assert.ok(devs.length > 0 && devs.length % 2 === 0, `${v.id}: normal and elite records under a deviation (${devs.length})`);
       assert.ok(!Object.values(f.chess).some((c) => c.charId === 'char_107_liskam'), '雷蛇 joined with V2_2');
     }
+    const gen = f.backups; // the whole file: a version build writes only its own records
     if (profile.expect.triggerDeviations === 'none') {
       const td = [];
       for (const c of Object.values(f.chess)) for (const s of c.skills || []) if (s.trigger?.rawRule === 'TAKE_DAMAGE') td.push(`${c.chessId} ${s.skillId}`);
-      for (const [id, u] of Object.entries(f.backups.units)) for (const [k, form] of Object.entries(u.forms)) for (const s of form.skills) if (s.trigger?.rawRule === 'TAKE_DAMAGE') td.push(`${id}@${k} ${s.skillId}`);
-      assert.deepEqual(td, [], 'no TAKE_DAMAGE row, so no trigger deviation applies');
+      for (const [id, u] of Object.entries(gen.units)) for (const [k, form] of Object.entries(u.forms)) for (const s of form.skills) if (s.trigger?.rawRule === 'TAKE_DAMAGE') td.push(`${id}@${k} ${s.skillId}`);
+      assert.deepEqual(td, [], 'no TAKE_DAMAGE row in the generated part, so no trigger deviation applies');
     }
     assert.ok(readFileSync(join(dir, 'tuning.json')).equals(readFileSync(join(ROOT, 'data', 'tuning.json'))), 'tuning.json is a byte copy of data/tuning.json');
-    assert.deepEqual(validateReferences(f), []);
+    assert.deepEqual(validateReferences({ ...f, backups: gen }), []);
   });
 
   test(`data/${v.dir}: an offline rebuild reproduces all 16 files byte for byte`, { skip: process.env.DATA_DIR && 'DATA_DIR set' }, async (t) => {
@@ -409,17 +427,17 @@ test('HTTP: a server narrowed to 第二期下半 never serves data/versions/ (an
   }
 });
 
-test('HTTP: nothing set enables every version, serves their data, and forks no version host while idle', async () => {
+test('HTTP: nothing set enables every official version, serves their data, and forks no version host while idle', async () => {
   const srv = await startVersionsServer();
   try {
     const get = (p) => fetch(srv.url + p, { redirect: 'manual' });
-    assert.deepEqual(srv.versions.ids, VERSIONS.map((v) => v.id));
+    assert.deepEqual(srv.versions.ids, officialVersions().map((v) => v.id), 'the synthesized version is off by default (§8.7)');
     assert.equal(srv.versions.defaultId, DEFAULT_VERSION);
     assert.equal(srv.versionHosts.stats().workers, 0, 'the pool exists; no child until the first match of a version');
     assert.equal(srv.versionHosts.stats().matches, 0);
     const health = await (await get('/healthz')).json();
     assert.deepEqual(health.versions, {
-      enabled: VERSIONS.map((v) => v.id), default: DEFAULT_VERSION,
+      enabled: officialVersions().map((v) => v.id), default: DEFAULT_VERSION,
       hosts: { workers: 0, matches: 0, transport: 'process' },
     });
     assert.equal((await get('/data/chess.json')).status, 200);
@@ -580,6 +598,15 @@ test('adapter launchMilestones: 功勋 levels opening after the earliest one lea
   assert.equal(same.milestoneList.length, 2, 'one opening time: nothing dropped');
   assert.throws(() => launchMilestones({ milestoneList: [{ milestoneLvl: 1 }] }), /no availableTime/);
   assert.throws(() => launchMilestones({ milestoneList: [] }), /no levels/);
+});
+
+test('adapter currentSpelling: the pinned display name is rewritten to the official spelling as it stands today', () => {
+  const act = { effectInfoDataDict: { allybuff_select_18: { effectName: '无暇' }, other: { effectName: '补给' } } };
+  currentSpelling(act);
+  assert.equal(act.effectInfoDataDict.allybuff_select_18.effectName, '无瑕');
+  assert.equal(act.effectInfoDataDict.other.effectName, '补给', 'only the ids of SPELLING are touched');
+  assert.throws(() => currentSpelling({ effectInfoDataDict: {} }), /is not in this season/);
+  assert.throws(() => currentSpelling({}), /no effectInfoDataDict/);
 });
 
 // ---------------------------------------------------------------------------------------------------

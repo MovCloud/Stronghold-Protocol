@@ -13,7 +13,8 @@
 //   config    hiddenCore thresholds; `rules` the rule switches a non-default build writes into config.version =
 //             { id, family, rules } ({} = the default's rules)
 //   expect    the counts validateAll checks; triggerDeviations 'default' (every deliberate deviation meets its official
-//             TAKE_DAMAGE row), 'present' (those of the operators the version has) or 'none' (no TAKE_DAMAGE row at all)
+//             TAKE_DAMAGE row), 'present' (those of the operators the version has) or 'none' (no TAKE_DAMAGE row at all
+//             in the generated part — the preserved owned picks of data/vanilla/backups.json are read after validation)
 
 import { VERSIONS, versionById, versionSlug } from '../../shared/versions.js';
 

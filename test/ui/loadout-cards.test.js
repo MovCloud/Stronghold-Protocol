@@ -10,7 +10,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { VERSIONS } from '../../shared/versions.js';
+import { officialVersions } from '../../shared/versions.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 globalThis.fetch = async (url) => {
@@ -95,7 +95,7 @@ test('#811: every version, tier and normal / elite form uses its actual promotio
   const m = data.get('assets');
   // activity_table AUTOCHESS_SEASON charChessDataDict.status (PHASE_1 / PHASE_2), both seasons.
   const levels = { 1: [[1, 55], [2, 50]], 2: [[1, 60], [2, 55]] };
-  for (const version of VERSIONS) {
+  for (const version of officialVersions()) {
     const chess = JSON.parse(readFileSync(path.join(ROOT, 'data', version.dir, 'chess.json'), 'utf8'));
     const backups = JSON.parse(readFileSync(path.join(ROOT, 'data', version.dir, 'backups.json'), 'utf8'));
     for (const c of Object.values(chess)) {

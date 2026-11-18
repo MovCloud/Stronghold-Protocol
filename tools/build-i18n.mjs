@@ -21,6 +21,11 @@
 //      tools/i18n/fallback-pr70.json (PR #70's translations by @YuriRestia, reused with credit) and the UI table
 //      public/i18n/en.json (a data text that is also a UI msgid); anything else stays Chinese.
 //   Ties between several English sources prefer the one whose path shares the record's ids, then the most frequent.
+//   Names (the `names` dictionary): built from the walked pairs; a display name the walk has no pair for falls back
+//   first to the target tables by official record id (data/versions/* — the zh cache is master and no longer ships the
+//   盟约 seasons, while the target client still has act1autochess / act2autochess), then to
+//   tools/i18n/names-<lang>.json, lowest priority. Neither ever overrides a name the official walk produced
+//   (tools/prts-audit.mjs keeps that file in step with PRTS).
 //   Rich-text tags and placeholders of the official EN texts are the same as in zh_CN, so the client's rich-text
 //   formatting (ui/richText.js) works unchanged; `desc` / `text` (plain) are the stripped `descRaw` / `textRaw`.
 //
@@ -48,7 +53,7 @@
 // In the code below "en" names the target side of the walk, whatever the language (the matching is the same).
 // Determinism: the output depends only on the inputs (stable key order, no timestamps).
 
-import { mkdir, readFile, writeFile, rename } from 'node:fs/promises';
+import { mkdir, readFile, writeFile, rename, readdir } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import { basename, dirname, join, resolve, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -733,6 +738,54 @@ export function buildOverlay({ zh, en, data, fallback = {}, corrections = {}, so
   return { overlay, report: { coverage, totals: overlay.meta.totals, pairs: index.pairs, nameConflicts, untranslated: samples, missing } };
 }
 
+/** Name of a record by its official record id, per table (only the tables that carry a name per id). */
+const ID_NAME = {
+  chess: (id, rec, season, tables) => tables.character?.[rec?.charId]?.name,
+  bands: (id, rec, season, tables) => tables.ac?.bandDataDict?.[id]?.bandName, // bandDataListDict has no name: build-data takes it from autoChessData
+  bonds: (id, rec, season, tables) => season?.bondInfoDict?.[id]?.name ?? tables.ac?.bondInfoDict?.[id]?.name,
+  items: (id, rec, season) => season?.effectInfoDataDict?.[rec?.effectId]?.effectName, // official chess items have no name of their own
+  effects: (id, rec, season) => season?.effectInfoDataDict?.[rec?.effectId || id]?.effectName,
+  enemies: (id, rec, season, tables) => season?.enemyInfoDict?.[id]?.name ?? tables.enemyData?.[id]?.name,
+  tokens: (id, rec, season, tables) => tables.character?.[id]?.name ?? tables.token?.[id]?.name,
+};
+/** The season a version directory belongs to: act1autochess-v1_1 → act1 (the pick key of TABLES). */
+const seasonKeyOf = (version) => (version.match(/^act\d(?=autochess)/) ?? [null])[0];
+
+/**
+ * Display names the parallel walk cannot pair: the zh cache is master, which no longer ships the 盟约 seasons (only
+ * act3autochess), while the target client still has act1autochess / act2autochess. A display name of a version
+ * (data/versions/<slug>/) then has no Chinese source to pair with, so it is resolved by the official record id of
+ * that version. Deterministic: candidates are sorted and the first is taken; nothing here overrides a name the walk
+ * produced (main() applies it only to names with no vote).
+ * @param {string} versionsDir @param {object[]} en the picked target sub-trees of TABLES @param {string} lang
+ * @returns {Record<string, string>} Chinese display name → target name
+ */
+export async function namesById({ versionsDir, en, lang }) {
+  const tables = { character: en[1], enemyData: en[5], token: en[7], ac: en[0]?.ac };
+  const untranslated = untranslatedTest(lang);
+  const out = {};
+  if (!existsSync(versionsDir)) return out;
+  for (const version of (await readdir(versionsDir)).sort()) {
+    const key = seasonKeyOf(version);
+    const season = key ? en[0]?.[key] : null;
+    if (!season) continue; // wild, or a season this client does not ship
+    for (const [kind, resolve] of Object.entries(ID_NAME).sort()) {
+      const abs = join(versionsDir, version, `${kind}.json`);
+      if (!existsSync(abs)) continue;
+      const json = JSON.parse(await readFile(abs, 'utf8'));
+      if (!json || typeof json !== 'object' || Array.isArray(json)) continue;
+      for (const [id, rec] of Object.entries(json)) {
+        const zh = rec?.name;
+        if (typeof zh !== 'string' || !zh) continue;
+        const name = resolve(id, rec, season, tables);
+        if (typeof name !== 'string' || !name || untranslated(zh, name)) continue;
+        (out[zh] ??= new Set()).add(name);
+      }
+    }
+  }
+  return Object.fromEntries(Object.entries(out).sort().map(([zh, set]) => [zh, [...set].sort()[0]]));
+}
+
 async function main() {
   let opts;
   try { opts = parseArgs(process.argv.slice(2)); } catch (e) { console.error(`build-i18n: ${e.message}`); process.exit(2); }
@@ -781,6 +834,25 @@ async function main() {
   const corrections = await readDict(join(ROOT, 'tools', 'i18n', `corrections-${opts.lang}.json`));
   const { overlay, report } = buildOverlay({ zh, en, data, fallback, corrections, lang: opts.lang, source: client ? { id: opts.source, label: src.label, home: src.home, season: seasonEn } : { id: 'dict', label: src.label } });
 
+  // names the walk has no pair for, in priority order: the official tables by record id (a season the zh cache no
+  // longer ships), then the PRTS-audited supplement. Both apply only to a name with no vote, then the dictionary is
+  // re-sorted so the output stays deterministic.
+  const byId = await namesById({ versionsDir: join(opts.data, 'versions'), en, lang: opts.lang });
+  const namesByIdApplied = [];
+  for (const [zhName, name] of Object.entries(byId)) {
+    if (overlay.names[zhName]) continue;
+    overlay.names[zhName] = name;
+    namesByIdApplied.push(zhName);
+  }
+  const nameSupplement = await readDict(join(ROOT, 'tools', 'i18n', `names-${opts.lang}.json`));
+  let supplemented = 0;
+  for (const [zhName, name] of Object.entries(nameSupplement)) {
+    if (zhName.startsWith('_') || overlay.names[zhName]) continue;
+    overlay.names[zhName] = name;
+    supplemented++;
+  }
+  if (namesByIdApplied.length || supplemented) overlay.names = Object.fromEntries(Object.entries(overlay.names).sort());
+
   // self-check: applying the overlay keeps every record's shape (strings replace strings only)
   let applied = 0;
   for (const [file, fov] of Object.entries(overlay.files)) {
@@ -789,7 +861,7 @@ async function main() {
     if (r.stale) throw new Error(`overlay of ${file} does not apply cleanly (${r.stale} stale leaves)`);
   }
   const text = `${JSON.stringify(overlay)}\n`;
-  const rep = { ...report, source: overlay.meta.source, enDataVersion: version, applied, bytes: Buffer.byteLength(text) };
+  const rep = { ...report, source: overlay.meta.source, enDataVersion: version, applied, namesById: namesByIdApplied.sort(), namesSupplement: supplemented, bytes: Buffer.byteLength(text) };
   await mkdir(dirname(opts.report), { recursive: true });
   await writeFile(opts.report, `${JSON.stringify(rep, null, 1)}\n`);
   if (client) log(`  season in the ${opts.lang} build: ${seasonEn}${version ? ` · ${version.replace(/\s+/g, ' ')}` : ''}`);

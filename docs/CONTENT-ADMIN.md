@@ -1,7 +1,12 @@
 # 内容管理（后台）与狂野模式配置 — 设计稿
 
-状态：设计已定；P1（文档 schema + 读写接口）、P2（合成器 + 保存即校验）与面板（P4，含 §9 皮肤管理）已落地，
-注册表条目（P3）未实现（2026-11-11）。
+状态：设计已定；P1（文档 schema + 读写接口）、P2（合成器 + 保存即校验）与面板（含 §9 皮肤管理）已落地（2026-11-11）。
+身份主轴 [identity-registry-plan.md](identity-registry-plan.md) §7 的 P3（同一身份跨表放行 + 变体按表取并集，即 §5 的召唤物
+归属口径）与 P4（effects 取消独立可选、降级为父身份的子记录，名称检索按中文显示名 + 英文名 + 父身份名）已落地（2026-11-15）。
+`wild` 已进 `shared/versions.js` 的注册表（2026-11-15），带 `synthetic` 标记、默认关闭：只有后台开关
+（`runtime/versions.json`）或显式 `SP_VERSIONS` 打开它，打开后 `data/versions/wild/` 就是可开局的版本。
+`officialVersions()` 是「官方版本全集」的统一口径 —— `SP_VERSIONS=all`、默认启用列表、按版本遍历的测试都用它，
+合成版本不在其中（详见 §8.7）。
 关联：[FUSION-CREDITS.md](FUSION-CREDITS.md) 的「狂野模式策划案」、《DESIGN §35.23 官方版本》、
 `shared/versions.js`、`server/versions.js`、`server/data.js`、`server/playerAdmin.js`。
 
@@ -74,6 +79,25 @@
 - `operators[*].off`：稀疏记录被取消的「版本 × 盟约」格子；不在表里 = 全部勾选。
 - 写盘沿用 `server/roomConfig.js` 的 `revision` + CAS + 原子写范式（并发修改时拒绝对不上 revision 的请求），`lastFingerprint` 提供重放保护。
 
+### 2.3 `data/content/`（跨版本身份主轴）
+
+主轴由内容管理自己维护，与上游的 `data/versions/<id>/` 快照完全隔离：上游不会写入这个目录，所以上游新版本下来时不需要 rebase。
+
+**人工层**（生成器只读、不覆盖）：
+
+- `anchors.json` — append-only，按 `type:key` 记录当初赢得这个 canonicalId 的实现（`canonicalId` / `displayName` / `hash`）。canonicalId 一旦锚定不重算，上游改名只作为 drift 记录。
+- `overrides.json` — 人工决策：`home`（归属表）、`pendingName`、`driftAck`。
+- `names.json` — 内容管理自己的展示名字典（按 `type:key`）。
+
+**生成层**（`tools/content/build-identity.mjs` 重写，测试做逐字节漂移比对）：
+
+- `index.json` — 运行时读取模型：`byKey` / `byCanonicalId` / `byRecord`。
+- `identities/<type>/<canonicalId>.json` — 一身份一文件（pending 汇总在 `_pending.json`），评审与回滚的粒度。
+
+**展示文本层**（`tools/content/build-text.mjs`）：`text/index.json` + `text/<type>/<canonicalId>.json`。来源优先级 `names.json` → `data/content/operators.json`（chess）→ `data/i18n/en.json` names → 各版本当前展示名（只作 drift 报告，不改写）。
+
+`server/data.js` 的 `loadData` 只读顶层 `data/*.json`（不含 `content`），所以主轴由 `server/content/load.js` 单独加载（缓存 + deepFreeze）。
+
 ---
 
 ## 3. 版本管理卡片
@@ -97,6 +121,10 @@
 | 装备 | **装备组**（基础件 + `goldenId` 进阶） | 两态的图标 / 效果 / 售价 | 每组一个单选项 |
 | 干员 | `charId` | 盟约网格（版本 × 盟约 复选框）+ 只读的模组/费用/职业摘要 | 勾选矩阵 |
 
+面板渲染的就是这四张表。`tokens` 在文档 schema 里仍是 pick 表（`off` / 钉版本对 §5 的合成有效，归属表由主轴决定），
+但面板没有这一分组：目录会算出 tokens 行、`validateWild` 接受 `picks.tokens`，面板不渲染它，所以 tokens 的选择只能由 API 写入。
+这是当前口径，不是遗漏。
+
 ### 4.2 行形态
 
 - 折叠时一行摘要：名称、出现版本数、当前生效来源（`自动（最新）` 或钉住的版本）。
@@ -108,13 +136,19 @@
   `cs` 哈希只用于数据寻址，与行身份无关。
 - 干员的复选框单元是 `(版本, 盟约)`，不是盟约：同一盟约可能被两个版本同时提供，只按盟约勾选无法表达「取消哪一个」。
   标签只显示盟约的中文名（目录按来源解析 `bonds[bondId].name`），原始 id 只作为存储键出现在文档里；名称检索同时匹配中文名与 id。
+- **效果不再是可选行**（P4，2026-11-15）：effect 只能跟着它的父身份走，`picks.effects` 取消（文档 schemaVersion 3，
+  读取时把旧文档的 effect 选择并入父行，去向记入 `migratedFrom`），面板把 effect 作为父行（装备 / 策略 / 盟约）展开时的
+  子记录列出，没有单选框。父身份 = 通过 `effectId` 引用它的那条记录所属的身份，按最早版本锚定；实测 270 个 effect 身份
+  里 125 个有父、2 个多父、145 个无父（84 个只被 `choices` 卡片引用、61 个没有任何引用）。无父的 effect 不属于任何可选
+  单元，不会出现在任何行的 `subs` 里；`parent`（多父时另有 `parents`）只作为索引字段保留，用于评审歧义，面板不显示。
 
 ### 4.3 操作栏
 
 - `仅显示冲突`（默认勾选）：只保留真正需要决定的行——`出现版本数 ≥ 2` 且各来源的内容与效果并不完全相同。
   唯一来源、以及多来源但实现完全相同的行（目录上标记 `identical`）都被隐藏：它们不是需要选择的东西，
   批量预设对它们也无事可做。分组标题仍显示这类行的数量。
-- 名称检索：按 `label`（中文名）与 id 同时匹配。
+- 名称检索：按中文显示名、英文名与父身份名同时匹配（与 §9 皮肤检索同一口径，子串模糊，命中哪个算哪个）。
+  P4 之后 effect 不再是独立行，检索 effect 名称时命中的是它的父行。
 - 按版本筛选：选某版本后，显示该版本参与的全部行——冲突与非冲突都在，方便按赛季核对。
 - 底部两个批量预设，作用于当前筛选出的行，执行前显示「将影响 N 行」并要求二次确认：
   1. **以 X 为准**：冲突行的 `pick` 钉到 X；X 不存在的行不动。
@@ -156,10 +190,16 @@
 硬约束：
 
 - **归属（provenance）**：被「已选定行」引用的记录必须来自该行的来源版本，而不是「恰好也有这个 id 的最新版本」。
-  判定按 `validateReferences` 检查的字段，即 `server/contentMerge.js` 的 `EDGES`。
+  判定按 `validateReferences` 检查的字段，即 `server/content/merge.js` 的 `EDGES`。
 - **召唤物归属表**：同一 token id 在单个来源里只能出现在 `tokens.json` 或 `backups.json` 的 tokens 之一
-  （`validateReferences` 的既有规则），所以归属表按 id 固定，不能两处都放。跨来源归属不同的 id 是两个不同的游戏对象
+  （`validateReferences` 的既有规则），所以归属表按 id 固定，不能两处都放。跨来源归属不同的 id 分两种：
+  主轴（`data/content/index.json`）把该 id 记在**同一个身份**的两张表里时，它是同一个游戏对象的两个显示位置
+  —— 两张记录都保留，变体按表各自取并集（运行期 `DataSource.rawToken` 本来就把互不相交的 owner variants 合并），
+  `validateReferences` 用 `sharedTokenOk` 放行；主轴无法解析成同一身份的 id 才是两个不同的游戏对象
   （第一期的干员授予召唤物 vs 第二期的补位 token），按 id 报一次冲突，而不是每个解析不到的引用各报一次。
+  2026-11-15 起四个源合并干净：11 个跨表 id 全部是同一身份（`test/content-merge.test.js`）。
+  归属表名就是表名本身：记录必须取自该表，读另一张表会带错变体集（DIY pick 的 variants 只在 `backups.tokens`），
+  这正是 §18 校验失败的原因。
 - **补位**：`shared/standIn.js` 用 `chess.backup.charId` 查 `backups.units`，再取 `forms[statusKey(chess.status)]`，
   所以手工干员记录必须与 chess 记录同源。
 - `config.season` 只能一个值，**取最新的 `act2autochess`**，与「盟约取尽可能新」一致。
@@ -169,7 +209,7 @@
 - `hiddenCore` 等阈值取最新版本。
 - 合成失败（源版本缺文件、引用全断）时**拒绝启动**并打印明确错误，不能带着半份数据起服。
 
-落地（P2）：`server/contentMerge.js`。`mergeWild()` 是纯规则（数据进、数据出），`writeWild()` 是唯一的 IO，
+落地（P2）：`server/content/merge.js`。`mergeWild()` 是纯规则（数据进、数据出），`writeWild()` 是唯一的 IO，
 `synthesizeWild()` 是启动接线 —— 读 `runtime/wild.json`（没有文件 = 没有狂野集），合成后写 `data/versions/wild/`，
 失败时 `server/index.js` 抛错拒绝启动。测试在 `test/content-merge.test.js`。
 
@@ -203,9 +243,9 @@
 
 所有写接口沿用现有的会话 + CSRF + 审计行模式；预设执行也是一条审计行，记录 `preset`、目标版本、影响行数。
 
-已落地（P1）：`server/contentConfig.js`（schema、校验、纯变更 + 两个预设）、`server/contentCatalog.js`（按 `(类型, id)` 的行目录、筛选、`auto` 解析）、上面两条路由与 `server/index.js` 的启动读取。测试在 `test/content-config.test.js` 与 `test/player-admin-ops.test.js`。
+已落地（P1）：`server/content/config.js`（schema、校验、纯变更 + 两个预设）、`server/content/catalog.js`（按 `(类型, id)` 的行目录、筛选、`auto` 解析）、上面两条路由与 `server/index.js` 的启动读取。测试在 `test/content-config.test.js` 与 `test/player-admin-ops.test.js`。
 
-已落地（P2）：`server/contentMerge.js` 的合成规则；`POST /admin/api/content/wild` 在 `atomicJson` 之前调用 `mergeWild` 做保存即校验，不通过返回 400 且不写盘（沿用同一条 CAS 与审计路径）。
+已落地（P2）：`server/content/merge.js` 的合成规则；`POST /admin/api/content/wild` 在 `atomicJson` 之前调用 `mergeWild` 做保存即校验，不通过返回 400 且不写盘（沿用同一条 CAS 与审计路径）。
 
 ---
 
@@ -213,19 +253,33 @@
 
 1. **上线形态**：狂野作为特殊版本，还是作为娱乐模式的一个玩法（房间规则继承主线两种都成立，取舍在入口与大厅展示）。
 2. **冲突值对比**：单选项旁是否需要并排 diff（例如 17 个同名盟约 `descRaw` 不同），还是只显示名称 + 描述全文。
-3. **golden 基线**：狂野的战斗结果与任何单版本都不同，需要自己的一份 `test/golden/<slug>/`；在生成器落地后决定是生成还是豁免。
+3. **golden 基线**：**已定（2026-11-15，按豁免口径）** —— `test/versions-golden.test.js` 跳过合成版本，狂野没有单版本
+   基线可复现；`test/golden.test.js` 只跑默认版本，不受影响。将来要建基线再单独决定。
 4. **核心盟约膨胀与 BAN 配额**：并集后核心盟约数量上升，BAN 配额是否按难度扩容，需用 `tools/audit-opening-pool.mjs` 评估。
-5. **`test/data-versions.test.js` 豁免**：该测试把 `VERSIONS` 当官方版本全集（profile 存在性、label 精确表、与官方 `activity_table` 对账），
-   合成版本需要打标记或加白名单。
-6. **跨表召唤物冲突**：已定 (a) —— 按现行规则，合不成即不能保存，遇到具体问题再考虑放宽。四个版本全默认时，
-   `token_10029_slent2_protrb`、`token_10032_jesca2_jckshd`、`token_10043_necras_skeltn` 在第一期属于 `tokens.json`
+5. **`test/data-versions.test.js` 豁免**：**已解决（2026-11-15）** —— 用 `synthetic` 标记 + `officialVersions()` 口径，
+   该测试（profile 存在性、label 精确表、与官方 `activity_table` 对账）与其余按版本遍历的测试都只跑官方版本；label 精确表
+   补了 `wild: '狂野模式'`。索引与生成器的锚定顺序同样只取官方版本：合成版本是这些版本的并集产物，不是索引的来源。
+6. **跨表召唤物冲突**：已定 (a) —— 按现行规则，合不成即不能保存，遇到具体问题再考虑放宽。**已解决（2026-11-15）**：
+   四个版本全默认时，`token_10029_slent2_protrb`、`token_10032_jesca2_jckshd`、`token_10043_necras_skeltn` 在第一期属于 `tokens.json`
    （干员授予的召唤物）、在第二期属于 `backups.json`（DIY 干员的补位 token），`validateReferences` 只允许一个归属表，
-   所以当前无法产出可启动的狂野数据（其余引用全部解析通过，任意两个同活动期的来源单独合成都干净）。
-   因为保存即校验（§6），这四个来源一起时**任何狂野修改都会被拒绝**，面板必须先收窄 `sources`，并在 GET 视图里直接看到
-   合成状态（`synthesis`），而不是靠试保存才发现。
+   当时无法产出可启动的狂野数据（其余引用全部解析通过，任意两个同活动期的来源单独合成都干净）；按 §5 的口径落地后四个来源
+   合并干净，面板不再需要靠试保存才发现冲突。
    数据事实：跨活动期共有 11 个 token id 归属表不同，同一活动期内两个版本始终一致。其中 8 个只有一个消费方（第一期的
    DIY 记录被「整份取最新」规则排除），所以不报错；只有两侧同时活着的 3 个报错。后续若真要放宽，方向是 (b) 把 `chess`
    纳入 `PICK_TYPES` 让后台能关掉某一侧的行，或 (c) 把两种 keying（`chessId` 与 `charId@statusKey`）的 variants 并到同一条记录。
+7. **狂野作为可服务的版本**：**已落地（2026-11-15）**。数据面（合成、保存即校验、落盘）之前已通，这次补齐服务面四项：
+   (a) `shared/versions.js` 追加 `wild` 条目并加 `synthetic` 标记 —— 它默认不在启用列表里，只有 `runtime/versions.json`
+   的开关或显式 `SP_VERSIONS` 打开它；`officialVersions()` 提供「官方版本全集」口径，`SP_VERSIONS=all` 只取官方版本，
+   `SP_VERSION_DEFAULT` 落在合成版本上时会被降级到第一个官方版本（打 warn）。
+   (b) `label` 的 msgid 已在 4 个 i18n 文件补条目（en `Wild Mode` / ja `ワイルドモード` / ko `와일드 모드`，按炉石传说
+   狂野模式的官方本地化）。
+   (c) §8.5 的测试豁免：按版本遍历的测试（lobby、match/version-host、ui e2e、versions-golden、data-versions）全部改用
+   `officialVersions()`；golden 基线（§8.3）对合成版本跳过 —— 合成结果没有可复现的单版本基线。
+   (d) 守卫：`sources` 不能包含 `wild`（合成结果不能当自己的输入），`wild` 不能是默认版本，默认文档不含 `wild`。
+   入口按「特殊版本 + 大厅版本 chip」：`wild` 进注册表后版本管理卡片多一行开关（面板上标注「合成版本：由狂野选择生成，
+   不能作为来源」），大厅 `welcome.versions` 出现 chip，房间走版本投票。启动接线顺序是
+   `contentAdminOptions` → `versionsFrom` → `synthesizeWild` → `createVersionSets`：合成必须在版本集读取
+   `data/versions/wild/` 之前完成，否则启用时读不到文件。
 
 ---
 
@@ -300,5 +354,5 @@ gate 的 key 是 `shared/skin-catalogue.js` 的 **manifest id**（例如 `char_4
 | POST | `/admin/api/content/skins` | `{ disabled: { [charId]: [skinId] }, expectedRevision }` → `{ ok, changed, revision, restartRequired: true }` |
 | GET | `/api/skins/gate` | 公开读取当前 gate（客户端 boot 时读，用于回写本地与提示） |
 
-落地：`server/contentConfig.js`（schema + 校验 + 纯变更）、`server/skinGate.js`（行目录、gate 判定、启动清理、公开读接口）、
+落地：`server/content/config.js`（schema + 校验 + 纯变更）、`server/skinGate.js`（行目录、gate 判定、启动清理、公开读接口）、
 `public/js/ui/skinGate.js`（客户端应用与回写）。测试在 `test/skin-gate.test.js`。

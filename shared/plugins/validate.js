@@ -3,6 +3,8 @@ import { statusKey, standInRecord, unitForm } from '../standIn.js';
 
 // These built-in fixed cards reuse native DIY summons. DataSource.rawToken merges their disjoint owner variants;
 // the token's common record stays identical in the two tables. Keep this exception closed to plugin-added tokens.
+// `sharedTokenOk` is the same exception for a caller that can prove the two records are one identity — the content 主轴
+// does that from the index (docs/CONTENT-ADMIN.md §4.3), the build cannot.
 const PRESET_SHARED_TOKENS = Object.freeze({
   token_10034_ray_sndbst: ['char_4117_ray', 'chess_rem_ray', 'rem-reinforcements'],
 });
@@ -35,7 +37,7 @@ function findNonFinite(obj, path, out) {
   for (const [k, v] of Object.entries(obj)) findNonFinite(v, `${path}.${k}`, out);
 }
 
-export function validateReferences(f, { officialOwnedSkills = true } = {}) {
+export function validateReferences(f, { officialOwnedSkills = true, sharedTokenOk = null } = {}) {
   const errors = [];
   const err = (m) => errors.push(m);
   const { config, chess, bonds, garrisons, items, bands, effects, choices, enemies, factions, waves, stages, bosses, tokens, backups } = f;
@@ -109,7 +111,7 @@ export function validateReferences(f, { officialOwnedSkills = true } = {}) {
       }
     }
     for (const [id, o] of Object.entries(backups.diy.operators)) for (const b of o.bonds) if (!bonds[b]) err(`DIY pick ${id}: bond ${b} missing`);
-    for (const id of Object.keys(backups.tokens || {})) if (tokens[id] && !presetSharedToken(f, id)) err(`backups.json token ${id} is also a tokens.json record`);
+    for (const id of Object.keys(backups.tokens || {})) if (tokens[id] && !presetSharedToken(f, id) && !sharedTokenOk?.(id)) err(`backups.json token ${id} is also a tokens.json record`);
   }
   for (const b of Object.values(bonds)) {
     for (const m of b.members) if (!chess[m]) err(`bond ${b.bondId}: member ${m} missing`);

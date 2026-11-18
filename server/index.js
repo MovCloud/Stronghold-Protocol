@@ -35,9 +35,9 @@ import { createVersionSets } from './versions.js';
 import { versionById } from '../shared/versions.js';
 // 内容管理 (docs/CONTENT-ADMIN.md): the runtime documents the panel writes. index.js reads the enabled set once here,
 // which is why the panel says a change takes effect after a restart.
-import { RUNTIME_DIR, VERSIONS_FILE, WILD_FILE, SKINS_FILE, registryIds, validateVersions } from './contentConfig.js';
+import { RUNTIME_DIR, VERSIONS_FILE, WILD_FILE, SKINS_FILE, registryIds, validateVersions } from './content/config.js';
 import { createSkinGate } from './skinGate.js';
-import { synthesizeWild } from './contentMerge.js';
+import { synthesizeWild } from './content/merge.js';
 import { t } from '../shared/i18n.js';
 import { createTrustedRuntime } from './plugins/trustedRuntime.js';
 import { trustedHostAllowed } from './plugins/trusted.js';
@@ -278,12 +278,13 @@ export async function startServer(opts = {}) {
     // 内容管理 (docs/CONTENT-ADMIN.md): the panel's runtime file decides the set when neither the option nor the
     // environment already did. versionsFrom gives the option priority, so nothing is passed when SP_VERSIONS is set.
     contentAdmin = await contentAdminOptions({ envEnabled: String(process.env.SP_VERSIONS ?? '').trim() !== '', log });
-    // 狂野模式 (docs/CONTENT-ADMIN.md §5): runtime/wild.json is synthesized into data/versions/wild/ at boot. No file
-    // means no wild set; an unresolvable reference refuses the boot instead of serving half a data set.
-    const wild = await synthesizeWild({ log });
-    if (wild && !wild.ok) throw new Error(`[content] wild ${t('合成失败')}: ${wild.errors.join('; ')}`); // i18n-ignore: operator log
     const runtimeEnabled = contentAdmin.enabled && !(opts.versions && opts.versions.enabled);
     const versionCfg = versionsFrom(runtimeEnabled ? { ...opts, versions: { ...(opts.versions || {}), enabled: contentAdmin.enabled } } : opts, log);
+    // 狂野模式 (docs/CONTENT-ADMIN.md §5 and §8.7): only when wild is enabled, runtime/wild.json — or the default
+    // document when the switch was turned on with no file — is synthesized into data/versions/wild/, before the
+    // version sets read that directory. An unresolvable reference refuses the boot instead of serving half a data set.
+    const wild = await synthesizeWild({ log, enabled: versionCfg.enabled.includes('wild') });
+    if (wild && !wild.ok) throw new Error(`[content] wild ${t('合成失败')}: ${wild.errors.join('; ')}`); // i18n-ignore: operator log
     versions = createVersionSets({ enabled: versionCfg.enabled, defaultId: versionCfg.default, dataDir, vanilla: content, defaultData: data, log });
     // (the test options of matchHost apply to both pools, but never the version pool's kind or its own SP_MAX_VERSION_HOSTS)
     versionHosts = versions.nonDefault.length

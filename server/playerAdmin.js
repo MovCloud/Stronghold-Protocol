@@ -12,10 +12,11 @@ import { ANNOUNCEMENT_MAX_BYTES } from './announcements.js';
 import { ARCADE_ADMIN_MODES } from '../shared/constants.js';
 import { isPluginId } from '../shared/plugins/manifest.js';
 import { t } from '../shared/i18n.js';
-import { buildCatalog, filterRows, tableStats, wildView } from './contentCatalog.js';
-import { defaultVersions, defaultWild, defaultSkins, presetPatch, versionsMutation, wildMutation, skinsMutation } from './contentConfig.js';
+import { buildCatalog, contentFilter, filterRows, tableStats, wildView } from './content/catalog.js';
+import { identityView, registry } from './content/identity.js';
+import { defaultVersions, defaultWild, defaultSkins, migrateWild, presetPatch, versionsMutation, wildMutation, skinsMutation } from './content/config.js';
 import { skinGroups, packSkins } from './skinGate.js';
-import { mergeWild } from './contentMerge.js';
+import { mergeWild } from './content/merge.js';
 import { getVersionData } from './data.js';
 
 const derive = promisify(scrypt);
@@ -36,7 +37,8 @@ export function restartSupervised({ pid = process.pid, env = process.env } = {})
 const BUILT_IN_ADMIN_ROUTES = new Set(['/admin/api/login', '/admin/api/session', '/admin/api/snapshot', '/admin/api/announcements',
   '/admin/api/announcement', '/admin/api/announcement/stop', '/admin/api/announcement/delete', '/admin/api/maintenance',
   '/admin/api/restart', '/admin/api/packs', '/admin/api/password', '/admin/api/logout', '/admin/api/kick', '/admin/api/ban',
-  '/admin/api/unban', '/admin/api/content/versions', '/admin/api/content/wild', '/admin/api/content/skins']);
+  '/admin/api/unban', '/admin/api/content/versions', '/admin/api/content/wild', '/admin/api/content/skins',
+  '/admin/api/content/identity']);
 const same = (a, b) => typeof a === 'string' && typeof b === 'string' && Buffer.byteLength(a) === Buffer.byteLength(b)
   && timingSafeEqual(Buffer.from(a), Buffer.from(b));
 const cleanText = (value, max, label) => {
@@ -487,7 +489,9 @@ export class PlayerAdmin {
   async contentWild(query = {}) {
     if (!this.content) throw fail(503, '内容管理未启用');
     const { doc } = await jsonFile(this.content.wildFile, null);
-    const current = doc ?? defaultWild(this.content.ids);
+    // A schemaVersion 1 file is still keyed by official record ids; the panel works on the 主轴, so the read migrates
+    // it before anything else looks at it (config.js migrateWild).
+    const current = migrateWild(doc ?? defaultWild(this.content.ids), registry(this.log));
     const catalog = buildCatalog(current.sources, { ids: this.content.ids, log: this.log });
     const merged = mergeWild(current, (versionId) => getVersionData(versionId, { log: this.log }),
       { ids: this.content.ids, log: this.log });
@@ -503,7 +507,10 @@ export class PlayerAdmin {
   async setContentWild(body = {}) {
     if (!this.content) throw fail(503, '内容管理未启用');
     const current = await jsonFile(this.content.wildFile, null);
-    const doc = current.doc ?? defaultWild(this.content.ids);
+    // Same as the read path: the document is migrated to the 主轴 before the patch is applied, so a schemaVersion 1
+    // file is written back keyed by canonicalId. `raw` still holds the on-disk bytes the CAS compares against.
+    current.doc = migrateWild(current.doc ?? defaultWild(this.content.ids), registry(this.log));
+    const doc = current.doc;
     // The catalog is built for the sources the request targets, so membership and the synthesis check agree.
     const sources = Array.isArray(body.patch?.sources) ? body.patch.sources : doc.sources;
     const catalog = buildCatalog(sources, { ids: this.content.ids, log: this.log });
@@ -585,7 +592,7 @@ export class PlayerAdmin {
    */
   async setPack(body) {
     if (!this.packs || !this.policy) throw fail(503, '资源包管理未启用');
-    const packId = cleanText(body.id, 32, '资源包 ID');
+    const packId = cleanText(body.id, 32, t('资源包 ID'));
     if (!isPluginId(packId)) throw fail(400, '资源包 ID 无效');
     const entry = this.packs.snapshot().byId.get(packId);
     if (!entry) throw fail(404, '资源包不存在');
@@ -651,6 +658,12 @@ export class PlayerAdmin {
       } else if (pathname === '/admin/api/content/skins') {
         // 皮肤管理 (docs/CONTENT-ADMIN.md §9): the gate the panel reads; effective after a restart.
         this.json(req, res, 200, await this.contentSkins());
+      } else if (pathname === '/admin/api/content/identity') {
+        // 统一映射表 (docs/identity-registry-plan.md §7 P1): read-only over the generated data/content/index.json.
+        // Nothing here writes, so there is no POST handler and no CAS — the panel only reads the mapping.
+        const view = identityView(contentFilter(query), this.log);
+        if (!view) throw fail(503, '映射表尚未生成：先运行 node tools/content/build-identity.mjs，再重启服务。');
+        this.json(req, res, 200, view);
       } else if (pathname === '/admin/api/arcade') {
         // 娱乐模式 (arcade): the completed modes the panel switches, with their effective (build switch AND admin) state
         this.json(req, res, 200, { modes: ARCADE_ADMIN_MODES.map((m) => ({ id: m.id, name: m.name, open: this.lobby.arcadeOpen(m.id) === true })) });

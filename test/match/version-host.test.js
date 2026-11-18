@@ -31,14 +31,14 @@ import { Lobby } from '../../server/lobby.js';
 import { decodeTestTrace, replayTestMatch } from '../../server/match/testReplay.js';
 import { SessionRegistry } from '../../server/net.js';
 import { ERR } from '../../shared/constants.js';
-import { DEFAULT_VERSION, VERSIONS } from '../../shared/versions.js';
+import { DEFAULT_VERSION, officialVersions } from '../../shared/versions.js';
 import { bbCap, installOfficialBounds, officialBbMax, officialBoundsOf, rememberOfficialBounds } from '../../shared/plugins/officialBounds.js';
 
 const HELPER = fileURLToPath(new URL('../helpers/versionReplay.mjs', import.meta.url));
 const quiet = { info() {}, warn() {}, error() {}, debug() {} };
 const giveUp = (ms) => new Promise((r) => { setTimeout(() => r(null), ms).unref(); });
 const vanilla = computeVanillaContent({ simDir: path.join(ROOT, 'server', 'sim'), sharedDir: path.join(ROOT, 'shared'), dataDir: DATA_DIR, shim: DATA_SHIM_JS });
-const ALL = VERSIONS.map((v) => v.id);
+const ALL = officialVersions().map((v) => v.id);
 const versions = createVersionSets({ enabled: ALL, vanilla, defaultData: getData({ log: quiet }), log: quiet });
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'sp-version-host-'));
 after(() => fs.rmSync(tmp, { recursive: true, force: true }));

@@ -5179,6 +5179,7 @@
   "第一期下半": "Season 1 · Part 2",
   "第二期上半": "Season 2 · Part 1",
   "第二期下半": "Season 2 · Part 2",
+  "狂野模式": "Wild Mode",
   "版本数据未能通过校验，请刷新页面重试": "The version's data did not pass its check — please reload the page",
   "正在载入版本数据…": "Loading the version's data…",
   "版本数据就绪": "Version data ready",
@@ -5278,6 +5279,7 @@
   "1A 冲突以所选版本为准": "1A - conflicts use the selected version",
   "1B 摘出去": "1B - take out",
   "版本由环境变量锁定，此卡片只读。": "Versions are locked by an environment variable, so this card is read-only.",
+  "合成版本：由狂野选择生成，不能作为来源": "Synthesized version: built from the Wild selections, and never a source.",
   "启用版本 {id}": "Enable version {id}",
   "已启用": "Enabled",
   "未启用": "Not enabled",
@@ -5306,5 +5308,6 @@
   "部分皮肤已停止提供，已为你恢复默认外观": "Some outfits are no longer offered on this server; your appearance has been restored to the default.",
   "实现相同": "identical implementation",
   "{n} 实现相同": "{n} identical",
-  "初始立绘不可移除": "The initial portrait cannot be removed."
+  "初始立绘不可移除": "The initial portrait cannot be removed.",
+  "已更新": "Updated"
 }

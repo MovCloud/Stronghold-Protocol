@@ -9,7 +9,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import http from 'node:http';
 import { credentials, atomicJson, mountPlayerAdmin, playerSnapshot } from '../server/playerAdmin.js';
-import { registryIds } from '../server/contentConfig.js';
+import { officialIds, registryIds } from '../server/content/config.js';
 import { startServer } from '../server/index.js';
 import { TestClient } from './helpers/wsClient.js';
 
@@ -298,7 +298,7 @@ test('内容管理: the runtime documents are read, written with CAS and audited
   const admin = await mount({ content });
   const { cookie, csrf } = await login(origin);
   const before = await (await call(origin, '/admin/api/content/versions', { cookie })).json();
-  assert.deepEqual(before.enabled, registryIds(), 'no file is the whole registry');
+  assert.deepEqual(before.enabled, officialIds(), 'no file is the official registry: wild stays off until the panel turns it on (§8.7)');
   assert.equal(before.revision, 0);
   assert.equal(before.envLocked, false);
 
@@ -320,35 +320,40 @@ test('内容管理: the runtime documents are read, written with CAS and audited
 
   const wild = await (await call(origin, '/admin/api/content/wild', { cookie })).json();
   assert.equal(wild.revision, 0);
-  assert.deepEqual(wild.sources, registryIds());
+  assert.deepEqual(wild.sources, officialIds());
   assert.ok(wild.tables.bonds.length && wild.tables.bonds.every((r) => r.conflict), '仅显示冲突 is on by default');
-  const row = wild.tables.bonds.find((r) => r.id === 'kjeragShip');
+  const row = wild.tables.bonds.find((r) => r.id === 'kjerag');
   assert.ok(row && row.entries.act1autochess && row.entries.act2autochess, 'the expanded row keeps one entry per source');
-  assert.equal(wild.synthesis.ok, false, 'the four sources cannot synthesize together (cross-table summons)');
-  assert.equal(wild.synthesis.errors.length, 3);
+  assert.ok(row.records.act1autochess.includes('kjeragShip'), 'the panel addresses the identity, and can still name the record');
+  assert.equal(wild.synthesis.ok, true, 'the four sources merge: the cross-table summons are one identity the 主轴 records in both tables (§4.3)');
+  assert.equal(wild.synthesis.errors.length, 0);
 
-  // §6: the candidate document is synthesized before it is written, so a selection that cannot merge never reaches
-  // runtime/wild.json. The four sources together are exactly such a case (cross-table summons).
+  // §6: the candidate document is validated before it is written, so a row the panel could not have produced never
+  // reaches runtime/wild.json. Now that an effect follows the row that references it (§7 P4) there is no selection the
+  // merge can refuse — every required reference points at a row that is still selected — so this is a validation
+  // rejection: a pick naming a row no source provides.
   const blocked = await call(origin, '/admin/api/content/wild', { method: 'POST', cookie, csrf,
-    body: { patch: { picks: { bonds: { kjeragShip: 'off' } } }, expectedRevision: 0 } });
+    body: { patch: { picks: { bonds: { nosuchrow: 'off' } } }, expectedRevision: 0 } });
   assert.equal(blocked.status, 400);
-  assert.match((await blocked.json()).error, /不同的表/);
+  assert.match((await blocked.json()).error, /不在任何来源中/);
   assert.equal((await (await call(origin, '/admin/api/content/wild', { cookie })).json()).revision, 0);
   assert.ok(!existsSync(join(dir, 'runtime', 'wild.json')), 'a refused save leaves no document');
 
-  // Narrowing the sources to one activity period makes the same row saveable: that merge is clean.
+  // A row that nothing requires can be turned off: the merge drops nothing and the document is written.
   const picked = await (await call(origin, '/admin/api/content/wild', { method: 'POST', cookie, csrf,
-    body: { patch: { sources: ['act2autochess', 'act2autochess@V2_1'], picks: { bonds: { kjeragShip: 'off' } } },
+    body: { patch: { sources: ['act2autochess', 'act2autochess@V2_1'], picks: { bonds: { kjerag: 'off' } } },
       expectedRevision: 0 } })).json();
   assert.equal(picked.revision, 1);
-  assert.equal((await (await call(origin, '/admin/api/content/wild?search=kjeragShip', { cookie })).json()).tables.bonds[0].effective, null,
+  // 谢拉格 reads the same in act2autochess and its 上半期 revision, so it is an identical row and the panel's default
+  // 仅显示冲突 hides it: the query has to ask for the whole table to see the selection.
+  assert.equal((await (await call(origin, '/admin/api/content/wild?search=kjeragShip&conflictOnly=false', { cookie })).json()).tables.bonds[0].effective, null,
     'off resolves to nothing');
 
   const preset = await (await call(origin, '/admin/api/content/wild', { method: 'POST', cookie, csrf,
     body: { preset: { kind: 'pin', version: 'act2autochess@V2_1', filter: { conflictOnly: false } }, expectedRevision: 1 } })).json();
   assert.equal(preset.ok, true);
   assert.equal(preset.revision, 2);
-  assert.equal((await (await call(origin, '/admin/api/content/wild?search=kjeragShip', { cookie })).json()).tables.bonds[0].effective, 'act2autochess@V2_1',
+  assert.equal((await (await call(origin, '/admin/api/content/wild?search=kjeragShip&conflictOnly=false', { cookie })).json()).tables.bonds[0].effective, 'act2autochess@V2_1',
     'the preset works over the filtered view');
   assert.equal((await call(origin, '/admin/api/content/wild', { method: 'POST', cookie, csrf,
     body: { patch: { picks: { bonds: { nope: 'auto' } } }, expectedRevision: 2 } })).status, 400);
@@ -357,7 +362,7 @@ test('内容管理: the runtime documents are read, written with CAS and audited
   await admin.unmount();
   const again = await mount({ content });
   const back = (await login(origin)).cookie;
-  const read = await (await call(origin, '/admin/api/content/wild?search=kjeragShip', { cookie: back })).json();
+  const read = await (await call(origin, '/admin/api/content/wild?search=kjeragShip&conflictOnly=false', { cookie: back })).json();
   assert.equal(read.revision, 2);
   assert.equal(read.tables.bonds[0].effective, 'act2autochess@V2_1');
   assert.deepEqual(read.sources, ['act2autochess', 'act2autochess@V2_1'], 'only the validated document is on disk');

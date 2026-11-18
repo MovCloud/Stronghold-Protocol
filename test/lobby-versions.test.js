@@ -24,11 +24,11 @@ import { computeVanillaContent } from '../server/plugins/identity.js';
 import { DATA_SHIM_JS } from '../server/http/static.js';
 import { DIFFICULTIES, ERR, modeIdFor } from '../shared/constants.js';
 import { checkNotOwned, validateC2S } from '../shared/protocol.js';
-import { DEFAULT_VERSION, VERSIONS, versionById } from '../shared/versions.js';
+import { DEFAULT_VERSION, officialVersions, versionById } from '../shared/versions.js';
 
 const VANILLA = 'a0'.repeat(32);
 const CS = { 'act2autochess@V2_1': 'b1'.repeat(32), act1autochess: 'c1'.repeat(32), 'act1autochess@V1_1': 'd1'.repeat(32) };
-const ALL = VERSIONS.map((v) => v.id);
+const ALL = officialVersions().map((v) => v.id);
 const quiet = { info() {}, warn() {}, error() {}, debug() {} };
 
 /** A server/versions.js look-alike over the real version data (the cs values made up). */

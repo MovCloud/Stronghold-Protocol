@@ -24,6 +24,12 @@
 //                     Every level whose availableTime is later than the earliest level's leaves milestoneList, so the
 //                     settlement's LV strip (config.rewards.milestones) stops at 35. A level without a numeric
 //                     availableTime throws.
+//   currentSpelling   display names the official table has since re-spelled. The pin keeps its own bytes, so aligning a
+//                     version to the official current spelling is an explicit build step rather than a pin change: every
+//                     id of SPELLING gets the current spelling, and a record that already carries it is left alone.
+//                     allybuff_select_18 reads 无暇 at ea164ef7 (V1_1's activity pin) and 无瑕 in every later commit
+//                     (verified 2026-11-14 against master, act1autochess V1_2 and act2autochess V2_1); the choice card
+//                     and the effect both take their name from this record, so one adapter fixes both outputs.
 
 /** activeType (+ isActiveInDeck) → 下半's activeCondition. */
 const ACTIVE_CONDITION = Object.freeze({ 'ALL+deck': 'BOARD_AND_DECK', BATTLE: 'BOARD', MANI: 'BOARD' });
@@ -88,8 +94,25 @@ export function launchMilestones(act) {
   else for (const [k, m] of Object.entries(act.milestoneList)) if (m.availableTime > launch) delete act.milestoneList[k];
 }
 
+/** Record id → the official display name as it is spelled today. */
+const SPELLING = Object.freeze({ allybuff_select_18: '无瑕' });
+
+/**
+ * @param {{ effectInfoDataDict: Record<string, any> }} act the season section
+ */
+export function currentSpelling(act) {
+  const dict = act.effectInfoDataDict;
+  if (!dict) throw new Error('adapter currentSpelling: no effectInfoDataDict');
+  for (const [id, want] of Object.entries(SPELLING)) {
+    const e = dict[id];
+    if (!e) throw new Error(`adapter currentSpelling: effect ${id} is not in this season`);
+    if (typeof e.effectName !== 'string' || !e.effectName) throw new Error(`adapter currentSpelling: effect ${id} has no effectName`);
+    e.effectName = want;
+  }
+}
+
 /** Every adapter by the name a profile lists. */
-export const ADAPTERS = Object.freeze({ bondActiveType, selfBackupPreset, launchModes, launchMilestones });
+export const ADAPTERS = Object.freeze({ bondActiveType, selfBackupPreset, launchModes, launchMilestones, currentSpelling });
 
 /**
  * Apply a profile's adapters, in order, to the season section.

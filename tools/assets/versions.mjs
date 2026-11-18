@@ -3,12 +3,12 @@
 import { readFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { VERSIONS } from '../../shared/versions.js';
+import { VERSIONS, officialVersions } from '../../shared/versions.js';
 
 export const PRESENTATION_TABLES = ['chess', 'backups', 'tokens', 'enemies', 'items', 'bands', 'bonds', 'bosses', 'stages'];
 
 export function versionAssetData(root) {
-  return VERSIONS.filter((v) => existsSync(join(root, 'data', v.dir, 'chess.json'))).map((version) => ({
+  return officialVersions(VERSIONS).filter((v) => existsSync(join(root, 'data', v.dir, 'chess.json'))).map((version) => ({
     version,
     ...Object.fromEntries(PRESENTATION_TABLES.map((name) => [name,
       JSON.parse(readFileSync(join(root, 'data', version.dir, `${name}.json`), 'utf8'))])),

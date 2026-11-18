@@ -92,6 +92,7 @@
           <div class="panel-heading"><div><p class="eyebrow">SKINS</p><h2>皮肤管理 <span id="skins-revision" class="muted"></span></h2></div>
             <div class="panel-heading-actions"><span id="skins-status" class="status-pill pending">未加载</span><button id="skins-reset" class="warn">重置</button><button id="skins-save" class="primary" disabled>保存</button></div></div>
           <div id="skins-stats" class="stats-grid"></div>
+          <div class="toolbar"><label class="search"><span aria-hidden="true">⌕</span><input id="skins-search" type="search" placeholder="按干员名称或皮肤名称检索" aria-label="检索皮肤" maxlength="80"></label></div>
           <div id="skins-list" class="content-list"></div>
           <p class="panel-note">按干员分组，每个皮肤就是它自己的一张图块；高亮表示提供中，点击图块取消高亮即不再提供，再点一次恢复。精一与精二的初始立绘不可移除。重置只把页面的选择恢复成默认，保存才写入 runtime/content-skins.json，重启后生效。</p>
         </div>
@@ -114,6 +115,15 @@
           <div class="toolbar"><label class="checkbox-label"><input id="wild-conflict-only" type="checkbox" checked>仅显示冲突</label><label class="search"><span aria-hidden="true">⌕</span><input id="wild-search" type="search" placeholder="按名称或 id 检索" aria-label="检索内容" maxlength="80"></label><select id="wild-version" aria-label="按版本筛选"><option value="">全部版本</option></select></div>
           <div id="wild-tables"></div>
           <div class="table-footer"><p>两个批量预设只作用于当前筛选出的行，执行前需要确认。</p><div><button id="wild-preset-pin" class="primary" disabled>1A 冲突以所选版本为准</button><button id="wild-preset-exclude" class="danger" disabled>1B 摘出去</button></div></div>
+        </div>
+
+        <div class="content-card">
+          <div class="panel-heading"><div><p class="eyebrow">IDENTITY REGISTRY</p><h2>统一映射表 <span id="identity-total" class="muted"></span></h2><p class="muted">只读视图：映射表由 tools/content/build-identity.mjs 生成，这里只读取，不修改任何选择数据。</p></div>
+            <div class="panel-heading-actions"><span id="identity-status" class="status-pill pending">未加载</span></div></div>
+          <div id="identity-stats" class="stats-grid"></div>
+          <div class="toolbar"><label class="checkbox-label"><input id="identity-multi-only" type="checkbox" checked>仅显示多实现</label><label class="search"><span aria-hidden="true">⌕</span><input id="identity-search" type="search" placeholder="按展示名、英文名、canonical id 或官方记录 id 检索" aria-label="检索映射表" maxlength="80"></label><select id="identity-type" aria-label="按类型筛选"><option value="">全部类型</option></select><select id="identity-version" aria-label="按版本筛选"><option value="">全部版本</option></select></div>
+          <div id="identity-list" class="content-list"></div>
+          <p class="panel-note">每个身份一行：中文展示名锚定在最早版本，canonical id 取英文译名的小写下划线形式；同一实现被多个展示名共享时继承该实现的 canonical id，只有不同实现才依次顺延 _v2、_v3。点击行展开各实现与其变体。本面板只读，选择数据仍由狂野模式管理（P2 才迁移行键）。</p>
         </div>
       </section>
 

@@ -73,6 +73,7 @@ tr.row-detail:hover{background:#111b15}
 .skin-tile:focus-visible{outline:2px solid var(--mint);outline-offset:2px}
 .skin-tile.on{border-color:#3f7a5c;background:#1d3a2b}
 .skin-tile.on strong{color:var(--mint)}
+.skin-tile.hit{border-color:var(--mint)}
 .skin-tile img,.skin-tile .tile-mark{width:100%;aspect-ratio:1/1.35;border-radius:6px;background:#111b15}
 .skin-tile img{object-fit:cover;object-position:top center}
 .skin-tile .tile-mark{display:grid;place-items:center;color:var(--muted);font-size:20px}

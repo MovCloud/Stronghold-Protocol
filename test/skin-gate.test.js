@@ -8,7 +8,7 @@ import assert from 'node:assert/strict';
 import { mkdtemp, writeFile, rm } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { defaultSkins, validateSkins, skinsMutation, SKINS_FILE, SCHEMA_VERSION } from '../server/contentConfig.js';
+import { defaultSkins, validateSkins, skinsMutation, SKINS_FILE, SKINS_SCHEMA_VERSION } from '../server/content/config.js';
 import { readSkinDoc, packSkins, skinGroups, deniedIds, createSkinGate } from '../server/skinGate.js';
 import { setSkinGate, skinDenied, cleanSkinChoices, skinIdFor } from '../shared/skins.js';
 import { cleanPlayerCard, cardSkinDenied } from '../shared/playerCard.js';
@@ -26,7 +26,7 @@ function withGate(disabled, fn) {
 }
 
 test('no file is the same as an empty map: everything stays offered', () => {
-  assert.equal(SCHEMA_VERSION, 1);
+  assert.equal(SKINS_SCHEMA_VERSION, 1, 'the gate versions itself: the 内容配置 documents are on schemaVersion 2 (主轴 row keys)');
   assert.deepEqual(defaultSkins().disabled, {});
   assert.equal(defaultSkins().revision, 0, 'the panel needs expectedRevision 0 for its first write');
   const missing = readSkinDoc(join(tmpdir(), 'sp-no-such-dir'));

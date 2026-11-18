@@ -51,7 +51,7 @@ const JSON_TYPE = 'application/json; charset=utf-8';
  *   server's vanilla content (server/plugins/identity.js); defaultData: the server's data (the default version's)
  */
 export function createVersionSets({ enabled, defaultId = DEFAULT_VERSION, dataDir = DATA_DIR, vanilla, defaultData = null, log = noopLog }) {
-  /** @type {Map<string, { entry: import('../shared/versions.js').OfficialVersion, dir: string, slug: string,
+  /** @type {Map<string, { entry: import('../shared/versions.js').VersionEntry, dir: string, slug: string,
    *   content: NonNullable<ReturnType<typeof versionContentOf>>, modes: Set<string>, data?: any, bounds?: any,
    *   boundsBody?: Buffer, index?: Buffer }>} */
   const others = new Map();
@@ -199,7 +199,7 @@ export function createVersionSets({ enabled, defaultId = DEFAULT_VERSION, dataDi
       if (live.length === 1 && live[0] === DEFAULT_VERSION) return null;
       const shownDef = live.includes(def) ? def : live.includes(DEFAULT_VERSION) ? DEFAULT_VERSION : live[0];
       return live.map((id) => {
-        const entry = /** @type {import('../shared/versions.js').OfficialVersion} */ (versionById(id));
+        const entry = /** @type {import('../shared/versions.js').VersionEntry} */ (versionById(id));
         return { id, cs: id === DEFAULT_VERSION ? vanilla.cs : /** @type {any} */ (others.get(id)).content.cs, family: entry.family,
           label: entry.label, roomModes: [...entry.roomModes], ...(id === shownDef ? { default: true } : {}) };
       });

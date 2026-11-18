@@ -11,11 +11,11 @@ import { getData, getVersionData } from '../server/data.js';
 import { wireOptions } from '../server/match/host/proxy.js';
 import { DIFFICULTIES, ERR, modeIdFor } from '../shared/constants.js';
 import { validateC2S } from '../shared/protocol.js';
-import { DEFAULT_VERSION, VERSIONS, versionById } from '../shared/versions.js';
+import { DEFAULT_VERSION, officialVersions, versionById } from '../shared/versions.js';
 
 const VANILLA = 'a0'.repeat(32);
 const CS = { 'act2autochess@V2_1': 'b1'.repeat(32), act1autochess: 'c1'.repeat(32), 'act1autochess@V1_1': 'd1'.repeat(32) };
-const ALL = VERSIONS.map((v) => v.id);
+const ALL = officialVersions().map((v) => v.id);
 const quiet = { info() {}, warn() {}, error() {}, debug() {} };
 const V1 = 'act1autochess';
 const V1_1 = 'act1autochess@V1_1';

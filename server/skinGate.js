@@ -15,7 +15,7 @@
 
 import fs from 'node:fs';
 import path from 'node:path';
-import { RUNTIME_DIR, SKINS_FILE, defaultSkins, validateSkins } from './contentConfig.js';
+import { RUNTIME_DIR, SKINS_FILE, defaultSkins, validateSkins } from './content/config.js';
 import { getData } from './data.js';
 import { SKIN_CATALOGUE } from '../shared/skin-catalogue.js';
 import { setSkinGate, skinDenied, isSkinId } from '../shared/skins.js';

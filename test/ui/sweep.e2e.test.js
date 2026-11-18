@@ -5,7 +5,7 @@ import assert from 'node:assert/strict';
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { Client, ROOT, hasChrome, startRealServer, problemsOf, sleep } from '../e2e/client.mjs';
-import { VERSIONS, versionSlug } from '../../shared/versions.js';
+import { officialVersions, versionSlug } from '../../shared/versions.js';
 import { codexItems } from '../../public/js/screens/loadout.js';
 
 const enabled = process.env.SP_E2E === '1' && hasChrome();
@@ -87,7 +87,9 @@ test('S.W.E.E.P.: pending version never presents the previous report; 64 opens w
     });
     await c.enter('报告验收');
     await host.open(); await host.enter('同盟验收');
-    for (const [index, version] of VERSIONS.entries()) {
+    // SP_VERSIONS=all means the official versions, so the switch never offers the synthesized one (§8.7)
+    const official = officialVersions();
+    for (const [index, version] of official.entries()) {
       if (index) {
         holdVersion = version;
         await c.click('[data-testid="version-switch"]');
@@ -105,7 +107,7 @@ test('S.W.E.E.P.: pending version never presents the previous report; 64 opens w
         }));
         assert.deepEqual(pending, { loading: true, tiles: 0 }, 'never show the previous version while this one is loading');
         holdVersion = null;
-        if (index === VERSIONS.length - 1) {
+        if (index === official.length - 1) {
           // A delivered but corrupt version file must expose retry, never a blank/previous report.
           await held.respond({ status: 200, contentType: 'application/json', body: '{}' }); held = null;
           await c.page.waitForSelector('.sw-loading[role="alert"]', { visible: true });
@@ -116,7 +118,7 @@ test('S.W.E.E.P.: pending version never presents the previous report; 64 opens w
       }
       await report(c, version, true); await close(c);
       // A room of a different version temporarily replaces this lobby's set, then restores it on leaving.
-      const other = VERSIONS[(index + VERSIONS.length - 1) % VERSIONS.length];
+      const other = official[(index + official.length - 1) % official.length];
       await req(host, 'room.create', { mode: 'coop', version: other.id });
       const code = (await host.st()).room.code;
       await req(c, 'room.join', { code });

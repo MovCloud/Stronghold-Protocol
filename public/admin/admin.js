@@ -194,7 +194,7 @@ const contentTables = [
   { type: 'items', title: msg('装备') },
   { type: 'operators', title: msg('干员') }
 ];
-const contentState = { versions: null, wild: null, wildPatch: null, skins: null, skinsDisabled: new Set(), skinsBase: new Set(), collapsed: new Set() };
+const contentState = { versions: null, wild: null, wildPatch: null, skins: null, skinsDisabled: new Set(), skinsBase: new Set(), skinSearch: '', collapsed: new Set(), identity: null };
 
 /** The version's readable name (shared/versions.js `label`): the ids alone (act2autochess@V2_1) read as nothing to a
  * maintainer, so every view shows the label and keeps the id as the technical detail. */
@@ -223,7 +223,7 @@ function checkbox(label, checked, disabled) {
 
 /**
  * 版本卡片 (§6): one row per registered version in registry order, the checkbox is the build switch. envLocked means
- * SP_CONTENT_VERSIONS overrides the document, so the card reads but cannot write.
+ * SP_VERSIONS overrides the document, so the card reads but cannot write.
  */
 async function renderVersions() {
   const data = await api('content/versions');
@@ -245,6 +245,7 @@ async function renderVersions() {
     const pill = elem('span', box.checked ? uiText(msg('已启用')) : uiText(msg('未启用')), 'status-pill ' + (box.checked ? 'ok' : 'bad'));
     box.addEventListener('change', () => setStatus(pill, box.checked ? uiText(msg('已启用')) : uiText(msg('未启用')), box.checked ? 'ok' : 'bad'));
     row.append(box, elem('strong', versionLabel(id)), elem('code', id, 'mono'), pill);
+    if (versionById(id)?.synthetic) row.append(elem('span', uiText(msg('合成版本：由狂野选择生成，不能作为来源')), 'panel-note'));
     list.append(row);
   }
   setStatus($('#versions-status'), locked ? uiText(msg('只读（环境变量）')) : uiText(msg('已加载')), locked ? 'pending' : 'ok');
@@ -399,7 +400,12 @@ function renderWildTables(data) {
 function wildRow(table, row) {
   const tr = elem('tr');
   const effectiveCell = elem('td', effectiveLabel(table, row));
-  tr.append(elem('td', row.name || row.id), elem('td', row.versions.map(versionLabel).join(', ')), effectiveCell);
+  // P1 (§7): the row still keys on its official record id, but the mapping table says which identity it belongs to. The
+  // canonical id under the name is what makes two differently-named records of one identity read as the same content —
+  // the dropdown problem the panel had before the registry existed.
+  const nameCell = elem('td', row.name || row.id);
+  if (row.identity?.canonicalId) nameCell.append(elem('div', row.identity.canonicalId, 'subtext'));
+  tr.append(nameCell, elem('td', row.versions.map(versionLabel).join(', ')), effectiveCell);
   const detail = elem('tr', null, 'row-detail');
   const detailCell = elem('td');
   detailCell.colSpan = 3;
@@ -409,7 +415,22 @@ function wildRow(table, row) {
   if (table.type === 'operators') detailCell.append(operatorMatrix(table, row, effectiveCell));
   else if (row.conflict && !row.identical) detailCell.append(pickRadios(table, row, effectiveCell));
   else detailCell.append(entryBody(row, row.versions[0]));
+  if (row.subs?.length) detailCell.append(subRecords(row));
   return [tr, detail];
+}
+
+/**
+ * P4 (§7): an effect has no row of its own — it is read through the row that references it — so the panel lists it
+ * under its parent row. There is no radio here: the parent row is the only thing the panel can choose, and the sub
+ * shows the version that parent is effective at.
+ */
+function subRecords(row) {
+  const box = elem('div', null, 'entry-body');
+  box.append(elem('strong', uiText(msg('效果'))));
+  for (const sub of row.subs) {
+    box.append(elem('span', `${sub.name || sub.canonicalId} · ${sub.canonicalId} · ${sub.versions.map(versionLabel).join(', ')}`, 'entry-line'));
+  }
+  return box;
 }
 
 function pickRadios(table, row, effectiveCell) {
@@ -433,26 +454,52 @@ function pickRadios(table, row, effectiveCell) {
   return box;
 }
 
-/** The 干员 matrix (§4.2): one line per source, one checkbox per bond that source carries; checked = 保留. */
+/**
+ * The 干员 matrix (§4.2): one line per source, one checkbox per bond that source carries; checked = 保留.
+ *
+ * 同一个盟约在多个版本里各有一个格子，但合并集是按 id 取并集的（server/content/merge.js `mergedSection`）：只关掉其中一个
+ * 版本的格子，这个盟约仍会从别的版本进来 —— 关掉的那个格子读起来像是生效了，其实没有。所以同名盟约的勾选是一个整体
+ * 决定，勾一个就是这一组全勾，取消一个就是这一组全取消（owner request 2026-11-13）。今天同名必然同 id，同步的是同
+ * 一个游戏对象；将来出现同名不同 id，同步会把该干员的同名盟约一次性处理掉，代价是合并集里可能同时留下两个同名盟约
+ * 的不同实现，需要按名字去重才读得成一条。
+ */
 function operatorMatrix(table, row, effectiveCell) {
   const off = new Set(pendingOff(row));
   const box = elem('div', null, 'matrix');
+  const groups = new Map();
+  const boxes = new Map();
   for (const version of row.versions) {
     const line = elem('div', null, 'matrix-row');
     line.append(elem('strong', versionLabel(version)));
     for (const bondId of row.cells?.[version] || []) {
       const key = `${version}:${bondId}`;
-      const c = checkbox(bondLabel(row, key, bondId), !off.has(key), false);
-      c.box.addEventListener('change', () => {
-        const entry = contentState.wildPatch.operators[row.id] || (contentState.wildPatch.operators[row.id] = { off: [] });
-        if (c.box.checked) entry.off = entry.off.filter(x => x !== key);
-        else entry.off.push(key);
-        effectiveCell.textContent = effectiveLabel(table, row);
-        updateWildSave();
-      });
+      const name = bondLabel(row, key, bondId);
+      const c = checkbox(name, !off.has(key), false);
+      const list = groups.get(name) || [];
+      list.push(key);
+      groups.set(name, list);
+      boxes.set(key, c);
       line.append(c.el);
     }
     box.append(line);
+  }
+  const entry = () => contentState.wildPatch.operators[row.id] || (contentState.wildPatch.operators[row.id] = { off: [] });
+  for (const [name, keys] of groups) {
+    if (keys.length > 1) for (const key of keys) boxes.get(key).el.title = uiText(msg('同名盟约跨版本同步'));
+    for (const key of keys) {
+      const c = boxes.get(key);
+      c.box.addEventListener('change', () => {
+        const e = entry();
+        const checked = c.box.checked;
+        for (const k of keys) {
+          if (checked) e.off = e.off.filter((x) => x !== k);
+          else if (!e.off.includes(k)) e.off.push(k);
+          boxes.get(k).box.checked = checked;
+        }
+        effectiveCell.textContent = effectiveLabel(table, row);
+        updateWildSave();
+      });
+    }
   }
   return box;
 }
@@ -527,13 +574,32 @@ const skinsDirty = () => {
 };
 const updateSkinSave = () => { $('#skins-save').disabled = !skinsDirty(); };
 
+/**
+ * 皮肤检索（owner request 2026-11-13）：按干员名称 / id 或皮肤名称 / id 模糊匹配，命中哪个就算哪个。
+ * 命中皮肤的分组自动展开并描出命中的图块 —— 检索结果只剩一行干员标题时，管理员看不到是哪张图块匹配上的。
+ */
+function skinHit(group, q) {
+  if (!q) return null;
+  if (String(group.charName ?? '').toLowerCase().includes(q) || String(group.charId ?? '').toLowerCase().includes(q)) return 'operator';
+  for (const s of group.skins || []) {
+    if (String(s.name ?? '').toLowerCase().includes(q) || String(s.id ?? '').toLowerCase().includes(q)) return 'skin';
+  }
+  return null;
+}
+
 function drawSkinPanel() {
   const list = $('#skins-list');
   list.replaceChildren();
+  const q = contentState.skinSearch.toLowerCase();
+  let shown = 0;
   for (const group of contentState.skins?.groups || []) {
-    const [row, detail] = skinGroupRow(group);
+    const hit = skinHit(group, q);
+    if (q && !hit) continue;
+    shown++;
+    const [row, detail] = skinGroupRow(group, hit === 'skin');
     list.append(row, detail);
   }
+  if (q && !shown) list.append(elem('p', uiText(msg('检索没有命中的干员或皮肤。')), 'muted'));
 }
 
 /**
@@ -555,18 +621,20 @@ async function resetSkins() {
  * is the whole state, so the tiles carry no state text; the two initial portraits can never be taken away, so a click
  * on them only says so.
  */
-function skinGroupRow(group) {
+function skinGroupRow(group, expand = false) {
   const skins = (group.skins || []).slice().sort((a, b) => (skinSourceOrder[a.source] ?? 9) - (skinSourceOrder[b.source] ?? 9));
   const row = elem('div', null, 'content-row');
   const detail = elem('div', null, 'row-detail skin-grid');
   const count = elem('span', null, 'muted');
   const draw = () => { count.textContent = uiText(msg('已禁用 {n}', { n: skins.filter(s => contentState.skinsDisabled.has(s.id)).length })); };
-  detail.hidden = true;
+  const q = contentState.skinSearch.toLowerCase();
+  detail.hidden = !expand;
   row.append(elem('strong', group.charName || group.charId), count);
   row.addEventListener('click', () => { detail.hidden = !detail.hidden; });
   for (const skin of skins) {
     const tile = elem('div', null, 'skin-tile');
     const fixed = skin.source === 'default' || skin.fixed;
+    if (q && (String(skin.name ?? '').toLowerCase().includes(q) || String(skin.id ?? '').toLowerCase().includes(q))) tile.classList.add('hit');
     if (skin.art) {
       const img = elem('img');
       img.src = skin.art;
@@ -613,9 +681,107 @@ async function saveSkins() {
   await renderSkins();
 }
 
+/**
+ * 统一映射表 (docs/identity-registry-plan.md §7 P1): a read-only page over data/content/index.json. There is no save
+ * button and no patch — the panel reads the mapping, it does not decide anything. The operation bar keeps the shape of
+ * 狂野模式's, where 仅显示冲突 here means 仅显示多实现: those are the rows the mapping table actually has to say
+ * something about (§4.1). Search matches the 中文展示名, the English name, the canonical id or an official record id,
+ * the same "hit on either counts" rule as the 皮肤检索.
+ */
+const identityTypeName = { chess: '干员', bonds: '盟约', items: '装备', bands: '策略', tokens: '代币', effects: '效果' };
+
+function identityFilter() {
+  return { search: $('#identity-search').value.trim(), version: $('#identity-version').value,
+    type: $('#identity-type').value, conflictOnly: $('#identity-multi-only').checked };
+}
+
+async function renderIdentity() {
+  const filter = identityFilter();
+  const query = new URLSearchParams();
+  if (!filter.conflictOnly) query.set('conflictOnly', '0');
+  if (filter.search) query.set('search', filter.search);
+  if (filter.version) query.set('version', filter.version);
+  if (filter.type) query.set('type', filter.type);
+  const data = await api('content/identity?' + query);
+  contentState.identity = data;
+  renderIdentityOptions(data);
+  renderIdentityStats(data);
+  drawIdentityPanel(data);
+  setStatus($('#identity-status'), uiText(msg('已加载')), 'ok');
+  $('#identity-total').textContent = data.total > data.shown
+    ? uiText(msg('显示 {shown} / 共 {total}', { shown: data.shown, total: data.total }))
+    : uiText(msg('共 {total}', { total: data.total }));
+}
+
+function renderIdentityOptions(data) {
+  const types = $('#identity-type'), versions = $('#identity-version');
+  const keepType = types.value, keepVersion = versions.value;
+  types.replaceChildren();
+  const allType = elem('option', uiText(msg('全部类型'))); allType.value = ''; types.append(allType);
+  for (const type of data.meta?.types || []) { const option = elem('option', identityTypeName[type] || type); option.value = type; types.append(option); }
+  types.value = keepType;
+  versions.replaceChildren();
+  const allVersion = elem('option', uiText(msg('全部版本'))); allVersion.value = ''; versions.append(allVersion);
+  for (const id of data.meta?.anchor || []) { const option = elem('option', versionLabel(id)); option.value = id; versions.append(option); }
+  versions.value = keepVersion;
+}
+
+function renderIdentityStats(data) {
+  const grid = $('#identity-stats');
+  grid.replaceChildren();
+  const meta = data.meta || {};
+  const head = elem('div', null, 'stat');
+  head.append(elem('span', uiText(msg('身份总数'))), elem('strong', String(meta.count ?? 0)));
+  grid.append(head);
+  for (const type of meta.types || []) {
+    const card = elem('div', null, 'stat');
+    card.append(elem('span', identityTypeName[type] || type), elem('strong', String(meta.byType?.[type] ?? 0)));
+    card.append(elem('small', [
+      uiText(msg('多实现 {n}', { n: meta.multiImplementation?.[type] ?? 0 })),
+      uiText(msg('后缀 {n}', { n: meta.implementationSuffixes?.[type] ?? 0 })),
+      uiText(msg('英文名冲突 {n}', { n: meta.slugCollisions?.[type] ?? 0 })),
+      uiText(msg('缺英文名 {n}', { n: meta.missingNames?.[type] ?? 0 })),
+      uiText(msg('归属冲突 {n}', { n: meta.homeConflicts?.[type] ?? 0 }))
+    ].join(' · ')));
+    grid.append(card);
+  }
+}
+
+function identityRow(row) {
+  const head = elem('div', null, 'content-row'), detail = elem('div', null, 'row-detail');
+  detail.hidden = true;
+  head.append(elem('strong', row.displayName || row.key), elem('code', row.canonicalId || '—', 'mono'));
+  head.append(elem('span', [identityTypeName[row.type] || row.type, row.enName || uiText(msg('（无英文译名）')),
+    uiText(msg('{n} 实现', { n: (row.implementations || []).length })),
+    (row.versions || []).map(versionLabel).join(' / ')].join(' · '), 'subtext'));
+  for (const impl of row.implementations || []) {
+    const line = elem('div', null, 'matrix-row');
+    line.append(elem('code', impl.canonicalId || '—', 'mono'),
+      elem('span', impl.mechanismHash ? uiText(msg('实现 {hash}', { hash: impl.mechanismHash.slice(0, 8) }))
+        : uiText(msg('无实现哈希（干员按 charId 判定）')), 'subtext'));
+    for (const variant of impl.variants || []) {
+      const entry = elem('div', null, 'entry-line');
+      entry.append(elem('span', `${variant.kind} · ${versionLabel(variant.version)} · ${variant.home} · ${variant.officialId}`));
+      if (variant.base) entry.append(elem('span', uiText(msg('回连 {base}', { base: variant.base })), 'entry-line'));
+      line.append(entry);
+    }
+    detail.append(line);
+  }
+  head.addEventListener('click', () => { detail.hidden = !detail.hidden; });
+  return [head, detail];
+}
+
+function drawIdentityPanel(data) {
+  const list = $('#identity-list');
+  list.replaceChildren();
+  for (const row of data.rows || []) list.append(...identityRow(row));
+  if (!data.rows?.length) list.append(elem('p', uiText(msg('没有匹配的身份：可以取消「仅显示多实现」，或换一个检索词。')), 'muted'));
+}
+
 async function renderContent() {
   await renderVersions();
   await renderWild();
+  await renderIdentity().catch(e => notice(e.message, true));
   setStatus($('#content-status'), uiText(msg('已加载')), 'ok');
 }
 
@@ -903,6 +1069,12 @@ const renderWildSafe = () => renderWild().catch(e => notice(e.message, true));
 for (const id of ['wild-conflict-only', 'wild-version']) $('#' + id).addEventListener('change', renderWildSafe);
 let wildTimer;
 $('#wild-search').addEventListener('input', () => { clearTimeout(wildTimer); wildTimer = setTimeout(renderWildSafe, 300); });
+let skinTimer;
+$('#skins-search').addEventListener('input', () => { clearTimeout(skinTimer); skinTimer = setTimeout(drawSkinPanel, 300); });
+const renderIdentitySafe = () => renderIdentity().catch(e => notice(e.message, true));
+for (const id of ['identity-multi-only', 'identity-type', 'identity-version']) $('#' + id).addEventListener('change', renderIdentitySafe);
+let identityTimer;
+$('#identity-search').addEventListener('input', () => { clearTimeout(identityTimer); identityTimer = setTimeout(renderIdentitySafe, 300); });
 for (const [id, work] of [['versions-save', saveVersions], ['wild-save', saveWild], ['skins-save', saveSkins],
   ['skins-reset', resetSkins], ['wild-preset-pin', () => runWildPreset('pin')], ['wild-preset-exclude', () => runWildPreset('exclude')]]) {
   $('#' + id).addEventListener('click', () => work().catch(e => notice(e.message, true)));
