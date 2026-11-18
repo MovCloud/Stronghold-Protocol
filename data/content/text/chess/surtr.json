@@ -1,0 +1,32 @@
+{
+ "type": "chess",
+ "key": "char_350_surtr",
+ "canonicalId": "surtr",
+ "displayName": "史尔特尔",
+ "enName": "Surtr",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_char_5_07_a",
+   "home": "chess",
+   "name": "史尔特尔"
+  },
+  "act1autochess": {
+   "officialId": "chess_char_5_07_a",
+   "home": "chess",
+   "name": "史尔特尔"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_5_07_a",
+   "home": "chess",
+   "name": "史尔特尔"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_5_07_a",
+   "home": "chess",
+   "name": "史尔特尔"
+  }
+ }
+}

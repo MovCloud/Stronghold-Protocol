@@ -1,0 +1,43 @@
+{
+ "type": "bands",
+ "key": "坎诺特",
+ "canonicalId": "cannot",
+ "displayName": "坎诺特",
+ "enName": "Cannot",
+ "pendingName": false,
+ "versions": [
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "cannot",
+   "mechanismHash": "1ae60fafaec41b11db52a92dcafeab6081ddc7b1b7a8dc618864fb6c16da9ea3",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_cannot",
+     "version": "act1autochess",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_cannot",
+     "version": "act2autochess-v2_1",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_cannot",
+     "version": "act2autochess",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

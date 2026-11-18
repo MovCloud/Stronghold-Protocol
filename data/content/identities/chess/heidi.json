@@ -1,0 +1,49 @@
+{
+ "type": "chess",
+ "key": "char_4045_heidi",
+ "canonicalId": "heidi",
+ "displayName": "海蒂",
+ "enName": "Heidi",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "heidi",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_char_3_08_a",
+     "version": "act1autochess-v1_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_3_08_b",
+     "version": "act1autochess-v1_1",
+     "home": "chess",
+     "base": "chess_char_3_08_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_3_08_a",
+     "version": "act1autochess",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_3_08_b",
+     "version": "act1autochess",
+     "home": "chess",
+     "base": "chess_char_3_08_a"
+    }
+   ]
+  }
+ ]
+}

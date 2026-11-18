@@ -1,0 +1,79 @@
+{
+ "type": "items",
+ "key": "炎国短刀",
+ "canonicalId": "yanese_dagger",
+ "displayName": "炎国短刀",
+ "enName": "Yanese Dagger",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "yanese_dagger",
+   "mechanismHash": "c23cd95adbc2daaec5797111f97e43a7d2c93fd87d6837a8946c0fec4f3e23e3",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_item_2_02_e_a",
+     "version": "act1autochess-v1_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_2_02_e_b",
+     "version": "act1autochess-v1_1",
+     "home": "items",
+     "base": "chess_item_2_02_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_2_02_e_a",
+     "version": "act1autochess",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_2_02_e_b",
+     "version": "act1autochess",
+     "home": "items",
+     "base": "chess_item_2_02_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_3_04_e_a",
+     "version": "act2autochess-v2_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_3_04_e_b",
+     "version": "act2autochess-v2_1",
+     "home": "items",
+     "base": "chess_item_3_04_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_3_04_e_a",
+     "version": "act2autochess",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_3_04_e_b",
+     "version": "act2autochess",
+     "home": "items",
+     "base": "chess_item_3_04_e_a"
+    }
+   ]
+  }
+ ]
+}

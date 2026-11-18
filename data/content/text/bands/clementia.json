@@ -1,0 +1,32 @@
+{
+ "type": "bands",
+ "key": "克莱门莎",
+ "canonicalId": "clementia",
+ "displayName": "克莱门莎",
+ "enName": "Clementia",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "band_clementia",
+   "home": "bands",
+   "name": "克莱门莎"
+  },
+  "act1autochess": {
+   "officialId": "band_clementia",
+   "home": "bands",
+   "name": "克莱门莎"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "band_clementia",
+   "home": "bands",
+   "name": "克莱门莎"
+  },
+  "act2autochess": {
+   "officialId": "band_clementia",
+   "home": "bands",
+   "name": "克莱门莎"
+  }
+ }
+}

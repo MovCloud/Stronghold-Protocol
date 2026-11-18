@@ -1,0 +1,22 @@
+{
+ "type": "effects",
+ "key": "玛恩纳的盟誓",
+ "canonicalId": "m_ynar_s_pledge",
+ "displayName": "玛恩纳的盟誓",
+ "enName": "Młynar's Pledge",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "allybuff_select_2_7",
+   "home": "effects",
+   "name": "玛恩纳的盟誓"
+  },
+  "act2autochess": {
+   "officialId": "allybuff_select_2_7",
+   "home": "effects",
+   "name": "玛恩纳的盟誓"
+  }
+ }
+}

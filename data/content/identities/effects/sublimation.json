@@ -1,0 +1,52 @@
+{
+ "type": "effects",
+ "key": "升华",
+ "canonicalId": "sublimation",
+ "displayName": "升华",
+ "enName": "Sublimation",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "sublimation",
+   "mechanismHash": "78ecf91683046cf8c509e5b3dc9f145bcc033b31efa04326b1664554b14ca616",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "allybuff_select_6",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "allybuff_select_6",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "allybuff_select_6",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "allybuff_select_6",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": null
+}

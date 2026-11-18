@@ -1,0 +1,32 @@
+{
+ "type": "chess",
+ "key": "char_358_lisa",
+ "canonicalId": "suzuran",
+ "displayName": "铃兰",
+ "enName": "Suzuran",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_char_5_10_a",
+   "home": "chess",
+   "name": "铃兰"
+  },
+  "act1autochess": {
+   "officialId": "chess_char_5_10_a",
+   "home": "chess",
+   "name": "铃兰"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_5_10_a",
+   "home": "chess",
+   "name": "铃兰"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_5_10_a",
+   "home": "chess",
+   "name": "铃兰"
+  }
+ }
+}

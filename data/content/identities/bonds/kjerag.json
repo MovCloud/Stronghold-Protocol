@@ -1,0 +1,51 @@
+{
+ "type": "bonds",
+ "key": "谢拉格",
+ "canonicalId": "kjerag",
+ "displayName": "谢拉格",
+ "enName": "Kjerag",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "kjerag",
+   "mechanismHash": "fa69d0a771aa9d8830d24a524b9321c74354edc49f964dc83a241c4b291a3f0c",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "kjeragShip",
+     "version": "act1autochess-v1_1",
+     "home": "bonds",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "kjeragShip",
+     "version": "act1autochess",
+     "home": "bonds",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "kjeragShip",
+     "version": "act2autochess-v2_1",
+     "home": "bonds",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "kjeragShip",
+     "version": "act2autochess",
+     "home": "bonds",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

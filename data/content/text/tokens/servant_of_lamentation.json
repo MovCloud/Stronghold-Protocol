@@ -1,0 +1,32 @@
+{
+ "type": "tokens",
+ "key": "悲叹的仆役",
+ "canonicalId": "servant_of_lamentation",
+ "displayName": "悲叹的仆役",
+ "enName": "Servant of Lamentation",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "token_10043_necras_skeltn",
+   "home": "tokens",
+   "name": "悲叹的仆役"
+  },
+  "act1autochess": {
+   "officialId": "token_10043_necras_skeltn",
+   "home": "tokens",
+   "name": "悲叹的仆役"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "token_10043_necras_skeltn",
+   "home": "backups.tokens",
+   "name": "悲叹的仆役"
+  },
+  "act2autochess": {
+   "officialId": "token_10043_necras_skeltn",
+   "home": "backups.tokens",
+   "name": "悲叹的仆役"
+  }
+ }
+}

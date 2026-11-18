@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "“萨科塔之眼”·悬赏",
+ "canonicalId": "eyes_of_the_sankta_bounty",
+ "displayName": "“萨科塔之眼”·悬赏",
+ "enName": "'Eyes of the Sankta'/Bounty",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "enemyeffect_3_2_e",
+   "home": "effects",
+   "name": "“萨科塔之眼”·悬赏"
+  },
+  "act1autochess": {
+   "officialId": "enemyeffect_3_2_e",
+   "home": "effects",
+   "name": "“萨科塔之眼”·悬赏"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "enemyeffect_3_2_e",
+   "home": "effects",
+   "name": "“萨科塔之眼”·悬赏"
+  },
+  "act2autochess": {
+   "officialId": "enemyeffect_3_2_e",
+   "home": "effects",
+   "name": "“萨科塔之眼”·悬赏"
+  }
+ }
+}

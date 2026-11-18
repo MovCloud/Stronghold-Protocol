@@ -1,0 +1,32 @@
+{
+ "type": "items",
+ "key": "博士投影",
+ "canonicalId": "doctor_hologram_v2",
+ "displayName": "博士投影",
+ "enName": "Doctor Hologram",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_item_5_02_e_a",
+   "home": "items",
+   "name": "博士投影"
+  },
+  "act1autochess": {
+   "officialId": "chess_item_5_02_e_a",
+   "home": "items",
+   "name": "博士投影"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "chess_item_5_06_e_a",
+   "home": "items",
+   "name": "博士投影"
+  },
+  "act2autochess": {
+   "officialId": "chess_item_5_06_e_a",
+   "home": "items",
+   "name": "博士投影"
+  }
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "type": "effects",
+ "key": "“邪魔的利刃”·悬赏",
+ "canonicalId": "demon_s_blade_bounty",
+ "displayName": "“邪魔的利刃”·悬赏",
+ "enName": "'Demon's Blade'/Bounty",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "enemyeffect_b_22",
+   "home": "effects",
+   "name": "“邪魔的利刃”·悬赏"
+  },
+  "act2autochess": {
+   "officialId": "enemyeffect_b_22",
+   "home": "effects",
+   "name": "“邪魔的利刃”·悬赏"
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "type": "items",
+ "key": "萨尔贡浓茶",
+ "canonicalId": "sargonian_teaspresso",
+ "displayName": "萨尔贡浓茶",
+ "enName": "Sargonian Teaspresso",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_item_3_04_e_a",
+   "home": "items",
+   "name": "萨尔贡浓茶"
+  },
+  "act1autochess": {
+   "officialId": "chess_item_3_04_e_a",
+   "home": "items",
+   "name": "萨尔贡浓茶"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "chess_item_2_04_e_a",
+   "home": "items",
+   "name": "萨尔贡浓茶"
+  },
+  "act2autochess": {
+   "officialId": "chess_item_2_04_e_a",
+   "home": "items",
+   "name": "萨尔贡浓茶"
+  }
+ }
+}

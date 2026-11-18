@@ -1,0 +1,32 @@
+{
+ "type": "bands",
+ "key": "佩佩",
+ "canonicalId": "pepe",
+ "displayName": "佩佩",
+ "enName": "Pepe",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "band_pepe",
+   "home": "bands",
+   "name": "佩佩"
+  },
+  "act1autochess": {
+   "officialId": "band_pepe",
+   "home": "bands",
+   "name": "佩佩"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "band_pepe",
+   "home": "bands",
+   "name": "佩佩"
+  },
+  "act2autochess": {
+   "officialId": "band_pepe",
+   "home": "bands",
+   "name": "佩佩"
+  }
+ }
+}

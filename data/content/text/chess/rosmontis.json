@@ -1,0 +1,22 @@
+{
+ "type": "chess",
+ "key": "char_391_rosmon",
+ "canonicalId": "rosmontis",
+ "displayName": "迷迭香",
+ "enName": "Rosmontis",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_6_12_a",
+   "home": "chess",
+   "name": "迷迭香"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_6_12_a",
+   "home": "chess",
+   "name": "迷迭香"
+  }
+ }
+}

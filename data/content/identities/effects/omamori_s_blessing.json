@@ -1,0 +1,40 @@
+{
+ "type": "effects",
+ "key": "御守之力",
+ "canonicalId": "omamori_s_blessing",
+ "displayName": "御守之力",
+ "enName": "Omamori's Blessing",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "omamori_s_blessing",
+   "mechanismHash": "becf10666a27f9ea6a0d14b668fcde10e01fba30c5956255215cfd4339568aae",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_51",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_51",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bands",
+  "key": "铃兰",
+  "canonicalId": "suzuran"
+ }
+}

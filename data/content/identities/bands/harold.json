@@ -1,0 +1,51 @@
+{
+ "type": "bands",
+ "key": "哈洛德",
+ "canonicalId": "harold",
+ "displayName": "哈洛德",
+ "enName": "Harold",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "harold",
+   "mechanismHash": "de570892b91c9e453ebca08ef40c403fc36d712c82c34b1f19f843d68aeff3ac",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_harold",
+     "version": "act1autochess-v1_1",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_harold",
+     "version": "act1autochess",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_harold",
+     "version": "act2autochess-v2_1",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_harold",
+     "version": "act2autochess",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

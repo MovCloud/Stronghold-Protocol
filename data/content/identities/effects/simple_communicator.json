@@ -1,0 +1,54 @@
+{
+ "type": "effects",
+ "key": "简易通讯机",
+ "canonicalId": "simple_communicator",
+ "displayName": "简易通讯机",
+ "enName": "Simple Communicator",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "simple_communicator",
+   "mechanismHash": "bc5265cb9749e48da1a34581b9b8b7d1ca3c72d34749fc55b13a6a226cd19c74",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "eff_acarm114",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acgarm114",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acarm114",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acgarm114",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "items",
+  "key": "简易通讯机",
+  "canonicalId": "simple_communicator"
+ }
+}

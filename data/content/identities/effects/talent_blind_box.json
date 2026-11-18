@@ -1,0 +1,56 @@
+{
+ "type": "effects",
+ "key": "人才盲盒",
+ "canonicalId": "talent_blind_box",
+ "displayName": "人才盲盒",
+ "enName": "Talent Blind Box",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "talent_blind_box",
+   "mechanismHash": "e455fb8f6b3536e8b27f606eb5f7de997bff36500ee3a5ba574461e8e3f6dca2",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_30",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_30",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_30",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_30",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bands",
+  "key": "哈洛德",
+  "canonicalId": "harold"
+ }
+}

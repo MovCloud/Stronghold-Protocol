@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "拉特兰",
+ "canonicalId": "laterano",
+ "displayName": "拉特兰",
+ "enName": "Laterano",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "bondeffect_laterano",
+   "home": "effects",
+   "name": "拉特兰"
+  },
+  "act1autochess": {
+   "officialId": "bondeffect_laterano",
+   "home": "effects",
+   "name": "拉特兰"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "bondeffect_laterano",
+   "home": "effects",
+   "name": "拉特兰"
+  },
+  "act2autochess": {
+   "officialId": "bondeffect_laterano",
+   "home": "effects",
+   "name": "拉特兰"
+  }
+ }
+}

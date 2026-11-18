@@ -1,0 +1,43 @@
+{
+ "type": "bands",
+ "key": "杜宾",
+ "canonicalId": "dobermann",
+ "displayName": "杜宾",
+ "enName": "Dobermann",
+ "pendingName": false,
+ "versions": [
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "dobermann",
+   "mechanismHash": "61fa00de3ceb81d50c449c294d8f252c655a4a1152135ecac79fe315923a2abd",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_doberm",
+     "version": "act1autochess",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_doberm",
+     "version": "act2autochess-v2_1",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_doberm",
+     "version": "act2autochess",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

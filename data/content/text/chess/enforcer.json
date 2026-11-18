@@ -1,0 +1,32 @@
+{
+ "type": "chess",
+ "key": "char_4036_forcer",
+ "canonicalId": "enforcer",
+ "displayName": "见行者",
+ "enName": "Enforcer",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_char_3_07_a",
+   "home": "chess",
+   "name": "见行者"
+  },
+  "act1autochess": {
+   "officialId": "chess_char_3_07_a",
+   "home": "chess",
+   "name": "见行者"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_3_07_a",
+   "home": "chess",
+   "name": "见行者"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_3_07_a",
+   "home": "chess",
+   "name": "见行者"
+  }
+ }
+}

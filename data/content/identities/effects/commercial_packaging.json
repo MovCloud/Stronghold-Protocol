@@ -1,0 +1,56 @@
+{
+ "type": "effects",
+ "key": "商业包装",
+ "canonicalId": "commercial_packaging",
+ "displayName": "商业包装",
+ "enName": "Commercial Packaging",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "commercial_packaging",
+   "mechanismHash": "61cc13c785f3bec5ddeefc0fc745f1fc43294176f4482baaedaa61ebe6f04dda",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_27",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_27",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_27",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_27",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bands",
+  "key": "马克维茨",
+  "canonicalId": "malkiewicz"
+ }
+}

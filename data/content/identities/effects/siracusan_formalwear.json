@@ -1,0 +1,54 @@
+{
+ "type": "effects",
+ "key": "叙拉古正装",
+ "canonicalId": "siracusan_formalwear",
+ "displayName": "叙拉古正装",
+ "enName": "Siracusan Formalwear",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "siracusan_formalwear",
+   "mechanismHash": "416734525d31dde146d32a225a554c12a06c6f6221ad397b15b034017b73cd8f",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "eff_acarm121",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acgarm121",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acarm121",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acgarm121",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "items",
+  "key": "叙拉古正装",
+  "canonicalId": "siracusan_formalwear"
+ }
+}

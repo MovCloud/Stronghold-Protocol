@@ -1,0 +1,79 @@
+{
+ "type": "items",
+ "key": "休眠子裔",
+ "canonicalId": "dormant_heir",
+ "displayName": "休眠子裔",
+ "enName": "Dormant Heir",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "dormant_heir",
+   "mechanismHash": "c11b2cce830c9daee47c91202f564aae34563ec9413c3d641d2da1e0882995c0",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_item_4_03_e_a",
+     "version": "act1autochess-v1_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_4_03_e_b",
+     "version": "act1autochess-v1_1",
+     "home": "items",
+     "base": "chess_item_4_03_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_4_03_e_a",
+     "version": "act1autochess",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_4_03_e_b",
+     "version": "act1autochess",
+     "home": "items",
+     "base": "chess_item_4_03_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_4_06_e_a",
+     "version": "act2autochess-v2_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_4_06_e_b",
+     "version": "act2autochess-v2_1",
+     "home": "items",
+     "base": "chess_item_4_06_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_4_06_e_a",
+     "version": "act2autochess",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_4_06_e_b",
+     "version": "act2autochess",
+     "home": "items",
+     "base": "chess_item_4_06_e_a"
+    }
+   ]
+  }
+ ]
+}

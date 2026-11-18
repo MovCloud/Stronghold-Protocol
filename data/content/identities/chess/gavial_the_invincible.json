@@ -1,0 +1,63 @@
+{
+ "type": "chess",
+ "key": "char_1026_gvial2",
+ "canonicalId": "gavial_the_invincible",
+ "displayName": "百炼嘉维尔",
+ "enName": "Gavial the Invincible",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "gavial_the_invincible",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_char_5_18_a",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_5_18_b",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": "chess_char_5_18_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_4_23_a",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_4_23_b",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": "chess_char_4_23_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_5_18_a",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_5_18_b",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": "chess_char_5_18_a"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "type": "effects",
+ "key": "家族徽章",
+ "canonicalId": "famiglia_insignia",
+ "displayName": "家族徽章",
+ "enName": "Famiglia Insignia",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "famiglia_insignia",
+   "mechanismHash": "1c40e3170eb7302bd158d67f2a17fb2e9e934afe55b1d12602bc5780bada0921",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "eff_acarm122",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acgarm122",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acarm122",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acgarm122",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "items",
+  "key": "家族徽章",
+  "canonicalId": "famiglia_insignia"
+ }
+}

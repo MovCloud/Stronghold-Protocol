@@ -1,0 +1,32 @@
+{
+ "type": "bands",
+ "key": "小贾斯汀",
+ "canonicalId": "justin_jr",
+ "displayName": "小贾斯汀",
+ "enName": "Justin Jr.",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "band_justin",
+   "home": "bands",
+   "name": "小贾斯汀"
+  },
+  "act1autochess": {
+   "officialId": "band_justin",
+   "home": "bands",
+   "name": "小贾斯汀"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "band_justin",
+   "home": "bands",
+   "name": "小贾斯汀"
+  },
+  "act2autochess": {
+   "officialId": "band_justin",
+   "home": "bands",
+   "name": "小贾斯汀"
+  }
+ }
+}

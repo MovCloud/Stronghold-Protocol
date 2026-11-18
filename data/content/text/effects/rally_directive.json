@@ -1,0 +1,22 @@
+{
+ "type": "effects",
+ "key": "集结指示",
+ "canonicalId": "rally_directive",
+ "displayName": "集结指示",
+ "enName": "Rally Directive",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "aceffect_band_54",
+   "home": "effects",
+   "name": "集结指示"
+  },
+  "act2autochess": {
+   "officialId": "aceffect_band_54",
+   "home": "effects",
+   "name": "集结指示"
+  }
+ }
+}

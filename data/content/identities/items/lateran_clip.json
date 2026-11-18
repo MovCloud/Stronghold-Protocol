@@ -1,0 +1,86 @@
+{
+ "type": "items",
+ "key": "拉特兰桥夹",
+ "canonicalId": "lateran_clip",
+ "displayName": "拉特兰桥夹",
+ "enName": "Lateran Clip",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "lateran_clip",
+   "mechanismHash": "4cafb0b47e5a912d46dd65be13fd8ec6c2f50f07fc3278fece22738b912d983a",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_item_3_01_e_a",
+     "version": "act1autochess-v1_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_3_01_e_b",
+     "version": "act1autochess-v1_1",
+     "home": "items",
+     "base": "chess_item_3_01_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_3_01_e_a",
+     "version": "act1autochess",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_3_01_e_b",
+     "version": "act1autochess",
+     "home": "items",
+     "base": "chess_item_3_01_e_a"
+    }
+   ]
+  },
+  {
+   "suffix": "_v2",
+   "canonicalId": "lateran_clip_v2",
+   "mechanismHash": "3e238db2faae036627966903f0ba7848fc76a936660f330d63d8ec85b9fd1059",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_item_4_08_e_a",
+     "version": "act2autochess-v2_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_4_08_e_b",
+     "version": "act2autochess-v2_1",
+     "home": "items",
+     "base": "chess_item_4_08_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_4_08_e_a",
+     "version": "act2autochess",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_4_08_e_b",
+     "version": "act2autochess",
+     "home": "items",
+     "base": "chess_item_4_08_e_a"
+    }
+   ]
+  }
+ ]
+}

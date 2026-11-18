@@ -1,0 +1,49 @@
+{
+ "type": "chess",
+ "key": "char_450_necras",
+ "canonicalId": "necrass",
+ "displayName": "死芒",
+ "enName": "Necrass",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "necrass",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_char_6_10_a",
+     "version": "act1autochess-v1_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_6_10_b",
+     "version": "act1autochess-v1_1",
+     "home": "chess",
+     "base": "chess_char_6_10_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_6_10_a",
+     "version": "act1autochess",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_6_10_b",
+     "version": "act1autochess",
+     "home": "chess",
+     "base": "chess_char_6_10_a"
+    }
+   ]
+  }
+ ]
+}

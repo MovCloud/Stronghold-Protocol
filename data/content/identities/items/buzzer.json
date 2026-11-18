@@ -1,0 +1,86 @@
+{
+ "type": "items",
+ "key": "蜂鸣器",
+ "canonicalId": "buzzer",
+ "displayName": "蜂鸣器",
+ "enName": "Buzzer",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "buzzer",
+   "mechanismHash": "46a602bf93e2818ba6ec1042116548c8c22b645eeeba78e66a5f0c3fddcd9ba5",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_item_2_10_e_a",
+     "version": "act1autochess-v1_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_2_10_e_a",
+     "version": "act1autochess",
+     "home": "items",
+     "base": null
+    }
+   ]
+  },
+  {
+   "suffix": "_v2",
+   "canonicalId": "buzzer_v2",
+   "mechanismHash": "ffc932749c181c87c80ed6bf47598f567b7727701395459a30b5b17249fd4f68",
+   "variants": [
+    {
+     "kind": "golden",
+     "officialId": "chess_item_2_10_e_b",
+     "version": "act1autochess-v1_1",
+     "home": "items",
+     "base": "chess_item_2_10_e_a"
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_2_10_e_b",
+     "version": "act1autochess",
+     "home": "items",
+     "base": "chess_item_2_10_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_4_02_e_a",
+     "version": "act2autochess-v2_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_4_02_e_b",
+     "version": "act2autochess-v2_1",
+     "home": "items",
+     "base": "chess_item_4_02_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_4_02_e_a",
+     "version": "act2autochess",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_4_02_e_b",
+     "version": "act2autochess",
+     "home": "items",
+     "base": "chess_item_4_02_e_a"
+    }
+   ]
+  }
+ ]
+}

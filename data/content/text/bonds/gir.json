@@ -1,0 +1,32 @@
+{
+ "type": "bonds",
+ "key": "阿戈尔",
+ "canonicalId": "gir",
+ "displayName": "阿戈尔",
+ "enName": "Ægir",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "egirShip",
+   "home": "bonds",
+   "name": "阿戈尔"
+  },
+  "act1autochess": {
+   "officialId": "egirShip",
+   "home": "bonds",
+   "name": "阿戈尔"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "egirShip",
+   "home": "bonds",
+   "name": "阿戈尔"
+  },
+  "act2autochess": {
+   "officialId": "egirShip",
+   "home": "bonds",
+   "name": "阿戈尔"
+  }
+ }
+}

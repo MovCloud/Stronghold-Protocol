@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "谢拉格不融冰",
+ "canonicalId": "kjeragi_nevermeltice",
+ "displayName": "谢拉格不融冰",
+ "enName": "Kjeragi Nevermeltice",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "eff_acarm062",
+   "home": "effects",
+   "name": "谢拉格不融冰"
+  },
+  "act1autochess": {
+   "officialId": "eff_acarm062",
+   "home": "effects",
+   "name": "谢拉格不融冰"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "eff_acarm062",
+   "home": "effects",
+   "name": "谢拉格不融冰"
+  },
+  "act2autochess": {
+   "officialId": "eff_acarm062",
+   "home": "effects",
+   "name": "谢拉格不融冰"
+  }
+ }
+}

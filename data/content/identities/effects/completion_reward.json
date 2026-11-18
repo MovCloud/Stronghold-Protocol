@@ -1,0 +1,56 @@
+{
+ "type": "effects",
+ "key": "通关奖励",
+ "canonicalId": "completion_reward",
+ "displayName": "通关奖励",
+ "enName": "Completion Reward",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "completion_reward",
+   "mechanismHash": "df4228867194eb2225c528f7511b15712a875fbd5b9a2372189df880fd0b4c90",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_24",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_24",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_24",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_24",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bands",
+  "key": "绮良",
+  "canonicalId": "kirara"
+ }
+}

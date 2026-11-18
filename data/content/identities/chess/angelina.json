@@ -1,0 +1,49 @@
+{
+ "type": "chess",
+ "key": "char_291_aglina",
+ "canonicalId": "angelina",
+ "displayName": "安洁莉娜",
+ "enName": "Angelina",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "angelina",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_char_5_20_a",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_5_20_b",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": "chess_char_5_20_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_5_20_a",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_5_20_b",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": "chess_char_5_20_a"
+    }
+   ]
+  }
+ ]
+}

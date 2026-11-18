@@ -1,0 +1,49 @@
+{
+ "type": "chess",
+ "key": "char_1038_whitw2",
+ "canonicalId": "lappland_the_decadenza",
+ "displayName": "荒芜拉普兰德",
+ "enName": "Lappland the Decadenza",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "lappland_the_decadenza",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_char_6_18_a",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_6_18_b",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": "chess_char_6_18_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_6_18_a",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_6_18_b",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": "chess_char_6_18_a"
+    }
+   ]
+  }
+ ]
+}

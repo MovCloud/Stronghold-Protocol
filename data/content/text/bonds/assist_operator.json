@@ -1,0 +1,32 @@
+{
+ "type": "bonds",
+ "key": "协防干员",
+ "canonicalId": "assist_operator",
+ "displayName": "协防干员",
+ "enName": "Assist Operator",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "emptyShip",
+   "home": "bonds",
+   "name": "协防干员"
+  },
+  "act1autochess": {
+   "officialId": "emptyShip",
+   "home": "bonds",
+   "name": "协防干员"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "emptyShip",
+   "home": "bonds",
+   "name": "协防干员"
+  },
+  "act2autochess": {
+   "officialId": "emptyShip",
+   "home": "bonds",
+   "name": "协防干员"
+  }
+ }
+}

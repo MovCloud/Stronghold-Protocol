@@ -1,0 +1,51 @@
+{
+ "type": "bonds",
+ "key": "精准",
+ "canonicalId": "precision",
+ "displayName": "精准",
+ "enName": "Precision",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "precision",
+   "mechanismHash": "6f3dd6b63059f5f8c2f3c1b0deb34746f35ada1dadcb9b3550b6ac89f93fb434",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "preciShip",
+     "version": "act1autochess-v1_1",
+     "home": "bonds",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "preciShip",
+     "version": "act1autochess",
+     "home": "bonds",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "preciShip",
+     "version": "act2autochess-v2_1",
+     "home": "bonds",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "preciShip",
+     "version": "act2autochess",
+     "home": "bonds",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

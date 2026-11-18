@@ -1,0 +1,52 @@
+{
+ "type": "effects",
+ "key": "锐利",
+ "canonicalId": "acute",
+ "displayName": "锐利",
+ "enName": "Acute",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "acute",
+   "mechanismHash": "965d3969f31bed8209590e0db42c4bcc10a9d17810e6ec6f53b6437bdcd04341",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "allybuff_select_19",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "allybuff_select_19",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "allybuff_select_19",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "allybuff_select_19",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": null
+}

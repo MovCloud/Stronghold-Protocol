@@ -1,0 +1,49 @@
+{
+ "type": "items",
+ "key": "家族徽章",
+ "canonicalId": "famiglia_insignia",
+ "displayName": "家族徽章",
+ "enName": "Famiglia Insignia",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "famiglia_insignia",
+   "mechanismHash": "1c40e3170eb7302bd158d67f2a17fb2e9e934afe55b1d12602bc5780bada0921",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_item_6_11_e_a",
+     "version": "act2autochess-v2_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_6_11_e_b",
+     "version": "act2autochess-v2_1",
+     "home": "items",
+     "base": "chess_item_6_11_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_6_11_e_a",
+     "version": "act2autochess",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_6_11_e_b",
+     "version": "act2autochess",
+     "home": "items",
+     "base": "chess_item_6_11_e_a"
+    }
+   ]
+  }
+ ]
+}

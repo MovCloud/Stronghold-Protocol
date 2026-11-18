@@ -1,0 +1,63 @@
+{
+ "type": "effects",
+ "key": "突袭",
+ "canonicalId": "raid",
+ "displayName": "突袭",
+ "enName": "Raid",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "raid",
+   "mechanismHash": "950221782c92ae4ab839ea9efc3c70a306102f7d9d5ae3e13403e5bc31893a8d",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_raid",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_raid",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  },
+  {
+   "suffix": "_v2",
+   "canonicalId": "raid_v2",
+   "mechanismHash": "fc26c4d2372307e6c9380b2346e038169d06c303223d72be604d5d22f58da24d",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_raid",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_raid",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bonds",
+  "key": "突袭",
+  "canonicalId": "raid"
+ }
+}

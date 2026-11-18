@@ -1,0 +1,49 @@
+{
+ "type": "chess",
+ "key": "char_344_beewax",
+ "canonicalId": "beeswax",
+ "displayName": "蜜蜡",
+ "enName": "Beeswax",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "beeswax",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_char_4_05_a",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_4_05_b",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": "chess_char_4_05_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_4_05_a",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_4_05_b",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": "chess_char_4_05_a"
+    }
+   ]
+  }
+ ]
+}

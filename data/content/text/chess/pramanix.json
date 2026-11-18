@@ -1,0 +1,32 @@
+{
+ "type": "chess",
+ "key": "char_174_slbell",
+ "canonicalId": "pramanix",
+ "displayName": "初雪",
+ "enName": "Pramanix",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_char_4_03_a",
+   "home": "chess",
+   "name": "初雪"
+  },
+  "act1autochess": {
+   "officialId": "chess_char_4_03_a",
+   "home": "chess",
+   "name": "初雪"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_3_14_a",
+   "home": "chess",
+   "name": "初雪"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_3_14_a",
+   "home": "chess",
+   "name": "初雪"
+  }
+ }
+}

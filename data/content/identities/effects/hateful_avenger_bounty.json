@@ -1,0 +1,36 @@
+{
+ "type": "effects",
+ "key": "“复仇者”·悬赏",
+ "canonicalId": "hateful_avenger_bounty",
+ "displayName": "“复仇者”·悬赏",
+ "enName": "'Hateful Avenger'/Bounty",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "hateful_avenger_bounty",
+   "mechanismHash": "101279705b8ade85823329d3be9f26ac9982aee58e519389dbb2d34f8ee1a5f8",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "enemyeffect_b_21",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "enemyeffect_b_21",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": null
+}

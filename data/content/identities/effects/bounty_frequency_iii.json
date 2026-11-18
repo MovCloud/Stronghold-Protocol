@@ -1,0 +1,52 @@
+{
+ "type": "effects",
+ "key": "悬赏·频次III",
+ "canonicalId": "bounty_frequency_iii",
+ "displayName": "悬赏·频次III",
+ "enName": "Bounty/Frequency III",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "bounty_frequency_iii",
+   "mechanismHash": "101279705b8ade85823329d3be9f26ac9982aee58e519389dbb2d34f8ee1a5f8",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "enemyeffect_11_6",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "enemyeffect_11_6",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "enemyeffect_11_6",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "enemyeffect_11_6",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": null
+}

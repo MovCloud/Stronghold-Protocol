@@ -1,0 +1,52 @@
+{
+ "type": "effects",
+ "key": "重装防御者·悬赏",
+ "canonicalId": "heavy_defender_bounty",
+ "displayName": "重装防御者·悬赏",
+ "enName": "Heavy Defender/Bounty",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "heavy_defender_bounty",
+   "mechanismHash": "101279705b8ade85823329d3be9f26ac9982aee58e519389dbb2d34f8ee1a5f8",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "enemyeffect_3_4_e",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "enemyeffect_3_4_e",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "enemyeffect_3_4_e",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "enemyeffect_3_4_e",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": null
+}

@@ -1,0 +1,49 @@
+{
+ "type": "chess",
+ "key": "char_4051_akkord",
+ "canonicalId": "akkord",
+ "displayName": "协律",
+ "enName": "Akkord",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "akkord",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_char_2_15_a",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_2_15_b",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": "chess_char_2_15_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_2_15_a",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_2_15_b",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": "chess_char_2_15_a"
+    }
+   ]
+  }
+ ]
+}

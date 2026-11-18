@@ -1,0 +1,51 @@
+{
+ "type": "tokens",
+ "key": "机动盾牌",
+ "canonicalId": "mobile_riot_shield",
+ "displayName": "机动盾牌",
+ "enName": "Mobile Riot Shield",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "mobile_riot_shield",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "token_10032_jesca2_jckshd",
+     "version": "act1autochess-v1_1",
+     "home": "tokens",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "token_10032_jesca2_jckshd",
+     "version": "act1autochess",
+     "home": "tokens",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "token_10032_jesca2_jckshd",
+     "version": "act2autochess-v2_1",
+     "home": "backups.tokens",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "token_10032_jesca2_jckshd",
+     "version": "act2autochess",
+     "home": "backups.tokens",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "type": "effects",
+ "key": "防暴盾",
+ "canonicalId": "riot_shield",
+ "displayName": "防暴盾",
+ "enName": "Riot Shield",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "riot_shield",
+   "mechanismHash": "516fb5a486d70399542c6edfe2041c11e6cb7b2e5523b2c497f7af51b526e9dd",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "eff_acarm060",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acgarm060",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acarm060",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acgarm060",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acarm060",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acgarm060",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acarm060",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acgarm060",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "items",
+  "key": "防暴盾",
+  "canonicalId": "riot_shield"
+ }
+}

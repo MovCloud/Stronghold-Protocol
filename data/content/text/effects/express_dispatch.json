@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "加急调派",
+ "canonicalId": "express_dispatch",
+ "displayName": "加急调派",
+ "enName": "Express Dispatch",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "aceffect_band_36",
+   "home": "effects",
+   "name": "加急调派"
+  },
+  "act1autochess": {
+   "officialId": "aceffect_band_36",
+   "home": "effects",
+   "name": "加急调派"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "aceffect_band_36",
+   "home": "effects",
+   "name": "加急调派"
+  },
+  "act2autochess": {
+   "officialId": "aceffect_band_36",
+   "home": "effects",
+   "name": "加急调派"
+  }
+ }
+}

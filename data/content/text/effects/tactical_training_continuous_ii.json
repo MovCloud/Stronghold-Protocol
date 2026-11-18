@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "战术特训·持续II",
+ "canonicalId": "tactical_training_continuous_ii",
+ "displayName": "战术特训·持续II",
+ "enName": "Tactical Training/Continuous II",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "enemyeffect_13_2",
+   "home": "effects",
+   "name": "战术特训·持续II"
+  },
+  "act1autochess": {
+   "officialId": "enemyeffect_13_2",
+   "home": "effects",
+   "name": "战术特训·持续II"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "enemyeffect_13_2",
+   "home": "effects",
+   "name": "战术特训·持续II"
+  },
+  "act2autochess": {
+   "officialId": "enemyeffect_13_2",
+   "home": "effects",
+   "name": "战术特训·持续II"
+  }
+ }
+}

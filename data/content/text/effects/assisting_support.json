@@ -1,0 +1,22 @@
+{
+ "type": "effects",
+ "key": "协防驰援",
+ "canonicalId": "assisting_support",
+ "displayName": "协防驰援",
+ "enName": "Assisting Support",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "allybuff_select_7_6",
+   "home": "effects",
+   "name": "协防驰援"
+  },
+  "act1autochess": {
+   "officialId": "allybuff_select_7_6",
+   "home": "effects",
+   "name": "协防驰援"
+  }
+ }
+}

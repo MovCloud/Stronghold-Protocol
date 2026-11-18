@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "幽灵组长·悬赏",
+ "canonicalId": "wraith_leader_bounty",
+ "displayName": "幽灵组长·悬赏",
+ "enName": "Wraith Leader/Bounty",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "enemyeffect_3_3_e",
+   "home": "effects",
+   "name": "幽灵组长·悬赏"
+  },
+  "act1autochess": {
+   "officialId": "enemyeffect_3_3_e",
+   "home": "effects",
+   "name": "幽灵组长·悬赏"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "enemyeffect_3_3_e",
+   "home": "effects",
+   "name": "幽灵组长·悬赏"
+  },
+  "act2autochess": {
+   "officialId": "enemyeffect_3_3_e",
+   "home": "effects",
+   "name": "幽灵组长·悬赏"
+  }
+ }
+}

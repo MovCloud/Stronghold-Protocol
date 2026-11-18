@@ -1,0 +1,40 @@
+{
+ "type": "effects",
+ "key": "替身娃娃",
+ "canonicalId": "substitute_doll",
+ "displayName": "替身娃娃",
+ "enName": "Substitute Doll",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "substitute_doll",
+   "mechanismHash": "69d923450f3a5c9117f524655149cc5159b114c49f3c550c674435340239f57d",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_52",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_52",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bands",
+  "key": "巫恋",
+  "canonicalId": "shamare"
+ }
+}

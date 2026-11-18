@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "攻坚装备",
+ "canonicalId": "breaching_gear",
+ "displayName": "攻坚装备",
+ "enName": "Breaching Gear",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "aceffect_enemy_3",
+   "home": "effects",
+   "name": "攻坚装备"
+  },
+  "act1autochess": {
+   "officialId": "aceffect_enemy_3",
+   "home": "effects",
+   "name": "攻坚装备"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "aceffect_enemy_3",
+   "home": "effects",
+   "name": "攻坚装备"
+  },
+  "act2autochess": {
+   "officialId": "aceffect_enemy_3",
+   "home": "effects",
+   "name": "攻坚装备"
+  }
+ }
+}

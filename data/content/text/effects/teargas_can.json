@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "催泪瓦斯",
+ "canonicalId": "teargas_can",
+ "displayName": "催泪瓦斯",
+ "enName": "Teargas Can",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "eff_acarm058",
+   "home": "effects",
+   "name": "催泪瓦斯"
+  },
+  "act1autochess": {
+   "officialId": "eff_acarm058",
+   "home": "effects",
+   "name": "催泪瓦斯"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "eff_acarm058",
+   "home": "effects",
+   "name": "催泪瓦斯"
+  },
+  "act2autochess": {
+   "officialId": "eff_acarm058",
+   "home": "effects",
+   "name": "催泪瓦斯"
+  }
+ }
+}

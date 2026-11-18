@@ -1,0 +1,40 @@
+{
+ "type": "effects",
+ "key": "至纯凝结",
+ "canonicalId": "purified_condensation",
+ "displayName": "至纯凝结",
+ "enName": "Purified Condensation",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "purified_condensation",
+   "mechanismHash": "61cc13c785f3bec5ddeefc0fc745f1fc43294176f4482baaedaa61ebe6f04dda",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_55",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_55",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bands",
+  "key": "缪尔赛思",
+  "canonicalId": "muelsyse"
+ }
+}

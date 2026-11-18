@@ -1,0 +1,56 @@
+{
+ "type": "effects",
+ "key": "定制铳械",
+ "canonicalId": "customized_firearm",
+ "displayName": "定制铳械",
+ "enName": "Customized Firearm",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "customized_firearm",
+   "mechanismHash": "6c040827f212eaa2c5ac6a2a4c89c7205f1ca29bd5642a9baf9605adceadef0e",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_32",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_32",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_32",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_32",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bands",
+  "key": "潘格尼尼",
+  "canonicalId": "paganini"
+ }
+}

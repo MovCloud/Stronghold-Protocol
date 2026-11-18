@@ -1,0 +1,79 @@
+{
+ "type": "items",
+ "key": "黄沙罗盘",
+ "canonicalId": "desert_compass",
+ "displayName": "黄沙罗盘",
+ "enName": "Desert Compass",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "desert_compass",
+   "mechanismHash": "f6d4b366a12b8af5272c0569dcc2c7d0dc396ce89932eba05f6af01509c95fa4",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_item_6_06_e_a",
+     "version": "act1autochess-v1_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_6_06_e_b",
+     "version": "act1autochess-v1_1",
+     "home": "items",
+     "base": "chess_item_6_06_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_6_06_e_a",
+     "version": "act1autochess",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_6_06_e_b",
+     "version": "act1autochess",
+     "home": "items",
+     "base": "chess_item_6_06_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_6_07_e_a",
+     "version": "act2autochess-v2_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_6_07_e_b",
+     "version": "act2autochess-v2_1",
+     "home": "items",
+     "base": "chess_item_6_07_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_6_07_e_a",
+     "version": "act2autochess",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_6_07_e_b",
+     "version": "act2autochess",
+     "home": "items",
+     "base": "chess_item_6_07_e_a"
+    }
+   ]
+  }
+ ]
+}

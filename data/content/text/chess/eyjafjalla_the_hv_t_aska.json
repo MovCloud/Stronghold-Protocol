@@ -1,0 +1,32 @@
+{
+ "type": "chess",
+ "key": "char_1016_agoat2",
+ "canonicalId": "eyjafjalla_the_hv_t_aska",
+ "displayName": "纯烬艾雅法拉",
+ "enName": "Eyjafjalla the Hvít Aska",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_char_6_09_a",
+   "home": "chess",
+   "name": "纯烬艾雅法拉"
+  },
+  "act1autochess": {
+   "officialId": "chess_char_6_09_a",
+   "home": "chess",
+   "name": "纯烬艾雅法拉"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_6_20_a",
+   "home": "chess",
+   "name": "纯烬艾雅法拉"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_6_20_a",
+   "home": "chess",
+   "name": "纯烬艾雅法拉"
+  }
+ }
+}

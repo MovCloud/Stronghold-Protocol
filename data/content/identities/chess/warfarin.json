@@ -1,0 +1,93 @@
+{
+ "type": "chess",
+ "key": "char_171_bldsk",
+ "canonicalId": "warfarin",
+ "displayName": "华法琳",
+ "enName": "Warfarin",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "warfarin",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_char_4_11_a",
+     "version": "act1autochess-v1_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_4_11_b",
+     "version": "act1autochess-v1_1",
+     "home": "chess",
+     "base": "chess_char_4_11_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_4_11_a",
+     "version": "act1autochess",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_4_11_b",
+     "version": "act1autochess",
+     "home": "chess",
+     "base": "chess_char_4_11_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_5_04_a",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_5_04_b",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": "chess_char_5_04_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_4_26_a",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_4_26_b",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": "chess_char_4_26_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_5_04_a",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_5_04_b",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": "chess_char_5_04_a"
+    }
+   ]
+  }
+ ]
+}

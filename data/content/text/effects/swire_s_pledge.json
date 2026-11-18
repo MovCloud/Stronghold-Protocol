@@ -1,0 +1,22 @@
+{
+ "type": "effects",
+ "key": "诗怀雅的盟誓",
+ "canonicalId": "swire_s_pledge",
+ "displayName": "诗怀雅的盟誓",
+ "enName": "Swire's Pledge",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "allybuff_select_2_2",
+   "home": "effects",
+   "name": "诗怀雅的盟誓"
+  },
+  "act2autochess": {
+   "officialId": "allybuff_select_2_2",
+   "home": "effects",
+   "name": "诗怀雅的盟誓"
+  }
+ }
+}

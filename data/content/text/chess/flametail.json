@@ -1,0 +1,22 @@
+{
+ "type": "chess",
+ "key": "char_420_flamtl",
+ "canonicalId": "flametail",
+ "displayName": "焰尾",
+ "enName": "Flametail",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_4_19_a",
+   "home": "chess",
+   "name": "焰尾"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_4_19_a",
+   "home": "chess",
+   "name": "焰尾"
+  }
+ }
+}

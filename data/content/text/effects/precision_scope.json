@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "精准狙击镜",
+ "canonicalId": "precision_scope",
+ "displayName": "精准狙击镜",
+ "enName": "Precision Scope",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "eff_acarm063",
+   "home": "effects",
+   "name": "精准狙击镜"
+  },
+  "act1autochess": {
+   "officialId": "eff_acarm063",
+   "home": "effects",
+   "name": "精准狙击镜"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "eff_acarm063",
+   "home": "effects",
+   "name": "精准狙击镜"
+  },
+  "act2autochess": {
+   "officialId": "eff_acarm063",
+   "home": "effects",
+   "name": "精准狙击镜"
+  }
+ }
+}

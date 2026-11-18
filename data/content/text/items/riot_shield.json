@@ -1,0 +1,32 @@
+{
+ "type": "items",
+ "key": "防暴盾",
+ "canonicalId": "riot_shield",
+ "displayName": "防暴盾",
+ "enName": "Riot Shield",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_item_3_06_e_a",
+   "home": "items",
+   "name": "防暴盾"
+  },
+  "act1autochess": {
+   "officialId": "chess_item_3_06_e_a",
+   "home": "items",
+   "name": "防暴盾"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "chess_item_4_05_e_a",
+   "home": "items",
+   "name": "防暴盾"
+  },
+  "act2autochess": {
+   "officialId": "chess_item_4_05_e_a",
+   "home": "items",
+   "name": "防暴盾"
+  }
+ }
+}

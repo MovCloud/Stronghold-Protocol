@@ -1,0 +1,22 @@
+{
+ "type": "chess",
+ "key": "char_4191_tippi",
+ "canonicalId": "tippi",
+ "displayName": "蒂比",
+ "enName": "Tippi",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_2_13_a",
+   "home": "chess",
+   "name": "蒂比"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_2_13_a",
+   "home": "chess",
+   "name": "蒂比"
+  }
+ }
+}

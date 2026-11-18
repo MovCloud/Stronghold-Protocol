@@ -1,0 +1,36 @@
+{
+ "type": "effects",
+ "key": "远见驰援",
+ "canonicalId": "farsighted_support",
+ "displayName": "远见驰援",
+ "enName": "Farsighted Support",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "farsighted_support",
+   "mechanismHash": "a402dad3c9903b38f9f7a28b9a992cc6ab9b58ac69bb0384f80360f393939791",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "allybuff_select_7_5",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "allybuff_select_7_5",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": null
+}

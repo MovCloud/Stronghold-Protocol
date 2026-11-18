@@ -1,0 +1,54 @@
+{
+ "type": "effects",
+ "key": "天马之盔",
+ "canonicalId": "pegasian_helm",
+ "displayName": "天马之盔",
+ "enName": "Pegasian Helm",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "pegasian_helm",
+   "mechanismHash": "fdc79a872cbadb513ed1bca2bf70f7a3addc0f7cc4ce36b22e4ba336a39d4682",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "eff_acarm118",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acgarm118",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acarm118",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acgarm118",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "items",
+  "key": "天马之盔",
+  "canonicalId": "pegasian_helm"
+ }
+}

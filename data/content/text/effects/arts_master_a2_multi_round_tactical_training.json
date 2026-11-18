@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "法术大师A2·多轮战术特训",
+ "canonicalId": "arts_master_a2_multi_round_tactical_training",
+ "displayName": "法术大师A2·多轮战术特训",
+ "enName": "Arts Master A2/Multi-Round Tactical Training",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "enemyeffect_2",
+   "home": "effects",
+   "name": "法术大师A2·多轮战术特训"
+  },
+  "act1autochess": {
+   "officialId": "enemyeffect_2",
+   "home": "effects",
+   "name": "法术大师A2·多轮战术特训"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "enemyeffect_2",
+   "home": "effects",
+   "name": "法术大师A2·多轮战术特训"
+  },
+  "act2autochess": {
+   "officialId": "enemyeffect_2",
+   "home": "effects",
+   "name": "法术大师A2·多轮战术特训"
+  }
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "type": "chess",
+ "key": "char_377_gdglow",
+ "canonicalId": "goldenglow",
+ "displayName": "澄闪",
+ "enName": "Goldenglow",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_char_6_08_a",
+   "home": "chess",
+   "name": "澄闪"
+  },
+  "act1autochess": {
+   "officialId": "chess_char_6_08_a",
+   "home": "chess",
+   "name": "澄闪"
+  }
+ }
+}

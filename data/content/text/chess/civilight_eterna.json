@@ -1,0 +1,32 @@
+{
+ "type": "chess",
+ "key": "char_4134_cetsyr",
+ "canonicalId": "civilight_eterna",
+ "displayName": "魔王",
+ "enName": "Civilight Eterna",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_char_5_09_a",
+   "home": "chess",
+   "name": "魔王"
+  },
+  "act1autochess": {
+   "officialId": "chess_char_5_09_a",
+   "home": "chess",
+   "name": "魔王"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_5_09_a",
+   "home": "chess",
+   "name": "魔王"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_4_25_a",
+   "home": "chess",
+   "name": "魔王"
+  }
+ }
+}

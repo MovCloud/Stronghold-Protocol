@@ -1,0 +1,63 @@
+{
+ "type": "effects",
+ "key": "坚守",
+ "canonicalId": "durable",
+ "displayName": "坚守",
+ "enName": "Durable",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "durable",
+   "mechanismHash": "74b664e94b18787803c786e31c1c01289ad865cab8ebb1551d9da62be780cf6d",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_stead",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_stead",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  },
+  {
+   "suffix": "_v2",
+   "canonicalId": "durable_v2",
+   "mechanismHash": "dec55687d45616747964ad128b03bd1161bf50a3210ed3fbd493ba782ae9b5eb",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_stead",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_stead",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bonds",
+  "key": "坚守",
+  "canonicalId": "durable"
+ }
+}

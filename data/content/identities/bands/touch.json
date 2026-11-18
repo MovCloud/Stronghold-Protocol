@@ -1,0 +1,35 @@
+{
+ "type": "bands",
+ "key": "Touch",
+ "canonicalId": "touch",
+ "displayName": "Touch",
+ "enName": "Touch",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "touch",
+   "mechanismHash": "b859b1137924553dd69b6215d1c41a1e6f2aec1fdcff733ccdd2885ee4ebafd6",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_amedic",
+     "version": "act2autochess-v2_1",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_amedic",
+     "version": "act2autochess",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

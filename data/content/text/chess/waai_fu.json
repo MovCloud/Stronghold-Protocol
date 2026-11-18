@@ -1,0 +1,22 @@
+{
+ "type": "chess",
+ "key": "char_243_waaifu",
+ "canonicalId": "waai_fu",
+ "displayName": "槐琥",
+ "enName": "Waai Fu",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_char_3_03_a",
+   "home": "chess",
+   "name": "槐琥"
+  },
+  "act1autochess": {
+   "officialId": "chess_char_3_03_a",
+   "home": "chess",
+   "name": "槐琥"
+  }
+ }
+}

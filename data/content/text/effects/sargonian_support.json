@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "萨尔贡驰援",
+ "canonicalId": "sargonian_support",
+ "displayName": "萨尔贡驰援",
+ "enName": "Sargonian Support",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "allybuff_select_7_3",
+   "home": "effects",
+   "name": "萨尔贡驰援"
+  },
+  "act1autochess": {
+   "officialId": "allybuff_select_7_3",
+   "home": "effects",
+   "name": "萨尔贡驰援"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "allybuff_select_7_3",
+   "home": "effects",
+   "name": "萨尔贡驰援"
+  },
+  "act2autochess": {
+   "officialId": "allybuff_select_7_3",
+   "home": "effects",
+   "name": "萨尔贡驰援"
+  }
+ }
+}

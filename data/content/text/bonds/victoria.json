@@ -1,0 +1,32 @@
+{
+ "type": "bonds",
+ "key": "维多利亚",
+ "canonicalId": "victoria",
+ "displayName": "维多利亚",
+ "enName": "Victoria",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "victoriaShip",
+   "home": "bonds",
+   "name": "维多利亚"
+  },
+  "act1autochess": {
+   "officialId": "victoriaShip",
+   "home": "bonds",
+   "name": "维多利亚"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "victoriaShip",
+   "home": "bonds",
+   "name": "维多利亚"
+  },
+  "act2autochess": {
+   "officialId": "victoriaShip",
+   "home": "bonds",
+   "name": "维多利亚"
+  }
+ }
+}

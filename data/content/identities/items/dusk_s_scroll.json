@@ -1,0 +1,51 @@
+{
+ "type": "items",
+ "key": "画卷",
+ "canonicalId": "dusk_s_scroll",
+ "displayName": "画卷",
+ "enName": "Dusk's Scroll",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "dusk_s_scroll",
+   "mechanismHash": "8d9af3700df4b67608117c21b6f6740b611e49a201b20b0e84ff103feccfa487",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_item_6_02_m",
+     "version": "act1autochess-v1_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_6_02_m",
+     "version": "act1autochess",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_6_02_m",
+     "version": "act2autochess-v2_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_6_02_m",
+     "version": "act2autochess",
+     "home": "items",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

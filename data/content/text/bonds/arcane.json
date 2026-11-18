@@ -1,0 +1,22 @@
+{
+ "type": "bonds",
+ "key": "奥术",
+ "canonicalId": "arcane",
+ "displayName": "奥术",
+ "enName": "Arcane",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "arcaneShip",
+   "home": "bonds",
+   "name": "奥术"
+  },
+  "act2autochess": {
+   "officialId": "arcaneShip",
+   "home": "bonds",
+   "name": "奥术"
+  }
+ }
+}

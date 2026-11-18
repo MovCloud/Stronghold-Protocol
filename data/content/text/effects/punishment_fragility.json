@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "责罚：脆弱",
+ "canonicalId": "punishment_fragility",
+ "displayName": "责罚：脆弱",
+ "enName": "Punishment: Fragility",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "enemydebuff_select_5",
+   "home": "effects",
+   "name": "责罚：脆弱"
+  },
+  "act1autochess": {
+   "officialId": "enemydebuff_select_5",
+   "home": "effects",
+   "name": "责罚：脆弱"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "enemydebuff_select_5",
+   "home": "effects",
+   "name": "责罚：脆弱"
+  },
+  "act2autochess": {
+   "officialId": "enemydebuff_select_5",
+   "home": "effects",
+   "name": "责罚：脆弱"
+  }
+ }
+}

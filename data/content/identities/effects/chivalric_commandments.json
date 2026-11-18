@@ -1,0 +1,54 @@
+{
+ "type": "effects",
+ "key": "骑士戒律",
+ "canonicalId": "chivalric_commandments",
+ "displayName": "骑士戒律",
+ "enName": "Chivalric Commandments",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "chivalric_commandments",
+   "mechanismHash": "5a4d93cc95d89f2e36955c191409faa4c78d07f83ce9e2c7ef9d9ac5497cb52c",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "eff_acarm120",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acgarm120",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acarm120",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acgarm120",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "items",
+  "key": "骑士戒律",
+  "canonicalId": "chivalric_commandments"
+ }
+}

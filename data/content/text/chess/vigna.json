@@ -1,0 +1,32 @@
+{
+ "type": "chess",
+ "key": "char_290_vigna",
+ "canonicalId": "vigna",
+ "displayName": "红豆",
+ "enName": "Vigna",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_char_1_05_a",
+   "home": "chess",
+   "name": "红豆"
+  },
+  "act1autochess": {
+   "officialId": "chess_char_1_05_a",
+   "home": "chess",
+   "name": "红豆"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_1_05_a",
+   "home": "chess",
+   "name": "红豆"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_1_05_a",
+   "home": "chess",
+   "name": "红豆"
+  }
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "type": "bands",
+ "key": "马克维茨",
+ "canonicalId": "malkiewicz",
+ "displayName": "马克维茨",
+ "enName": "Malkiewicz",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess": {
+   "officialId": "band_malkie",
+   "home": "bands",
+   "name": "马克维茨"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "band_malkie",
+   "home": "bands",
+   "name": "马克维茨"
+  },
+  "act2autochess": {
+   "officialId": "band_malkie",
+   "home": "bands",
+   "name": "马克维茨"
+  }
+ }
+}

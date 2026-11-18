@@ -1,0 +1,56 @@
+{
+ "type": "effects",
+ "key": "奇迹",
+ "canonicalId": "marvel",
+ "displayName": "奇迹",
+ "enName": "Marvel",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "marvel",
+   "mechanismHash": "8c4e3d20bc1b700d9dbc4088755a8ab690003231a67995bdd99ccd203c6419e9",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_mira",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_mira",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_mira",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_mira",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bonds",
+  "key": "奇迹",
+  "canonicalId": "marvel"
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "type": "items",
+ "key": "突袭手雷",
+ "canonicalId": "raid_grenade",
+ "displayName": "突袭手雷",
+ "enName": "Raid Grenade",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "raid_grenade",
+   "mechanismHash": "e2220749005712644d3da8dbf7710877ba6a0faf86a878bf0adcc78c8177935c",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_item_3_03_e_a",
+     "version": "act1autochess-v1_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_3_03_e_b",
+     "version": "act1autochess-v1_1",
+     "home": "items",
+     "base": "chess_item_3_03_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_3_03_e_a",
+     "version": "act1autochess",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_3_03_e_b",
+     "version": "act1autochess",
+     "home": "items",
+     "base": "chess_item_3_03_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_3_11_e_a",
+     "version": "act2autochess-v2_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_3_11_e_b",
+     "version": "act2autochess-v2_1",
+     "home": "items",
+     "base": "chess_item_3_11_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_3_11_e_a",
+     "version": "act2autochess",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_3_11_e_b",
+     "version": "act2autochess",
+     "home": "items",
+     "base": "chess_item_3_11_e_a"
+    }
+   ]
+  }
+ ]
+}

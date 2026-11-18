@@ -1,0 +1,51 @@
+{
+ "type": "items",
+ "key": "“神秘顾客”",
+ "canonicalId": "mystery_customer",
+ "displayName": "“神秘顾客”",
+ "enName": "'Mystery Customer'",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "mystery_customer",
+   "mechanismHash": "c86071633d38080bbf7fa0de4905327161c579337130b074238757a011d4976c",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_item_6_01_m",
+     "version": "act1autochess-v1_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_6_01_m",
+     "version": "act1autochess",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_6_01_m",
+     "version": "act2autochess-v2_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_6_01_m",
+     "version": "act2autochess",
+     "home": "items",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

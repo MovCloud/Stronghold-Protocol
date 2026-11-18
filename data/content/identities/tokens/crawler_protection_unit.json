@@ -1,0 +1,35 @@
+{
+ "type": "tokens",
+ "key": "爬行号·防护单元",
+ "canonicalId": "crawler_protection_unit",
+ "displayName": "爬行号·防护单元",
+ "enName": "Crawler Protection Unit",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "crawler_protection_unit",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "token_10041_cathy_catsld",
+     "version": "act2autochess-v2_1",
+     "home": "tokens",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "token_10041_cathy_catsld",
+     "version": "act2autochess",
+     "home": "tokens",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

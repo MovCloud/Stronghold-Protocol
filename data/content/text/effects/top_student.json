@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "优等生",
+ "canonicalId": "top_student",
+ "displayName": "优等生",
+ "enName": "Top Student",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "aceffect_band_42",
+   "home": "effects",
+   "name": "优等生"
+  },
+  "act1autochess": {
+   "officialId": "aceffect_band_42",
+   "home": "effects",
+   "name": "优等生"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "aceffect_band_42",
+   "home": "effects",
+   "name": "优等生"
+  },
+  "act2autochess": {
+   "officialId": "aceffect_band_42",
+   "home": "effects",
+   "name": "优等生"
+  }
+ }
+}

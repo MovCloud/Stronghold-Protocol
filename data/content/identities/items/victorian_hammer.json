@@ -1,0 +1,79 @@
+{
+ "type": "items",
+ "key": "维式重锤",
+ "canonicalId": "victorian_hammer",
+ "displayName": "维式重锤",
+ "enName": "Victorian Hammer",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "victorian_hammer",
+   "mechanismHash": "08577ee2cae75f4dd5f8ede473af2967b41552e9735af9a434d62f4fe2c9e539",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_item_1_01_e_a",
+     "version": "act1autochess-v1_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_1_01_e_b",
+     "version": "act1autochess-v1_1",
+     "home": "items",
+     "base": "chess_item_1_01_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_1_01_e_a",
+     "version": "act1autochess",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_1_01_e_b",
+     "version": "act1autochess",
+     "home": "items",
+     "base": "chess_item_1_01_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_1_01_e_a",
+     "version": "act2autochess-v2_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_1_01_e_b",
+     "version": "act2autochess-v2_1",
+     "home": "items",
+     "base": "chess_item_1_01_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_1_01_e_a",
+     "version": "act2autochess",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_1_01_e_b",
+     "version": "act2autochess",
+     "home": "items",
+     "base": "chess_item_1_01_e_a"
+    }
+   ]
+  }
+ ]
+}

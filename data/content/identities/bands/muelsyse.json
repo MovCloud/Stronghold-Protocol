@@ -1,0 +1,27 @@
+{
+ "type": "bands",
+ "key": "缪尔赛思",
+ "canonicalId": "muelsyse",
+ "displayName": "缪尔赛思",
+ "enName": "Muelsyse",
+ "pendingName": false,
+ "versions": [
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "muelsyse",
+   "mechanismHash": "83af4bfeeeb56b0a574a92dc29fba78368dfbb172355e1c3c34faaed132759e2",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_mlyss",
+     "version": "act2autochess",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "type": "effects",
+ "key": "协力共进",
+ "canonicalId": "joint_advance",
+ "displayName": "协力共进",
+ "enName": "Joint Advance",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "joint_advance",
+   "mechanismHash": "fb07a5df39c13b4d4aefc8ba0a22907997a014bab7c7f86fdd08d37d35390c9c",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_57",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_57",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bands",
+  "key": "芬",
+  "canonicalId": "fang"
+ }
+}

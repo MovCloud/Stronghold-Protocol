@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "悬赏·频次I",
+ "canonicalId": "bounty_frequency_i",
+ "displayName": "悬赏·频次I",
+ "enName": "Bounty/Frequency I",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "enemyeffect_11_4",
+   "home": "effects",
+   "name": "悬赏·频次I"
+  },
+  "act1autochess": {
+   "officialId": "enemyeffect_11_4",
+   "home": "effects",
+   "name": "悬赏·频次I"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "enemyeffect_11_4",
+   "home": "effects",
+   "name": "悬赏·频次I"
+  },
+  "act2autochess": {
+   "officialId": "enemyeffect_11_4",
+   "home": "effects",
+   "name": "悬赏·频次I"
+  }
+ }
+}

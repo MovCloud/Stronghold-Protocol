@@ -1,0 +1,22 @@
+{
+ "type": "chess",
+ "key": "char_1045_svash2",
+ "canonicalId": "silverash_the_reignfrost",
+ "displayName": "凛御银灰",
+ "enName": "SilverAsh the Reignfrost",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_5_14_a",
+   "home": "chess",
+   "name": "凛御银灰"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_5_14_a",
+   "home": "chess",
+   "name": "凛御银灰"
+  }
+ }
+}

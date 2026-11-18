@@ -1,0 +1,91 @@
+{
+ "type": "effects",
+ "key": "海沟实验体",
+ "canonicalId": "trench_test_subject",
+ "displayName": "海沟实验体",
+ "enName": "Trench Test Subject",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "trench_test_subject",
+   "mechanismHash": "00b93c0b154b7bedccf9be83d084eb13e0b16c92e68ce5289ad28c17bc6e7881",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "eff_acarm078",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acgarm078",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acarm078",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acgarm078",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  },
+  {
+   "suffix": "_v2",
+   "canonicalId": "trench_test_subject_v2",
+   "mechanismHash": "f54d69963a19c0e0c019473d1fb4172073e0ee80b659a4e0296a0d1cf6d29ab5",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "eff_acarm078",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acgarm078",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acarm078",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acgarm078",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "items",
+  "key": "海沟实验体",
+  "canonicalId": "trench_test_subject"
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "type": "effects",
+ "key": "拉特兰",
+ "canonicalId": "laterano",
+ "displayName": "拉特兰",
+ "enName": "Laterano",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "laterano",
+   "mechanismHash": "b54b64d7dcc92c540220d021d10a871785084db8d38070c4eb83b623529c8bb9",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_laterano",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_laterano",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_laterano",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_laterano",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bonds",
+  "key": "拉特兰",
+  "canonicalId": "laterano"
+ }
+}

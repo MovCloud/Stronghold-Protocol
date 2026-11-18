@@ -1,0 +1,51 @@
+{
+ "type": "bands",
+ "key": "昆图斯",
+ "canonicalId": "quintus",
+ "displayName": "昆图斯",
+ "enName": "Quintus",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "quintus",
+   "mechanismHash": "83af4bfeeeb56b0a574a92dc29fba78368dfbb172355e1c3c34faaed132759e2",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_quintus",
+     "version": "act1autochess-v1_1",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_quintus",
+     "version": "act1autochess",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_quintus",
+     "version": "act2autochess-v2_1",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_quintus",
+     "version": "act2autochess",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "type": "chess",
+ "key": "char_4100_caper",
+ "canonicalId": "caper",
+ "displayName": "跃跃",
+ "enName": "Caper",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "caper",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_char_1_09_a",
+     "version": "act1autochess-v1_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_1_09_b",
+     "version": "act1autochess-v1_1",
+     "home": "chess",
+     "base": "chess_char_1_09_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_1_09_a",
+     "version": "act1autochess",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_1_09_b",
+     "version": "act1autochess",
+     "home": "chess",
+     "base": "chess_char_1_09_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_1_09_a",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_1_09_b",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": "chess_char_1_09_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_1_09_a",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_1_09_b",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": "chess_char_1_09_a"
+    }
+   ]
+  }
+ ]
+}

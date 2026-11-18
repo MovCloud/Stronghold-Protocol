@@ -1,0 +1,22 @@
+{
+ "type": "effects",
+ "key": "源石溶剂",
+ "canonicalId": "originium_solvent",
+ "displayName": "源石溶剂",
+ "enName": "Originium Solvent",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "eff_acarm125",
+   "home": "effects",
+   "name": "源石溶剂"
+  },
+  "act2autochess": {
+   "officialId": "eff_acarm125",
+   "home": "effects",
+   "name": "源石溶剂"
+  }
+ }
+}

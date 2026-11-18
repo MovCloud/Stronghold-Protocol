@@ -1,0 +1,52 @@
+{
+ "type": "effects",
+ "key": "鸭爵·悬赏",
+ "canonicalId": "duck_lord_bounty",
+ "displayName": "鸭爵·悬赏",
+ "enName": "Duck Lord/Bounty",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "duck_lord_bounty",
+   "mechanismHash": "101279705b8ade85823329d3be9f26ac9982aee58e519389dbb2d34f8ee1a5f8",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "enemyeffect_5",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "enemyeffect_5",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "enemyeffect_5",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "enemyeffect_5",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": null
+}

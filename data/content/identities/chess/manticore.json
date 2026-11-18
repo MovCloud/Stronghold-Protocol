@@ -1,0 +1,49 @@
+{
+ "type": "chess",
+ "key": "char_215_mantic",
+ "canonicalId": "manticore",
+ "displayName": "狮蝎",
+ "enName": "Manticore",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "manticore",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_char_1_12_a",
+     "version": "act1autochess-v1_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_1_12_b",
+     "version": "act1autochess-v1_1",
+     "home": "chess",
+     "base": "chess_char_1_12_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_1_12_a",
+     "version": "act1autochess",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_1_12_b",
+     "version": "act1autochess",
+     "home": "chess",
+     "base": "chess_char_1_12_a"
+    }
+   ]
+  }
+ ]
+}

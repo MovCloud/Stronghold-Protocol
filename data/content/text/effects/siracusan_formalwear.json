@@ -1,0 +1,22 @@
+{
+ "type": "effects",
+ "key": "叙拉古正装",
+ "canonicalId": "siracusan_formalwear",
+ "displayName": "叙拉古正装",
+ "enName": "Siracusan Formalwear",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "eff_acarm121",
+   "home": "effects",
+   "name": "叙拉古正装"
+  },
+  "act2autochess": {
+   "officialId": "eff_acarm121",
+   "home": "effects",
+   "name": "叙拉古正装"
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "type": "bonds",
+ "key": "坚守",
+ "canonicalId": "durable",
+ "displayName": "坚守",
+ "enName": "Durable",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "steadShip",
+   "home": "bonds",
+   "name": "坚守"
+  },
+  "act1autochess": {
+   "officialId": "steadShip",
+   "home": "bonds",
+   "name": "坚守"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "steadShip",
+   "home": "bonds",
+   "name": "坚守"
+  },
+  "act2autochess": {
+   "officialId": "steadShip",
+   "home": "bonds",
+   "name": "坚守"
+  }
+ }
+}

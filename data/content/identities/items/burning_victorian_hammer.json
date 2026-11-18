@@ -1,0 +1,79 @@
+{
+ "type": "items",
+ "key": "灼燃维式重锤",
+ "canonicalId": "burning_victorian_hammer",
+ "displayName": "灼燃维式重锤",
+ "enName": "Burning Victorian Hammer",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "burning_victorian_hammer",
+   "mechanismHash": "f66a9b2816f4a5323545d89b2952b0a6eaa90686d027974094fed839c3f68209",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_item_2_03_e_a",
+     "version": "act1autochess-v1_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_2_03_e_b",
+     "version": "act1autochess-v1_1",
+     "home": "items",
+     "base": "chess_item_2_03_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_2_03_e_a",
+     "version": "act1autochess",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_2_03_e_b",
+     "version": "act1autochess",
+     "home": "items",
+     "base": "chess_item_2_03_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_4_09_e_a",
+     "version": "act2autochess-v2_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_4_09_e_b",
+     "version": "act2autochess-v2_1",
+     "home": "items",
+     "base": "chess_item_4_09_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_4_09_e_a",
+     "version": "act2autochess",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_4_09_e_b",
+     "version": "act2autochess",
+     "home": "items",
+     "base": "chess_item_4_09_e_a"
+    }
+   ]
+  }
+ ]
+}

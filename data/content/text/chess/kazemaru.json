@@ -1,0 +1,32 @@
+{
+ "type": "chess",
+ "key": "char_4016_kazema",
+ "canonicalId": "kazemaru",
+ "displayName": "风丸",
+ "enName": "Kazemaru",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_char_2_11_a",
+   "home": "chess",
+   "name": "风丸"
+  },
+  "act1autochess": {
+   "officialId": "chess_char_2_11_a",
+   "home": "chess",
+   "name": "风丸"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_2_11_a",
+   "home": "chess",
+   "name": "风丸"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_2_11_a",
+   "home": "chess",
+   "name": "风丸"
+  }
+ }
+}

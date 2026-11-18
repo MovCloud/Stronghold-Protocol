@@ -1,0 +1,22 @@
+{
+ "type": "effects",
+ "key": "远见驰援",
+ "canonicalId": "farsighted_support",
+ "displayName": "远见驰援",
+ "enName": "Farsighted Support",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "allybuff_select_7_5",
+   "home": "effects",
+   "name": "远见驰援"
+  },
+  "act1autochess": {
+   "officialId": "allybuff_select_7_5",
+   "home": "effects",
+   "name": "远见驰援"
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "type": "chess",
+ "key": "char_4116_blkkgt",
+ "canonicalId": "degenbrecher",
+ "displayName": "锏",
+ "enName": "Degenbrecher",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_char_6_02_a",
+   "home": "chess",
+   "name": "锏"
+  },
+  "act1autochess": {
+   "officialId": "chess_char_6_02_a",
+   "home": "chess",
+   "name": "锏"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_6_19_a",
+   "home": "chess",
+   "name": "锏"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_6_19_a",
+   "home": "chess",
+   "name": "锏"
+  }
+ }
+}

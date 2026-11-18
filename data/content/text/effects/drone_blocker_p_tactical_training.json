@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "无人机护障·P·战术特训",
+ "canonicalId": "drone_blocker_p_tactical_training",
+ "displayName": "无人机护障·P·战术特训",
+ "enName": "Drone Blocker-P/Tactical Training",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "enemyeffect_1",
+   "home": "effects",
+   "name": "无人机护障·P·战术特训"
+  },
+  "act1autochess": {
+   "officialId": "enemyeffect_1",
+   "home": "effects",
+   "name": "无人机护障·P·战术特训"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "enemyeffect_1",
+   "home": "effects",
+   "name": "无人机护障·P·战术特训"
+  },
+  "act2autochess": {
+   "officialId": "enemyeffect_1",
+   "home": "effects",
+   "name": "无人机护障·P·战术特训"
+  }
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "type": "bands",
+ "key": "伊奥莱塔·罗素",
+ "canonicalId": "ioleta_russell",
+ "displayName": "伊奥莱塔·罗素",
+ "enName": "Ioleta Russell",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "band_ioleta",
+   "home": "bands",
+   "name": "伊奥莱塔·罗素"
+  },
+  "act2autochess": {
+   "officialId": "band_ioleta",
+   "home": "bands",
+   "name": "伊奥莱塔·罗素"
+  }
+ }
+}

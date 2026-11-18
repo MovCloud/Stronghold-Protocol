@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "悬赏·折射II",
+ "canonicalId": "bounty_refraction_ii",
+ "displayName": "悬赏·折射II",
+ "enName": "Bounty/Refraction II",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "enemyeffect_15_5",
+   "home": "effects",
+   "name": "悬赏·折射II"
+  },
+  "act1autochess": {
+   "officialId": "enemyeffect_15_5",
+   "home": "effects",
+   "name": "悬赏·折射II"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "enemyeffect_15_5",
+   "home": "effects",
+   "name": "悬赏·折射II"
+  },
+  "act2autochess": {
+   "officialId": "enemyeffect_15_5",
+   "home": "effects",
+   "name": "悬赏·折射II"
+  }
+ }
+}

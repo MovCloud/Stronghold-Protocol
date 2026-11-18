@@ -1,0 +1,56 @@
+{
+ "type": "effects",
+ "key": "雪域礼赠",
+ "canonicalId": "snowfield_s_gift",
+ "displayName": "雪域礼赠",
+ "enName": "Snowfield's Gift",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "snowfield_s_gift",
+   "mechanismHash": "b203213f5563dc7432dafb28539008ea723400a4eef54dc4be9543e4c353cd48",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_31",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_31",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_31",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_31",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bands",
+  "key": "休露丝",
+  "canonicalId": "sciurus"
+ }
+}

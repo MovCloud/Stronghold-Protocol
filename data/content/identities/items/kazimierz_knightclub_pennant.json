@@ -1,0 +1,49 @@
+{
+ "type": "items",
+ "key": "卡西米尔竞技旗",
+ "canonicalId": "kazimierz_knightclub_pennant",
+ "displayName": "卡西米尔竞技旗",
+ "enName": "Kazimierz Knightclub Pennant",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "kazimierz_knightclub_pennant",
+   "mechanismHash": "a2a73f49eecc4854b5bcb8f0f5111968d9d2e0cc5def5da64ef0ee752d2fe9df",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_item_4_07_e_a",
+     "version": "act2autochess-v2_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_4_07_e_b",
+     "version": "act2autochess-v2_1",
+     "home": "items",
+     "base": "chess_item_4_07_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_4_07_e_a",
+     "version": "act2autochess",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_4_07_e_b",
+     "version": "act2autochess",
+     "home": "items",
+     "base": "chess_item_4_07_e_a"
+    }
+   ]
+  }
+ ]
+}

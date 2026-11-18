@@ -1,0 +1,49 @@
+{
+ "type": "items",
+ "key": "精打细算玩偶",
+ "canonicalId": "budget_savvy_doll",
+ "displayName": "精打细算玩偶",
+ "enName": "Budget-Savvy Doll",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "budget_savvy_doll",
+   "mechanismHash": "bb2e4b96f562dd538f651df612b0e2d78dd9ad3d95b54db5c4b331a2eec6583d",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_item_2_05_e_a",
+     "version": "act2autochess-v2_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_2_05_e_b",
+     "version": "act2autochess-v2_1",
+     "home": "items",
+     "base": "chess_item_2_05_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_2_05_e_a",
+     "version": "act2autochess",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_2_05_e_b",
+     "version": "act2autochess",
+     "home": "items",
+     "base": "chess_item_2_05_e_a"
+    }
+   ]
+  }
+ ]
+}

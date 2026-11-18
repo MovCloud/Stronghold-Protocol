@@ -1,0 +1,22 @@
+{
+ "type": "chess",
+ "key": "char_1046_sbell2",
+ "canonicalId": "pramanix_the_prerita",
+ "displayName": "圣聆初雪",
+ "enName": "Pramanix the Prerita",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_6_02_a",
+   "home": "chess",
+   "name": "圣聆初雪"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_6_02_a",
+   "home": "chess",
+   "name": "圣聆初雪"
+  }
+ }
+}

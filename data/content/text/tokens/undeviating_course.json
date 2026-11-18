@@ -1,0 +1,32 @@
+{
+ "type": "tokens",
+ "key": "从不混淆的方向",
+ "canonicalId": "undeviating_course",
+ "displayName": "从不混淆的方向",
+ "enName": "Undeviating Course",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "token_10039_ulpia_block",
+   "home": "tokens",
+   "name": "从不混淆的方向"
+  },
+  "act1autochess": {
+   "officialId": "token_10039_ulpia_block",
+   "home": "tokens",
+   "name": "从不混淆的方向"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "token_10039_ulpia_block",
+   "home": "tokens",
+   "name": "从不混淆的方向"
+  },
+  "act2autochess": {
+   "officialId": "token_10039_ulpia_block",
+   "home": "tokens",
+   "name": "从不混淆的方向"
+  }
+ }
+}

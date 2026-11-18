@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "杰斯顿·威廉姆斯·悬赏",
+ "canonicalId": "jesselton_williams_bounty",
+ "displayName": "杰斯顿·威廉姆斯·悬赏",
+ "enName": "Jesselton Williams/Bounty",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "enemyeffect_b_9",
+   "home": "effects",
+   "name": "杰斯顿·威廉姆斯·悬赏"
+  },
+  "act1autochess": {
+   "officialId": "enemyeffect_b_9",
+   "home": "effects",
+   "name": "杰斯顿·威廉姆斯·悬赏"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "enemyeffect_b_9",
+   "home": "effects",
+   "name": "杰斯顿·威廉姆斯·悬赏"
+  },
+  "act2autochess": {
+   "officialId": "enemyeffect_b_9",
+   "home": "effects",
+   "name": "杰斯顿·威廉姆斯·悬赏"
+  }
+ }
+}

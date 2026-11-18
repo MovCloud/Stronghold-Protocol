@@ -1,0 +1,79 @@
+{
+ "type": "items",
+ "key": "歌利亚头盔",
+ "canonicalId": "goliath_helmet",
+ "displayName": "歌利亚头盔",
+ "enName": "Goliath Helmet",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "goliath_helmet",
+   "mechanismHash": "d977c3243248068a26041ebec605fa64a2b89c708e5cb22b05dd4b711a2fa387",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_item_2_01_e_a",
+     "version": "act1autochess-v1_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_2_01_e_b",
+     "version": "act1autochess-v1_1",
+     "home": "items",
+     "base": "chess_item_2_01_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_2_01_e_a",
+     "version": "act1autochess",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_2_01_e_b",
+     "version": "act1autochess",
+     "home": "items",
+     "base": "chess_item_2_01_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_3_06_e_a",
+     "version": "act2autochess-v2_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_3_06_e_b",
+     "version": "act2autochess-v2_1",
+     "home": "items",
+     "base": "chess_item_3_06_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_3_06_e_a",
+     "version": "act2autochess",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_3_06_e_b",
+     "version": "act2autochess",
+     "home": "items",
+     "base": "chess_item_3_06_e_a"
+    }
+   ]
+  }
+ ]
+}

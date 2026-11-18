@@ -1,0 +1,22 @@
+{
+ "type": "chess",
+ "key": "char_017_huang",
+ "canonicalId": "blaze",
+ "displayName": "煌",
+ "enName": "Blaze",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_char_4_17_a",
+   "home": "chess",
+   "name": "煌"
+  },
+  "act1autochess": {
+   "officialId": "chess_char_4_17_a",
+   "home": "chess",
+   "name": "煌"
+  }
+ }
+}

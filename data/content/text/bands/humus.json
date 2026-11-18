@@ -1,0 +1,32 @@
+{
+ "type": "bands",
+ "key": "休谟斯",
+ "canonicalId": "humus",
+ "displayName": "休谟斯",
+ "enName": "Humus",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "band_humus",
+   "home": "bands",
+   "name": "休谟斯"
+  },
+  "act1autochess": {
+   "officialId": "band_humus",
+   "home": "bands",
+   "name": "休谟斯"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "band_humus",
+   "home": "bands",
+   "name": "休谟斯"
+  },
+  "act2autochess": {
+   "officialId": "band_humus",
+   "home": "bands",
+   "name": "休谟斯"
+  }
+ }
+}

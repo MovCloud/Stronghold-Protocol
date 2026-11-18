@@ -1,0 +1,32 @@
+{
+ "type": "bonds",
+ "key": "谢拉格",
+ "canonicalId": "kjerag",
+ "displayName": "谢拉格",
+ "enName": "Kjerag",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "kjeragShip",
+   "home": "bonds",
+   "name": "谢拉格"
+  },
+  "act1autochess": {
+   "officialId": "kjeragShip",
+   "home": "bonds",
+   "name": "谢拉格"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "kjeragShip",
+   "home": "bonds",
+   "name": "谢拉格"
+  },
+  "act2autochess": {
+   "officialId": "kjeragShip",
+   "home": "bonds",
+   "name": "谢拉格"
+  }
+ }
+}

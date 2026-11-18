@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "萨卡兹百夫长·悬赏",
+ "canonicalId": "sarkaz_centurion_bounty",
+ "displayName": "萨卡兹百夫长·悬赏",
+ "enName": "Sarkaz Centurion/Bounty",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "enemyeffect_b_2",
+   "home": "effects",
+   "name": "萨卡兹百夫长·悬赏"
+  },
+  "act1autochess": {
+   "officialId": "enemyeffect_b_2",
+   "home": "effects",
+   "name": "萨卡兹百夫长·悬赏"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "enemyeffect_b_2",
+   "home": "effects",
+   "name": "萨卡兹百夫长·悬赏"
+  },
+  "act2autochess": {
+   "officialId": "enemyeffect_b_2",
+   "home": "effects",
+   "name": "萨卡兹百夫长·悬赏"
+  }
+ }
+}

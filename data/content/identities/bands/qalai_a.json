@@ -1,0 +1,43 @@
+{
+ "type": "bands",
+ "key": "卡莱莎",
+ "canonicalId": "qalai_a",
+ "displayName": "卡莱莎",
+ "enName": "Qalaiša",
+ "pendingName": false,
+ "versions": [
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "qalai_a",
+   "mechanismHash": "b6f9b37e78050ec1f661b25c3ed38e2fb3548e4a92e15da8cb53e83c8850908e",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_qalaisa",
+     "version": "act1autochess",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_qalaisa",
+     "version": "act2autochess-v2_1",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_qalaisa",
+     "version": "act2autochess",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

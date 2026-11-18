@@ -1,0 +1,35 @@
+{
+ "type": "tokens",
+ "key": "预备干员-医疗",
+ "canonicalId": "reserve_operator_medic",
+ "displayName": "预备干员-医疗",
+ "enName": "Reserve Operator - Medic",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "reserve_operator_medic",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "char_605_cmedic",
+     "version": "act2autochess-v2_1",
+     "home": "tokens",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "char_605_cmedic",
+     "version": "act2autochess",
+     "home": "tokens",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "type": "chess",
+ "key": "char_140_whitew",
+ "canonicalId": "lappland",
+ "displayName": "拉普兰德",
+ "enName": "Lappland",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_char_1_07_a",
+   "home": "chess",
+   "name": "拉普兰德"
+  },
+  "act1autochess": {
+   "officialId": "chess_char_1_07_a",
+   "home": "chess",
+   "name": "拉普兰德"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_2_16_a",
+   "home": "chess",
+   "name": "拉普兰德"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_2_16_a",
+   "home": "chess",
+   "name": "拉普兰德"
+  }
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "type": "bands",
+ "key": "大帝",
+ "canonicalId": "emperor",
+ "displayName": "大帝",
+ "enName": "Emperor",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "emperor",
+   "mechanismHash": "eb27bf69b78f0b5f919dd4ee7c9881b065c43919dd38a6f711c0d76f9eb8a70a",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_emperor",
+     "version": "act1autochess-v1_1",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_emperor",
+     "version": "act1autochess",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_emperor",
+     "version": "act2autochess-v2_1",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_emperor",
+     "version": "act2autochess",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

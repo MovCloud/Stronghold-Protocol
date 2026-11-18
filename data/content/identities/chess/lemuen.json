@@ -1,0 +1,79 @@
+{
+ "type": "chess",
+ "key": "char_4193_lemuen",
+ "canonicalId": "lemuen",
+ "displayName": "蕾缪安",
+ "enName": "Lemuen",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "lemuen",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_char_6_01_a",
+     "version": "act1autochess-v1_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_6_01_b",
+     "version": "act1autochess-v1_1",
+     "home": "chess",
+     "base": "chess_char_6_01_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_6_01_a",
+     "version": "act1autochess",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_6_01_b",
+     "version": "act1autochess",
+     "home": "chess",
+     "base": "chess_char_6_01_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_6_01_a",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_6_01_b",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": "chess_char_6_01_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_6_01_a",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_6_01_b",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": "chess_char_6_01_a"
+    }
+   ]
+  }
+ ]
+}

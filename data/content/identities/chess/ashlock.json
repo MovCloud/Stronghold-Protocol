@@ -1,0 +1,49 @@
+{
+ "type": "chess",
+ "key": "char_431_ashlok",
+ "canonicalId": "ashlock",
+ "displayName": "灰毫",
+ "enName": "Ashlock",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "ashlock",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_char_2_18_a",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_2_18_b",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": "chess_char_2_18_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_2_18_a",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_2_18_b",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": "chess_char_2_18_a"
+    }
+   ]
+  }
+ ]
+}

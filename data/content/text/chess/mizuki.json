@@ -1,0 +1,32 @@
+{
+ "type": "chess",
+ "key": "char_437_mizuki",
+ "canonicalId": "mizuki",
+ "displayName": "水月",
+ "enName": "Mizuki",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_char_4_09_a",
+   "home": "chess",
+   "name": "水月"
+  },
+  "act1autochess": {
+   "officialId": "chess_char_4_09_a",
+   "home": "chess",
+   "name": "水月"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_4_09_a",
+   "home": "chess",
+   "name": "水月"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_4_09_a",
+   "home": "chess",
+   "name": "水月"
+  }
+ }
+}

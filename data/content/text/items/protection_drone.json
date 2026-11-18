@@ -1,0 +1,32 @@
+{
+ "type": "items",
+ "key": "护盾无人机",
+ "canonicalId": "protection_drone",
+ "displayName": "护盾无人机",
+ "enName": "Protection Drone",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_item_4_06_e_a",
+   "home": "items",
+   "name": "护盾无人机"
+  },
+  "act1autochess": {
+   "officialId": "chess_item_4_06_e_a",
+   "home": "items",
+   "name": "护盾无人机"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "chess_item_4_11_e_a",
+   "home": "items",
+   "name": "护盾无人机"
+  },
+  "act2autochess": {
+   "officialId": "chess_item_4_11_e_a",
+   "home": "items",
+   "name": "护盾无人机"
+  }
+ }
+}

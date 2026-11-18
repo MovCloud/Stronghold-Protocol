@@ -1,0 +1,40 @@
+{
+ "type": "effects",
+ "key": "见者有份",
+ "canonicalId": "passing_down_the_profit",
+ "displayName": "见者有份",
+ "enName": "Passing Down the Profit",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "passing_down_the_profit",
+   "mechanismHash": "363cfea8186e06295abb5be9f606176c8cc761cc9bd200e7dd27be93e7e1b485",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_60",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_60",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bands",
+  "key": "娜仁图亚",
+  "canonicalId": "narantuya"
+ }
+}

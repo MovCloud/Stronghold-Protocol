@@ -1,0 +1,22 @@
+{
+ "type": "items",
+ "key": "坚定维式重锤",
+ "canonicalId": "durable_victorian_hammer",
+ "displayName": "坚定维式重锤",
+ "enName": "Durable Victorian Hammer",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_item_2_04_e_a",
+   "home": "items",
+   "name": "坚定维式重锤"
+  },
+  "act1autochess": {
+   "officialId": "chess_item_2_04_e_a",
+   "home": "items",
+   "name": "坚定维式重锤"
+  }
+ }
+}

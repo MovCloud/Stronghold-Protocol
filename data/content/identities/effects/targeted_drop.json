@@ -1,0 +1,56 @@
+{
+ "type": "effects",
+ "key": "定向投放",
+ "canonicalId": "targeted_drop",
+ "displayName": "定向投放",
+ "enName": "Targeted Drop",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "targeted_drop",
+   "mechanismHash": "d4d70f27f3d88a1ef5b028e16ee3de711f96b3367bf923bbe4539e7ff295b0bb",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_26",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_26",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_26",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_26",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bands",
+  "key": "凯瑟琳",
+  "canonicalId": "catherine"
+ }
+}

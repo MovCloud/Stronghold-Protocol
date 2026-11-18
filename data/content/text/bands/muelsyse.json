@@ -1,0 +1,17 @@
+{
+ "type": "bands",
+ "key": "缪尔赛思",
+ "canonicalId": "muelsyse",
+ "displayName": "缪尔赛思",
+ "enName": "Muelsyse",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess": {
+   "officialId": "band_mlyss",
+   "home": "bands",
+   "name": "缪尔赛思"
+  }
+ }
+}

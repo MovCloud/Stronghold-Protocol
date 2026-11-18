@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "歌利亚头盔",
+ "canonicalId": "goliath_helmet",
+ "displayName": "歌利亚头盔",
+ "enName": "Goliath Helmet",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "eff_acarm049",
+   "home": "effects",
+   "name": "歌利亚头盔"
+  },
+  "act1autochess": {
+   "officialId": "eff_acarm049",
+   "home": "effects",
+   "name": "歌利亚头盔"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "eff_acarm049",
+   "home": "effects",
+   "name": "歌利亚头盔"
+  },
+  "act2autochess": {
+   "officialId": "eff_acarm049",
+   "home": "effects",
+   "name": "歌利亚头盔"
+  }
+ }
+}

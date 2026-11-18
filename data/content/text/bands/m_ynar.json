@@ -1,0 +1,22 @@
+{
+ "type": "bands",
+ "key": "玛恩纳",
+ "canonicalId": "m_ynar",
+ "displayName": "玛恩纳",
+ "enName": "Młynar",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "band_mlynar",
+   "home": "bands",
+   "name": "玛恩纳"
+  },
+  "act2autochess": {
+   "officialId": "band_mlynar",
+   "home": "bands",
+   "name": "玛恩纳"
+  }
+ }
+}

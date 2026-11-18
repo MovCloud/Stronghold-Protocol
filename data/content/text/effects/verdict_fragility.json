@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "裁决：脆弱",
+ "canonicalId": "verdict_fragility",
+ "displayName": "裁决：脆弱",
+ "enName": "Verdict: Fragility",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "enemydebuff_select_8",
+   "home": "effects",
+   "name": "裁决：脆弱"
+  },
+  "act1autochess": {
+   "officialId": "enemydebuff_select_8",
+   "home": "effects",
+   "name": "裁决：脆弱"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "enemydebuff_select_8",
+   "home": "effects",
+   "name": "裁决：脆弱"
+  },
+  "act2autochess": {
+   "officialId": "enemydebuff_select_8",
+   "home": "effects",
+   "name": "裁决：脆弱"
+  }
+ }
+}

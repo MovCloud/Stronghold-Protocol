@@ -1,0 +1,22 @@
+{
+ "type": "items",
+ "key": "骑士储蓄罐",
+ "canonicalId": "knightly_savings",
+ "displayName": "骑士储蓄罐",
+ "enName": "Knightly Savings",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "chess_item_3_12_e_a",
+   "home": "items",
+   "name": "骑士储蓄罐"
+  },
+  "act2autochess": {
+   "officialId": "chess_item_3_12_e_a",
+   "home": "items",
+   "name": "骑士储蓄罐"
+  }
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "type": "effects",
+ "key": "外勤医疗",
+ "canonicalId": "field_medic",
+ "displayName": "外勤医疗",
+ "enName": "Field Medic",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "field_medic",
+   "mechanismHash": "0077fe23d840502435fb48a80427fbcff1b996184ec9b3aeff4fbce8cb0ff9a4",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_61",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_61",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bands",
+  "key": "Touch",
+  "canonicalId": "touch"
+ }
+}

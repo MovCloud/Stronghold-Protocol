@@ -1,0 +1,22 @@
+{
+ "type": "chess",
+ "key": "char_4010_etlchi",
+ "canonicalId": "entelechia",
+ "displayName": "隐德来希",
+ "enName": "Entelechia",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_5_06_a",
+   "home": "chess",
+   "name": "隐德来希"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_5_06_a",
+   "home": "chess",
+   "name": "隐德来希"
+  }
+ }
+}

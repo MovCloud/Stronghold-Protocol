@@ -1,0 +1,79 @@
+{
+ "type": "chess",
+ "key": "char_1039_thorn2",
+ "canonicalId": "thorns_the_lodestar",
+ "displayName": "引星棘刺",
+ "enName": "Thorns the Lodestar",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "thorns_the_lodestar",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_char_5_15_a",
+     "version": "act1autochess-v1_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_5_15_b",
+     "version": "act1autochess-v1_1",
+     "home": "chess",
+     "base": "chess_char_5_15_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_5_15_a",
+     "version": "act1autochess",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_5_15_b",
+     "version": "act1autochess",
+     "home": "chess",
+     "base": "chess_char_5_15_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_5_15_a",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_5_15_b",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": "chess_char_5_15_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_5_15_a",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_5_15_b",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": "chess_char_5_15_a"
+    }
+   ]
+  }
+ ]
+}

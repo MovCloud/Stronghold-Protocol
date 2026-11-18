@@ -1,0 +1,22 @@
+{
+ "type": "effects",
+ "key": "纠缠藤蔓·悬赏",
+ "canonicalId": "weaving_vinecreeps_bounty",
+ "displayName": "纠缠藤蔓·悬赏",
+ "enName": "Weaving Vinecreeps/Bounty",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "enemyeffect_b_24",
+   "home": "effects",
+   "name": "纠缠藤蔓·悬赏"
+  },
+  "act2autochess": {
+   "officialId": "enemyeffect_b_24",
+   "home": "effects",
+   "name": "纠缠藤蔓·悬赏"
+  }
+ }
+}

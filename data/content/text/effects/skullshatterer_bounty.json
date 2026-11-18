@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "碎骨·悬赏",
+ "canonicalId": "skullshatterer_bounty",
+ "displayName": "碎骨·悬赏",
+ "enName": "Skullshatterer/Bounty",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "enemyeffect_b_1",
+   "home": "effects",
+   "name": "碎骨·悬赏"
+  },
+  "act1autochess": {
+   "officialId": "enemyeffect_b_1",
+   "home": "effects",
+   "name": "碎骨·悬赏"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "enemyeffect_b_1",
+   "home": "effects",
+   "name": "碎骨·悬赏"
+  },
+  "act2autochess": {
+   "officialId": "enemyeffect_b_1",
+   "home": "effects",
+   "name": "碎骨·悬赏"
+  }
+ }
+}

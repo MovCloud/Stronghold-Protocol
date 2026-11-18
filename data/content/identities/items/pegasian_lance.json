@@ -1,0 +1,49 @@
+{
+ "type": "items",
+ "key": "天马之枪",
+ "canonicalId": "pegasian_lance",
+ "displayName": "天马之枪",
+ "enName": "Pegasian Lance",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "pegasian_lance",
+   "mechanismHash": "7060761978c3a53865c4248b893f0a2fe9b51a44df0f2bd063aa00789394d64f",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_item_6_01_e_a",
+     "version": "act2autochess-v2_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_6_01_e_b",
+     "version": "act2autochess-v2_1",
+     "home": "items",
+     "base": "chess_item_6_01_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_6_01_e_a",
+     "version": "act2autochess",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_6_01_e_b",
+     "version": "act2autochess",
+     "home": "items",
+     "base": "chess_item_6_01_e_a"
+    }
+   ]
+  }
+ ]
+}

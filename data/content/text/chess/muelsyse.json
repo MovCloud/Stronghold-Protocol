@@ -1,0 +1,32 @@
+{
+ "type": "chess",
+ "key": "char_249_mlyss",
+ "canonicalId": "muelsyse",
+ "displayName": "缪尔赛思",
+ "enName": "Muelsyse",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_char_6_11_a",
+   "home": "chess",
+   "name": "缪尔赛思"
+  },
+  "act1autochess": {
+   "officialId": "chess_char_6_11_a",
+   "home": "chess",
+   "name": "缪尔赛思"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_6_11_a",
+   "home": "chess",
+   "name": "缪尔赛思"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_6_11_a",
+   "home": "chess",
+   "name": "缪尔赛思"
+  }
+ }
+}

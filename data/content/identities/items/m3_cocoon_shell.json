@@ -1,0 +1,79 @@
+{
+ "type": "items",
+ "key": "M3茧甲",
+ "canonicalId": "m3_cocoon_shell",
+ "displayName": "M3茧甲",
+ "enName": "M3 Cocoon Shell",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "m3_cocoon_shell",
+   "mechanismHash": "9ea8042f8e62bdfa9ee167061b65637799afa9ab269846a494db4a90daa6040f",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_item_4_08_e_a",
+     "version": "act1autochess-v1_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_4_08_e_b",
+     "version": "act1autochess-v1_1",
+     "home": "items",
+     "base": "chess_item_4_08_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_4_08_e_a",
+     "version": "act1autochess",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_4_08_e_b",
+     "version": "act1autochess",
+     "home": "items",
+     "base": "chess_item_4_08_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_4_12_e_a",
+     "version": "act2autochess-v2_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_4_12_e_b",
+     "version": "act2autochess-v2_1",
+     "home": "items",
+     "base": "chess_item_4_12_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_4_12_e_a",
+     "version": "act2autochess",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_4_12_e_b",
+     "version": "act2autochess",
+     "home": "items",
+     "base": "chess_item_4_12_e_a"
+    }
+   ]
+  }
+ ]
+}

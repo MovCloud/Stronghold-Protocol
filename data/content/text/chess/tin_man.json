@@ -1,0 +1,32 @@
+{
+ "type": "chess",
+ "key": "char_4151_tinman",
+ "canonicalId": "tin_man",
+ "displayName": "锡人",
+ "enName": "Tin Man",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_char_2_13_a",
+   "home": "chess",
+   "name": "锡人"
+  },
+  "act1autochess": {
+   "officialId": "chess_char_2_13_a",
+   "home": "chess",
+   "name": "锡人"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_1_16_a",
+   "home": "chess",
+   "name": "锡人"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_1_16_a",
+   "home": "chess",
+   "name": "锡人"
+  }
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "type": "bonds",
+ "key": "调和",
+ "canonicalId": "harmony",
+ "displayName": "调和",
+ "enName": "Harmony",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "harmony",
+   "mechanismHash": "de5a975326dd71989f0af259ef10dc1eb2fc7bddc705eadf814d291e64aee8f0",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "maniShip",
+     "version": "act1autochess-v1_1",
+     "home": "bonds",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "maniShip",
+     "version": "act1autochess",
+     "home": "bonds",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "maniShip",
+     "version": "act2autochess-v2_1",
+     "home": "bonds",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "maniShip",
+     "version": "act2autochess",
+     "home": "bonds",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

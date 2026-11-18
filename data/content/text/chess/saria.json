@@ -1,0 +1,32 @@
+{
+ "type": "chess",
+ "key": "char_202_demkni",
+ "canonicalId": "saria",
+ "displayName": "塞雷娅",
+ "enName": "Saria",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_char_5_11_a",
+   "home": "chess",
+   "name": "塞雷娅"
+  },
+  "act1autochess": {
+   "officialId": "chess_char_5_11_a",
+   "home": "chess",
+   "name": "塞雷娅"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_5_11_a",
+   "home": "chess",
+   "name": "塞雷娅"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_5_11_a",
+   "home": "chess",
+   "name": "塞雷娅"
+  }
+ }
+}

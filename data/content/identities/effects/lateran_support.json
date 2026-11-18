@@ -1,0 +1,36 @@
+{
+ "type": "effects",
+ "key": "拉特兰驰援",
+ "canonicalId": "lateran_support",
+ "displayName": "拉特兰驰援",
+ "enName": "Lateran Support",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "lateran_support",
+   "mechanismHash": "a402dad3c9903b38f9f7a28b9a992cc6ab9b58ac69bb0384f80360f393939791",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "allybuff_select_7_6",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "allybuff_select_7_6",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": null
+}

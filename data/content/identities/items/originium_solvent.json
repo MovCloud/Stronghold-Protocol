@@ -1,0 +1,49 @@
+{
+ "type": "items",
+ "key": "源石溶剂",
+ "canonicalId": "originium_solvent",
+ "displayName": "源石溶剂",
+ "enName": "Originium Solvent",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "originium_solvent",
+   "mechanismHash": "aa709ddf09f6b9fd3551bff1aa61994a59ef21d55e74756c9c28f5fa28df5292",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_item_1_05_e_a",
+     "version": "act2autochess-v2_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_1_05_e_b",
+     "version": "act2autochess-v2_1",
+     "home": "items",
+     "base": "chess_item_1_05_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_1_05_e_a",
+     "version": "act2autochess",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_1_05_e_b",
+     "version": "act2autochess",
+     "home": "items",
+     "base": "chess_item_1_05_e_a"
+    }
+   ]
+  }
+ ]
+}

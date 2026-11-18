@@ -1,0 +1,51 @@
+{
+ "type": "bands",
+ "key": "小贾斯汀",
+ "canonicalId": "justin_jr",
+ "displayName": "小贾斯汀",
+ "enName": "Justin Jr.",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "justin_jr",
+   "mechanismHash": "7e4971e821ece047424834d5e18915bf469382cab6eff9f69b977f2d83ec9dda",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_justin",
+     "version": "act1autochess-v1_1",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_justin",
+     "version": "act1autochess",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_justin",
+     "version": "act2autochess-v2_1",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_justin",
+     "version": "act2autochess",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

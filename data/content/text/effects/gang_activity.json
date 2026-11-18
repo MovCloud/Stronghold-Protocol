@@ -1,0 +1,22 @@
+{
+ "type": "effects",
+ "key": "团伙行动",
+ "canonicalId": "gang_activity",
+ "displayName": "团伙行动",
+ "enName": "Gang Activity",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "aceffect_band_59",
+   "home": "effects",
+   "name": "团伙行动"
+  },
+  "act2autochess": {
+   "officialId": "aceffect_band_59",
+   "home": "effects",
+   "name": "团伙行动"
+  }
+ }
+}

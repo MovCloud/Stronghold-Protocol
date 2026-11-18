@@ -1,0 +1,79 @@
+{
+ "type": "chess",
+ "key": "char_1021_kroos2",
+ "canonicalId": "kroos_the_keen_glint",
+ "displayName": "寒芒克洛丝",
+ "enName": "Kroos the Keen Glint",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "kroos_the_keen_glint",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_char_4_06_a",
+     "version": "act1autochess-v1_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_4_06_b",
+     "version": "act1autochess-v1_1",
+     "home": "chess",
+     "base": "chess_char_4_06_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_4_06_a",
+     "version": "act1autochess",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_4_06_b",
+     "version": "act1autochess",
+     "home": "chess",
+     "base": "chess_char_4_06_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_4_06_a",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_4_06_b",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": "chess_char_4_06_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_4_06_a",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_4_06_b",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": "chess_char_4_06_a"
+    }
+   ]
+  }
+ ]
+}

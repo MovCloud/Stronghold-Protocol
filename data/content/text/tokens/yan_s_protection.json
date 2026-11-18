@@ -1,0 +1,32 @@
+{
+ "type": "tokens",
+ "key": "\"炎佑\"",
+ "canonicalId": "yan_s_protection",
+ "displayName": "\"炎佑\"",
+ "enName": "Yan's Protection",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "enemy_9012_acloon",
+   "home": "tokens",
+   "name": "\"炎佑\""
+  },
+  "act1autochess": {
+   "officialId": "enemy_9012_acloon",
+   "home": "tokens",
+   "name": "\"炎佑\""
+  },
+  "act2autochess-v2_1": {
+   "officialId": "enemy_9012_acloon",
+   "home": "tokens",
+   "name": "\"炎佑\""
+  },
+  "act2autochess": {
+   "officialId": "enemy_9012_acloon",
+   "home": "tokens",
+   "name": "\"炎佑\""
+  }
+ }
+}

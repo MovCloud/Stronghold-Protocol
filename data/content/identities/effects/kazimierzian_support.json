@@ -1,0 +1,36 @@
+{
+ "type": "effects",
+ "key": "卡西米尔驰援",
+ "canonicalId": "kazimierzian_support",
+ "displayName": "卡西米尔驰援",
+ "enName": "Kazimierzian Support",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "kazimierzian_support",
+   "mechanismHash": "a402dad3c9903b38f9f7a28b9a992cc6ab9b58ac69bb0384f80360f393939791",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "allybuff_select_7_5",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "allybuff_select_7_5",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": null
+}

@@ -1,0 +1,49 @@
+{
+ "type": "chess",
+ "key": "char_4010_etlchi",
+ "canonicalId": "entelechia",
+ "displayName": "隐德来希",
+ "enName": "Entelechia",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "entelechia",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_char_5_06_a",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_5_06_b",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": "chess_char_5_06_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_5_06_a",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_5_06_b",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": "chess_char_5_06_a"
+    }
+   ]
+  }
+ ]
+}

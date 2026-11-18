@@ -1,0 +1,51 @@
+{
+ "type": "tokens",
+ "key": "纸偶",
+ "canonicalId": "kaminingyo",
+ "displayName": "纸偶",
+ "enName": "Kaminingyo",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "kaminingyo",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "token_10022_kazema_shadow",
+     "version": "act1autochess-v1_1",
+     "home": "tokens",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "token_10022_kazema_shadow",
+     "version": "act1autochess",
+     "home": "tokens",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "token_10022_kazema_shadow",
+     "version": "act2autochess-v2_1",
+     "home": "tokens",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "token_10022_kazema_shadow",
+     "version": "act2autochess",
+     "home": "tokens",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

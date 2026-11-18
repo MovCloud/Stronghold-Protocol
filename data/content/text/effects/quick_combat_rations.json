@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "迅捷作战粮",
+ "canonicalId": "quick_combat_rations",
+ "displayName": "迅捷作战粮",
+ "enName": "Quick Combat Rations",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "eff_acarm051",
+   "home": "effects",
+   "name": "迅捷作战粮"
+  },
+  "act1autochess": {
+   "officialId": "eff_acarm051",
+   "home": "effects",
+   "name": "迅捷作战粮"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "eff_acarm051",
+   "home": "effects",
+   "name": "迅捷作战粮"
+  },
+  "act2autochess": {
+   "officialId": "eff_acarm051",
+   "home": "effects",
+   "name": "迅捷作战粮"
+  }
+ }
+}

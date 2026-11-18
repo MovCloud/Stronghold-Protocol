@@ -1,0 +1,32 @@
+{
+ "type": "chess",
+ "key": "char_4211_snhunt",
+ "canonicalId": "snow_hunter",
+ "displayName": "雪猎",
+ "enName": "Snow Hunter",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_char_3_11_a",
+   "home": "chess",
+   "name": "雪猎"
+  },
+  "act1autochess": {
+   "officialId": "chess_char_3_11_a",
+   "home": "chess",
+   "name": "雪猎"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_3_11_a",
+   "home": "chess",
+   "name": "雪猎"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_3_11_a",
+   "home": "chess",
+   "name": "雪猎"
+  }
+ }
+}

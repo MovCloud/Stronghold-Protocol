@@ -1,0 +1,54 @@
+{
+ "type": "effects",
+ "key": "随身身份牌",
+ "canonicalId": "identification_device",
+ "displayName": "随身身份牌",
+ "enName": "Identification Device",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "identification_device",
+   "mechanismHash": "4b447c7da04c3f9d6cae151c8937ba5fed6d64029898e1cd11e79d557b555b5a",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "eff_acarm124",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acgarm124",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acarm124",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acgarm124",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "items",
+  "key": "随身身份牌",
+  "canonicalId": "identification_device"
+ }
+}

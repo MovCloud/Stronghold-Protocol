@@ -1,0 +1,63 @@
+{
+ "type": "effects",
+ "key": "众志合一",
+ "canonicalId": "wills_as_one",
+ "displayName": "众志合一",
+ "enName": "Wills As One",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "wills_as_one",
+   "mechanismHash": "7ee13e949b1b872fd57562348248e516ab2ea60f4475341bb3c63e9c9a158c52",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_22",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_22",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  },
+  {
+   "suffix": "_v2",
+   "canonicalId": "wills_as_one_v2",
+   "mechanismHash": "39a6a51f91bb51fa98d264b117f087d2401db17fb1240e6913b862bb29f4a368",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_22",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_22",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bands",
+  "key": "阿米娅",
+  "canonicalId": "amiya"
+ }
+}

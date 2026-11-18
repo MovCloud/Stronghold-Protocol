@@ -1,0 +1,51 @@
+{
+ "type": "tokens",
+ "key": "狼群",
+ "canonicalId": "wolfpack",
+ "displayName": "狼群",
+ "enName": "Wolfpack",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "wolfpack",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "token_10028_vigil_wolf",
+     "version": "act1autochess-v1_1",
+     "home": "backups.tokens",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "token_10028_vigil_wolf",
+     "version": "act1autochess",
+     "home": "backups.tokens",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "token_10028_vigil_wolf",
+     "version": "act2autochess-v2_1",
+     "home": "backups.tokens",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "token_10028_vigil_wolf",
+     "version": "act2autochess",
+     "home": "tokens",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

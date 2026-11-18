@@ -1,0 +1,22 @@
+{
+ "type": "chess",
+ "key": "char_450_necras",
+ "canonicalId": "necrass",
+ "displayName": "死芒",
+ "enName": "Necrass",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_char_6_10_a",
+   "home": "chess",
+   "name": "死芒"
+  },
+  "act1autochess": {
+   "officialId": "chess_char_6_10_a",
+   "home": "chess",
+   "name": "死芒"
+  }
+ }
+}

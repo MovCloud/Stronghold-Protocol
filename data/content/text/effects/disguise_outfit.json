@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "伪装服",
+ "canonicalId": "disguise_outfit",
+ "displayName": "伪装服",
+ "enName": "Disguise Outfit",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "eff_acarm055",
+   "home": "effects",
+   "name": "伪装服"
+  },
+  "act1autochess": {
+   "officialId": "eff_acarm055",
+   "home": "effects",
+   "name": "伪装服"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "eff_acarm055",
+   "home": "effects",
+   "name": "伪装服"
+  },
+  "act2autochess": {
+   "officialId": "eff_acarm055",
+   "home": "effects",
+   "name": "伪装服"
+  }
+ }
+}

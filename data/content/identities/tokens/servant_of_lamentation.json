@@ -1,0 +1,51 @@
+{
+ "type": "tokens",
+ "key": "悲叹的仆役",
+ "canonicalId": "servant_of_lamentation",
+ "displayName": "悲叹的仆役",
+ "enName": "Servant of Lamentation",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "servant_of_lamentation",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "token_10043_necras_skeltn",
+     "version": "act1autochess-v1_1",
+     "home": "tokens",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "token_10043_necras_skeltn",
+     "version": "act1autochess",
+     "home": "tokens",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "token_10043_necras_skeltn",
+     "version": "act2autochess-v2_1",
+     "home": "backups.tokens",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "token_10043_necras_skeltn",
+     "version": "act2autochess",
+     "home": "backups.tokens",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "type": "items",
+ "key": "耶拉冈德之泪",
+ "canonicalId": "kjeragandr_s_tears",
+ "displayName": "耶拉冈德之泪",
+ "enName": "Kjeragandr's Tears",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_item_6_05_e_a",
+   "home": "items",
+   "name": "耶拉冈德之泪"
+  },
+  "act1autochess": {
+   "officialId": "chess_item_6_05_e_a",
+   "home": "items",
+   "name": "耶拉冈德之泪"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "chess_item_6_06_e_a",
+   "home": "items",
+   "name": "耶拉冈德之泪"
+  },
+  "act2autochess": {
+   "officialId": "chess_item_6_06_e_a",
+   "home": "items",
+   "name": "耶拉冈德之泪"
+  }
+ }
+}

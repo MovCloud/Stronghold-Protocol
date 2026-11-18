@@ -1,0 +1,49 @@
+{
+ "type": "items",
+ "key": "随身身份牌",
+ "canonicalId": "identification_device",
+ "displayName": "随身身份牌",
+ "enName": "Identification Device",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "identification_device",
+   "mechanismHash": "4b447c7da04c3f9d6cae151c8937ba5fed6d64029898e1cd11e79d557b555b5a",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_item_1_04_e_a",
+     "version": "act2autochess-v2_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_1_04_e_b",
+     "version": "act2autochess-v2_1",
+     "home": "items",
+     "base": "chess_item_1_04_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_1_04_e_a",
+     "version": "act2autochess",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_1_04_e_b",
+     "version": "act2autochess",
+     "home": "items",
+     "base": "chess_item_1_04_e_a"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "type": "chess",
+ "key": "char_4163_rosesa",
+ "canonicalId": "rose_salt",
+ "displayName": "瑰盐",
+ "enName": "Rose Salt",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_char_5_17_a",
+   "home": "chess",
+   "name": "瑰盐"
+  },
+  "act1autochess": {
+   "officialId": "chess_char_5_17_a",
+   "home": "chess",
+   "name": "瑰盐"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_4_08_a",
+   "home": "chess",
+   "name": "瑰盐"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_4_08_a",
+   "home": "chess",
+   "name": "瑰盐"
+  }
+ }
+}

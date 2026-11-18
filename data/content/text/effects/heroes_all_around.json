@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "广交豪杰",
+ "canonicalId": "heroes_all_around",
+ "displayName": "广交豪杰",
+ "enName": "Heroes All Around",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "aceffect_band_28",
+   "home": "effects",
+   "name": "广交豪杰"
+  },
+  "act1autochess": {
+   "officialId": "aceffect_band_28",
+   "home": "effects",
+   "name": "广交豪杰"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "aceffect_band_28",
+   "home": "effects",
+   "name": "广交豪杰"
+  },
+  "act2autochess": {
+   "officialId": "aceffect_band_28",
+   "home": "effects",
+   "name": "广交豪杰"
+  }
+ }
+}

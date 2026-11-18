@@ -1,0 +1,22 @@
+{
+ "type": "items",
+ "key": "家族徽章",
+ "canonicalId": "famiglia_insignia",
+ "displayName": "家族徽章",
+ "enName": "Famiglia Insignia",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "chess_item_6_11_e_a",
+   "home": "items",
+   "name": "家族徽章"
+  },
+  "act2autochess": {
+   "officialId": "chess_item_6_11_e_a",
+   "home": "items",
+   "name": "家族徽章"
+  }
+ }
+}

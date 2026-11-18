@@ -1,0 +1,22 @@
+{
+ "type": "chess",
+ "key": "char_1026_gvial2",
+ "canonicalId": "gavial_the_invincible",
+ "displayName": "百炼嘉维尔",
+ "enName": "Gavial the Invincible",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_5_18_a",
+   "home": "chess",
+   "name": "百炼嘉维尔"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_4_23_a",
+   "home": "chess",
+   "name": "百炼嘉维尔"
+  }
+ }
+}

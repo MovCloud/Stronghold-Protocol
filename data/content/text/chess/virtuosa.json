@@ -1,0 +1,22 @@
+{
+ "type": "chess",
+ "key": "char_245_cello",
+ "canonicalId": "virtuosa",
+ "displayName": "塑心",
+ "enName": "Virtuosa",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_6_09_a",
+   "home": "chess",
+   "name": "塑心"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_6_09_a",
+   "home": "chess",
+   "name": "塑心"
+  }
+ }
+}

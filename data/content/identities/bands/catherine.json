@@ -1,0 +1,43 @@
+{
+ "type": "bands",
+ "key": "凯瑟琳",
+ "canonicalId": "catherine",
+ "displayName": "凯瑟琳",
+ "enName": "Catherine",
+ "pendingName": false,
+ "versions": [
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "catherine",
+   "mechanismHash": "1b0f24736ff59c334f8e98991bc54d8d2d514a710f946e249c8033cc7c353cb9",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_cathy",
+     "version": "act1autochess",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_cathy",
+     "version": "act2autochess-v2_1",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_cathy",
+     "version": "act2autochess",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

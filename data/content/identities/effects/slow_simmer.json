@@ -1,0 +1,56 @@
+{
+ "type": "effects",
+ "key": "文火慢炖",
+ "canonicalId": "slow_simmer",
+ "displayName": "文火慢炖",
+ "enName": "Slow Simmer",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "slow_simmer",
+   "mechanismHash": "b60ad39df9b5f9ec231eac6fca73898a7d1ceef45d0a73d7882dac3c5073f379",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_50",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_50",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_50",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_50",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bands",
+  "key": "余",
+  "canonicalId": "yu"
+ }
+}

@@ -1,0 +1,93 @@
+{
+ "type": "chess",
+ "key": "char_4013_kjera",
+ "canonicalId": "kjera",
+ "displayName": "耶拉",
+ "enName": "Kjera",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "kjera",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_char_3_14_a",
+     "version": "act1autochess-v1_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_3_14_b",
+     "version": "act1autochess-v1_1",
+     "home": "chess",
+     "base": "chess_char_3_14_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_3_14_a",
+     "version": "act1autochess",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_3_14_b",
+     "version": "act1autochess",
+     "home": "chess",
+     "base": "chess_char_3_14_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_4_03_a",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_4_03_b",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": "chess_char_4_03_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_3_20_a",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_3_20_b",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": "chess_char_3_20_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_4_03_a",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_4_03_b",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": "chess_char_4_03_a"
+    }
+   ]
+  }
+ ]
+}

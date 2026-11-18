@@ -1,0 +1,51 @@
+{
+ "type": "bonds",
+ "key": "炎",
+ "canonicalId": "yan",
+ "displayName": "炎",
+ "enName": "Yan",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "yan",
+   "mechanismHash": "fd031cbbd23e1e99f2ace65f41e867f2f543a71d55352219bc3f59108bcd0750",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "yanShip",
+     "version": "act1autochess-v1_1",
+     "home": "bonds",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "yanShip",
+     "version": "act1autochess",
+     "home": "bonds",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "yanShip",
+     "version": "act2autochess-v2_1",
+     "home": "bonds",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "yanShip",
+     "version": "act2autochess",
+     "home": "bonds",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

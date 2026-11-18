@@ -1,0 +1,32 @@
+{
+ "type": "tokens",
+ "key": "斯卡蒂的海嗣",
+ "canonicalId": "skadi_s_seaborn",
+ "displayName": "斯卡蒂的海嗣",
+ "enName": "Skadi's Seaborn",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "token_10017_skadi2_dedant",
+   "home": "tokens",
+   "name": "斯卡蒂的海嗣"
+  },
+  "act1autochess": {
+   "officialId": "token_10017_skadi2_dedant",
+   "home": "tokens",
+   "name": "斯卡蒂的海嗣"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "token_10017_skadi2_dedant",
+   "home": "tokens",
+   "name": "斯卡蒂的海嗣"
+  },
+  "act2autochess": {
+   "officialId": "token_10017_skadi2_dedant",
+   "home": "tokens",
+   "name": "斯卡蒂的海嗣"
+  }
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "type": "effects",
+ "key": "悬赏·特异II",
+ "canonicalId": "bounty_special_ii",
+ "displayName": "悬赏·特异II",
+ "enName": "Bounty/Special II",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "enemyeffect_16_10",
+   "home": "effects",
+   "name": "悬赏·特异II"
+  },
+  "act2autochess": {
+   "officialId": "enemyeffect_16_10",
+   "home": "effects",
+   "name": "悬赏·特异II"
+  }
+ }
+}

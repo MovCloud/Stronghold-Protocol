@@ -1,0 +1,22 @@
+{
+ "type": "effects",
+ "key": "“复仇者”·悬赏",
+ "canonicalId": "hateful_avenger_bounty",
+ "displayName": "“复仇者”·悬赏",
+ "enName": "'Hateful Avenger'/Bounty",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "enemyeffect_b_21",
+   "home": "effects",
+   "name": "“复仇者”·悬赏"
+  },
+  "act2autochess": {
+   "officialId": "enemyeffect_b_21",
+   "home": "effects",
+   "name": "“复仇者”·悬赏"
+  }
+ }
+}

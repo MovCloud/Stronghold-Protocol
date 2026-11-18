@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "战术特训·损伤I",
+ "canonicalId": "tactical_training_injury_i",
+ "displayName": "战术特训·损伤I",
+ "enName": "Tactical Training/Injury I",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "enemyeffect_12_1",
+   "home": "effects",
+   "name": "战术特训·损伤I"
+  },
+  "act1autochess": {
+   "officialId": "enemyeffect_12_1",
+   "home": "effects",
+   "name": "战术特训·损伤I"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "enemyeffect_12_1",
+   "home": "effects",
+   "name": "战术特训·损伤I"
+  },
+  "act2autochess": {
+   "officialId": "enemyeffect_12_1",
+   "home": "effects",
+   "name": "战术特训·损伤I"
+  }
+ }
+}

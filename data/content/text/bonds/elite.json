@@ -1,0 +1,22 @@
+{
+ "type": "bonds",
+ "key": "绝技",
+ "canonicalId": "elite",
+ "displayName": "绝技",
+ "enName": "Elite",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "suntShip",
+   "home": "bonds",
+   "name": "绝技"
+  },
+  "act2autochess": {
+   "officialId": "suntShip",
+   "home": "bonds",
+   "name": "绝技"
+  }
+ }
+}

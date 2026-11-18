@@ -1,0 +1,35 @@
+{
+ "type": "bands",
+ "key": "伊奥莱塔·罗素",
+ "canonicalId": "ioleta_russell",
+ "displayName": "伊奥莱塔·罗素",
+ "enName": "Ioleta Russell",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "ioleta_russell",
+   "mechanismHash": "cfc9d5f870cc18c40ca83aa4b06c4793799cbb9d42b204078240bd5548cb19eb",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_ioleta",
+     "version": "act2autochess-v2_1",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_ioleta",
+     "version": "act2autochess",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

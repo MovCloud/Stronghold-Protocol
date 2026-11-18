@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "灼燃维式重锤",
+ "canonicalId": "burning_victorian_hammer",
+ "displayName": "灼燃维式重锤",
+ "enName": "Burning Victorian Hammer",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "eff_acarm042",
+   "home": "effects",
+   "name": "灼燃维式重锤"
+  },
+  "act1autochess": {
+   "officialId": "eff_acarm042",
+   "home": "effects",
+   "name": "灼燃维式重锤"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "eff_acarm042",
+   "home": "effects",
+   "name": "灼燃维式重锤"
+  },
+  "act2autochess": {
+   "officialId": "eff_acarm042",
+   "home": "effects",
+   "name": "灼燃维式重锤"
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "以己之长",
+ "canonicalId": "personal_power",
+ "displayName": "以己之长",
+ "enName": "Personal Power",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "aceffect_band_39",
+   "home": "effects",
+   "name": "以己之长"
+  },
+  "act1autochess": {
+   "officialId": "aceffect_band_39",
+   "home": "effects",
+   "name": "以己之长"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "aceffect_band_39",
+   "home": "effects",
+   "name": "以己之长"
+  },
+  "act2autochess": {
+   "officialId": "aceffect_band_39",
+   "home": "effects",
+   "name": "以己之长"
+  }
+ }
+}

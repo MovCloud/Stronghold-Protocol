@@ -1,0 +1,32 @@
+{
+ "type": "tokens",
+ "key": "狼群",
+ "canonicalId": "wolfpack",
+ "displayName": "狼群",
+ "enName": "Wolfpack",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "token_10028_vigil_wolf",
+   "home": "backups.tokens",
+   "name": "狼群"
+  },
+  "act1autochess": {
+   "officialId": "token_10028_vigil_wolf",
+   "home": "backups.tokens",
+   "name": "狼群"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "token_10028_vigil_wolf",
+   "home": "backups.tokens",
+   "name": "狼群"
+  },
+  "act2autochess": {
+   "officialId": "token_10028_vigil_wolf",
+   "home": "tokens",
+   "name": "狼群"
+  }
+ }
+}

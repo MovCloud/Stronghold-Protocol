@@ -1,0 +1,51 @@
+{
+ "type": "bands",
+ "key": "克莱门莎",
+ "canonicalId": "clementia",
+ "displayName": "克莱门莎",
+ "enName": "Clementia",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "clementia",
+   "mechanismHash": "220958b01ed3d71d5aff14e04fa6d15d7c8ba19f8edd7b57cd15e597e5abe090",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_clementia",
+     "version": "act1autochess-v1_1",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_clementia",
+     "version": "act1autochess",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_clementia",
+     "version": "act2autochess-v2_1",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_clementia",
+     "version": "act2autochess",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

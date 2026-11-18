@@ -1,0 +1,22 @@
+{
+ "type": "chess",
+ "key": "char_355_ethan",
+ "canonicalId": "ethan",
+ "displayName": "伊桑",
+ "enName": "Ethan",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_char_3_12_a",
+   "home": "chess",
+   "name": "伊桑"
+  },
+  "act1autochess": {
+   "officialId": "chess_char_3_12_a",
+   "home": "chess",
+   "name": "伊桑"
+  }
+ }
+}

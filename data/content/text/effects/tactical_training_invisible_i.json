@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "战术特训·隐匿I",
+ "canonicalId": "tactical_training_invisible_i",
+ "displayName": "战术特训·隐匿I",
+ "enName": "Tactical Training/Invisible I",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "enemyeffect_14_1",
+   "home": "effects",
+   "name": "战术特训·隐匿I"
+  },
+  "act1autochess": {
+   "officialId": "enemyeffect_14_1",
+   "home": "effects",
+   "name": "战术特训·隐匿I"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "enemyeffect_14_1",
+   "home": "effects",
+   "name": "战术特训·隐匿I"
+  },
+  "act2autochess": {
+   "officialId": "enemyeffect_14_1",
+   "home": "effects",
+   "name": "战术特训·隐匿I"
+  }
+ }
+}

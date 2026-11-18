@@ -1,0 +1,22 @@
+{
+ "type": "chess",
+ "key": "char_1031_slent2",
+ "canonicalId": "silence_the_paradigmatic",
+ "displayName": "淬羽赫默",
+ "enName": "Silence the Paradigmatic",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_char_6_15_a",
+   "home": "chess",
+   "name": "淬羽赫默"
+  },
+  "act1autochess": {
+   "officialId": "chess_char_6_15_a",
+   "home": "chess",
+   "name": "淬羽赫默"
+  }
+ }
+}

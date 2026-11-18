@@ -1,0 +1,40 @@
+{
+ "type": "effects",
+ "key": "团伙行动",
+ "canonicalId": "gang_activity",
+ "displayName": "团伙行动",
+ "enName": "Gang Activity",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "gang_activity",
+   "mechanismHash": "1252df829a9794f9fc82f9041a614143d9af0249073304054f291dc48da56a93",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_59",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_59",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bands",
+  "key": "贾维",
+  "canonicalId": "chiave"
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "type": "items",
+ "key": "激光发射器",
+ "canonicalId": "laser_sighter",
+ "displayName": "激光发射器",
+ "enName": "Laser Sighter",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "laser_sighter",
+   "mechanismHash": "91ecc771f38ef7ea914693150194ccd351481c426ac7171838117e09daa45c96",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_item_2_09_e_a",
+     "version": "act1autochess-v1_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_2_09_e_b",
+     "version": "act1autochess-v1_1",
+     "home": "items",
+     "base": "chess_item_2_09_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_2_09_e_a",
+     "version": "act1autochess",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_2_09_e_b",
+     "version": "act1autochess",
+     "home": "items",
+     "base": "chess_item_2_09_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_3_03_e_a",
+     "version": "act2autochess-v2_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_3_03_e_b",
+     "version": "act2autochess-v2_1",
+     "home": "items",
+     "base": "chess_item_3_03_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_3_03_e_a",
+     "version": "act2autochess",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_3_03_e_b",
+     "version": "act2autochess",
+     "home": "items",
+     "base": "chess_item_3_03_e_a"
+    }
+   ]
+  }
+ ]
+}

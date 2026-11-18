@@ -1,0 +1,32 @@
+{
+ "type": "chess",
+ "key": "char_102_texas",
+ "canonicalId": "texas",
+ "displayName": "德克萨斯",
+ "enName": "Texas",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_char_1_08_a",
+   "home": "chess",
+   "name": "德克萨斯"
+  },
+  "act1autochess": {
+   "officialId": "chess_char_1_08_a",
+   "home": "chess",
+   "name": "德克萨斯"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_1_08_a",
+   "home": "chess",
+   "name": "德克萨斯"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_1_08_a",
+   "home": "chess",
+   "name": "德克萨斯"
+  }
+ }
+}

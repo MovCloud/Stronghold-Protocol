@@ -1,0 +1,58 @@
+{
+ "type": "bonds",
+ "key": "灵巧",
+ "canonicalId": "agile",
+ "displayName": "灵巧",
+ "enName": "Agile",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "agile",
+   "mechanismHash": "60af0c4811f2155b9f35b758399f4cf836c373fdff1f6160295430e6f45c4092",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "skillfulShip",
+     "version": "act1autochess-v1_1",
+     "home": "bonds",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "skillfulShip",
+     "version": "act1autochess",
+     "home": "bonds",
+     "base": null
+    }
+   ]
+  },
+  {
+   "suffix": "_v2",
+   "canonicalId": "agile_v2",
+   "mechanismHash": "f36929dfa1409bf8dd65a8d9cd05101e688de6477768c31226ae67ec8cf5e0be",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "skillfulShip",
+     "version": "act2autochess-v2_1",
+     "home": "bonds",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "skillfulShip",
+     "version": "act2autochess",
+     "home": "bonds",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

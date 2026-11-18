@@ -1,0 +1,32 @@
+{
+ "type": "chess",
+ "key": "char_206_gnosis",
+ "canonicalId": "gnosis",
+ "displayName": "灵知",
+ "enName": "Gnosis",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_char_4_13_a",
+   "home": "chess",
+   "name": "灵知"
+  },
+  "act1autochess": {
+   "officialId": "chess_char_4_13_a",
+   "home": "chess",
+   "name": "灵知"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_4_13_a",
+   "home": "chess",
+   "name": "灵知"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_4_13_a",
+   "home": "chess",
+   "name": "灵知"
+  }
+ }
+}

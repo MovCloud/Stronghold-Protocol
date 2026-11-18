@@ -1,0 +1,22 @@
+{
+ "type": "bands",
+ "key": "松桐",
+ "canonicalId": "matsukiri",
+ "displayName": "松桐",
+ "enName": "Matsukiri",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "band_makiri",
+   "home": "bands",
+   "name": "松桐"
+  },
+  "act2autochess": {
+   "officialId": "band_makiri",
+   "home": "bands",
+   "name": "松桐"
+  }
+ }
+}

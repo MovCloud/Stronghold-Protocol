@@ -1,0 +1,22 @@
+{
+ "type": "effects",
+ "key": "拉特兰驰援",
+ "canonicalId": "lateran_support",
+ "displayName": "拉特兰驰援",
+ "enName": "Lateran Support",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "allybuff_select_7_6",
+   "home": "effects",
+   "name": "拉特兰驰援"
+  },
+  "act2autochess": {
+   "officialId": "allybuff_select_7_6",
+   "home": "effects",
+   "name": "拉特兰驰援"
+  }
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "type": "effects",
+ "key": "模拟战场演变·模式三",
+ "canonicalId": "simulation_shift_mode_3",
+ "displayName": "模拟战场演变·模式三",
+ "enName": "Simulation Shift/Mode 3",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "simulation_shift_mode_3",
+   "mechanismHash": "d8697037e2029e6f06da205cdcf836309f1c041675c4fe21e9567b5b35ed21b7",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "map_m02_2",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "map_m02_2",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "map_m02_2",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "map_m02_2",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": null
+}

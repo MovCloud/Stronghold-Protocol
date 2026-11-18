@@ -1,0 +1,49 @@
+{
+ "type": "chess",
+ "key": "char_2012_typhon",
+ "canonicalId": "typhon",
+ "displayName": "提丰",
+ "enName": "Typhon",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "typhon",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_char_5_18_a",
+     "version": "act1autochess-v1_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_5_18_b",
+     "version": "act1autochess-v1_1",
+     "home": "chess",
+     "base": "chess_char_5_18_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_5_18_a",
+     "version": "act1autochess",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_5_18_b",
+     "version": "act1autochess",
+     "home": "chess",
+     "base": "chess_char_5_18_a"
+    }
+   ]
+  }
+ ]
+}

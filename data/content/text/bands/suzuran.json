@@ -1,0 +1,17 @@
+{
+ "type": "bands",
+ "key": "铃兰",
+ "canonicalId": "suzuran",
+ "displayName": "铃兰",
+ "enName": "Suzuran",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess": {
+   "officialId": "band_lisa",
+   "home": "bands",
+   "name": "铃兰"
+  }
+ }
+}

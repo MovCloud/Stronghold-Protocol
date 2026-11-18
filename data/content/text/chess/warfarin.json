@@ -1,0 +1,32 @@
+{
+ "type": "chess",
+ "key": "char_171_bldsk",
+ "canonicalId": "warfarin",
+ "displayName": "华法琳",
+ "enName": "Warfarin",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_char_4_11_a",
+   "home": "chess",
+   "name": "华法琳"
+  },
+  "act1autochess": {
+   "officialId": "chess_char_4_11_a",
+   "home": "chess",
+   "name": "华法琳"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_5_04_a",
+   "home": "chess",
+   "name": "华法琳"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_4_26_a",
+   "home": "chess",
+   "name": "华法琳"
+  }
+ }
+}

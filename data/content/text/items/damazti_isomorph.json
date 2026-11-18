@@ -1,0 +1,32 @@
+{
+ "type": "items",
+ "key": "变形同构体",
+ "canonicalId": "damazti_isomorph",
+ "displayName": "变形同构体",
+ "enName": "Damazti Isomorph",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_item_6_09_e_a",
+   "home": "items",
+   "name": "变形同构体"
+  },
+  "act1autochess": {
+   "officialId": "chess_item_6_09_e_a",
+   "home": "items",
+   "name": "变形同构体"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "chess_item_6_09_e_a",
+   "home": "items",
+   "name": "变形同构体"
+  },
+  "act2autochess": {
+   "officialId": "chess_item_6_09_e_a",
+   "home": "items",
+   "name": "变形同构体"
+  }
+ }
+}

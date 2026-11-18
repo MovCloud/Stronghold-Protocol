@@ -1,0 +1,49 @@
+{
+ "type": "chess",
+ "key": "char_391_rosmon",
+ "canonicalId": "rosmontis",
+ "displayName": "迷迭香",
+ "enName": "Rosmontis",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "rosmontis",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_char_6_12_a",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_6_12_b",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": "chess_char_6_12_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_6_12_a",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_6_12_b",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": "chess_char_6_12_a"
+    }
+   ]
+  }
+ ]
+}

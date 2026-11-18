@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "回收利用",
+ "canonicalId": "recycling",
+ "displayName": "回收利用",
+ "enName": "Recycling",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "aceffect_band_38",
+   "home": "effects",
+   "name": "回收利用"
+  },
+  "act1autochess": {
+   "officialId": "aceffect_band_38",
+   "home": "effects",
+   "name": "回收利用"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "aceffect_band_38",
+   "home": "effects",
+   "name": "回收利用"
+  },
+  "act2autochess": {
+   "officialId": "aceffect_band_38",
+   "home": "effects",
+   "name": "回收利用"
+  }
+ }
+}

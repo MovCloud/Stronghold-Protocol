@@ -1,0 +1,79 @@
+{
+ "type": "items",
+ "key": "铳骑之威",
+ "canonicalId": "gun_knight_s_might",
+ "displayName": "铳骑之威",
+ "enName": "Gun-Knight's Might",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "gun_knight_s_might",
+   "mechanismHash": "f9bd9ee3675176d35ed1edbcd1cf1eceb6dbb714ce40ed429b2f9e0f44083ef5",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_item_6_01_e_a",
+     "version": "act1autochess-v1_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_6_01_e_b",
+     "version": "act1autochess-v1_1",
+     "home": "items",
+     "base": "chess_item_6_01_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_6_01_e_a",
+     "version": "act1autochess",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_6_01_e_b",
+     "version": "act1autochess",
+     "home": "items",
+     "base": "chess_item_6_01_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_6_02_e_a",
+     "version": "act2autochess-v2_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_6_02_e_b",
+     "version": "act2autochess-v2_1",
+     "home": "items",
+     "base": "chess_item_6_02_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_6_02_e_a",
+     "version": "act2autochess",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_6_02_e_b",
+     "version": "act2autochess",
+     "home": "items",
+     "base": "chess_item_6_02_e_a"
+    }
+   ]
+  }
+ ]
+}

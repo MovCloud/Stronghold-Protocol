@@ -1,0 +1,51 @@
+{
+ "type": "tokens",
+ "key": "Mon3tr",
+ "canonicalId": "mon3tr",
+ "displayName": "Mon3tr",
+ "enName": "Mon3tr",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "mon3tr",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "token_10002_kalts_mon3tr",
+     "version": "act1autochess-v1_1",
+     "home": "backups.tokens",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "token_10002_kalts_mon3tr",
+     "version": "act1autochess",
+     "home": "backups.tokens",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "token_10002_kalts_mon3tr",
+     "version": "act2autochess-v2_1",
+     "home": "backups.tokens",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "token_10002_kalts_mon3tr",
+     "version": "act2autochess",
+     "home": "backups.tokens",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

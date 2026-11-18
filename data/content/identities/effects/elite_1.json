@@ -1,0 +1,52 @@
+{
+ "type": "effects",
+ "key": "精英阶段1",
+ "canonicalId": "elite_1",
+ "displayName": "精英阶段1",
+ "enName": "Elite 1",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "elite_1",
+   "mechanismHash": "382ad6aafe43e85be951dea82017d0253c47afa33e922d3baae9b20114b59369",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_char_2",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_char_2",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_char_2",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_char_2",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": null
+}

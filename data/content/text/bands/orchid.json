@@ -1,0 +1,32 @@
+{
+ "type": "bands",
+ "key": "梓兰",
+ "canonicalId": "orchid",
+ "displayName": "梓兰",
+ "enName": "Orchid",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "band_orchid",
+   "home": "bands",
+   "name": "梓兰"
+  },
+  "act1autochess": {
+   "officialId": "band_orchid",
+   "home": "bands",
+   "name": "梓兰"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "band_orchid",
+   "home": "bands",
+   "name": "梓兰"
+  },
+  "act2autochess": {
+   "officialId": "band_orchid",
+   "home": "bands",
+   "name": "梓兰"
+  }
+ }
+}

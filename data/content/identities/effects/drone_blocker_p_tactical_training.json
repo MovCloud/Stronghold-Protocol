@@ -1,0 +1,52 @@
+{
+ "type": "effects",
+ "key": "无人机护障·P·战术特训",
+ "canonicalId": "drone_blocker_p_tactical_training",
+ "displayName": "无人机护障·P·战术特训",
+ "enName": "Drone Blocker-P/Tactical Training",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "drone_blocker_p_tactical_training",
+   "mechanismHash": "7f9403940721767bf0b5cb29912d1b41790427842b6dc82c8a55420c153fa5cd",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "enemyeffect_1",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "enemyeffect_1",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "enemyeffect_1",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "enemyeffect_1",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": null
+}

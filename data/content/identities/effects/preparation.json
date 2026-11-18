@@ -1,0 +1,52 @@
+{
+ "type": "effects",
+ "key": "整备",
+ "canonicalId": "preparation",
+ "displayName": "整备",
+ "enName": "Preparation",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "preparation",
+   "mechanismHash": "e8b32050d105c1be5da93248a7061d3891a5f4f7b0409ca3a748b0f4f1a2c66d",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "allybuff_select_5",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "allybuff_select_5",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "allybuff_select_5",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "allybuff_select_5",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": null
+}

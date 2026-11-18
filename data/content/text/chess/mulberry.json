@@ -1,0 +1,22 @@
+{
+ "type": "chess",
+ "key": "char_473_mberry",
+ "canonicalId": "mulberry",
+ "displayName": "桑葚",
+ "enName": "Mulberry",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_char_4_15_a",
+   "home": "chess",
+   "name": "桑葚"
+  },
+  "act1autochess": {
+   "officialId": "chess_char_4_15_a",
+   "home": "chess",
+   "name": "桑葚"
+  }
+ }
+}

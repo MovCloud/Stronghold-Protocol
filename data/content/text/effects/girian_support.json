@@ -1,0 +1,22 @@
+{
+ "type": "effects",
+ "key": "阿戈尔驰援",
+ "canonicalId": "girian_support",
+ "displayName": "阿戈尔驰援",
+ "enName": "Ægirian Support",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "allybuff_select_7_8",
+   "home": "effects",
+   "name": "阿戈尔驰援"
+  },
+  "act2autochess": {
+   "officialId": "allybuff_select_7_8",
+   "home": "effects",
+   "name": "阿戈尔驰援"
+  }
+ }
+}

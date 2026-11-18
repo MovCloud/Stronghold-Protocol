@@ -1,0 +1,63 @@
+{
+ "type": "effects",
+ "key": "萨尔贡",
+ "canonicalId": "sargon",
+ "displayName": "萨尔贡",
+ "enName": "Sargon",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "sargon",
+   "mechanismHash": "c0f7bbc1695715bde927a29d0e0f7fe580cc947e815b0cf8908629ec8ed4b939",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_sargon",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_sargon",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  },
+  {
+   "suffix": "_v2",
+   "canonicalId": "sargon_v2",
+   "mechanismHash": "92b3622068b9a5fbf3ec0bf1685751941885be60902da16d6693dc230518bdfa",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_sargon",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_sargon",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bonds",
+  "key": "萨尔贡",
+  "canonicalId": "sargon"
+ }
+}

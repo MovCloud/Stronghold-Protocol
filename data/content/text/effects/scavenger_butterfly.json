@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "食腐之蝶",
+ "canonicalId": "scavenger_butterfly",
+ "displayName": "食腐之蝶",
+ "enName": "Scavenger Butterfly",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "aceffect_band_35",
+   "home": "effects",
+   "name": "食腐之蝶"
+  },
+  "act1autochess": {
+   "officialId": "aceffect_band_35",
+   "home": "effects",
+   "name": "食腐之蝶"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "aceffect_band_35",
+   "home": "effects",
+   "name": "食腐之蝶"
+  },
+  "act2autochess": {
+   "officialId": "aceffect_band_35",
+   "home": "effects",
+   "name": "食腐之蝶"
+  }
+ }
+}

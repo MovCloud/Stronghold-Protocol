@@ -1,0 +1,70 @@
+{
+ "type": "effects",
+ "key": "远见",
+ "canonicalId": "foresight",
+ "displayName": "远见",
+ "enName": "Foresight",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "foresight",
+   "mechanismHash": "9f47c309bdddb3947ae7c0450af4ff1732b0a68f49b6b376ad98d2460316d35c",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_visi",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_visi",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  },
+  {
+   "suffix": "_v2",
+   "canonicalId": "foresight_v2",
+   "mechanismHash": "7366136918e62a1628523e86ef290c68afa4a414abfb16f68bd6f4a7fb048d5a",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_visi",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  },
+  {
+   "suffix": "_v3",
+   "canonicalId": "foresight_v3",
+   "mechanismHash": "76ecdb5db4133831e6751fa6b3eea9938b651f12ce303dc193c5e577cb820744",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_visi",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bonds",
+  "key": "远见",
+  "canonicalId": "foresight"
+ }
+}

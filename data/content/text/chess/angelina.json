@@ -1,0 +1,22 @@
+{
+ "type": "chess",
+ "key": "char_291_aglina",
+ "canonicalId": "angelina",
+ "displayName": "安洁莉娜",
+ "enName": "Angelina",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_5_20_a",
+   "home": "chess",
+   "name": "安洁莉娜"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_5_20_a",
+   "home": "chess",
+   "name": "安洁莉娜"
+  }
+ }
+}

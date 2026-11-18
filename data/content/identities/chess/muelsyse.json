@@ -1,0 +1,79 @@
+{
+ "type": "chess",
+ "key": "char_249_mlyss",
+ "canonicalId": "muelsyse",
+ "displayName": "缪尔赛思",
+ "enName": "Muelsyse",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "muelsyse",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_char_6_11_a",
+     "version": "act1autochess-v1_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_6_11_b",
+     "version": "act1autochess-v1_1",
+     "home": "chess",
+     "base": "chess_char_6_11_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_6_11_a",
+     "version": "act1autochess",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_6_11_b",
+     "version": "act1autochess",
+     "home": "chess",
+     "base": "chess_char_6_11_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_6_11_a",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_6_11_b",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": "chess_char_6_11_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_6_11_a",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_6_11_b",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": "chess_char_6_11_a"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "type": "items",
+ "key": "源石溶剂",
+ "canonicalId": "originium_solvent",
+ "displayName": "源石溶剂",
+ "enName": "Originium Solvent",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "chess_item_1_05_e_a",
+   "home": "items",
+   "name": "源石溶剂"
+  },
+  "act2autochess": {
+   "officialId": "chess_item_1_05_e_a",
+   "home": "items",
+   "name": "源石溶剂"
+  }
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "type": "effects",
+ "key": "墨色真颜",
+ "canonicalId": "inky_visage",
+ "displayName": "墨色真颜",
+ "enName": "Inky Visage",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "inky_visage",
+   "mechanismHash": "edbcd984a74e59a8b783d439f3d037d72f8eff6c12c0bebaaa2b596d64dce3e8",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_45",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_45",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bands",
+  "key": "夕",
+  "canonicalId": "dusk"
+ }
+}

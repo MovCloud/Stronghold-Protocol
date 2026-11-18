@@ -1,0 +1,56 @@
+{
+ "type": "effects",
+ "key": "迅捷",
+ "canonicalId": "swift",
+ "displayName": "迅捷",
+ "enName": "Swift",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "swift",
+   "mechanismHash": "c99b86afd9e36acd6bf618dd6ee13fcb972edf1a784d5758f588d914506f1441",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_swift",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_swift",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_swift",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_swift",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bonds",
+  "key": "迅捷",
+  "canonicalId": "swift"
+ }
+}

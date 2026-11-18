@@ -1,0 +1,79 @@
+{
+ "type": "items",
+ "key": "突变细胞",
+ "canonicalId": "mutated_cells",
+ "displayName": "突变细胞",
+ "enName": "Mutated Cells",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "mutated_cells",
+   "mechanismHash": "6db1eb1aa3ce68b8d60291abc43f51336ec15ea33baa4f6cdd10fd216888cc57",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_item_6_08_e_a",
+     "version": "act1autochess-v1_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_6_08_e_b",
+     "version": "act1autochess-v1_1",
+     "home": "items",
+     "base": "chess_item_6_08_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_6_08_e_a",
+     "version": "act1autochess",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_6_08_e_b",
+     "version": "act1autochess",
+     "home": "items",
+     "base": "chess_item_6_08_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_5_08_e_a",
+     "version": "act2autochess-v2_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_5_08_e_b",
+     "version": "act2autochess-v2_1",
+     "home": "items",
+     "base": "chess_item_5_08_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_5_08_e_a",
+     "version": "act2autochess",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_5_08_e_b",
+     "version": "act2autochess",
+     "home": "items",
+     "base": "chess_item_5_08_e_a"
+    }
+   ]
+  }
+ ]
+}

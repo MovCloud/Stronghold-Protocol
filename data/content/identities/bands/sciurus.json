@@ -1,0 +1,51 @@
+{
+ "type": "bands",
+ "key": "休露丝",
+ "canonicalId": "sciurus",
+ "displayName": "休露丝",
+ "enName": "Sciurus",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "sciurus",
+   "mechanismHash": "b483912ebd9ab42e51ef4555fa5543dd69acc5d61b210a8db18742302ade7b50",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_sciurus",
+     "version": "act1autochess-v1_1",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_sciurus",
+     "version": "act1autochess",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_sciurus",
+     "version": "act2autochess-v2_1",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_sciurus",
+     "version": "act2autochess",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

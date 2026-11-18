@@ -1,0 +1,32 @@
+{
+ "type": "bands",
+ "key": "余",
+ "canonicalId": "yu",
+ "displayName": "余",
+ "enName": "Yu",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "band_yu",
+   "home": "bands",
+   "name": "余"
+  },
+  "act1autochess": {
+   "officialId": "band_yu",
+   "home": "bands",
+   "name": "余"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "band_yu",
+   "home": "bands",
+   "name": "余"
+  },
+  "act2autochess": {
+   "officialId": "band_yu",
+   "home": "bands",
+   "name": "余"
+  }
+ }
+}

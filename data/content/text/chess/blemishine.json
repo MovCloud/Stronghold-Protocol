@@ -1,0 +1,22 @@
+{
+ "type": "chess",
+ "key": "char_423_blemsh",
+ "canonicalId": "blemishine",
+ "displayName": "瑕光",
+ "enName": "Blemishine",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_3_12_a",
+   "home": "chess",
+   "name": "瑕光"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_3_12_a",
+   "home": "chess",
+   "name": "瑕光"
+  }
+ }
+}

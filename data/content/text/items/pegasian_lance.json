@@ -1,0 +1,22 @@
+{
+ "type": "items",
+ "key": "天马之枪",
+ "canonicalId": "pegasian_lance",
+ "displayName": "天马之枪",
+ "enName": "Pegasian Lance",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "chess_item_6_01_e_a",
+   "home": "items",
+   "name": "天马之枪"
+  },
+  "act2autochess": {
+   "officialId": "chess_item_6_01_e_a",
+   "home": "items",
+   "name": "天马之枪"
+  }
+ }
+}

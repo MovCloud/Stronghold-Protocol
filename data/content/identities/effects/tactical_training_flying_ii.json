@@ -1,0 +1,52 @@
+{
+ "type": "effects",
+ "key": "战术特训·飞行II",
+ "canonicalId": "tactical_training_flying_ii",
+ "displayName": "战术特训·飞行II",
+ "enName": "Tactical Training/Flying II",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "tactical_training_flying_ii",
+   "mechanismHash": "0582ed81c63ef7a6c6b0b4e1d4503603e784f5e23367d3e0ab44526f2b3cea3e",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "enemyeffect_10_2",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "enemyeffect_10_2",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "enemyeffect_10_2",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "enemyeffect_10_2",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": null
+}

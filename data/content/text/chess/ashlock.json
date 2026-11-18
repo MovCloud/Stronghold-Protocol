@@ -1,0 +1,22 @@
+{
+ "type": "chess",
+ "key": "char_431_ashlok",
+ "canonicalId": "ashlock",
+ "displayName": "灰毫",
+ "enName": "Ashlock",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_2_18_a",
+   "home": "chess",
+   "name": "灰毫"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_2_18_a",
+   "home": "chess",
+   "name": "灰毫"
+  }
+ }
+}

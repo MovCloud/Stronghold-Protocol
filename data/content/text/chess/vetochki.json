@@ -1,0 +1,22 @@
+{
+ "type": "chess",
+ "key": "char_4207_branch",
+ "canonicalId": "vetochki",
+ "displayName": "折桠",
+ "enName": "Vetochki",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_2_17_a",
+   "home": "chess",
+   "name": "折桠"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_2_17_a",
+   "home": "chess",
+   "name": "折桠"
+  }
+ }
+}

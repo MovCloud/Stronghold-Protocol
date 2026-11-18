@@ -1,0 +1,22 @@
+{
+ "type": "chess",
+ "key": "char_198_blackd",
+ "canonicalId": "courier",
+ "displayName": "讯使",
+ "enName": "Courier",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_char_1_02_a",
+   "home": "chess",
+   "name": "讯使"
+  },
+  "act1autochess": {
+   "officialId": "chess_char_1_02_a",
+   "home": "chess",
+   "name": "讯使"
+  }
+ }
+}

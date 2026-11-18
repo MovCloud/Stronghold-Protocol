@@ -1,0 +1,49 @@
+{
+ "type": "chess",
+ "key": "char_253_greyy",
+ "canonicalId": "greyy",
+ "displayName": "格雷伊",
+ "enName": "Greyy",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "greyy",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_char_1_14_a",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_1_14_b",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": "chess_char_1_14_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_1_14_a",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_1_14_b",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": "chess_char_1_14_a"
+    }
+   ]
+  }
+ ]
+}

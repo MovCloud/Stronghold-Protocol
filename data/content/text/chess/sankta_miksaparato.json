@@ -1,0 +1,32 @@
+{
+ "type": "chess",
+ "key": "char_4194_rmixer",
+ "canonicalId": "sankta_miksaparato",
+ "displayName": "信仰搅拌机",
+ "enName": "Sankta Miksaparato",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_char_4_01_a",
+   "home": "chess",
+   "name": "信仰搅拌机"
+  },
+  "act1autochess": {
+   "officialId": "chess_char_4_01_a",
+   "home": "chess",
+   "name": "信仰搅拌机"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_4_01_a",
+   "home": "chess",
+   "name": "信仰搅拌机"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_4_01_a",
+   "home": "chess",
+   "name": "信仰搅拌机"
+  }
+ }
+}

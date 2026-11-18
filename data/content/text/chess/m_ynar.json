@@ -1,0 +1,22 @@
+{
+ "type": "chess",
+ "key": "char_4064_mlynar",
+ "canonicalId": "m_ynar",
+ "displayName": "玛恩纳",
+ "enName": "Młynar",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_5_19_a",
+   "home": "chess",
+   "name": "玛恩纳"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_5_19_a",
+   "home": "chess",
+   "name": "玛恩纳"
+  }
+ }
+}

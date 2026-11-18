@@ -1,0 +1,22 @@
+{
+ "type": "chess",
+ "key": "char_1020_reed2",
+ "canonicalId": "reed_the_flame_shadow",
+ "displayName": "焰影苇草",
+ "enName": "Reed the Flame Shadow",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_6_08_a",
+   "home": "chess",
+   "name": "焰影苇草"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_6_08_a",
+   "home": "chess",
+   "name": "焰影苇草"
+  }
+ }
+}

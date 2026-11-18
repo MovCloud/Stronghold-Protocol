@@ -1,0 +1,32 @@
+{
+ "type": "chess",
+ "key": "char_306_leizi",
+ "canonicalId": "leizi",
+ "displayName": "惊蛰",
+ "enName": "Leizi",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_char_1_03_a",
+   "home": "chess",
+   "name": "惊蛰"
+  },
+  "act1autochess": {
+   "officialId": "chess_char_1_03_a",
+   "home": "chess",
+   "name": "惊蛰"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_1_03_a",
+   "home": "chess",
+   "name": "惊蛰"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_1_03_a",
+   "home": "chess",
+   "name": "惊蛰"
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "type": "items",
+ "key": "教鞭",
+ "canonicalId": "pointing_stick",
+ "displayName": "教鞭",
+ "enName": "Pointing Stick",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_item_6_03_m",
+   "home": "items",
+   "name": "教鞭"
+  },
+  "act1autochess": {
+   "officialId": "chess_item_6_03_m",
+   "home": "items",
+   "name": "教鞭"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "chess_item_6_03_m",
+   "home": "items",
+   "name": "教鞭"
+  },
+  "act2autochess": {
+   "officialId": "chess_item_6_03_m",
+   "home": "items",
+   "name": "教鞭"
+  }
+ }
+}

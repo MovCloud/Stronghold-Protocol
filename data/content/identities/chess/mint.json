@@ -1,0 +1,49 @@
+{
+ "type": "chess",
+ "key": "char_388_mint",
+ "canonicalId": "mint",
+ "displayName": "薄绿",
+ "enName": "Mint",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "mint",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_char_3_08_a",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_3_08_b",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": "chess_char_3_08_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_3_08_a",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_3_08_b",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": "chess_char_3_08_a"
+    }
+   ]
+  }
+ ]
+}

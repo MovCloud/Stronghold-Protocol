@@ -1,0 +1,52 @@
+{
+ "type": "effects",
+ "key": "精英阶段2-60级",
+ "canonicalId": "elite_2_lv_60",
+ "displayName": "精英阶段2-60级",
+ "enName": "Elite 2 Lv.60",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "elite_2_lv_60",
+   "mechanismHash": "a3dbd35ec314c3c990bb96d8146489e16fcbc39b17f1084ba88ba650501e0928",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_char_4",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_char_4",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_char_4",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_char_4",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": null
+}

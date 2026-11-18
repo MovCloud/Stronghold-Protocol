@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "悬赏·折射III",
+ "canonicalId": "bounty_refraction_iii",
+ "displayName": "悬赏·折射III",
+ "enName": "Bounty/Refraction III",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "enemyeffect_15_6",
+   "home": "effects",
+   "name": "悬赏·折射III"
+  },
+  "act1autochess": {
+   "officialId": "enemyeffect_15_6",
+   "home": "effects",
+   "name": "悬赏·折射III"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "enemyeffect_15_6",
+   "home": "effects",
+   "name": "悬赏·折射III"
+  },
+  "act2autochess": {
+   "officialId": "enemyeffect_15_6",
+   "home": "effects",
+   "name": "悬赏·折射III"
+  }
+ }
+}

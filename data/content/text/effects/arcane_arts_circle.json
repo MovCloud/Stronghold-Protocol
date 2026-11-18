@@ -1,0 +1,22 @@
+{
+ "type": "effects",
+ "key": "奥术法阵",
+ "canonicalId": "arcane_arts_circle",
+ "displayName": "奥术法阵",
+ "enName": "Arcane Arts Circle",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "eff_acarm048",
+   "home": "effects",
+   "name": "奥术法阵"
+  },
+  "act2autochess": {
+   "officialId": "eff_acarm048",
+   "home": "effects",
+   "name": "奥术法阵"
+  }
+ }
+}

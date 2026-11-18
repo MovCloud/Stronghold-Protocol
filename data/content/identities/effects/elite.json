@@ -1,0 +1,40 @@
+{
+ "type": "effects",
+ "key": "绝技",
+ "canonicalId": "elite",
+ "displayName": "绝技",
+ "enName": "Elite",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "elite",
+   "mechanismHash": "442ad31d2ab57b0d1a02c35bb717c9ea08e57ac7889fe7781007e4eea107660a",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_sunt",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_sunt",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bonds",
+  "key": "绝技",
+  "canonicalId": "elite"
+ }
+}

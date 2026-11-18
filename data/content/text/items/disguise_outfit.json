@@ -1,0 +1,32 @@
+{
+ "type": "items",
+ "key": "伪装服",
+ "canonicalId": "disguise_outfit",
+ "displayName": "伪装服",
+ "enName": "Disguise Outfit",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_item_3_05_e_a",
+   "home": "items",
+   "name": "伪装服"
+  },
+  "act1autochess": {
+   "officialId": "chess_item_3_05_e_a",
+   "home": "items",
+   "name": "伪装服"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "chess_item_4_04_e_a",
+   "home": "items",
+   "name": "伪装服"
+  },
+  "act2autochess": {
+   "officialId": "chess_item_4_04_e_a",
+   "home": "items",
+   "name": "伪装服"
+  }
+ }
+}

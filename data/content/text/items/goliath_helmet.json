@@ -1,0 +1,32 @@
+{
+ "type": "items",
+ "key": "歌利亚头盔",
+ "canonicalId": "goliath_helmet",
+ "displayName": "歌利亚头盔",
+ "enName": "Goliath Helmet",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_item_2_01_e_a",
+   "home": "items",
+   "name": "歌利亚头盔"
+  },
+  "act1autochess": {
+   "officialId": "chess_item_2_01_e_a",
+   "home": "items",
+   "name": "歌利亚头盔"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "chess_item_3_06_e_a",
+   "home": "items",
+   "name": "歌利亚头盔"
+  },
+  "act2autochess": {
+   "officialId": "chess_item_3_06_e_a",
+   "home": "items",
+   "name": "歌利亚头盔"
+  }
+ }
+}

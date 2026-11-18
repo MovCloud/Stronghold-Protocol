@@ -1,0 +1,40 @@
+{
+ "type": "effects",
+ "key": "卡西米尔",
+ "canonicalId": "kazimierz",
+ "displayName": "卡西米尔",
+ "enName": "Kazimierz",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "kazimierz",
+   "mechanismHash": "bf6d4832938d24d57e529f4acde9fa284c21bbfc86a2063409b1f6387c44d641",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_kazimierz",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_kazimierz",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bonds",
+  "key": "卡西米尔",
+  "canonicalId": "kazimierz"
+ }
+}

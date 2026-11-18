@@ -1,0 +1,32 @@
+{
+ "type": "tokens",
+ "key": "黄金盟誓",
+ "canonicalId": "golden_vows",
+ "displayName": "黄金盟誓",
+ "enName": "Golden Vows",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "token_10040_siege2_vlion",
+   "home": "tokens",
+   "name": "黄金盟誓"
+  },
+  "act1autochess": {
+   "officialId": "token_10040_siege2_vlion",
+   "home": "tokens",
+   "name": "黄金盟誓"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "token_10040_siege2_vlion",
+   "home": "tokens",
+   "name": "黄金盟誓"
+  },
+  "act2autochess": {
+   "officialId": "token_10040_siege2_vlion",
+   "home": "tokens",
+   "name": "黄金盟誓"
+  }
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "type": "effects",
+ "key": "奥术",
+ "canonicalId": "arcane",
+ "displayName": "奥术",
+ "enName": "Arcane",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "arcane",
+   "mechanismHash": "d368f9878b8ce5b67520a417afa0041ee7bfd1229f14c6c73aa36d727a55225d",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_arcane",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_arcane",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bonds",
+  "key": "奥术",
+  "canonicalId": "arcane"
+ }
+}

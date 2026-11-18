@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "战栗维式重锤",
+ "canonicalId": "frightening_victorian_hammer",
+ "displayName": "战栗维式重锤",
+ "enName": "Frightening Victorian Hammer",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "eff_acarm045",
+   "home": "effects",
+   "name": "战栗维式重锤"
+  },
+  "act1autochess": {
+   "officialId": "eff_acarm045",
+   "home": "effects",
+   "name": "战栗维式重锤"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "eff_acarm045",
+   "home": "effects",
+   "name": "战栗维式重锤"
+  },
+  "act2autochess": {
+   "officialId": "eff_acarm045",
+   "home": "effects",
+   "name": "战栗维式重锤"
+  }
+ }
+}

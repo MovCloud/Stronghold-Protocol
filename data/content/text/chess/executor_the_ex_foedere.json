@@ -1,0 +1,32 @@
+{
+ "type": "chess",
+ "key": "char_1032_excu2",
+ "canonicalId": "executor_the_ex_foedere",
+ "displayName": "圣约送葬人",
+ "enName": "Executor the Ex Foedere",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_char_5_01_a",
+   "home": "chess",
+   "name": "圣约送葬人"
+  },
+  "act1autochess": {
+   "officialId": "chess_char_5_01_a",
+   "home": "chess",
+   "name": "圣约送葬人"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_5_01_a",
+   "home": "chess",
+   "name": "圣约送葬人"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_5_01_a",
+   "home": "chess",
+   "name": "圣约送葬人"
+  }
+ }
+}

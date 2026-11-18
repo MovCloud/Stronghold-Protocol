@@ -1,0 +1,51 @@
+{
+ "type": "bonds",
+ "key": "协防干员",
+ "canonicalId": "assist_operator",
+ "displayName": "协防干员",
+ "enName": "Assist Operator",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "assist_operator",
+   "mechanismHash": "224e867e5475f661648d653659c369cade7fd2c182f08bd109b9ecb8aef016f9",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "emptyShip",
+     "version": "act1autochess-v1_1",
+     "home": "bonds",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "emptyShip",
+     "version": "act1autochess",
+     "home": "bonds",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "emptyShip",
+     "version": "act2autochess-v2_1",
+     "home": "bonds",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "emptyShip",
+     "version": "act2autochess",
+     "home": "bonds",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "type": "chess",
+ "key": "char_446_aroma",
+ "canonicalId": "aroma",
+ "displayName": "阿罗玛",
+ "enName": "Aroma",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "aroma",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_char_4_10_a",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_4_10_b",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": "chess_char_4_10_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_4_10_a",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_4_10_b",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": "chess_char_4_10_a"
+    }
+   ]
+  }
+ ]
+}

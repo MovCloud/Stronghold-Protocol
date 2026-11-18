@@ -1,0 +1,22 @@
+{
+ "type": "bands",
+ "key": "Touch",
+ "canonicalId": "touch",
+ "displayName": "Touch",
+ "enName": "Touch",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "band_amedic",
+   "home": "bands",
+   "name": "Touch"
+  },
+  "act2autochess": {
+   "officialId": "band_amedic",
+   "home": "bands",
+   "name": "Touch"
+  }
+ }
+}

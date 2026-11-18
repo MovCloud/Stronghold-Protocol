@@ -1,0 +1,91 @@
+{
+ "type": "effects",
+ "key": "商业包装方案",
+ "canonicalId": "commercial_packaging_plan",
+ "displayName": "商业包装方案",
+ "enName": "Commercial Packaging Plan",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "commercial_packaging_plan",
+   "mechanismHash": "77ff8d97a5a8bf1f088d9470220d91035320feb5ffc5b045440ccd77a8f20317",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "eff_acarm074",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acgarm074",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acarm074",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acgarm074",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  },
+  {
+   "suffix": "_v2",
+   "canonicalId": "commercial_packaging_plan_v2",
+   "mechanismHash": "619f03e590295c718c9250812acdd933139d0d06d07f55c27dfabbeee080c40d",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "eff_acarm074",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acgarm074",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acarm074",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acgarm074",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "items",
+  "key": "商业包装方案",
+  "canonicalId": "commercial_packaging_plan"
+ }
+}

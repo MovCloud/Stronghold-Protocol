@@ -1,0 +1,52 @@
+{
+ "type": "effects",
+ "key": "模拟战场演变·模式五",
+ "canonicalId": "simulation_shift_mode_5",
+ "displayName": "模拟战场演变·模式五",
+ "enName": "Simulation Shift/Mode 5",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "simulation_shift_mode_5",
+   "mechanismHash": "83113dd8088d6373797d976c1e30364d053746dfa609a00b7310339273a6c0d0",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "map_m03_2",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "map_m03_2",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "map_m03_2",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "map_m03_2",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": null
+}

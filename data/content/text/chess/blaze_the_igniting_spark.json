@@ -1,0 +1,32 @@
+{
+ "type": "chess",
+ "key": "char_1040_blaze2",
+ "canonicalId": "blaze_the_igniting_spark",
+ "displayName": "烛煌",
+ "enName": "Blaze the Igniting Spark",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_char_5_03_a",
+   "home": "chess",
+   "name": "烛煌"
+  },
+  "act1autochess": {
+   "officialId": "chess_char_5_03_a",
+   "home": "chess",
+   "name": "烛煌"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_5_03_a",
+   "home": "chess",
+   "name": "烛煌"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_5_03_a",
+   "home": "chess",
+   "name": "烛煌"
+  }
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "type": "tokens",
+ "key": "Touch",
+ "canonicalId": "touch",
+ "displayName": "Touch",
+ "enName": "Touch",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "touch",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "char_613_acmedc",
+     "version": "act2autochess-v2_1",
+     "home": "tokens",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "char_613_acmedc",
+     "version": "act2autochess",
+     "home": "tokens",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

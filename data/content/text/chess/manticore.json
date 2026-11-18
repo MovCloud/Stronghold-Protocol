@@ -1,0 +1,22 @@
+{
+ "type": "chess",
+ "key": "char_215_mantic",
+ "canonicalId": "manticore",
+ "displayName": "狮蝎",
+ "enName": "Manticore",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_char_1_12_a",
+   "home": "chess",
+   "name": "狮蝎"
+  },
+  "act1autochess": {
+   "officialId": "chess_char_1_12_a",
+   "home": "chess",
+   "name": "狮蝎"
+  }
+ }
+}

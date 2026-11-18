@@ -1,0 +1,56 @@
+{
+ "type": "effects",
+ "key": "回收利用",
+ "canonicalId": "recycling",
+ "displayName": "回收利用",
+ "enName": "Recycling",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "recycling",
+   "mechanismHash": "d54cf459dfcea9a97dbfc61c62e34a3fceea53f28fbcbe271ca39c03c7544aa7",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_38",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_38",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_38",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_38",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bands",
+  "key": "休谟斯",
+  "canonicalId": "humus"
+ }
+}

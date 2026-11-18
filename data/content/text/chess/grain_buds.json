@@ -1,0 +1,22 @@
+{
+ "type": "chess",
+ "key": "char_4122_grabds",
+ "canonicalId": "grain_buds",
+ "displayName": "小满",
+ "enName": "Grain Buds",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_2_04_a",
+   "home": "chess",
+   "name": "小满"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_2_04_a",
+   "home": "chess",
+   "name": "小满"
+  }
+ }
+}

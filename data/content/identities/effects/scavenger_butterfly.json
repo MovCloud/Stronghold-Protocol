@@ -1,0 +1,56 @@
+{
+ "type": "effects",
+ "key": "食腐之蝶",
+ "canonicalId": "scavenger_butterfly",
+ "displayName": "食腐之蝶",
+ "enName": "Scavenger Butterfly",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "scavenger_butterfly",
+   "mechanismHash": "20b715c1833618b37c7f357fcebeaf30bee35bed7866d4f65d2b3b799c4276b5",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_35",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_35",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_35",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_35",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bands",
+  "key": "卡莱莎",
+  "canonicalId": "qalai_a"
+ }
+}

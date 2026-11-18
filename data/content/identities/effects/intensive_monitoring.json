@@ -1,0 +1,63 @@
+{
+ "type": "effects",
+ "key": "重点监护",
+ "canonicalId": "intensive_monitoring",
+ "displayName": "重点监护",
+ "enName": "Intensive Monitoring",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "intensive_monitoring",
+   "mechanismHash": "b21e17e83bd171e9b8bb963bb742273f8cf28b4b9baba7344e37c736aa902526",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_21",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_21",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  },
+  {
+   "suffix": "_v2",
+   "canonicalId": "intensive_monitoring_v2",
+   "mechanismHash": "e6cd715f61538679c5e938983125226787ab0400ed8d2268b2abbc09b8ee0752",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_21",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_21",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bands",
+  "key": "华法琳",
+  "canonicalId": "warfarin"
+ }
+}

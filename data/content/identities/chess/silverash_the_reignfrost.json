@@ -1,0 +1,49 @@
+{
+ "type": "chess",
+ "key": "char_1045_svash2",
+ "canonicalId": "silverash_the_reignfrost",
+ "displayName": "凛御银灰",
+ "enName": "SilverAsh the Reignfrost",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "silverash_the_reignfrost",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_char_5_14_a",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_5_14_b",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": "chess_char_5_14_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_5_14_a",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_5_14_b",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": "chess_char_5_14_a"
+    }
+   ]
+  }
+ ]
+}

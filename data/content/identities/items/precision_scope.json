@@ -1,0 +1,79 @@
+{
+ "type": "items",
+ "key": "精准狙击镜",
+ "canonicalId": "precision_scope",
+ "displayName": "精准狙击镜",
+ "enName": "Precision Scope",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "precision_scope",
+   "mechanismHash": "ec15500648e304b2e291f0934b55aea987acebe97788d9e17e3e90ad6dd61eaf",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_item_3_02_e_a",
+     "version": "act1autochess-v1_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_3_02_e_b",
+     "version": "act1autochess-v1_1",
+     "home": "items",
+     "base": "chess_item_3_02_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_3_02_e_a",
+     "version": "act1autochess",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_3_02_e_b",
+     "version": "act1autochess",
+     "home": "items",
+     "base": "chess_item_3_02_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_3_02_e_a",
+     "version": "act2autochess-v2_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_3_02_e_b",
+     "version": "act2autochess-v2_1",
+     "home": "items",
+     "base": "chess_item_3_02_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_3_02_e_a",
+     "version": "act2autochess",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_3_02_e_b",
+     "version": "act2autochess",
+     "home": "items",
+     "base": "chess_item_3_02_e_a"
+    }
+   ]
+  }
+ ]
+}

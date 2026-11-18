@@ -1,0 +1,58 @@
+{
+ "type": "bands",
+ "key": "华法琳",
+ "canonicalId": "warfarin",
+ "displayName": "华法琳",
+ "enName": "Warfarin",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "warfarin",
+   "mechanismHash": "2b70e4b56ebd37ff43256b55e3e1e85ae2b0e45486da3a8cefdd58a67f23de38",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_bldsk",
+     "version": "act1autochess-v1_1",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_bldsk",
+     "version": "act1autochess",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  },
+  {
+   "suffix": "_v2",
+   "canonicalId": "warfarin_v2",
+   "mechanismHash": "ce42ffe658f29b1d2737b04b7a23ab45c52bd007d4aef5a0f5f9fb194d5b4d41",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_bldsk",
+     "version": "act2autochess-v2_1",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_bldsk",
+     "version": "act2autochess",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

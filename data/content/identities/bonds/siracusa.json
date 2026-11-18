@@ -1,0 +1,35 @@
+{
+ "type": "bonds",
+ "key": "叙拉古",
+ "canonicalId": "siracusa",
+ "displayName": "叙拉古",
+ "enName": "Siracusa",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "siracusa",
+   "mechanismHash": "3113725be2b03318fd648fdcabf084b1a554d10f1d8e5994240d6cb45a1e18b6",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "siracusaShip",
+     "version": "act2autochess-v2_1",
+     "home": "bonds",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "siracusaShip",
+     "version": "act2autochess",
+     "home": "bonds",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

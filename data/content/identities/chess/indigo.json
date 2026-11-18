@@ -1,0 +1,49 @@
+{
+ "type": "chess",
+ "key": "char_469_indigo",
+ "canonicalId": "indigo",
+ "displayName": "深靛",
+ "enName": "Indigo",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "indigo",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_char_1_17_a",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_1_17_b",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": "chess_char_1_17_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_1_17_a",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_1_17_b",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": "chess_char_1_17_a"
+    }
+   ]
+  }
+ ]
+}

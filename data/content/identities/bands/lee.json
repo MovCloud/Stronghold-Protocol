@@ -1,0 +1,51 @@
+{
+ "type": "bands",
+ "key": "老鲤",
+ "canonicalId": "lee",
+ "displayName": "老鲤",
+ "enName": "Lee",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "lee",
+   "mechanismHash": "1346c6906ee50ab36fa491e0226c35d101dd06f31844ad184de504c3dec4a36b",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_lmlee",
+     "version": "act1autochess-v1_1",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_lmlee",
+     "version": "act1autochess",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_lmlee",
+     "version": "act2autochess-v2_1",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_lmlee",
+     "version": "act2autochess",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

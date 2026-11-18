@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "源石虫·特训",
+ "canonicalId": "originium_slug_training",
+ "displayName": "源石虫·特训",
+ "enName": "Originium Slug/Training",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "enemyeffect_5_1",
+   "home": "effects",
+   "name": "源石虫·特训"
+  },
+  "act1autochess": {
+   "officialId": "enemyeffect_5_1",
+   "home": "effects",
+   "name": "源石虫·特训"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "enemyeffect_5_1",
+   "home": "effects",
+   "name": "源石虫·特训"
+  },
+  "act2autochess": {
+   "officialId": "enemyeffect_5_1",
+   "home": "effects",
+   "name": "源石虫·特训"
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "蜂鸣器",
+ "canonicalId": "buzzer",
+ "displayName": "蜂鸣器",
+ "enName": "Buzzer",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "eff_acarm054",
+   "home": "effects",
+   "name": "蜂鸣器"
+  },
+  "act1autochess": {
+   "officialId": "eff_acarm054",
+   "home": "effects",
+   "name": "蜂鸣器"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "eff_acarm054",
+   "home": "effects",
+   "name": "蜂鸣器"
+  },
+  "act2autochess": {
+   "officialId": "eff_acarm054",
+   "home": "effects",
+   "name": "蜂鸣器"
+  }
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "type": "effects",
+ "key": "统御号令",
+ "canonicalId": "governing_order",
+ "displayName": "统御号令",
+ "enName": "Governing Order",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "aceffect_band_53",
+   "home": "effects",
+   "name": "统御号令"
+  },
+  "act2autochess": {
+   "officialId": "aceffect_band_53",
+   "home": "effects",
+   "name": "统御号令"
+  }
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "type": "bonds",
+ "key": "绝技",
+ "canonicalId": "elite",
+ "displayName": "绝技",
+ "enName": "Elite",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "elite",
+   "mechanismHash": "e460197b4c1df0e493ef46f9d832d48918040ca4b306418075acba680aada375",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "suntShip",
+     "version": "act2autochess-v2_1",
+     "home": "bonds",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "suntShip",
+     "version": "act2autochess",
+     "home": "bonds",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

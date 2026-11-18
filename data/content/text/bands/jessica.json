@@ -1,0 +1,17 @@
+{
+ "type": "bands",
+ "key": "杰西卡",
+ "canonicalId": "jessica",
+ "displayName": "杰西卡",
+ "enName": "Jessica",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess": {
+   "officialId": "band_jesica",
+   "home": "bands",
+   "name": "杰西卡"
+  }
+ }
+}

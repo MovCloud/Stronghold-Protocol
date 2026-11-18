@@ -1,0 +1,32 @@
+{
+ "type": "items",
+ "key": "谢拉格不融冰",
+ "canonicalId": "kjeragi_nevermeltice",
+ "displayName": "谢拉格不融冰",
+ "enName": "Kjeragi Nevermeltice",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_item_4_02_e_a",
+   "home": "items",
+   "name": "谢拉格不融冰"
+  },
+  "act1autochess": {
+   "officialId": "chess_item_4_02_e_a",
+   "home": "items",
+   "name": "谢拉格不融冰"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "chess_item_5_02_e_a",
+   "home": "items",
+   "name": "谢拉格不融冰"
+  },
+  "act2autochess": {
+   "officialId": "chess_item_5_02_e_a",
+   "home": "items",
+   "name": "谢拉格不融冰"
+  }
+ }
+}

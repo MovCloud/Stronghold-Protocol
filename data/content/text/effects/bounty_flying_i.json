@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "悬赏·飞行I",
+ "canonicalId": "bounty_flying_i",
+ "displayName": "悬赏·飞行I",
+ "enName": "Bounty/Flying I",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "enemyeffect_10_4",
+   "home": "effects",
+   "name": "悬赏·飞行I"
+  },
+  "act1autochess": {
+   "officialId": "enemyeffect_10_4",
+   "home": "effects",
+   "name": "悬赏·飞行I"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "enemyeffect_10_4",
+   "home": "effects",
+   "name": "悬赏·飞行I"
+  },
+  "act2autochess": {
+   "officialId": "enemyeffect_10_4",
+   "home": "effects",
+   "name": "悬赏·飞行I"
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "坚守盾牌",
+ "canonicalId": "durable_shield",
+ "displayName": "坚守盾牌",
+ "enName": "Durable Shield",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "eff_acarm047",
+   "home": "effects",
+   "name": "坚守盾牌"
+  },
+  "act1autochess": {
+   "officialId": "eff_acarm047",
+   "home": "effects",
+   "name": "坚守盾牌"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "eff_acarm047",
+   "home": "effects",
+   "name": "坚守盾牌"
+  },
+  "act2autochess": {
+   "officialId": "eff_acarm047",
+   "home": "effects",
+   "name": "坚守盾牌"
+  }
+ }
+}

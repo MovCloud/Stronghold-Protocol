@@ -1,0 +1,22 @@
+{
+ "type": "bands",
+ "key": "巫恋",
+ "canonicalId": "shamare",
+ "displayName": "巫恋",
+ "enName": "Shamare",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "band_vodfox",
+   "home": "bands",
+   "name": "巫恋"
+  },
+  "act2autochess": {
+   "officialId": "band_vodfox",
+   "home": "bands",
+   "name": "巫恋"
+  }
+ }
+}

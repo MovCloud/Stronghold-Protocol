@@ -1,0 +1,91 @@
+{
+ "type": "effects",
+ "key": "寻呼模块",
+ "canonicalId": "dispatch_module",
+ "displayName": "寻呼模块",
+ "enName": "Dispatch Module",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "dispatch_module",
+   "mechanismHash": "c2280fa66c97564c996be863f5574ddd5c8c65f32eadcc72407eef9bd50fb6ed",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "eff_acarm075",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acgarm075",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acarm075",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acgarm075",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  },
+  {
+   "suffix": "_v2",
+   "canonicalId": "dispatch_module_v2",
+   "mechanismHash": "8b14cbaaa6409e1bfdb3980c023caacae2cffcde45c65a052c870bd25ebbd2f2",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "eff_acarm075",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acgarm075",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acarm075",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acgarm075",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "items",
+  "key": "寻呼模块",
+  "canonicalId": "dispatch_module"
+ }
+}

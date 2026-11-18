@@ -1,0 +1,22 @@
+{
+ "type": "effects",
+ "key": "替身娃娃",
+ "canonicalId": "substitute_doll",
+ "displayName": "替身娃娃",
+ "enName": "Substitute Doll",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "aceffect_band_52",
+   "home": "effects",
+   "name": "替身娃娃"
+  },
+  "act2autochess": {
+   "officialId": "aceffect_band_52",
+   "home": "effects",
+   "name": "替身娃娃"
+  }
+ }
+}

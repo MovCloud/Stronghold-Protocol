@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "多轮悬赏 · 假想敌：骨刺",
+ "canonicalId": "multi_round_bounties_opfor_bonespur",
+ "displayName": "多轮悬赏 · 假想敌：骨刺",
+ "enName": "Multi-Round Bounties/OpFor: Bonespur",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "enemyInitial_3",
+   "home": "effects",
+   "name": "多轮悬赏 · 假想敌：骨刺"
+  },
+  "act1autochess": {
+   "officialId": "enemyInitial_3",
+   "home": "effects",
+   "name": "多轮悬赏 · 假想敌：骨刺"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "enemyInitial_3",
+   "home": "effects",
+   "name": "多轮悬赏 · 假想敌：骨刺"
+  },
+  "act2autochess": {
+   "officialId": "enemyInitial_3",
+   "home": "effects",
+   "name": "多轮悬赏 · 假想敌：骨刺"
+  }
+ }
+}

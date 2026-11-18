@@ -1,0 +1,32 @@
+{
+ "type": "items",
+ "key": "拉特兰桥夹",
+ "canonicalId": "lateran_clip",
+ "displayName": "拉特兰桥夹",
+ "enName": "Lateran Clip",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_item_3_01_e_a",
+   "home": "items",
+   "name": "拉特兰桥夹"
+  },
+  "act1autochess": {
+   "officialId": "chess_item_3_01_e_a",
+   "home": "items",
+   "name": "拉特兰桥夹"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "chess_item_4_08_e_a",
+   "home": "items",
+   "name": "拉特兰桥夹"
+  },
+  "act2autochess": {
+   "officialId": "chess_item_4_08_e_a",
+   "home": "items",
+   "name": "拉特兰桥夹"
+  }
+ }
+}

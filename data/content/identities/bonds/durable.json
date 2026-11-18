@@ -1,0 +1,51 @@
+{
+ "type": "bonds",
+ "key": "坚守",
+ "canonicalId": "durable",
+ "displayName": "坚守",
+ "enName": "Durable",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "durable",
+   "mechanismHash": "d9a60062a99c24941b1623be1511f0f3b38df0a51d256967ff974678a2447299",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "steadShip",
+     "version": "act1autochess-v1_1",
+     "home": "bonds",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "steadShip",
+     "version": "act1autochess",
+     "home": "bonds",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "steadShip",
+     "version": "act2autochess-v2_1",
+     "home": "bonds",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "steadShip",
+     "version": "act2autochess",
+     "home": "bonds",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

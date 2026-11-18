@@ -1,0 +1,56 @@
+{
+ "type": "effects",
+ "key": "以己之长",
+ "canonicalId": "personal_power",
+ "displayName": "以己之长",
+ "enName": "Personal Power",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "personal_power",
+   "mechanismHash": "03f7fe05100484a8864d073634c627715c5b4f75b2da02091f53a9c6641149c7",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_39",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_39",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_39",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_39",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bands",
+  "key": "陈",
+  "canonicalId": "ch_en"
+ }
+}

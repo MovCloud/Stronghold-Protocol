@@ -1,0 +1,35 @@
+{
+ "type": "bands",
+ "key": "松桐",
+ "canonicalId": "matsukiri",
+ "displayName": "松桐",
+ "enName": "Matsukiri",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "matsukiri",
+   "mechanismHash": "c293e9803f199728680c77ee71bd16470d03668eef702a75d69c2783afa2bd6e",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_makiri",
+     "version": "act2autochess-v2_1",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_makiri",
+     "version": "act2autochess",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "type": "effects",
+ "key": "责罚：致幻",
+ "canonicalId": "punishment_hallucination",
+ "displayName": "责罚：致幻",
+ "enName": "Punishment: Hallucination",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "punishment_hallucination",
+   "mechanismHash": "5f275092d717f1b1d49e4463086b84a0946f25ac0c349acbfb1700830d077df4",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "enemydebuff_select_6",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "enemydebuff_select_6",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "enemydebuff_select_6",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "enemydebuff_select_6",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": null
+}

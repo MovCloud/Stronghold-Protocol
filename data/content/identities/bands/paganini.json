@@ -1,0 +1,51 @@
+{
+ "type": "bands",
+ "key": "潘格尼尼",
+ "canonicalId": "paganini",
+ "displayName": "潘格尼尼",
+ "enName": "Paganini",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "paganini",
+   "mechanismHash": "a71c5ec7f0f726cee42fc30e65e7cbe80f40a0420f2075766230dcfca7ceab78",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_paganini",
+     "version": "act1autochess-v1_1",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_paganini",
+     "version": "act1autochess",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_paganini",
+     "version": "act2autochess-v2_1",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_paganini",
+     "version": "act2autochess",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

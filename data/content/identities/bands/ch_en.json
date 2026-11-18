@@ -1,0 +1,43 @@
+{
+ "type": "bands",
+ "key": "陈",
+ "canonicalId": "ch_en",
+ "displayName": "陈",
+ "enName": "Ch'en",
+ "pendingName": false,
+ "versions": [
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "ch_en",
+   "mechanismHash": "ee3229911b5b26d17ba3390442ad81ae44cd4eaa0dc3c01431a756cc0bdec7e9",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_chen",
+     "version": "act1autochess",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_chen",
+     "version": "act2autochess-v2_1",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_chen",
+     "version": "act2autochess",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

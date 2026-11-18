@@ -1,0 +1,51 @@
+{
+ "type": "bands",
+ "key": "桑葚",
+ "canonicalId": "mulberry",
+ "displayName": "桑葚",
+ "enName": "Mulberry",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "mulberry",
+   "mechanismHash": "a7d8e47e34c56a09d8d535bf1da2176594e648d1a67ab4370fe8506870ac760b",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_mberry",
+     "version": "act1autochess-v1_1",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_mberry",
+     "version": "act1autochess",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_mberry",
+     "version": "act2autochess-v2_1",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_mberry",
+     "version": "act2autochess",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

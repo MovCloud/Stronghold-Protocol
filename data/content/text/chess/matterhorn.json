@@ -1,0 +1,32 @@
+{
+ "type": "chess",
+ "key": "char_199_yak",
+ "canonicalId": "matterhorn",
+ "displayName": "角峰",
+ "enName": "Matterhorn",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_char_2_03_a",
+   "home": "chess",
+   "name": "角峰"
+  },
+  "act1autochess": {
+   "officialId": "chess_char_2_03_a",
+   "home": "chess",
+   "name": "角峰"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_1_02_a",
+   "home": "chess",
+   "name": "角峰"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_1_02_a",
+   "home": "chess",
+   "name": "角峰"
+  }
+ }
+}

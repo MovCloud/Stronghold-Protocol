@@ -1,0 +1,58 @@
+{
+ "type": "bands",
+ "key": "杜遥夜",
+ "canonicalId": "du_yaoye",
+ "displayName": "杜遥夜",
+ "enName": "Du Yaoye",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "du_yaoye",
+   "mechanismHash": "421604237223ef151ca9ce768b1afd29b0942d75bf7d550f10e1c375801b45fe",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_duyaoy",
+     "version": "act1autochess-v1_1",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_duyaoy",
+     "version": "act1autochess",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  },
+  {
+   "suffix": "_v2",
+   "canonicalId": "du_yaoye_v2",
+   "mechanismHash": "a23fd1f7f9cb88f144929038c04d9ec39d4cbbf964c26965dda7ad6e6ac5ddf2",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_duyaoy",
+     "version": "act2autochess-v2_1",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_duyaoy",
+     "version": "act2autochess",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "type": "effects",
+ "key": "幻画为真",
+ "canonicalId": "painted_into_reality",
+ "displayName": "幻画为真",
+ "enName": "Painted into Reality",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "painted_into_reality",
+   "mechanismHash": "7950f144546c3f78bc39f0bd10c10186d1423e89e477765ba1078a72d073e7a5",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_45",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_45",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bands",
+  "key": "夕",
+  "canonicalId": "dusk"
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "type": "effects",
+ "key": "坚固维式重锤",
+ "canonicalId": "durable_victorian_hammer",
+ "displayName": "坚固维式重锤",
+ "enName": "Durable Victorian Hammer",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "durable_victorian_hammer",
+   "mechanismHash": "06d24e91259b0bba841a2cd5a7ed8c8be0614c944bb98f8672f51cad7c288461",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "eff_acarm043",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acgarm043",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acarm043",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acgarm043",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acarm043",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acgarm043",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acarm043",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acgarm043",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "items",
+  "key": "坚定维式重锤",
+  "canonicalId": "durable_victorian_hammer"
+ },
+ "parents": [
+  "durable_victorian_hammer",
+  "durable_victorian_hammer"
+ ]
+}

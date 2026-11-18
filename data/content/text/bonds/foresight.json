@@ -1,0 +1,32 @@
+{
+ "type": "bonds",
+ "key": "远见",
+ "canonicalId": "foresight",
+ "displayName": "远见",
+ "enName": "Foresight",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "visiShip",
+   "home": "bonds",
+   "name": "远见"
+  },
+  "act1autochess": {
+   "officialId": "visiShip",
+   "home": "bonds",
+   "name": "远见"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "visiShip",
+   "home": "bonds",
+   "name": "远见"
+  },
+  "act2autochess": {
+   "officialId": "visiShip",
+   "home": "bonds",
+   "name": "远见"
+  }
+ }
+}

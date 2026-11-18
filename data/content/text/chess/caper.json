@@ -1,0 +1,32 @@
+{
+ "type": "chess",
+ "key": "char_4100_caper",
+ "canonicalId": "caper",
+ "displayName": "跃跃",
+ "enName": "Caper",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_char_1_09_a",
+   "home": "chess",
+   "name": "跃跃"
+  },
+  "act1autochess": {
+   "officialId": "chess_char_1_09_a",
+   "home": "chess",
+   "name": "跃跃"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_1_09_a",
+   "home": "chess",
+   "name": "跃跃"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_1_09_a",
+   "home": "chess",
+   "name": "跃跃"
+  }
+ }
+}

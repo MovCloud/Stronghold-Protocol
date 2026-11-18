@@ -1,0 +1,22 @@
+{
+ "type": "bands",
+ "key": "贾维",
+ "canonicalId": "chiave",
+ "displayName": "贾维",
+ "enName": "Chiave",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "band_chiave",
+   "home": "bands",
+   "name": "贾维"
+  },
+  "act2autochess": {
+   "officialId": "band_chiave",
+   "home": "bands",
+   "name": "贾维"
+  }
+ }
+}

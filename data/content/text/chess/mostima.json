@@ -1,0 +1,22 @@
+{
+ "type": "chess",
+ "key": "char_213_mostma",
+ "canonicalId": "mostima",
+ "displayName": "莫斯提马",
+ "enName": "Mostima",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_4_02_a",
+   "home": "chess",
+   "name": "莫斯提马"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_4_02_a",
+   "home": "chess",
+   "name": "莫斯提马"
+  }
+ }
+}

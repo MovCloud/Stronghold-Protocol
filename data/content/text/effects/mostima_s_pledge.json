@@ -1,0 +1,22 @@
+{
+ "type": "effects",
+ "key": "莫斯提马的盟誓",
+ "canonicalId": "mostima_s_pledge",
+ "displayName": "莫斯提马的盟誓",
+ "enName": "Mostima's Pledge",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "allybuff_select_2_5",
+   "home": "effects",
+   "name": "莫斯提马的盟誓"
+  },
+  "act2autochess": {
+   "officialId": "allybuff_select_2_5",
+   "home": "effects",
+   "name": "莫斯提马的盟誓"
+  }
+ }
+}

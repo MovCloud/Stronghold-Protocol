@@ -1,0 +1,56 @@
+{
+ "type": "effects",
+ "key": "教鞭",
+ "canonicalId": "pointing_stick",
+ "displayName": "教鞭",
+ "enName": "Pointing Stick",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "pointing_stick",
+   "mechanismHash": "8e353324bbdc4ac8b1236275208ba7529873b95df835ab176bddee5a33ec6e17",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "eff_acchal",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acchal",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acchal",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acchal",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "items",
+  "key": "教鞭",
+  "canonicalId": "pointing_stick"
+ }
+}

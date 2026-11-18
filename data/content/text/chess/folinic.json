@@ -1,0 +1,22 @@
+{
+ "type": "chess",
+ "key": "char_345_folnic",
+ "canonicalId": "folinic",
+ "displayName": "亚叶",
+ "enName": "Folinic",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_char_4_18_a",
+   "home": "chess",
+   "name": "亚叶"
+  },
+  "act1autochess": {
+   "officialId": "chess_char_4_18_a",
+   "home": "chess",
+   "name": "亚叶"
+  }
+ }
+}

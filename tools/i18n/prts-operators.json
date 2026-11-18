@@ -1,0 +1,2488 @@
+[
+  {
+    "charId": "char_003_kalts",
+    "zh": "凯尔希",
+    "names": [
+      "凯尔希"
+    ],
+    "prtsEn": "Kal'tsit",
+    "prtsId": "char_003_kalts",
+    "dictEn": "Kal'tsit",
+    "status": "match"
+  },
+  {
+    "charId": "char_010_chen",
+    "zh": "陈",
+    "names": [
+      "陈"
+    ],
+    "prtsEn": "Ch'en",
+    "prtsId": "char_010_chen",
+    "dictEn": "Ch'en",
+    "status": "match"
+  },
+  {
+    "charId": "char_017_huang",
+    "zh": "煌",
+    "names": [
+      "煌"
+    ],
+    "prtsEn": "Blaze",
+    "prtsId": "char_017_huang",
+    "dictEn": "Blaze",
+    "status": "match"
+  },
+  {
+    "charId": "char_1012_skadi2",
+    "zh": "浊心斯卡蒂",
+    "names": [
+      "浊心斯卡蒂"
+    ],
+    "prtsEn": "Skadi the Corrupting Heart",
+    "prtsId": "char_1012_skadi2",
+    "dictEn": "Skadi the Corrupting Heart",
+    "status": "match"
+  },
+  {
+    "charId": "char_1013_chen2",
+    "zh": "假日威龙陈",
+    "names": [
+      "假日威龙陈"
+    ],
+    "prtsEn": "Ch'en the Holungday",
+    "prtsId": "char_1013_chen2",
+    "dictEn": "Ch'en the Holungday",
+    "status": "match"
+  },
+  {
+    "charId": "char_1014_nearl2",
+    "zh": "耀骑士临光",
+    "names": [
+      "耀骑士临光"
+    ],
+    "prtsEn": "Nearl the Radiant Knight",
+    "prtsId": "char_1014_nearl2",
+    "dictEn": "Nearl the Radiant Knight",
+    "status": "match"
+  },
+  {
+    "charId": "char_1015_aglna2",
+    "zh": "予愿安洁莉娜",
+    "names": [
+      "予愿安洁莉娜"
+    ],
+    "prtsEn": "Angelina the Mellow Wish",
+    "prtsId": "char_1015_aglna2",
+    "dictEn": null,
+    "status": "missing_in_dict"
+  },
+  {
+    "charId": "char_1016_agoat2",
+    "zh": "纯烬艾雅法拉",
+    "names": [
+      "纯烬艾雅法拉"
+    ],
+    "prtsEn": "Eyjafjalla the Hvít Aska",
+    "prtsId": "char_1016_agoat2",
+    "dictEn": "Eyjafjalla the Hvít Aska",
+    "status": "match"
+  },
+  {
+    "charId": "char_1019_siege2",
+    "zh": "维娜·维多利亚",
+    "names": [
+      "维娜·维多利亚"
+    ],
+    "prtsEn": "Vina Victoria",
+    "prtsId": "char_1019_siege2",
+    "dictEn": "Vina Victoria",
+    "status": "match"
+  },
+  {
+    "charId": "char_1020_reed2",
+    "zh": "焰影苇草",
+    "names": [
+      "焰影苇草"
+    ],
+    "prtsEn": "Reed The Flame Shadow",
+    "prtsId": "char_1020_reed2",
+    "dictEn": "Reed the Flame Shadow",
+    "status": "differs"
+  },
+  {
+    "charId": "char_1021_kroos2",
+    "zh": "寒芒克洛丝",
+    "names": [
+      "寒芒克洛丝"
+    ],
+    "prtsEn": "Kroos the Keen Glint",
+    "prtsId": "char_1021_kroos2",
+    "dictEn": "Kroos the Keen Glint",
+    "status": "match"
+  },
+  {
+    "charId": "char_1023_ghost2",
+    "zh": "归溟幽灵鲨",
+    "names": [
+      "归溟幽灵鲨"
+    ],
+    "prtsEn": "Specter the Unchained",
+    "prtsId": "char_1023_ghost2",
+    "dictEn": "Specter the Unchained",
+    "status": "match"
+  },
+  {
+    "charId": "char_1026_gvial2",
+    "zh": "百炼嘉维尔",
+    "names": [
+      "百炼嘉维尔"
+    ],
+    "prtsEn": "Gavial the Invincible",
+    "prtsId": "char_1026_gvial2",
+    "dictEn": "Gavial the Invincible",
+    "status": "match"
+  },
+  {
+    "charId": "char_1028_texas2",
+    "zh": "缄默德克萨斯",
+    "names": [
+      "缄默德克萨斯"
+    ],
+    "prtsEn": "Texas the Omertosa",
+    "prtsId": "char_1028_texas2",
+    "dictEn": "Texas the Omertosa",
+    "status": "match"
+  },
+  {
+    "charId": "char_102_texas",
+    "zh": "德克萨斯",
+    "names": [
+      "德克萨斯"
+    ],
+    "prtsEn": "Texas",
+    "prtsId": "char_102_texas",
+    "dictEn": "Texas",
+    "status": "match"
+  },
+  {
+    "charId": "char_1031_slent2",
+    "zh": "淬羽赫默",
+    "names": [
+      "淬羽赫默"
+    ],
+    "prtsEn": "Silence the Paradigmatic",
+    "prtsId": "char_1031_slent2",
+    "dictEn": "Silence the Paradigmatic",
+    "status": "match"
+  },
+  {
+    "charId": "char_1032_excu2",
+    "zh": "圣约送葬人",
+    "names": [
+      "圣约送葬人"
+    ],
+    "prtsEn": "Executor the Ex Foedere",
+    "prtsId": "char_1032_excu2",
+    "dictEn": "Executor the Ex Foedere",
+    "status": "match"
+  },
+  {
+    "charId": "char_1033_swire2",
+    "zh": "琳琅诗怀雅",
+    "names": [
+      "琳琅诗怀雅"
+    ],
+    "prtsEn": "Swire the Elegant Wit",
+    "prtsId": "char_1033_swire2",
+    "dictEn": "Swire the Elegant Wit",
+    "status": "match"
+  },
+  {
+    "charId": "char_1034_jesca2",
+    "zh": "涤火杰西卡",
+    "names": [
+      "涤火杰西卡"
+    ],
+    "prtsEn": "Jessica the Liberated",
+    "prtsId": "char_1034_jesca2",
+    "dictEn": "Jessica the Liberated",
+    "status": "match"
+  },
+  {
+    "charId": "char_1035_wisdel",
+    "zh": "维什戴尔",
+    "names": [
+      "维什戴尔"
+    ],
+    "prtsEn": "Wiš'adel",
+    "prtsId": "char_1035_wisdel",
+    "dictEn": "Wiš'adel",
+    "status": "match"
+  },
+  {
+    "charId": "char_1038_whitw2",
+    "zh": "荒芜拉普兰德",
+    "names": [
+      "荒芜拉普兰德"
+    ],
+    "prtsEn": "Lappland the Decadenza",
+    "prtsId": "char_1038_whitw2",
+    "dictEn": "Lappland the Decadenza",
+    "status": "match"
+  },
+  {
+    "charId": "char_1039_thorn2",
+    "zh": "引星棘刺",
+    "names": [
+      "引星棘刺"
+    ],
+    "prtsEn": "Thorns the Lodestar",
+    "prtsId": "char_1039_thorn2",
+    "dictEn": "Thorns the Lodestar",
+    "status": "match"
+  },
+  {
+    "charId": "char_103_angel",
+    "zh": "能天使",
+    "names": [
+      "能天使"
+    ],
+    "prtsEn": "Exusiai",
+    "prtsId": "char_103_angel",
+    "dictEn": "Exusiai",
+    "status": "match"
+  },
+  {
+    "charId": "char_1040_blaze2",
+    "zh": "烛煌",
+    "names": [
+      "烛煌"
+    ],
+    "prtsEn": "Blaze the Igniting Spark",
+    "prtsId": "char_1040_blaze2",
+    "dictEn": "Blaze the Igniting Spark",
+    "status": "match"
+  },
+  {
+    "charId": "char_1041_angel2",
+    "zh": "新约能天使",
+    "names": [
+      "新约能天使"
+    ],
+    "prtsEn": "Exusiai the New Covenant",
+    "prtsId": "char_1041_angel2",
+    "dictEn": "Exusiai the New Covenant",
+    "status": "match"
+  },
+  {
+    "charId": "char_1042_phatm2",
+    "zh": "酒神",
+    "names": [
+      "酒神"
+    ],
+    "prtsEn": "Tragodia",
+    "prtsId": "char_1042_phatm2",
+    "dictEn": "Tragodia",
+    "status": "match"
+  },
+  {
+    "charId": "char_1043_leizi2",
+    "zh": "司霆惊蛰",
+    "names": [
+      "司霆惊蛰"
+    ],
+    "prtsEn": "Leizi the Thunderbringer",
+    "prtsId": "char_1043_leizi2",
+    "dictEn": "Leizi the Thunderbringer",
+    "status": "match"
+  },
+  {
+    "charId": "char_1044_hsgma2",
+    "zh": "斩业星熊",
+    "names": [
+      "斩业星熊"
+    ],
+    "prtsEn": "Hoshiguma the Breacher",
+    "prtsId": "char_1044_hsgma2",
+    "dictEn": "Hoshiguma the Breacher",
+    "status": "match"
+  },
+  {
+    "charId": "char_1045_svash2",
+    "zh": "凛御银灰",
+    "names": [
+      "凛御银灰"
+    ],
+    "prtsEn": "SilverAsh the Reignfrost",
+    "prtsId": "char_1045_svash2",
+    "dictEn": "SilverAsh the Reignfrost",
+    "status": "match"
+  },
+  {
+    "charId": "char_1046_sbell2",
+    "zh": "圣聆初雪",
+    "names": [
+      "圣聆初雪"
+    ],
+    "prtsEn": "Pramanix the Prerita",
+    "prtsId": "char_1046_sbell2",
+    "dictEn": "Pramanix the Prerita",
+    "status": "match"
+  },
+  {
+    "charId": "char_1047_halo2",
+    "zh": "溯光星源",
+    "names": [
+      "溯光星源"
+    ],
+    "prtsEn": "Astgenne the Lightchaser",
+    "prtsId": "char_1047_halo2",
+    "dictEn": "Astgenne the Lightchaser",
+    "status": "match"
+  },
+  {
+    "charId": "char_1050_chen3",
+    "zh": "赤刃明霄陈",
+    "names": [
+      "赤刃明霄陈"
+    ],
+    "prtsEn": "Ch'en the Dawnstreak",
+    "prtsId": "char_1050_chen3",
+    "dictEn": "Ch'en the Dawnstreak",
+    "status": "match"
+  },
+  {
+    "charId": "char_1051_headb2",
+    "zh": "怒潮凛冬",
+    "names": [
+      "怒潮凛冬"
+    ],
+    "prtsEn": "Zima the Raging Tide",
+    "prtsId": "char_1051_headb2",
+    "dictEn": "Zima the Raging Tide",
+    "status": "match"
+  },
+  {
+    "charId": "char_1052_kalts2",
+    "zh": "凯尔希·思衡托",
+    "names": [
+      "凯尔希·思衡托"
+    ],
+    "prtsEn": "Kal'tsit·Esperanta",
+    "prtsId": "char_1052_kalts2",
+    "dictEn": null,
+    "status": "missing_in_dict"
+  },
+  {
+    "charId": "char_108_silent",
+    "zh": "赫默",
+    "names": [
+      "赫默"
+    ],
+    "prtsEn": "Silence",
+    "prtsId": "char_108_silent",
+    "dictEn": "Silence",
+    "status": "match"
+  },
+  {
+    "charId": "char_109_fmout",
+    "zh": "远山",
+    "names": [
+      "远山"
+    ],
+    "prtsEn": "Gitano",
+    "prtsId": "char_109_fmout",
+    "dictEn": null,
+    "status": "missing_in_dict"
+  },
+  {
+    "charId": "char_112_siege",
+    "zh": "推进之王",
+    "names": [
+      "推进之王"
+    ],
+    "prtsEn": "Siege",
+    "prtsId": "char_112_siege",
+    "dictEn": "Siege",
+    "status": "match"
+  },
+  {
+    "charId": "char_113_cqbw",
+    "zh": "W",
+    "names": [
+      "W"
+    ],
+    "prtsEn": "W",
+    "prtsId": "char_113_cqbw",
+    "dictEn": null,
+    "status": "missing_in_dict"
+  },
+  {
+    "charId": "char_126_shotst",
+    "zh": "流星",
+    "names": [
+      "流星"
+    ],
+    "prtsEn": "Meteor",
+    "prtsId": "char_126_shotst",
+    "dictEn": "Meteor",
+    "status": "match"
+  },
+  {
+    "charId": "char_127_estell",
+    "zh": "艾丝黛尔",
+    "names": [
+      "艾丝黛尔"
+    ],
+    "prtsEn": "Estelle",
+    "prtsId": "char_127_estell",
+    "dictEn": "Estelle",
+    "status": "match"
+  },
+  {
+    "charId": "char_128_plosis",
+    "zh": "白面鸮",
+    "names": [
+      "白面鸮"
+    ],
+    "prtsEn": "Ptilopsis",
+    "prtsId": "char_128_plosis",
+    "dictEn": "Ptilopsis",
+    "status": "match"
+  },
+  {
+    "charId": "char_133_mm",
+    "zh": "梅",
+    "names": [
+      "梅"
+    ],
+    "prtsEn": "May",
+    "prtsId": "char_133_mm",
+    "dictEn": null,
+    "status": "missing_in_dict"
+  },
+  {
+    "charId": "char_134_ifrit",
+    "zh": "伊芙利特",
+    "names": [
+      "伊芙利特"
+    ],
+    "prtsEn": "Ifrit",
+    "prtsId": "char_134_ifrit",
+    "dictEn": "Ifrit",
+    "status": "match"
+  },
+  {
+    "charId": "char_135_halo",
+    "zh": "星源",
+    "names": [
+      "星源"
+    ],
+    "prtsEn": "Astgenne",
+    "prtsId": "char_135_halo",
+    "dictEn": null,
+    "status": "missing_in_dict"
+  },
+  {
+    "charId": "char_136_hsguma",
+    "zh": "星熊",
+    "names": [
+      "星熊"
+    ],
+    "prtsEn": "Hoshiguma",
+    "prtsId": "char_136_hsguma",
+    "dictEn": "Hoshiguma",
+    "status": "match"
+  },
+  {
+    "charId": "char_140_whitew",
+    "zh": "拉普兰德",
+    "names": [
+      "拉普兰德"
+    ],
+    "prtsEn": "Lappland",
+    "prtsId": "char_140_whitew",
+    "dictEn": "Lappland",
+    "status": "match"
+  },
+  {
+    "charId": "char_143_ghost",
+    "zh": "幽灵鲨",
+    "names": [
+      "幽灵鲨"
+    ],
+    "prtsEn": "Specter",
+    "prtsId": "char_143_ghost",
+    "dictEn": "Specter",
+    "status": "match"
+  },
+  {
+    "charId": "char_145_prove",
+    "zh": "普罗旺斯",
+    "names": [
+      "普罗旺斯"
+    ],
+    "prtsEn": "Provence",
+    "prtsId": "char_145_prove",
+    "dictEn": "Provence",
+    "status": "match"
+  },
+  {
+    "charId": "char_147_shining",
+    "zh": "闪灵",
+    "names": [
+      "闪灵"
+    ],
+    "prtsEn": "Shining",
+    "prtsId": "char_147_shining",
+    "dictEn": "Shining",
+    "status": "match"
+  },
+  {
+    "charId": "char_1502_crosly",
+    "zh": "弑君者",
+    "names": [
+      "弑君者"
+    ],
+    "prtsEn": "Crownslayer",
+    "prtsId": "char_1502_crosly",
+    "dictEn": "Crownslayer",
+    "status": "match"
+  },
+  {
+    "charId": "char_150_snakek",
+    "zh": "蛇屠箱",
+    "names": [
+      "蛇屠箱"
+    ],
+    "prtsEn": "Cuora",
+    "prtsId": "char_150_snakek",
+    "dictEn": "Cuora",
+    "status": "match"
+  },
+  {
+    "charId": "char_171_bldsk",
+    "zh": "华法琳",
+    "names": [
+      "华法琳"
+    ],
+    "prtsEn": "Warfarin",
+    "prtsId": "char_171_bldsk",
+    "dictEn": "Warfarin",
+    "status": "match"
+  },
+  {
+    "charId": "char_172_svrash",
+    "zh": "银灰",
+    "names": [
+      "银灰"
+    ],
+    "prtsEn": "SilverAsh",
+    "prtsId": "char_172_svrash",
+    "dictEn": "SilverAsh",
+    "status": "match"
+  },
+  {
+    "charId": "char_173_slchan",
+    "zh": "崖心",
+    "names": [
+      "崖心"
+    ],
+    "prtsEn": "Cliffheart",
+    "prtsId": "char_173_slchan",
+    "dictEn": "Cliffheart",
+    "status": "match"
+  },
+  {
+    "charId": "char_174_slbell",
+    "zh": "初雪",
+    "names": [
+      "初雪"
+    ],
+    "prtsEn": "Pramanix",
+    "prtsId": "char_174_slbell",
+    "dictEn": "Pramanix",
+    "status": "match"
+  },
+  {
+    "charId": "char_179_cgbird",
+    "zh": "夜莺",
+    "names": [
+      "夜莺"
+    ],
+    "prtsEn": "Nightingale",
+    "prtsId": "char_179_cgbird",
+    "dictEn": "Nightingale",
+    "status": "match"
+  },
+  {
+    "charId": "char_180_amgoat",
+    "zh": "艾雅法拉",
+    "names": [
+      "艾雅法拉"
+    ],
+    "prtsEn": "Eyjafjalla",
+    "prtsId": "char_180_amgoat",
+    "dictEn": "Eyjafjalla",
+    "status": "match"
+  },
+  {
+    "charId": "char_181_flower",
+    "zh": "调香师",
+    "names": [
+      "调香师"
+    ],
+    "prtsEn": "Perfumer",
+    "prtsId": "char_181_flower",
+    "dictEn": "Perfumer",
+    "status": "match"
+  },
+  {
+    "charId": "char_183_skgoat",
+    "zh": "地灵",
+    "names": [
+      "地灵"
+    ],
+    "prtsEn": "Earthspirit",
+    "prtsId": "char_183_skgoat",
+    "dictEn": "Earthspirit",
+    "status": "match"
+  },
+  {
+    "charId": "char_188_helage",
+    "zh": "赫拉格",
+    "names": [
+      "赫拉格"
+    ],
+    "prtsEn": "Hellagur",
+    "prtsId": "char_188_helage",
+    "dictEn": "Hellagur",
+    "status": "match"
+  },
+  {
+    "charId": "char_196_sunbr",
+    "zh": "古米",
+    "names": [
+      "古米"
+    ],
+    "prtsEn": "Гум",
+    "prtsId": "char_196_sunbr",
+    "dictEn": "Gummy",
+    "status": "differs"
+  },
+  {
+    "charId": "char_197_poca",
+    "zh": "早露",
+    "names": [
+      "早露"
+    ],
+    "prtsEn": "Роса",
+    "prtsId": "char_197_poca",
+    "dictEn": "Rosa",
+    "status": "differs"
+  },
+  {
+    "charId": "char_198_blackd",
+    "zh": "讯使",
+    "names": [
+      "讯使"
+    ],
+    "prtsEn": "Courier",
+    "prtsId": "char_198_blackd",
+    "dictEn": null,
+    "status": "missing_in_dict"
+  },
+  {
+    "charId": "char_199_yak",
+    "zh": "角峰",
+    "names": [
+      "角峰"
+    ],
+    "prtsEn": "Matterhorn",
+    "prtsId": "char_199_yak",
+    "dictEn": "Matterhorn",
+    "status": "match"
+  },
+  {
+    "charId": "char_2012_typhon",
+    "zh": "提丰",
+    "names": [
+      "提丰"
+    ],
+    "prtsEn": "Typhon",
+    "prtsId": "char_2012_typhon",
+    "dictEn": "Typhon",
+    "status": "match"
+  },
+  {
+    "charId": "char_2013_cerber",
+    "zh": "刻俄柏",
+    "names": [
+      "刻俄柏"
+    ],
+    "prtsEn": "Ceobe",
+    "prtsId": "char_2013_cerber",
+    "dictEn": "Ceobe",
+    "status": "match"
+  },
+  {
+    "charId": "char_2014_nian",
+    "zh": "年",
+    "names": [
+      "年"
+    ],
+    "prtsEn": "Nian",
+    "prtsId": "char_2014_nian",
+    "dictEn": "Nian",
+    "status": "match"
+  },
+  {
+    "charId": "char_2015_dusk",
+    "zh": "夕",
+    "names": [
+      "夕"
+    ],
+    "prtsEn": "Dusk",
+    "prtsId": "char_2015_dusk",
+    "dictEn": "Dusk",
+    "status": "match"
+  },
+  {
+    "charId": "char_2023_ling",
+    "zh": "令",
+    "names": [
+      "令"
+    ],
+    "prtsEn": "Ling",
+    "prtsId": "char_2023_ling",
+    "dictEn": "Ling",
+    "status": "match"
+  },
+  {
+    "charId": "char_2024_chyue",
+    "zh": "重岳",
+    "names": [
+      "重岳"
+    ],
+    "prtsEn": "Chongyue",
+    "prtsId": "char_2024_chyue",
+    "dictEn": "Chongyue",
+    "status": "match"
+  },
+  {
+    "charId": "char_2025_shu",
+    "zh": "黍",
+    "names": [
+      "黍"
+    ],
+    "prtsEn": "Shu",
+    "prtsId": "char_2025_shu",
+    "dictEn": "Shu",
+    "status": "match"
+  },
+  {
+    "charId": "char_2026_yu",
+    "zh": "余",
+    "names": [
+      "余"
+    ],
+    "prtsEn": "Yu",
+    "prtsId": "char_2026_yu",
+    "dictEn": "Yu",
+    "status": "match"
+  },
+  {
+    "charId": "char_2027_wang",
+    "zh": "望",
+    "names": [
+      "望"
+    ],
+    "prtsEn": "Wang",
+    "prtsId": "char_2027_wang",
+    "dictEn": "Wang",
+    "status": "match"
+  },
+  {
+    "charId": "char_202_demkni",
+    "zh": "塞雷娅",
+    "names": [
+      "塞雷娅"
+    ],
+    "prtsEn": "Saria",
+    "prtsId": "char_202_demkni",
+    "dictEn": "Saria",
+    "status": "match"
+  },
+  {
+    "charId": "char_206_gnosis",
+    "zh": "灵知",
+    "names": [
+      "灵知"
+    ],
+    "prtsEn": "Gnosis",
+    "prtsId": "char_206_gnosis",
+    "dictEn": "Gnosis",
+    "status": "match"
+  },
+  {
+    "charId": "char_213_mostma",
+    "zh": "莫斯提马",
+    "names": [
+      "莫斯提马"
+    ],
+    "prtsEn": "Mostima",
+    "prtsId": "char_213_mostma",
+    "dictEn": "Mostima",
+    "status": "match"
+  },
+  {
+    "charId": "char_215_mantic",
+    "zh": "狮蝎",
+    "names": [
+      "狮蝎"
+    ],
+    "prtsEn": "Manticore",
+    "prtsId": "char_215_mantic",
+    "dictEn": null,
+    "status": "missing_in_dict"
+  },
+  {
+    "charId": "char_218_cuttle",
+    "zh": "安哲拉",
+    "names": [
+      "安哲拉"
+    ],
+    "prtsEn": "Andreana",
+    "prtsId": "char_218_cuttle",
+    "dictEn": null,
+    "status": "missing_in_dict"
+  },
+  {
+    "charId": "char_222_bpipe",
+    "zh": "风笛",
+    "names": [
+      "风笛"
+    ],
+    "prtsEn": "Bagpipe",
+    "prtsId": "char_222_bpipe",
+    "dictEn": "Bagpipe",
+    "status": "match"
+  },
+  {
+    "charId": "char_225_haak",
+    "zh": "阿",
+    "names": [
+      "阿"
+    ],
+    "prtsEn": "Aak",
+    "prtsId": "char_225_haak",
+    "dictEn": "Aak",
+    "status": "match"
+  },
+  {
+    "charId": "char_230_savage",
+    "zh": "暴行",
+    "names": [
+      "暴行"
+    ],
+    "prtsEn": "Savage",
+    "prtsId": "char_230_savage",
+    "dictEn": null,
+    "status": "missing_in_dict"
+  },
+  {
+    "charId": "char_237_gravel",
+    "zh": "砾",
+    "names": [
+      "砾"
+    ],
+    "prtsEn": "Gravel",
+    "prtsId": "char_237_gravel",
+    "dictEn": "Gravel",
+    "status": "match"
+  },
+  {
+    "charId": "char_243_waaifu",
+    "zh": "槐琥",
+    "names": [
+      "槐琥"
+    ],
+    "prtsEn": "Waai Fu",
+    "prtsId": "char_243_waaifu",
+    "dictEn": null,
+    "status": "missing_in_dict"
+  },
+  {
+    "charId": "char_245_cello",
+    "zh": "塑心",
+    "names": [
+      "塑心"
+    ],
+    "prtsEn": "Virtuosa",
+    "prtsId": "char_245_cello",
+    "dictEn": "Virtuosa",
+    "status": "match"
+  },
+  {
+    "charId": "char_248_mgllan",
+    "zh": "麦哲伦",
+    "names": [
+      "麦哲伦"
+    ],
+    "prtsEn": "Magallan",
+    "prtsId": "char_248_mgllan",
+    "dictEn": "Magallan",
+    "status": "match"
+  },
+  {
+    "charId": "char_249_mlyss",
+    "zh": "缪尔赛思",
+    "names": [
+      "缪尔赛思"
+    ],
+    "prtsEn": "Muelsyse",
+    "prtsId": "char_249_mlyss",
+    "dictEn": "Muelsyse",
+    "status": "match"
+  },
+  {
+    "charId": "char_250_phatom",
+    "zh": "傀影",
+    "names": [
+      "傀影"
+    ],
+    "prtsEn": "Phantom",
+    "prtsId": "char_250_phatom",
+    "dictEn": "Phantom",
+    "status": "match"
+  },
+  {
+    "charId": "char_253_greyy",
+    "zh": "格雷伊",
+    "names": [
+      "格雷伊"
+    ],
+    "prtsEn": "Greyy",
+    "prtsId": "char_253_greyy",
+    "dictEn": "Greyy",
+    "status": "match"
+  },
+  {
+    "charId": "char_254_vodfox",
+    "zh": "巫恋",
+    "names": [
+      "巫恋"
+    ],
+    "prtsEn": "Shamare",
+    "prtsId": "char_254_vodfox",
+    "dictEn": "Shamare",
+    "status": "match"
+  },
+  {
+    "charId": "char_258_podego",
+    "zh": "波登可",
+    "names": [
+      "波登可"
+    ],
+    "prtsEn": "Podenco",
+    "prtsId": "char_258_podego",
+    "dictEn": "Podenco",
+    "status": "match"
+  },
+  {
+    "charId": "char_263_skadi",
+    "zh": "斯卡蒂",
+    "names": [
+      "斯卡蒂"
+    ],
+    "prtsEn": "Skadi",
+    "prtsId": "char_263_skadi",
+    "dictEn": "Skadi",
+    "status": "match"
+  },
+  {
+    "charId": "char_264_f12yin",
+    "zh": "山",
+    "names": [
+      "山"
+    ],
+    "prtsEn": "Mountain",
+    "prtsId": "char_264_f12yin",
+    "dictEn": "Mountain",
+    "status": "match"
+  },
+  {
+    "charId": "char_271_spikes",
+    "zh": "芳汀",
+    "names": [
+      "芳汀"
+    ],
+    "prtsEn": "Arene",
+    "prtsId": "char_271_spikes",
+    "dictEn": null,
+    "status": "missing_in_dict"
+  },
+  {
+    "charId": "char_279_excu",
+    "zh": "送葬人",
+    "names": [
+      "送葬人"
+    ],
+    "prtsEn": "Executor",
+    "prtsId": "char_279_excu",
+    "dictEn": "Executor",
+    "status": "match"
+  },
+  {
+    "charId": "char_290_vigna",
+    "zh": "红豆",
+    "names": [
+      "红豆"
+    ],
+    "prtsEn": "Vigna",
+    "prtsId": "char_290_vigna",
+    "dictEn": "Vigna",
+    "status": "match"
+  },
+  {
+    "charId": "char_291_aglina",
+    "zh": "安洁莉娜",
+    "names": [
+      "安洁莉娜"
+    ],
+    "prtsEn": "Angelina",
+    "prtsId": "char_291_aglina",
+    "dictEn": "Angelina",
+    "status": "match"
+  },
+  {
+    "charId": "char_293_thorns",
+    "zh": "棘刺",
+    "names": [
+      "棘刺"
+    ],
+    "prtsEn": "Thorns",
+    "prtsId": "char_293_thorns",
+    "dictEn": "Thorns",
+    "status": "match"
+  },
+  {
+    "charId": "char_294_ayer",
+    "zh": "断崖",
+    "names": [
+      "断崖"
+    ],
+    "prtsEn": "Ayerscarpe",
+    "prtsId": "char_294_ayer",
+    "dictEn": "Ayerscarpe",
+    "status": "match"
+  },
+  {
+    "charId": "char_300_phenxi",
+    "zh": "菲亚梅塔",
+    "names": [
+      "菲亚梅塔"
+    ],
+    "prtsEn": "Fiammetta",
+    "prtsId": "char_300_phenxi",
+    "dictEn": "Fiammetta",
+    "status": "match"
+  },
+  {
+    "charId": "char_304_zebra",
+    "zh": "暴雨",
+    "names": [
+      "暴雨"
+    ],
+    "prtsEn": "Heavyrain",
+    "prtsId": "char_304_zebra",
+    "dictEn": null,
+    "status": "missing_in_dict"
+  },
+  {
+    "charId": "char_306_leizi",
+    "zh": "惊蛰",
+    "names": [
+      "惊蛰"
+    ],
+    "prtsEn": "Leizi",
+    "prtsId": "char_306_leizi",
+    "dictEn": "Leizi",
+    "status": "match"
+  },
+  {
+    "charId": "char_308_swire",
+    "zh": "诗怀雅",
+    "names": [
+      "诗怀雅"
+    ],
+    "prtsEn": "Swire",
+    "prtsId": "char_308_swire",
+    "dictEn": "Swire",
+    "status": "match"
+  },
+  {
+    "charId": "char_311_mudrok",
+    "zh": "泥岩",
+    "names": [
+      "泥岩"
+    ],
+    "prtsEn": "Mudrock",
+    "prtsId": "char_311_mudrok",
+    "dictEn": "Mudrock",
+    "status": "match"
+  },
+  {
+    "charId": "char_322_lmlee",
+    "zh": "老鲤",
+    "names": [
+      "老鲤"
+    ],
+    "prtsEn": "Lee",
+    "prtsId": "char_322_lmlee",
+    "dictEn": "Lee",
+    "status": "match"
+  },
+  {
+    "charId": "char_337_utage",
+    "zh": "宴",
+    "names": [
+      "宴"
+    ],
+    "prtsEn": "Utage",
+    "prtsId": "char_337_utage",
+    "dictEn": "Utage",
+    "status": "match"
+  },
+  {
+    "charId": "char_340_shwaz",
+    "zh": "黑",
+    "names": [
+      "黑"
+    ],
+    "prtsEn": "Schwarz",
+    "prtsId": "char_340_shwaz",
+    "dictEn": "Schwarz",
+    "status": "match"
+  },
+  {
+    "charId": "char_341_sntlla",
+    "zh": "寒檀",
+    "names": [
+      "寒檀"
+    ],
+    "prtsEn": "Santalla",
+    "prtsId": "char_341_sntlla",
+    "dictEn": "Santalla",
+    "status": "match"
+  },
+  {
+    "charId": "char_344_beewax",
+    "zh": "蜜蜡",
+    "names": [
+      "蜜蜡"
+    ],
+    "prtsEn": "Beeswax",
+    "prtsId": "char_344_beewax",
+    "dictEn": "Beeswax",
+    "status": "match"
+  },
+  {
+    "charId": "char_345_folnic",
+    "zh": "亚叶",
+    "names": [
+      "亚叶"
+    ],
+    "prtsEn": "Folinic",
+    "prtsId": "char_345_folnic",
+    "dictEn": null,
+    "status": "missing_in_dict"
+  },
+  {
+    "charId": "char_348_ceylon",
+    "zh": "锡兰",
+    "names": [
+      "锡兰"
+    ],
+    "prtsEn": "Ceylon",
+    "prtsId": "char_348_ceylon",
+    "dictEn": null,
+    "status": "missing_in_dict"
+  },
+  {
+    "charId": "char_350_surtr",
+    "zh": "史尔特尔",
+    "names": [
+      "史尔特尔"
+    ],
+    "prtsEn": "Surtr",
+    "prtsId": "char_350_surtr",
+    "dictEn": "Surtr",
+    "status": "match"
+  },
+  {
+    "charId": "char_355_ethan",
+    "zh": "伊桑",
+    "names": [
+      "伊桑"
+    ],
+    "prtsEn": "Ethan",
+    "prtsId": "char_355_ethan",
+    "dictEn": null,
+    "status": "missing_in_dict"
+  },
+  {
+    "charId": "char_358_lisa",
+    "zh": "铃兰",
+    "names": [
+      "铃兰"
+    ],
+    "prtsEn": "Suzuran",
+    "prtsId": "char_358_lisa",
+    "dictEn": "Suzuran",
+    "status": "match"
+  },
+  {
+    "charId": "char_362_saga",
+    "zh": "嵯峨",
+    "names": [
+      "嵯峨"
+    ],
+    "prtsEn": "Saga",
+    "prtsId": "char_362_saga",
+    "dictEn": "Saga",
+    "status": "match"
+  },
+  {
+    "charId": "char_373_lionhd",
+    "zh": "莱恩哈特",
+    "names": [
+      "莱恩哈特"
+    ],
+    "prtsEn": "Leonhardt",
+    "prtsId": "char_373_lionhd",
+    "dictEn": "Leonhardt",
+    "status": "match"
+  },
+  {
+    "charId": "char_377_gdglow",
+    "zh": "澄闪",
+    "names": [
+      "澄闪"
+    ],
+    "prtsEn": "Goldenglow",
+    "prtsId": "char_377_gdglow",
+    "dictEn": "Goldenglow",
+    "status": "match"
+  },
+  {
+    "charId": "char_381_bubble",
+    "zh": "泡泡",
+    "names": [
+      "泡泡"
+    ],
+    "prtsEn": "Bubble",
+    "prtsId": "char_381_bubble",
+    "dictEn": "Bubble",
+    "status": "match"
+  },
+  {
+    "charId": "char_388_mint",
+    "zh": "薄绿",
+    "names": [
+      "薄绿"
+    ],
+    "prtsEn": "Mint",
+    "prtsId": "char_388_mint",
+    "dictEn": "Mint",
+    "status": "match"
+  },
+  {
+    "charId": "char_391_rosmon",
+    "zh": "迷迭香",
+    "names": [
+      "迷迭香"
+    ],
+    "prtsEn": "Rosmontis",
+    "prtsId": "char_391_rosmon",
+    "dictEn": "Rosmontis",
+    "status": "match"
+  },
+  {
+    "charId": "char_4004_pudd",
+    "zh": "布丁",
+    "names": [
+      "布丁"
+    ],
+    "prtsEn": "Pudding",
+    "prtsId": "char_4004_pudd",
+    "dictEn": null,
+    "status": "missing_in_dict"
+  },
+  {
+    "charId": "char_4009_irene",
+    "zh": "艾丽妮",
+    "names": [
+      "艾丽妮"
+    ],
+    "prtsEn": "Irene",
+    "prtsId": "char_4009_irene",
+    "dictEn": "Irene",
+    "status": "match"
+  },
+  {
+    "charId": "char_400_weedy",
+    "zh": "温蒂",
+    "names": [
+      "温蒂"
+    ],
+    "prtsEn": "Weedy",
+    "prtsId": "char_400_weedy",
+    "dictEn": "Weedy",
+    "status": "match"
+  },
+  {
+    "charId": "char_4010_etlchi",
+    "zh": "隐德来希",
+    "names": [
+      "隐德来希"
+    ],
+    "prtsEn": "Entelechia",
+    "prtsId": "char_4010_etlchi",
+    "dictEn": "Entelechia",
+    "status": "match"
+  },
+  {
+    "charId": "char_4011_lessng",
+    "zh": "止颂",
+    "names": [
+      "止颂"
+    ],
+    "prtsEn": "Lessing",
+    "prtsId": "char_4011_lessng",
+    "dictEn": "Lessing",
+    "status": "match"
+  },
+  {
+    "charId": "char_4013_kjera",
+    "zh": "耶拉",
+    "names": [
+      "耶拉"
+    ],
+    "prtsEn": "Kjera",
+    "prtsId": "char_4013_kjera",
+    "dictEn": "Kjera",
+    "status": "match"
+  },
+  {
+    "charId": "char_4016_kazema",
+    "zh": "风丸",
+    "names": [
+      "风丸"
+    ],
+    "prtsEn": "Kazemaru",
+    "prtsId": "char_4016_kazema",
+    "dictEn": "Kazemaru",
+    "status": "match"
+  },
+  {
+    "charId": "char_4026_vulpis",
+    "zh": "忍冬",
+    "names": [
+      "忍冬"
+    ],
+    "prtsEn": "Vulpisfoglia",
+    "prtsId": "char_4026_vulpis",
+    "dictEn": "Vulpisfoglia",
+    "status": "match"
+  },
+  {
+    "charId": "char_4027_heyak",
+    "zh": "霍尔海雅",
+    "names": [
+      "霍尔海雅"
+    ],
+    "prtsEn": "Ho'olheyak",
+    "prtsId": "char_4027_heyak",
+    "dictEn": "Ho'olheyak",
+    "status": "match"
+  },
+  {
+    "charId": "char_4036_forcer",
+    "zh": "见行者",
+    "names": [
+      "见行者"
+    ],
+    "prtsEn": "Enforcer",
+    "prtsId": "char_4036_forcer",
+    "dictEn": "Enforcer",
+    "status": "match"
+  },
+  {
+    "charId": "char_4037_demetr",
+    "zh": "贝洛内",
+    "names": [
+      "贝洛内"
+    ],
+    "prtsEn": "Bellone",
+    "prtsId": "char_4037_demetr",
+    "dictEn": "Bellone",
+    "status": "match"
+  },
+  {
+    "charId": "char_4039_horn",
+    "zh": "号角",
+    "names": [
+      "号角"
+    ],
+    "prtsEn": "Horn",
+    "prtsId": "char_4039_horn",
+    "dictEn": "Horn",
+    "status": "match"
+  },
+  {
+    "charId": "char_4040_rockr",
+    "zh": "洛洛",
+    "names": [
+      "洛洛"
+    ],
+    "prtsEn": "Rockrock",
+    "prtsId": "char_4040_rockr",
+    "dictEn": "Rockrock",
+    "status": "match"
+  },
+  {
+    "charId": "char_4042_lumen",
+    "zh": "流明",
+    "names": [
+      "流明"
+    ],
+    "prtsEn": "Lumen",
+    "prtsId": "char_4042_lumen",
+    "dictEn": "Lumen",
+    "status": "match"
+  },
+  {
+    "charId": "char_4045_heidi",
+    "zh": "海蒂",
+    "names": [
+      "海蒂"
+    ],
+    "prtsEn": "Heidi",
+    "prtsId": "char_4045_heidi",
+    "dictEn": null,
+    "status": "missing_in_dict"
+  },
+  {
+    "charId": "char_4046_ebnhlz",
+    "zh": "黑键",
+    "names": [
+      "黑键"
+    ],
+    "prtsEn": "Ebenholz",
+    "prtsId": "char_4046_ebnhlz",
+    "dictEn": "Ebenholz",
+    "status": "match"
+  },
+  {
+    "charId": "char_4048_doroth",
+    "zh": "多萝西",
+    "names": [
+      "多萝西"
+    ],
+    "prtsEn": "Dorothy",
+    "prtsId": "char_4048_doroth",
+    "dictEn": "Dorothy",
+    "status": "match"
+  },
+  {
+    "charId": "char_4051_akkord",
+    "zh": "协律",
+    "names": [
+      "协律"
+    ],
+    "prtsEn": "Akkord",
+    "prtsId": "char_4051_akkord",
+    "dictEn": "Akkord",
+    "status": "match"
+  },
+  {
+    "charId": "char_4054_malist",
+    "zh": "至简",
+    "names": [
+      "至简"
+    ],
+    "prtsEn": "Minimalist",
+    "prtsId": "char_4054_malist",
+    "dictEn": "Minimalist",
+    "status": "match"
+  },
+  {
+    "charId": "char_4055_bgsnow",
+    "zh": "鸿雪",
+    "names": [
+      "鸿雪"
+    ],
+    "prtsEn": "Позёмка",
+    "prtsId": "char_4055_bgsnow",
+    "dictEn": "Pozëmka",
+    "status": "differs"
+  },
+  {
+    "charId": "char_4056_titi",
+    "zh": "缇缇",
+    "names": [
+      "缇缇"
+    ],
+    "prtsEn": "Titi",
+    "prtsId": "char_4056_titi",
+    "dictEn": "Titi",
+    "status": "match"
+  },
+  {
+    "charId": "char_4058_pepe",
+    "zh": "佩佩",
+    "names": [
+      "佩佩"
+    ],
+    "prtsEn": "Pepe",
+    "prtsId": "char_4058_pepe",
+    "dictEn": "Pepe",
+    "status": "match"
+  },
+  {
+    "charId": "char_4064_mlynar",
+    "zh": "玛恩纳",
+    "names": [
+      "玛恩纳"
+    ],
+    "prtsEn": "Młynar",
+    "prtsId": "char_4064_mlynar",
+    "dictEn": "Młynar",
+    "status": "match"
+  },
+  {
+    "charId": "char_4065_judge",
+    "zh": "斥罪",
+    "names": [
+      "斥罪"
+    ],
+    "prtsEn": "Penance",
+    "prtsId": "char_4065_judge",
+    "dictEn": "Penance",
+    "status": "match"
+  },
+  {
+    "charId": "char_4072_ironmn",
+    "zh": "白铁",
+    "names": [
+      "白铁"
+    ],
+    "prtsEn": "Stainless",
+    "prtsId": "char_4072_ironmn",
+    "dictEn": "Stainless",
+    "status": "match"
+  },
+  {
+    "charId": "char_4079_haini",
+    "zh": "海霓",
+    "names": [
+      "海霓"
+    ],
+    "prtsEn": "Lucilla",
+    "prtsId": "char_4079_haini",
+    "dictEn": "Lucilla",
+    "status": "match"
+  },
+  {
+    "charId": "char_4080_lin",
+    "zh": "林",
+    "names": [
+      "林"
+    ],
+    "prtsEn": "Lin",
+    "prtsId": "char_4080_lin",
+    "dictEn": "Lin",
+    "status": "match"
+  },
+  {
+    "charId": "char_4082_qiubai",
+    "zh": "仇白",
+    "names": [
+      "仇白"
+    ],
+    "prtsEn": "Qiubai",
+    "prtsId": "char_4082_qiubai",
+    "dictEn": "Qiubai",
+    "status": "match"
+  },
+  {
+    "charId": "char_4087_ines",
+    "zh": "伊内丝",
+    "names": [
+      "伊内丝"
+    ],
+    "prtsEn": "Ines",
+    "prtsId": "char_4087_ines",
+    "dictEn": "Ines",
+    "status": "match"
+  },
+  {
+    "charId": "char_4088_hodrer",
+    "zh": "赫德雷",
+    "names": [
+      "赫德雷"
+    ],
+    "prtsEn": "Hoederer",
+    "prtsId": "char_4088_hodrer",
+    "dictEn": "Hoederer",
+    "status": "match"
+  },
+  {
+    "charId": "char_4098_vvana",
+    "zh": "薇薇安娜",
+    "names": [
+      "薇薇安娜"
+    ],
+    "prtsEn": "Viviana",
+    "prtsId": "char_4098_vvana",
+    "dictEn": "Viviana",
+    "status": "match"
+  },
+  {
+    "charId": "char_4100_caper",
+    "zh": "跃跃",
+    "names": [
+      "跃跃"
+    ],
+    "prtsEn": "Caper",
+    "prtsId": "char_4100_caper",
+    "dictEn": "Caper",
+    "status": "match"
+  },
+  {
+    "charId": "char_4114_harold",
+    "zh": "哈洛德",
+    "names": [
+      "哈洛德"
+    ],
+    "prtsEn": "Harold",
+    "prtsId": "char_4114_harold",
+    "dictEn": "Harold",
+    "status": "match"
+  },
+  {
+    "charId": "char_4116_blkkgt",
+    "zh": "锏",
+    "names": [
+      "锏"
+    ],
+    "prtsEn": "Degenbrecher",
+    "prtsId": "char_4116_blkkgt",
+    "dictEn": "Degenbrecher",
+    "status": "match"
+  },
+  {
+    "charId": "char_4117_ray",
+    "zh": "莱伊",
+    "names": [
+      "莱伊"
+    ],
+    "prtsEn": "Ray",
+    "prtsId": "char_4117_ray",
+    "dictEn": "Ray",
+    "status": "match"
+  },
+  {
+    "charId": "char_4119_wanqin",
+    "zh": "万顷",
+    "names": [
+      "万顷"
+    ],
+    "prtsEn": "Wanqing",
+    "prtsId": "char_4119_wanqin",
+    "dictEn": null,
+    "status": "missing_in_dict"
+  },
+  {
+    "charId": "char_4121_zuole",
+    "zh": "左乐",
+    "names": [
+      "左乐"
+    ],
+    "prtsEn": "Zuo Le",
+    "prtsId": "char_4121_zuole",
+    "dictEn": "Zuo Le",
+    "status": "match"
+  },
+  {
+    "charId": "char_4122_grabds",
+    "zh": "小满",
+    "names": [
+      "小满"
+    ],
+    "prtsEn": "Grain Buds",
+    "prtsId": "char_4122_grabds",
+    "dictEn": "Grain Buds",
+    "status": "match"
+  },
+  {
+    "charId": "char_4132_ascln",
+    "zh": "阿斯卡纶",
+    "names": [
+      "阿斯卡纶"
+    ],
+    "prtsEn": "Ascalon",
+    "prtsId": "char_4132_ascln",
+    "dictEn": "Ascalon",
+    "status": "match"
+  },
+  {
+    "charId": "char_4133_logos",
+    "zh": "逻各斯",
+    "names": [
+      "逻各斯"
+    ],
+    "prtsEn": "Logos",
+    "prtsId": "char_4133_logos",
+    "dictEn": "Logos",
+    "status": "match"
+  },
+  {
+    "charId": "char_4134_cetsyr",
+    "zh": "魔王",
+    "names": [
+      "魔王"
+    ],
+    "prtsEn": "Civilight Eterna",
+    "prtsId": "char_4134_cetsyr",
+    "dictEn": "Civilight Eterna",
+    "status": "match"
+  },
+  {
+    "charId": "char_4137_udflow",
+    "zh": "深巡",
+    "names": [
+      "深巡"
+    ],
+    "prtsEn": "Underflow",
+    "prtsId": "char_4137_udflow",
+    "dictEn": "Underflow",
+    "status": "match"
+  },
+  {
+    "charId": "char_4138_narant",
+    "zh": "娜仁图亚",
+    "names": [
+      "娜仁图亚"
+    ],
+    "prtsEn": "Narantuya",
+    "prtsId": "char_4138_narant",
+    "dictEn": "Narantuya",
+    "status": "match"
+  },
+  {
+    "charId": "char_4139_papyrs",
+    "zh": "莎草",
+    "names": [
+      "莎草"
+    ],
+    "prtsEn": "Papyrus",
+    "prtsId": "char_4139_papyrs",
+    "dictEn": "Papyrus",
+    "status": "match"
+  },
+  {
+    "charId": "char_4145_ulpia",
+    "zh": "乌尔比安",
+    "names": [
+      "乌尔比安"
+    ],
+    "prtsEn": "Ulpianus",
+    "prtsId": "char_4145_ulpia",
+    "dictEn": "Ulpianus",
+    "status": "match"
+  },
+  {
+    "charId": "char_4146_nymph",
+    "zh": "妮芙",
+    "names": [
+      "妮芙"
+    ],
+    "prtsEn": "Nymph",
+    "prtsId": "char_4146_nymph",
+    "dictEn": "Nymph",
+    "status": "match"
+  },
+  {
+    "charId": "char_4148_philae",
+    "zh": "菲莱",
+    "names": [
+      "菲莱"
+    ],
+    "prtsEn": "Philae",
+    "prtsId": "char_4148_philae",
+    "dictEn": "Philae",
+    "status": "match"
+  },
+  {
+    "charId": "char_4151_tinman",
+    "zh": "锡人",
+    "names": [
+      "锡人"
+    ],
+    "prtsEn": "Tin Man",
+    "prtsId": "char_4151_tinman",
+    "dictEn": "Tin Man",
+    "status": "match"
+  },
+  {
+    "charId": "char_4162_cathy",
+    "zh": "凯瑟琳",
+    "names": [
+      "凯瑟琳"
+    ],
+    "prtsEn": "Catherine",
+    "prtsId": "char_4162_cathy",
+    "dictEn": "Catherine",
+    "status": "match"
+  },
+  {
+    "charId": "char_4163_rosesa",
+    "zh": "瑰盐",
+    "names": [
+      "瑰盐"
+    ],
+    "prtsEn": "Rose Salt",
+    "prtsId": "char_4163_rosesa",
+    "dictEn": "Rose Salt",
+    "status": "match"
+  },
+  {
+    "charId": "char_416_zumama",
+    "zh": "森蚺",
+    "names": [
+      "森蚺"
+    ],
+    "prtsEn": "Eunectes",
+    "prtsId": "char_416_zumama",
+    "dictEn": "Eunectes",
+    "status": "match"
+  },
+  {
+    "charId": "char_4179_monstr",
+    "zh": "Mon3tr",
+    "names": [
+      "Mon3tr"
+    ],
+    "prtsEn": "Mon3tr",
+    "prtsId": "char_4179_monstr",
+    "dictEn": null,
+    "status": "missing_in_dict"
+  },
+  {
+    "charId": "char_4182_oblvns",
+    "zh": "丰川祥子",
+    "names": [
+      "丰川祥子"
+    ],
+    "prtsEn": "Togawa Sakiko",
+    "prtsId": "char_4182_oblvns",
+    "dictEn": null,
+    "status": "missing_in_dict"
+  },
+  {
+    "charId": "char_4191_tippi",
+    "zh": "蒂比",
+    "names": [
+      "蒂比"
+    ],
+    "prtsEn": "Tippi",
+    "prtsId": "char_4191_tippi",
+    "dictEn": "Tippi",
+    "status": "match"
+  },
+  {
+    "charId": "char_4193_lemuen",
+    "zh": "蕾缪安",
+    "names": [
+      "蕾缪安"
+    ],
+    "prtsEn": "Lemuen",
+    "prtsId": "char_4193_lemuen",
+    "dictEn": "Lemuen",
+    "status": "match"
+  },
+  {
+    "charId": "char_4194_rmixer",
+    "zh": "信仰搅拌机",
+    "names": [
+      "信仰搅拌机"
+    ],
+    "prtsEn": "Sankta Miksaparato",
+    "prtsId": "char_4194_rmixer",
+    "dictEn": "Sankta Miksaparato",
+    "status": "match"
+  },
+  {
+    "charId": "char_4195_radian",
+    "zh": "电弧",
+    "names": [
+      "电弧"
+    ],
+    "prtsEn": "Raidian",
+    "prtsId": "char_4195_radian",
+    "dictEn": "Raidian",
+    "status": "match"
+  },
+  {
+    "charId": "char_4196_reckpr",
+    "zh": "录武官",
+    "names": [
+      "录武官"
+    ],
+    "prtsEn": "Record Keeper",
+    "prtsId": "char_4196_reckpr",
+    "dictEn": "Record Keeper",
+    "status": "match"
+  },
+  {
+    "charId": "char_4202_haruka",
+    "zh": "遥",
+    "names": [
+      "遥"
+    ],
+    "prtsEn": "Haruka",
+    "prtsId": "char_4202_haruka",
+    "dictEn": "Haruka",
+    "status": "match"
+  },
+  {
+    "charId": "char_4204_mantra",
+    "zh": "真言",
+    "names": [
+      "真言"
+    ],
+    "prtsEn": "Mantra",
+    "prtsId": "char_4204_mantra",
+    "dictEn": "Mantra",
+    "status": "match"
+  },
+  {
+    "charId": "char_4207_branch",
+    "zh": "折桠",
+    "names": [
+      "折桠"
+    ],
+    "prtsEn": "Веточки",
+    "prtsId": "char_4207_branch",
+    "dictEn": "Vetochki",
+    "status": "differs"
+  },
+  {
+    "charId": "char_420_flamtl",
+    "zh": "焰尾",
+    "names": [
+      "焰尾"
+    ],
+    "prtsEn": "Flametail",
+    "prtsId": "char_420_flamtl",
+    "dictEn": "Flametail",
+    "status": "match"
+  },
+  {
+    "charId": "char_4211_snhunt",
+    "zh": "雪猎",
+    "names": [
+      "雪猎"
+    ],
+    "prtsEn": "Snow Hunter",
+    "prtsId": "char_4211_snhunt",
+    "dictEn": "Snow Hunter",
+    "status": "match"
+  },
+  {
+    "charId": "char_4212_nasti",
+    "zh": "娜斯提",
+    "names": [
+      "娜斯提"
+    ],
+    "prtsEn": "Nasti",
+    "prtsId": "char_4212_nasti",
+    "dictEn": "Nasti",
+    "status": "match"
+  },
+  {
+    "charId": "char_4226_veen",
+    "zh": "维伊",
+    "names": [
+      "维伊"
+    ],
+    "prtsEn": "Вий",
+    "prtsId": "char_4226_veen",
+    "dictEn": null,
+    "status": "missing_in_dict"
+  },
+  {
+    "charId": "char_4228_closur",
+    "zh": "可露希尔",
+    "names": [
+      "可露希尔"
+    ],
+    "prtsEn": "Closure",
+    "prtsId": "char_4228_closur",
+    "dictEn": null,
+    "status": "missing_in_dict"
+  },
+  {
+    "charId": "char_4229_aphris",
+    "zh": "谬因",
+    "names": [
+      "谬因"
+    ],
+    "prtsEn": "Aphrissa",
+    "prtsId": "char_4229_aphris",
+    "dictEn": null,
+    "status": "missing_in_dict"
+  },
+  {
+    "charId": "char_422_aurora",
+    "zh": "极光",
+    "names": [
+      "极光"
+    ],
+    "prtsEn": "Aurora",
+    "prtsId": "char_422_aurora",
+    "dictEn": null,
+    "status": "missing_in_dict"
+  },
+  {
+    "charId": "char_4230_mcnist",
+    "zh": "机械师",
+    "names": [
+      "机械师"
+    ],
+    "prtsEn": "Mechanist",
+    "prtsId": "char_4230_mcnist",
+    "dictEn": null,
+    "status": "missing_in_dict"
+  },
+  {
+    "charId": "char_4231_clemnt",
+    "zh": "克莱门莎",
+    "names": [
+      "克莱门莎"
+    ],
+    "prtsEn": "Clementia",
+    "prtsId": "char_4231_clemnt",
+    "dictEn": "Clementia",
+    "status": "match"
+  },
+  {
+    "charId": "char_4235_thumpy",
+    "zh": "珊比",
+    "names": [
+      "珊比"
+    ],
+    "prtsEn": "Thumpy",
+    "prtsId": "char_4235_thumpy",
+    "dictEn": null,
+    "status": "missing_in_dict"
+  },
+  {
+    "charId": "char_423_blemsh",
+    "zh": "瑕光",
+    "names": [
+      "瑕光"
+    ],
+    "prtsEn": "Blemishine",
+    "prtsId": "char_423_blemsh",
+    "dictEn": "Blemishine",
+    "status": "match"
+  },
+  {
+    "charId": "char_430_fartth",
+    "zh": "远牙",
+    "names": [
+      "远牙"
+    ],
+    "prtsEn": "Fartooth",
+    "prtsId": "char_430_fartth",
+    "dictEn": "Fartooth",
+    "status": "match"
+  },
+  {
+    "charId": "char_431_ashlok",
+    "zh": "灰毫",
+    "names": [
+      "灰毫"
+    ],
+    "prtsEn": "Ashlock",
+    "prtsId": "char_431_ashlok",
+    "dictEn": "Ashlock",
+    "status": "match"
+  },
+  {
+    "charId": "char_437_mizuki",
+    "zh": "水月",
+    "names": [
+      "水月"
+    ],
+    "prtsEn": "Mizuki",
+    "prtsId": "char_437_mizuki",
+    "dictEn": "Mizuki",
+    "status": "match"
+  },
+  {
+    "charId": "char_440_pinecn",
+    "zh": "松果",
+    "names": [
+      "松果"
+    ],
+    "prtsEn": "Pinecone",
+    "prtsId": "char_440_pinecn",
+    "dictEn": "Pinecone",
+    "status": "match"
+  },
+  {
+    "charId": "char_446_aroma",
+    "zh": "阿罗玛",
+    "names": [
+      "阿罗玛"
+    ],
+    "prtsEn": "Aroma",
+    "prtsId": "char_446_aroma",
+    "dictEn": "Aroma",
+    "status": "match"
+  },
+  {
+    "charId": "char_449_glider",
+    "zh": "蜜莓",
+    "names": [
+      "蜜莓"
+    ],
+    "prtsEn": "Honeyberry",
+    "prtsId": "char_449_glider",
+    "dictEn": null,
+    "status": "missing_in_dict"
+  },
+  {
+    "charId": "char_450_necras",
+    "zh": "死芒",
+    "names": [
+      "死芒"
+    ],
+    "prtsEn": "Necrass",
+    "prtsId": "char_450_necras",
+    "dictEn": "Necrass",
+    "status": "match"
+  },
+  {
+    "charId": "char_469_indigo",
+    "zh": "深靛",
+    "names": [
+      "深靛"
+    ],
+    "prtsEn": "Indigo",
+    "prtsId": "char_469_indigo",
+    "dictEn": "Indigo",
+    "status": "match"
+  },
+  {
+    "charId": "char_472_pasngr",
+    "zh": "异客",
+    "names": [
+      "异客"
+    ],
+    "prtsEn": "Passenger",
+    "prtsId": "char_472_pasngr",
+    "dictEn": "Passenger",
+    "status": "match"
+  },
+  {
+    "charId": "char_473_mberry",
+    "zh": "桑葚",
+    "names": [
+      "桑葚"
+    ],
+    "prtsEn": "Mulberry",
+    "prtsId": "char_473_mberry",
+    "dictEn": "Mulberry",
+    "status": "match"
+  },
+  {
+    "charId": "char_474_glady",
+    "zh": "歌蕾蒂娅",
+    "names": [
+      "歌蕾蒂娅"
+    ],
+    "prtsEn": "Gladiia",
+    "prtsId": "char_474_glady",
+    "dictEn": "Gladiia",
+    "status": "match"
+  },
+  {
+    "charId": "char_479_sleach",
+    "zh": "琴柳",
+    "names": [
+      "琴柳"
+    ],
+    "prtsEn": "Saileach",
+    "prtsId": "char_479_sleach",
+    "dictEn": "Saileach",
+    "status": "match"
+  },
+  {
+    "charId": "char_485_pallas",
+    "zh": "帕拉斯",
+    "names": [
+      "帕拉斯"
+    ],
+    "prtsEn": "Pallas",
+    "prtsId": "char_485_pallas",
+    "dictEn": "Pallas",
+    "status": "match"
+  },
+  {
+    "charId": "char_491_humus",
+    "zh": "休谟斯",
+    "names": [
+      "休谟斯"
+    ],
+    "prtsEn": "Humus",
+    "prtsId": "char_491_humus",
+    "dictEn": "Humus",
+    "status": "match"
+  },
+  {
+    "charId": "char_494_vendla",
+    "zh": "刺玫",
+    "names": [
+      "刺玫"
+    ],
+    "prtsEn": "Vendela",
+    "prtsId": "char_494_vendla",
+    "dictEn": "Vendela",
+    "status": "match"
+  },
+  {
+    "charId": "char_496_wildmn",
+    "zh": "野鬃",
+    "names": [
+      "野鬃"
+    ],
+    "prtsEn": "Wild Mane",
+    "prtsId": "char_496_wildmn",
+    "dictEn": "Wild Mane",
+    "status": "match"
+  },
+  {
+    "charId": "char_498_inside",
+    "zh": "隐现",
+    "names": [
+      "隐现"
+    ],
+    "prtsEn": "Insider",
+    "prtsId": "char_498_inside",
+    "dictEn": "Insider",
+    "status": "match"
+  },
+  {
+    "charId": "char_600_cpione",
+    "zh": "预备干员-先锋",
+    "names": [
+      "预备干员-先锋"
+    ],
+    "prtsEn": "Reserve Operator - Vanguard",
+    "prtsId": "char_600_cpione",
+    "dictEn": "Reserve Operator - Vanguard",
+    "status": "match"
+  },
+  {
+    "charId": "char_601_cguard",
+    "zh": "预备干员-近卫",
+    "names": [
+      "预备干员-近卫"
+    ],
+    "prtsEn": "Reserve Operator - Guard",
+    "prtsId": "char_601_cguard",
+    "dictEn": "Reserve Operator - Guard",
+    "status": "match"
+  },
+  {
+    "charId": "char_602_cdfend",
+    "zh": "预备干员-重装",
+    "names": [
+      "预备干员-重装"
+    ],
+    "prtsEn": "Reserve (Defender)",
+    "prtsId": "char_514_rdfend",
+    "dictEn": "Reserve Operator - Defender",
+    "status": "differs"
+  },
+  {
+    "charId": "char_603_csnipe",
+    "zh": "预备干员-狙击",
+    "names": [
+      "预备干员-狙击"
+    ],
+    "prtsEn": "Reserve (Sniper)",
+    "prtsId": "char_507_rsnipe",
+    "dictEn": "Reserve Operator - Sniper",
+    "status": "differs"
+  },
+  {
+    "charId": "char_604_ccast",
+    "zh": "预备干员-术师",
+    "names": [
+      "预备干员-术师"
+    ],
+    "prtsEn": "Reserve (Caster)",
+    "prtsId": "char_505_rcast",
+    "dictEn": "Reserve Operator - Caster",
+    "status": "differs"
+  },
+  {
+    "charId": "char_605_cmedic",
+    "zh": "预备干员-医疗",
+    "names": [
+      "预备干员-医疗"
+    ],
+    "prtsEn": "Reserve Operator - Medic",
+    "prtsId": "char_605_cmedic",
+    "dictEn": "Reserve Operator - Medic",
+    "status": "match"
+  },
+  {
+    "charId": "char_606_csuppo",
+    "zh": "预备干员-辅助",
+    "names": [
+      "预备干员-辅助"
+    ],
+    "prtsEn": "Reserve Operator - Supporter",
+    "prtsId": "char_606_csuppo",
+    "dictEn": "Reserve Operator - Supporter",
+    "status": "match"
+  },
+  {
+    "charId": "char_607_cspec",
+    "zh": "预备干员-特种",
+    "names": [
+      "预备干员-特种"
+    ],
+    "prtsEn": "Reserve Operator - Specialist",
+    "prtsId": "char_607_cspec",
+    "dictEn": "Reserve Operator - Specialist",
+    "status": "match"
+  },
+  {
+    "charId": "char_608_acpion",
+    "zh": "郁金香",
+    "names": [
+      "郁金香"
+    ],
+    "prtsEn": "Tulip",
+    "prtsId": "char_513_apionr",
+    "dictEn": "Tulip",
+    "status": "match"
+  },
+  {
+    "charId": "char_609_acguad",
+    "zh": "Sharp",
+    "names": [
+      "Sharp"
+    ],
+    "prtsEn": "Sharp",
+    "prtsId": "char_508_aguard",
+    "dictEn": null,
+    "status": "missing_in_dict"
+  },
+  {
+    "charId": "char_610_acfend",
+    "zh": "Mechanist",
+    "names": [
+      "Mechanist"
+    ],
+    "prtsEn": "Mechanist",
+    "prtsId": "char_610_acfend",
+    "dictEn": null,
+    "status": "missing_in_dict"
+  },
+  {
+    "charId": "char_611_acnipe",
+    "zh": "Stormeye",
+    "names": [
+      "Stormeye"
+    ],
+    "prtsEn": "Stormeye",
+    "prtsId": "char_511_asnipe",
+    "dictEn": null,
+    "status": "missing_in_dict"
+  },
+  {
+    "charId": "char_612_accast",
+    "zh": "Pith",
+    "names": [
+      "Pith"
+    ],
+    "prtsEn": "Pith",
+    "prtsId": "char_509_acast",
+    "dictEn": null,
+    "status": "missing_in_dict"
+  },
+  {
+    "charId": "char_613_acmedc",
+    "zh": "Touch",
+    "names": [
+      "Touch"
+    ],
+    "prtsEn": "Touch",
+    "prtsId": "char_510_amedic",
+    "dictEn": null,
+    "status": "missing_in_dict"
+  },
+  {
+    "charId": "char_614_acsupo",
+    "zh": "Raidian",
+    "names": [
+      "Raidian"
+    ],
+    "prtsEn": "Raidian",
+    "prtsId": "char_4195_radian",
+    "dictEn": null,
+    "status": "missing_in_dict"
+  },
+  {
+    "charId": "char_615_acspec",
+    "zh": "Misery",
+    "names": [
+      "Misery"
+    ],
+    "prtsEn": "Misery",
+    "prtsId": "char_615_acspec",
+    "dictEn": null,
+    "status": "missing_in_dict"
+  },
+  {
+    "charId": "char_616_pithst",
+    "zh": "盟约·辅助干员",
+    "names": [
+      "盟约·辅助干员"
+    ],
+    "prtsEn": "Alliance/Supportive Opertator",
+    "prtsId": "char_616_pithst",
+    "dictEn": "Alliance/Supportive Operator",
+    "status": "differs"
+  },
+  {
+    "charId": "char_617_sharp2",
+    "zh": "领主·Sharp",
+    "names": [
+      "领主·Sharp"
+    ],
+    "prtsEn": "Lord/Sharp",
+    "prtsId": "char_617_sharp2",
+    "dictEn": "Lord/Sharp",
+    "status": "match"
+  }
+]

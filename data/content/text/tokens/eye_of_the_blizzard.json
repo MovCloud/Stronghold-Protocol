@@ -1,0 +1,32 @@
+{
+ "type": "tokens",
+ "key": "风雪之眼",
+ "canonicalId": "eye_of_the_blizzard",
+ "displayName": "风雪之眼",
+ "enName": "Eye of the Blizzard",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "token_10057_svash2_eagle1",
+   "home": "backups.tokens",
+   "name": "风雪之眼"
+  },
+  "act1autochess": {
+   "officialId": "token_10057_svash2_eagle1",
+   "home": "backups.tokens",
+   "name": "风雪之眼"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "token_10057_svash2_eagle1",
+   "home": "tokens",
+   "name": "风雪之眼"
+  },
+  "act2autochess": {
+   "officialId": "token_10057_svash2_eagle1",
+   "home": "tokens",
+   "name": "风雪之眼"
+  }
+ }
+}

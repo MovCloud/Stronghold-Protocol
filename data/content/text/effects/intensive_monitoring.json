@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "重点监护",
+ "canonicalId": "intensive_monitoring",
+ "displayName": "重点监护",
+ "enName": "Intensive Monitoring",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "aceffect_band_21",
+   "home": "effects",
+   "name": "重点监护"
+  },
+  "act1autochess": {
+   "officialId": "aceffect_band_21",
+   "home": "effects",
+   "name": "重点监护"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "aceffect_band_21",
+   "home": "effects",
+   "name": "重点监护"
+  },
+  "act2autochess": {
+   "officialId": "aceffect_band_21",
+   "home": "effects",
+   "name": "重点监护"
+  }
+ }
+}

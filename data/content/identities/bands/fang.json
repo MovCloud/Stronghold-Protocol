@@ -1,0 +1,27 @@
+{
+ "type": "bands",
+ "key": "芬",
+ "canonicalId": "fang",
+ "displayName": "芬",
+ "enName": "Fang",
+ "pendingName": false,
+ "versions": [
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "fang",
+   "mechanismHash": "7e4971e821ece047424834d5e18915bf469382cab6eff9f69b977f2d83ec9dda",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_fang",
+     "version": "act2autochess",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

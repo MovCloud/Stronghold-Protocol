@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "凋零骑士·悬赏",
+ "canonicalId": "withered_knight_bounty",
+ "displayName": "凋零骑士·悬赏",
+ "enName": "Withered Knight/Bounty",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "enemyeffect_b_6",
+   "home": "effects",
+   "name": "凋零骑士·悬赏"
+  },
+  "act1autochess": {
+   "officialId": "enemyeffect_b_6",
+   "home": "effects",
+   "name": "凋零骑士·悬赏"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "enemyeffect_b_6",
+   "home": "effects",
+   "name": "凋零骑士·悬赏"
+  },
+  "act2autochess": {
+   "officialId": "enemyeffect_b_6",
+   "home": "effects",
+   "name": "凋零骑士·悬赏"
+  }
+ }
+}

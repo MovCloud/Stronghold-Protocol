@@ -1,0 +1,56 @@
+{
+ "type": "effects",
+ "key": "调和",
+ "canonicalId": "harmony",
+ "displayName": "调和",
+ "enName": "Harmony",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "harmony",
+   "mechanismHash": "531f511ec6b96f9c5c91d2623e0078834abaed79197de9aef6b1c8e643bc9a4d",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_mani",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_mani",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_mani",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_mani",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bonds",
+  "key": "调和",
+  "canonicalId": "harmony"
+ }
+}

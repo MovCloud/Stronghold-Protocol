@@ -1,0 +1,63 @@
+{
+ "type": "chess",
+ "key": "char_4196_reckpr",
+ "canonicalId": "record_keeper",
+ "displayName": "录武官",
+ "enName": "Record Keeper",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "record_keeper",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_char_4_15_a",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_4_15_b",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": "chess_char_4_15_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_4_15_a",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_4_15_b",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": "chess_char_4_15_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_5_23_a",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_5_23_b",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": "chess_char_5_23_a"
+    }
+   ]
+  }
+ ]
+}

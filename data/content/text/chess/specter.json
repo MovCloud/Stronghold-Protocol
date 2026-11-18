@@ -1,0 +1,32 @@
+{
+ "type": "chess",
+ "key": "char_143_ghost",
+ "canonicalId": "specter",
+ "displayName": "幽灵鲨",
+ "enName": "Specter",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_char_1_04_a",
+   "home": "chess",
+   "name": "幽灵鲨"
+  },
+  "act1autochess": {
+   "officialId": "chess_char_1_04_a",
+   "home": "chess",
+   "name": "幽灵鲨"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_2_07_a",
+   "home": "chess",
+   "name": "幽灵鲨"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_2_07_a",
+   "home": "chess",
+   "name": "幽灵鲨"
+  }
+ }
+}

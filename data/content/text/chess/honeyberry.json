@@ -1,0 +1,22 @@
+{
+ "type": "chess",
+ "key": "char_449_glider",
+ "canonicalId": "honeyberry",
+ "displayName": "蜜莓",
+ "enName": "Honeyberry",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_char_3_09_a",
+   "home": "chess",
+   "name": "蜜莓"
+  },
+  "act1autochess": {
+   "officialId": "chess_char_3_09_a",
+   "home": "chess",
+   "name": "蜜莓"
+  }
+ }
+}

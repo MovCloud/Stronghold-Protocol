@@ -1,0 +1,22 @@
+{
+ "type": "effects",
+ "key": "御守之力",
+ "canonicalId": "omamori_s_blessing",
+ "displayName": "御守之力",
+ "enName": "Omamori's Blessing",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "aceffect_band_51",
+   "home": "effects",
+   "name": "御守之力"
+  },
+  "act2autochess": {
+   "officialId": "aceffect_band_51",
+   "home": "effects",
+   "name": "御守之力"
+  }
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "type": "effects",
+ "key": "外勤医疗",
+ "canonicalId": "field_medic",
+ "displayName": "外勤医疗",
+ "enName": "Field Medic",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "aceffect_band_61",
+   "home": "effects",
+   "name": "外勤医疗"
+  },
+  "act2autochess": {
+   "officialId": "aceffect_band_61",
+   "home": "effects",
+   "name": "外勤医疗"
+  }
+ }
+}

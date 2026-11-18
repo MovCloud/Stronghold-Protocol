@@ -1,0 +1,49 @@
+{
+ "type": "chess",
+ "key": "char_496_wildmn",
+ "canonicalId": "wild_mane",
+ "displayName": "野鬃",
+ "enName": "Wild Mane",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "wild_mane",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_char_1_19_a",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_1_19_b",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": "chess_char_1_19_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_1_19_a",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_1_19_b",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": "chess_char_1_19_a"
+    }
+   ]
+  }
+ ]
+}

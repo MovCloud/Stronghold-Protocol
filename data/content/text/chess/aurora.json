@@ -1,0 +1,22 @@
+{
+ "type": "chess",
+ "key": "char_422_aurora",
+ "canonicalId": "aurora",
+ "displayName": "极光",
+ "enName": "Aurora",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_char_3_02_a",
+   "home": "chess",
+   "name": "极光"
+  },
+  "act1autochess": {
+   "officialId": "chess_char_3_02_a",
+   "home": "chess",
+   "name": "极光"
+  }
+ }
+}

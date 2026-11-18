@@ -1,0 +1,52 @@
+{
+ "type": "effects",
+ "key": "财富",
+ "canonicalId": "wealth",
+ "displayName": "财富",
+ "enName": "Wealth",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "wealth",
+   "mechanismHash": "c213d4db6592945b141bbfad7b73e7282286919b98087359528ffc2598e6f5c4",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "allybuff_select_3",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "allybuff_select_3",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "allybuff_select_3",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "allybuff_select_3",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": null
+}

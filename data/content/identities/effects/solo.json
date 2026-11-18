@@ -1,0 +1,40 @@
+{
+ "type": "effects",
+ "key": "独行",
+ "canonicalId": "solo",
+ "displayName": "独行",
+ "enName": "Solo",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "solo",
+   "mechanismHash": "74bcebfb104bf73a94f63fab3efe8bcc1f1e8c152b17b229a9a72276ecc5093d",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_solo",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_solo",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bonds",
+  "key": "独行",
+  "canonicalId": "solo"
+ }
+}

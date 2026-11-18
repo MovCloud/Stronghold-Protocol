@@ -1,0 +1,32 @@
+{
+ "type": "bands",
+ "key": "大帝",
+ "canonicalId": "emperor",
+ "displayName": "大帝",
+ "enName": "Emperor",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "band_emperor",
+   "home": "bands",
+   "name": "大帝"
+  },
+  "act1autochess": {
+   "officialId": "band_emperor",
+   "home": "bands",
+   "name": "大帝"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "band_emperor",
+   "home": "bands",
+   "name": "大帝"
+  },
+  "act2autochess": {
+   "officialId": "band_emperor",
+   "home": "bands",
+   "name": "大帝"
+  }
+ }
+}

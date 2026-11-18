@@ -1,0 +1,27 @@
+{
+ "type": "bands",
+ "key": "夕",
+ "canonicalId": "dusk",
+ "displayName": "夕",
+ "enName": "Dusk",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess": {
+   "officialId": "band_dusk",
+   "home": "bands",
+   "name": "夕"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "band_dusk",
+   "home": "bands",
+   "name": "夕"
+  },
+  "act2autochess": {
+   "officialId": "band_dusk",
+   "home": "bands",
+   "name": "夕"
+  }
+ }
+}

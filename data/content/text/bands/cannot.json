@@ -1,0 +1,27 @@
+{
+ "type": "bands",
+ "key": "坎诺特",
+ "canonicalId": "cannot",
+ "displayName": "坎诺特",
+ "enName": "Cannot",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess": {
+   "officialId": "band_cannot",
+   "home": "bands",
+   "name": "坎诺特"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "band_cannot",
+   "home": "bands",
+   "name": "坎诺特"
+  },
+  "act2autochess": {
+   "officialId": "band_cannot",
+   "home": "bands",
+   "name": "坎诺特"
+  }
+ }
+}

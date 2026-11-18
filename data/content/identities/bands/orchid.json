@@ -1,0 +1,51 @@
+{
+ "type": "bands",
+ "key": "梓兰",
+ "canonicalId": "orchid",
+ "displayName": "梓兰",
+ "enName": "Orchid",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "orchid",
+   "mechanismHash": "73374bffb70d4b92fe61c0adf2ecfcd8e439c12b730dc47513004226a88a1497",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_orchid",
+     "version": "act1autochess-v1_1",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_orchid",
+     "version": "act1autochess",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_orchid",
+     "version": "act2autochess-v2_1",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_orchid",
+     "version": "act2autochess",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

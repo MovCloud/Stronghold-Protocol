@@ -1,0 +1,22 @@
+{
+ "type": "chess",
+ "key": "char_4045_heidi",
+ "canonicalId": "heidi",
+ "displayName": "海蒂",
+ "enName": "Heidi",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_char_3_08_a",
+   "home": "chess",
+   "name": "海蒂"
+  },
+  "act1autochess": {
+   "officialId": "chess_char_3_08_a",
+   "home": "chess",
+   "name": "海蒂"
+  }
+ }
+}

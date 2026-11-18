@@ -1,0 +1,79 @@
+{
+ "type": "items",
+ "key": "人事部文档",
+ "canonicalId": "hr_file",
+ "displayName": "人事部文档",
+ "enName": "HR File",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "hr_file",
+   "mechanismHash": "70b7f41da9730dd255232d1bafbead0c06da15ff7b5ddf02d00abe4b993886b4",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_item_6_07_e_a",
+     "version": "act1autochess-v1_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_6_07_e_b",
+     "version": "act1autochess-v1_1",
+     "home": "items",
+     "base": "chess_item_6_07_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_6_07_e_a",
+     "version": "act1autochess",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_6_07_e_b",
+     "version": "act1autochess",
+     "home": "items",
+     "base": "chess_item_6_07_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_6_08_e_a",
+     "version": "act2autochess-v2_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_6_08_e_b",
+     "version": "act2autochess-v2_1",
+     "home": "items",
+     "base": "chess_item_6_08_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_6_08_e_a",
+     "version": "act2autochess",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_6_08_e_b",
+     "version": "act2autochess",
+     "home": "items",
+     "base": "chess_item_6_08_e_a"
+    }
+   ]
+  }
+ ]
+}

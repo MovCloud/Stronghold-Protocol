@@ -1,0 +1,32 @@
+{
+ "type": "chess",
+ "key": "char_2026_yu",
+ "canonicalId": "yu",
+ "displayName": "余",
+ "enName": "Yu",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_char_6_03_a",
+   "home": "chess",
+   "name": "余"
+  },
+  "act1autochess": {
+   "officialId": "chess_char_6_03_a",
+   "home": "chess",
+   "name": "余"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_6_03_a",
+   "home": "chess",
+   "name": "余"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_6_03_a",
+   "home": "chess",
+   "name": "余"
+  }
+ }
+}

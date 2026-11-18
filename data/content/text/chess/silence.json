@@ -1,0 +1,32 @@
+{
+ "type": "chess",
+ "key": "char_108_silent",
+ "canonicalId": "silence",
+ "displayName": "赫默",
+ "enName": "Silence",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_char_2_02_a",
+   "home": "chess",
+   "name": "赫默"
+  },
+  "act1autochess": {
+   "officialId": "chess_char_2_02_a",
+   "home": "chess",
+   "name": "赫默"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_2_02_a",
+   "home": "chess",
+   "name": "赫默"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_2_02_a",
+   "home": "chess",
+   "name": "赫默"
+  }
+ }
+}

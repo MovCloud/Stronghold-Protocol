@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "突袭手雷",
+ "canonicalId": "raid_grenade",
+ "displayName": "突袭手雷",
+ "enName": "Raid Grenade",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "eff_acarm064",
+   "home": "effects",
+   "name": "突袭手雷"
+  },
+  "act1autochess": {
+   "officialId": "eff_acarm064",
+   "home": "effects",
+   "name": "突袭手雷"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "eff_acarm064",
+   "home": "effects",
+   "name": "突袭手雷"
+  },
+  "act2autochess": {
+   "officialId": "eff_acarm064",
+   "home": "effects",
+   "name": "突袭手雷"
+  }
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "type": "tokens",
+ "key": "诅咒娃娃",
+ "canonicalId": "cursed_doll",
+ "displayName": "诅咒娃娃",
+ "enName": "Cursed Doll",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "token_10006_vodfox_doll",
+   "home": "tokens",
+   "name": "诅咒娃娃"
+  },
+  "act2autochess": {
+   "officialId": "token_10006_vodfox_doll",
+   "home": "tokens",
+   "name": "诅咒娃娃"
+  }
+ }
+}

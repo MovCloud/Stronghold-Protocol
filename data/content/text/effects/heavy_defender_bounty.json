@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "重装防御者·悬赏",
+ "canonicalId": "heavy_defender_bounty",
+ "displayName": "重装防御者·悬赏",
+ "enName": "Heavy Defender/Bounty",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "enemyeffect_3_4_e",
+   "home": "effects",
+   "name": "重装防御者·悬赏"
+  },
+  "act1autochess": {
+   "officialId": "enemyeffect_3_4_e",
+   "home": "effects",
+   "name": "重装防御者·悬赏"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "enemyeffect_3_4_e",
+   "home": "effects",
+   "name": "重装防御者·悬赏"
+  },
+  "act2autochess": {
+   "officialId": "enemyeffect_3_4_e",
+   "home": "effects",
+   "name": "重装防御者·悬赏"
+  }
+ }
+}

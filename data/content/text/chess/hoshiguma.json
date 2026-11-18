@@ -1,0 +1,22 @@
+{
+ "type": "chess",
+ "key": "char_136_hsguma",
+ "canonicalId": "hoshiguma",
+ "displayName": "星熊",
+ "enName": "Hoshiguma",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_4_17_a",
+   "home": "chess",
+   "name": "星熊"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_4_17_a",
+   "home": "chess",
+   "name": "星熊"
+  }
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "type": "items",
+ "key": "催泪瓦斯",
+ "canonicalId": "teargas_can",
+ "displayName": "催泪瓦斯",
+ "enName": "Teargas Can",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "teargas_can",
+   "mechanismHash": "522d991d763a0eb3086929db4bc4e992f1c31bea697815593425c08ac2148211",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_item_4_01_e_a",
+     "version": "act1autochess-v1_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_4_01_e_b",
+     "version": "act1autochess-v1_1",
+     "home": "items",
+     "base": "chess_item_4_01_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_4_01_e_a",
+     "version": "act1autochess",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_4_01_e_b",
+     "version": "act1autochess",
+     "home": "items",
+     "base": "chess_item_4_01_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_5_01_e_a",
+     "version": "act2autochess-v2_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_5_01_e_b",
+     "version": "act2autochess-v2_1",
+     "home": "items",
+     "base": "chess_item_5_01_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_5_01_e_a",
+     "version": "act2autochess",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_5_01_e_b",
+     "version": "act2autochess",
+     "home": "items",
+     "base": "chess_item_5_01_e_a"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "type": "chess",
+ "key": "char_1014_nearl2",
+ "canonicalId": "nearl_the_radiant_knight",
+ "displayName": "耀骑士临光",
+ "enName": "Nearl the Radiant Knight",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_6_17_a",
+   "home": "chess",
+   "name": "耀骑士临光"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_6_17_a",
+   "home": "chess",
+   "name": "耀骑士临光"
+  }
+ }
+}

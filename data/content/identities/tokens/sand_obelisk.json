@@ -1,0 +1,35 @@
+{
+ "type": "tokens",
+ "key": "沙之碑",
+ "canonicalId": "sand_obelisk",
+ "displayName": "沙之碑",
+ "enName": "Sand Obelisk",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "sand_obelisk",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "token_10011_beewax_oblisk",
+     "version": "act2autochess-v2_1",
+     "home": "tokens",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "token_10011_beewax_oblisk",
+     "version": "act2autochess",
+     "home": "tokens",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

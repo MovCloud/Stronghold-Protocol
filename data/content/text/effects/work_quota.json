@@ -1,0 +1,22 @@
+{
+ "type": "effects",
+ "key": "业务指标",
+ "canonicalId": "work_quota",
+ "displayName": "业务指标",
+ "enName": "Work Quota",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "aceffect_band_58",
+   "home": "effects",
+   "name": "业务指标"
+  },
+  "act2autochess": {
+   "officialId": "aceffect_band_58",
+   "home": "effects",
+   "name": "业务指标"
+  }
+ }
+}

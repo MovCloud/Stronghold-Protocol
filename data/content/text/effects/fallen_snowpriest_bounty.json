@@ -1,0 +1,22 @@
+{
+ "type": "effects",
+ "key": "陷落雪祀·悬赏",
+ "canonicalId": "fallen_snowpriest_bounty",
+ "displayName": "陷落雪祀·悬赏",
+ "enName": "Fallen Snowpriest/Bounty",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "enemyeffect_b_23",
+   "home": "effects",
+   "name": "陷落雪祀·悬赏"
+  },
+  "act2autochess": {
+   "officialId": "enemyeffect_b_23",
+   "home": "effects",
+   "name": "陷落雪祀·悬赏"
+  }
+ }
+}

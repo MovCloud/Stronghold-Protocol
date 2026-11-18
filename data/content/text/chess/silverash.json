@@ -1,0 +1,27 @@
+{
+ "type": "chess",
+ "key": "char_172_svrash",
+ "canonicalId": "silverash",
+ "displayName": "银灰",
+ "enName": "SilverAsh",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_char_5_14_a",
+   "home": "chess",
+   "name": "银灰"
+  },
+  "act1autochess": {
+   "officialId": "chess_char_5_14_a",
+   "home": "chess",
+   "name": "银灰"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_4_22_a",
+   "home": "chess",
+   "name": "银灰"
+  }
+ }
+}

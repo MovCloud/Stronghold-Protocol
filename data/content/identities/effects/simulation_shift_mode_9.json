@@ -1,0 +1,52 @@
+{
+ "type": "effects",
+ "key": "模拟战场演变·模式九",
+ "canonicalId": "simulation_shift_mode_9",
+ "displayName": "模拟战场演变·模式九",
+ "enName": "Simulation Shift/Mode 9",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "simulation_shift_mode_9",
+   "mechanismHash": "7e877f4fea4031ee8f4c4f2ef69d3b5bf97a57896b83e1b3a790c7f57fa65644",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "map_m07_1",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "map_m07_1",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "map_m07_1",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "map_m07_1",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": null
+}

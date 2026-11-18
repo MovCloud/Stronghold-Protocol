@@ -1,0 +1,22 @@
+{
+ "type": "bands",
+ "key": "森蚺",
+ "canonicalId": "eunectes",
+ "displayName": "森蚺",
+ "enName": "Eunectes",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "band_zumama",
+   "home": "bands",
+   "name": "森蚺"
+  },
+  "act1autochess": {
+   "officialId": "band_zumama",
+   "home": "bands",
+   "name": "森蚺"
+  }
+ }
+}

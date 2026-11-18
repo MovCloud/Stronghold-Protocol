@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "调和",
+ "canonicalId": "harmony",
+ "displayName": "调和",
+ "enName": "Harmony",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "bondeffect_mani",
+   "home": "effects",
+   "name": "调和"
+  },
+  "act1autochess": {
+   "officialId": "bondeffect_mani",
+   "home": "effects",
+   "name": "调和"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "bondeffect_mani",
+   "home": "effects",
+   "name": "调和"
+  },
+  "act2autochess": {
+   "officialId": "bondeffect_mani",
+   "home": "effects",
+   "name": "调和"
+  }
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "type": "chess",
+ "key": "char_4119_wanqin",
+ "canonicalId": "wanqing",
+ "displayName": "万顷",
+ "enName": "Wanqing",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_char_2_04_a",
+   "home": "chess",
+   "name": "万顷"
+  },
+  "act1autochess": {
+   "officialId": "chess_char_2_04_a",
+   "home": "chess",
+   "name": "万顷"
+  }
+ }
+}

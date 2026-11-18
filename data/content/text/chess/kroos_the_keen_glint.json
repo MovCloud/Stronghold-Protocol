@@ -1,0 +1,32 @@
+{
+ "type": "chess",
+ "key": "char_1021_kroos2",
+ "canonicalId": "kroos_the_keen_glint",
+ "displayName": "寒芒克洛丝",
+ "enName": "Kroos the Keen Glint",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_char_4_06_a",
+   "home": "chess",
+   "name": "寒芒克洛丝"
+  },
+  "act1autochess": {
+   "officialId": "chess_char_4_06_a",
+   "home": "chess",
+   "name": "寒芒克洛丝"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_4_06_a",
+   "home": "chess",
+   "name": "寒芒克洛丝"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_4_06_a",
+   "home": "chess",
+   "name": "寒芒克洛丝"
+  }
+ }
+}

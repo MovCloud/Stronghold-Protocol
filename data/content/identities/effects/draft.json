@@ -1,0 +1,52 @@
+{
+ "type": "effects",
+ "key": "征召",
+ "canonicalId": "draft",
+ "displayName": "征召",
+ "enName": "Draft",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "draft",
+   "mechanismHash": "68d62d04b4c3d21a479b69000ceb7696cff269a2f82dfbd15a0d534a2d41e5ec",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "allybuff_select_14",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "allybuff_select_14",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "allybuff_select_14",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "allybuff_select_14",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": null
+}

@@ -1,0 +1,22 @@
+{
+ "type": "chess",
+ "key": "char_381_bubble",
+ "canonicalId": "bubble",
+ "displayName": "泡泡",
+ "enName": "Bubble",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_2_08_a",
+   "home": "chess",
+   "name": "泡泡"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_2_08_a",
+   "home": "chess",
+   "name": "泡泡"
+  }
+ }
+}

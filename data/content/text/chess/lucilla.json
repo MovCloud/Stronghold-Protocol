@@ -1,0 +1,22 @@
+{
+ "type": "chess",
+ "key": "char_4079_haini",
+ "canonicalId": "lucilla",
+ "displayName": "海霓",
+ "enName": "Lucilla",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_3_09_a",
+   "home": "chess",
+   "name": "海霓"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_3_09_a",
+   "home": "chess",
+   "name": "海霓"
+  }
+ }
+}

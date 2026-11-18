@@ -1,0 +1,36 @@
+{
+ "type": "effects",
+ "key": "“巨大的丑东西”·悬赏",
+ "canonicalId": "the_big_ugly_thing_bounty",
+ "displayName": "“巨大的丑东西”·悬赏",
+ "enName": "'The Big Ugly Thing'/Bounty",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "the_big_ugly_thing_bounty",
+   "mechanismHash": "101279705b8ade85823329d3be9f26ac9982aee58e519389dbb2d34f8ee1a5f8",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "enemyeffect_b_20",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "enemyeffect_b_20",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": null
+}

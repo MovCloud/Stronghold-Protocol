@@ -1,0 +1,32 @@
+{
+ "type": "chess",
+ "key": "char_311_mudrok",
+ "canonicalId": "mudrock",
+ "displayName": "泥岩",
+ "enName": "Mudrock",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_char_6_16_a",
+   "home": "chess",
+   "name": "泥岩"
+  },
+  "act1autochess": {
+   "officialId": "chess_char_6_16_a",
+   "home": "chess",
+   "name": "泥岩"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_4_18_a",
+   "home": "chess",
+   "name": "泥岩"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_4_18_a",
+   "home": "chess",
+   "name": "泥岩"
+  }
+ }
+}

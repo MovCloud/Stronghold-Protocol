@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "迷路的巨像·悬赏",
+ "canonicalId": "lost_colossus_bounty",
+ "displayName": "迷路的巨像·悬赏",
+ "enName": "Lost Colossus/Bounty",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "enemyeffect_b_18",
+   "home": "effects",
+   "name": "迷路的巨像·悬赏"
+  },
+  "act1autochess": {
+   "officialId": "enemyeffect_b_18",
+   "home": "effects",
+   "name": "迷路的巨像·悬赏"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "enemyeffect_b_18",
+   "home": "effects",
+   "name": "迷路的巨像·悬赏"
+  },
+  "act2autochess": {
+   "officialId": "enemyeffect_b_18",
+   "home": "effects",
+   "name": "迷路的巨像·悬赏"
+  }
+ }
+}

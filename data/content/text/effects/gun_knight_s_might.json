@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "铳骑之威",
+ "canonicalId": "gun_knight_s_might",
+ "displayName": "铳骑之威",
+ "enName": "Gun-Knight's Might",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "eff_acarm076",
+   "home": "effects",
+   "name": "铳骑之威"
+  },
+  "act1autochess": {
+   "officialId": "eff_acarm076",
+   "home": "effects",
+   "name": "铳骑之威"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "eff_acarm076",
+   "home": "effects",
+   "name": "铳骑之威"
+  },
+  "act2autochess": {
+   "officialId": "eff_acarm076",
+   "home": "effects",
+   "name": "铳骑之威"
+  }
+ }
+}

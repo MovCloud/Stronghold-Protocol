@@ -1,0 +1,58 @@
+{
+ "type": "bands",
+ "key": "阿米娅",
+ "canonicalId": "amiya",
+ "displayName": "阿米娅",
+ "enName": "Amiya",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "amiya",
+   "mechanismHash": "de39a4c864afbddd206304ce8a8b943930fd473631789610a0eb9d9f04fa23e9",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_amiya",
+     "version": "act1autochess-v1_1",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_amiya",
+     "version": "act1autochess",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  },
+  {
+   "suffix": "_v2",
+   "canonicalId": "amiya_v2",
+   "mechanismHash": "90516044b94c03c004a0e3c5dedd63e39ff7636253892c930f4eee4fbe13f201",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_amiya",
+     "version": "act2autochess-v2_1",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_amiya",
+     "version": "act2autochess",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

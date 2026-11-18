@@ -1,0 +1,40 @@
+{
+ "type": "effects",
+ "key": "九流之缘",
+ "canonicalId": "streetwise_ties",
+ "displayName": "九流之缘",
+ "enName": "Streetwise Ties",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "streetwise_ties",
+   "mechanismHash": "84d3e73c5dc99c7fc5b0700fd01a20d323b0080e257868867f1c69760afc5304",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_56",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_56",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bands",
+  "key": "松桐",
+  "canonicalId": "matsukiri"
+ }
+}

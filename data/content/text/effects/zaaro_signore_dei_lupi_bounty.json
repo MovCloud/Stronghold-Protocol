@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "扎罗，“狼之主”·悬赏",
+ "canonicalId": "zaaro_signore_dei_lupi_bounty",
+ "displayName": "扎罗，“狼之主”·悬赏",
+ "enName": "Zaaro, Signore dei Lupi/Bounty",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "enemyeffect_b_16",
+   "home": "effects",
+   "name": "扎罗，“狼之主”·悬赏"
+  },
+  "act1autochess": {
+   "officialId": "enemyeffect_b_16",
+   "home": "effects",
+   "name": "扎罗，“狼之主”·悬赏"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "enemyeffect_b_16",
+   "home": "effects",
+   "name": "扎罗，“狼之主”·悬赏"
+  },
+  "act2autochess": {
+   "officialId": "enemyeffect_b_16",
+   "home": "effects",
+   "name": "扎罗，“狼之主”·悬赏"
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "type": "chess",
+ "key": "char_237_gravel",
+ "canonicalId": "gravel",
+ "displayName": "砾",
+ "enName": "Gravel",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_char_2_12_a",
+   "home": "chess",
+   "name": "砾"
+  },
+  "act1autochess": {
+   "officialId": "chess_char_2_12_a",
+   "home": "chess",
+   "name": "砾"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_2_12_a",
+   "home": "chess",
+   "name": "砾"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_2_12_a",
+   "home": "chess",
+   "name": "砾"
+  }
+ }
+}

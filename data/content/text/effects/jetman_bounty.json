@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "喷气人·悬赏",
+ "canonicalId": "jetman_bounty",
+ "displayName": "喷气人·悬赏",
+ "enName": "Jetman/Bounty",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "enemyeffect_b_8",
+   "home": "effects",
+   "name": "喷气人·悬赏"
+  },
+  "act1autochess": {
+   "officialId": "enemyeffect_b_8",
+   "home": "effects",
+   "name": "喷气人·悬赏"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "enemyeffect_b_8",
+   "home": "effects",
+   "name": "喷气人·悬赏"
+  },
+  "act2autochess": {
+   "officialId": "enemyeffect_b_8",
+   "home": "effects",
+   "name": "喷气人·悬赏"
+  }
+ }
+}

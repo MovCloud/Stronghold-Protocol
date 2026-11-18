@@ -1,0 +1,32 @@
+{
+ "type": "tokens",
+ "key": "香槟炸弹",
+ "canonicalId": "champagne_bomb",
+ "displayName": "香槟炸弹",
+ "enName": "Champagne Bomb",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "token_10031_swire2_gdtrap",
+   "home": "tokens",
+   "name": "香槟炸弹"
+  },
+  "act1autochess": {
+   "officialId": "token_10031_swire2_gdtrap",
+   "home": "tokens",
+   "name": "香槟炸弹"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "token_10031_swire2_gdtrap",
+   "home": "tokens",
+   "name": "香槟炸弹"
+  },
+  "act2autochess": {
+   "officialId": "token_10031_swire2_gdtrap",
+   "home": "tokens",
+   "name": "香槟炸弹"
+  }
+ }
+}

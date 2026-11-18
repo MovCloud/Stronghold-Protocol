@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "悬赏·损伤II",
+ "canonicalId": "bounty_injury_ii",
+ "displayName": "悬赏·损伤II",
+ "enName": "Bounty/Injury II",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "enemyeffect_12_5",
+   "home": "effects",
+   "name": "悬赏·损伤II"
+  },
+  "act1autochess": {
+   "officialId": "enemyeffect_12_5",
+   "home": "effects",
+   "name": "悬赏·损伤II"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "enemyeffect_12_5",
+   "home": "effects",
+   "name": "悬赏·损伤II"
+  },
+  "act2autochess": {
+   "officialId": "enemyeffect_12_5",
+   "home": "effects",
+   "name": "悬赏·损伤II"
+  }
+ }
+}

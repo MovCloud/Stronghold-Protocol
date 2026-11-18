@@ -1,0 +1,63 @@
+{
+ "type": "chess",
+ "key": "char_4146_nymph",
+ "canonicalId": "nymph",
+ "displayName": "妮芙",
+ "enName": "Nymph",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "nymph",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_char_6_10_a",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_6_10_b",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": "chess_char_6_10_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_5_22_a",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_5_22_b",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": "chess_char_5_22_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_6_10_a",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_6_10_b",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": "chess_char_6_10_a"
+    }
+   ]
+  }
+ ]
+}

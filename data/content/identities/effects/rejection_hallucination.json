@@ -1,0 +1,52 @@
+{
+ "type": "effects",
+ "key": "排斥：致幻",
+ "canonicalId": "rejection_hallucination",
+ "displayName": "排斥：致幻",
+ "enName": "Rejection: Hallucination",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "rejection_hallucination",
+   "mechanismHash": "3c2de21716719b40f1c0dd47d199d538d4aaa7796a4eead35d395fda6e3d503f",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "enemydebuff_select_3",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "enemydebuff_select_3",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "enemydebuff_select_3",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "enemydebuff_select_3",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": null
+}

@@ -1,0 +1,22 @@
+{
+ "type": "effects",
+ "key": "随身身份牌",
+ "canonicalId": "identification_device",
+ "displayName": "随身身份牌",
+ "enName": "Identification Device",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "eff_acarm124",
+   "home": "effects",
+   "name": "随身身份牌"
+  },
+  "act2autochess": {
+   "officialId": "eff_acarm124",
+   "home": "effects",
+   "name": "随身身份牌"
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "元核孽生者·悬赏",
+ "canonicalId": "nucleic_maleficient_bounty",
+ "displayName": "元核孽生者·悬赏",
+ "enName": "Nucleic Maleficient/Bounty",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "enemyeffect_3_3",
+   "home": "effects",
+   "name": "元核孽生者·悬赏"
+  },
+  "act1autochess": {
+   "officialId": "enemyeffect_3_3",
+   "home": "effects",
+   "name": "元核孽生者·悬赏"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "enemyeffect_3_3",
+   "home": "effects",
+   "name": "元核孽生者·悬赏"
+  },
+  "act2autochess": {
+   "officialId": "enemyeffect_3_3",
+   "home": "effects",
+   "name": "元核孽生者·悬赏"
+  }
+ }
+}

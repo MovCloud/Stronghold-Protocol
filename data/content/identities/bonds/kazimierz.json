@@ -1,0 +1,35 @@
+{
+ "type": "bonds",
+ "key": "卡西米尔",
+ "canonicalId": "kazimierz",
+ "displayName": "卡西米尔",
+ "enName": "Kazimierz",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "kazimierz",
+   "mechanismHash": "6dd65214bd5b7981d2b52fa97df1aadd3b17876da7f0c301f5d8b19337977a26",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "kazimierzShip",
+     "version": "act2autochess-v2_1",
+     "home": "bonds",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "kazimierzShip",
+     "version": "act2autochess",
+     "home": "bonds",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "type": "effects",
+ "key": "博学多通",
+ "canonicalId": "erudite_and_versatile",
+ "displayName": "博学多通",
+ "enName": "Erudite and Versatile",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "erudite_and_versatile",
+   "mechanismHash": "7c9a1f625a9105d822c053e4237e6c52605b6cb4f3948132cdd7787e3a193c99",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_29",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_29",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_29",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_29",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bands",
+  "key": "佩佩",
+  "canonicalId": "pepe"
+ }
+}

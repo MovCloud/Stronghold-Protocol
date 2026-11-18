@@ -1,0 +1,40 @@
+{
+ "type": "effects",
+ "key": "业务指标",
+ "canonicalId": "work_quota",
+ "displayName": "业务指标",
+ "enName": "Work Quota",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "work_quota",
+   "mechanismHash": "ac96d8c29e989f48a3656c6acc369303f94b3070901fc083188eedf61b3ddced",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_58",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_58",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bands",
+  "key": "玛恩纳",
+  "canonicalId": "m_ynar"
+ }
+}

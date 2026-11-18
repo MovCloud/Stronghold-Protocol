@@ -1,0 +1,27 @@
+{
+ "type": "bands",
+ "key": "陈",
+ "canonicalId": "ch_en",
+ "displayName": "陈",
+ "enName": "Ch'en",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess": {
+   "officialId": "band_chen",
+   "home": "bands",
+   "name": "陈"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "band_chen",
+   "home": "bands",
+   "name": "陈"
+  },
+  "act2autochess": {
+   "officialId": "band_chen",
+   "home": "bands",
+   "name": "陈"
+  }
+ }
+}

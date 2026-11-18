@@ -1,0 +1,49 @@
+{
+ "type": "chess",
+ "key": "char_145_prove",
+ "canonicalId": "provence",
+ "displayName": "普罗旺斯",
+ "enName": "Provence",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "provence",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_char_1_07_a",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_1_07_b",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": "chess_char_1_07_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_1_07_a",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_1_07_b",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": "chess_char_1_07_a"
+    }
+   ]
+  }
+ ]
+}

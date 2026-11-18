@@ -1,0 +1,86 @@
+{
+ "type": "items",
+ "key": "伪装服",
+ "canonicalId": "disguise_outfit",
+ "displayName": "伪装服",
+ "enName": "Disguise Outfit",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "disguise_outfit",
+   "mechanismHash": "09010d70435f6d5d2d54f35ea2fd9467bf861af3b43aaa29514c2ccd52fb48a2",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_item_3_05_e_a",
+     "version": "act1autochess-v1_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_3_05_e_b",
+     "version": "act1autochess-v1_1",
+     "home": "items",
+     "base": "chess_item_3_05_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_3_05_e_a",
+     "version": "act1autochess",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_3_05_e_b",
+     "version": "act1autochess",
+     "home": "items",
+     "base": "chess_item_3_05_e_a"
+    }
+   ]
+  },
+  {
+   "suffix": "_v2",
+   "canonicalId": "disguise_outfit_v2",
+   "mechanismHash": "d5b379310cac091c365cdd4779895aba8c84c1fa29f0fd48d6658d302bc03d55",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_item_4_04_e_a",
+     "version": "act2autochess-v2_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_4_04_e_b",
+     "version": "act2autochess-v2_1",
+     "home": "items",
+     "base": "chess_item_4_04_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_4_04_e_a",
+     "version": "act2autochess",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_4_04_e_b",
+     "version": "act2autochess",
+     "home": "items",
+     "base": "chess_item_4_04_e_a"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "type": "items",
+ "key": "激光发射器",
+ "canonicalId": "laser_sighter",
+ "displayName": "激光发射器",
+ "enName": "Laser Sighter",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_item_2_09_e_a",
+   "home": "items",
+   "name": "激光发射器"
+  },
+  "act1autochess": {
+   "officialId": "chess_item_2_09_e_a",
+   "home": "items",
+   "name": "激光发射器"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "chess_item_3_03_e_a",
+   "home": "items",
+   "name": "激光发射器"
+  },
+  "act2autochess": {
+   "officialId": "chess_item_3_03_e_a",
+   "home": "items",
+   "name": "激光发射器"
+  }
+ }
+}

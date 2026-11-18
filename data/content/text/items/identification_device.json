@@ -1,0 +1,22 @@
+{
+ "type": "items",
+ "key": "随身身份牌",
+ "canonicalId": "identification_device",
+ "displayName": "随身身份牌",
+ "enName": "Identification Device",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "chess_item_1_04_e_a",
+   "home": "items",
+   "name": "随身身份牌"
+  },
+  "act2autochess": {
+   "officialId": "chess_item_1_04_e_a",
+   "home": "items",
+   "name": "随身身份牌"
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "type": "tokens",
+ "key": "保护目标（冻结状态）",
+ "canonicalId": "protection_objective_frozen",
+ "displayName": "保护目标（冻结状态）",
+ "enName": "Protection Objective (Frozen)",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "token_10058_sbell2_icetgt",
+   "home": "backups.tokens",
+   "name": "保护目标（冻结状态）"
+  },
+  "act1autochess": {
+   "officialId": "token_10058_sbell2_icetgt",
+   "home": "backups.tokens",
+   "name": "保护目标（冻结状态）"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "token_10058_sbell2_icetgt",
+   "home": "tokens",
+   "name": "保护目标（冻结状态）"
+  },
+  "act2autochess": {
+   "officialId": "token_10058_sbell2_icetgt",
+   "home": "tokens",
+   "name": "保护目标（冻结状态）"
+  }
+ }
+}

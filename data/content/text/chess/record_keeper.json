@@ -1,0 +1,22 @@
+{
+ "type": "chess",
+ "key": "char_4196_reckpr",
+ "canonicalId": "record_keeper",
+ "displayName": "录武官",
+ "enName": "Record Keeper",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_4_15_a",
+   "home": "chess",
+   "name": "录武官"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_4_15_a",
+   "home": "chess",
+   "name": "录武官"
+  }
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "type": "effects",
+ "key": "卡西米尔",
+ "canonicalId": "kazimierz",
+ "displayName": "卡西米尔",
+ "enName": "Kazimierz",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "bondeffect_kazimierz",
+   "home": "effects",
+   "name": "卡西米尔"
+  },
+  "act2autochess": {
+   "officialId": "bondeffect_kazimierz",
+   "home": "effects",
+   "name": "卡西米尔"
+  }
+ }
+}

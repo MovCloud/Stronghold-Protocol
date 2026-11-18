@@ -1,0 +1,65 @@
+{
+ "type": "bonds",
+ "key": "远见",
+ "canonicalId": "foresight",
+ "displayName": "远见",
+ "enName": "Foresight",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "foresight",
+   "mechanismHash": "069f08b7f5e6e833282746d794987b8acb53bf9d297157958d65b6000ed9fe0c",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "visiShip",
+     "version": "act1autochess-v1_1",
+     "home": "bonds",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "visiShip",
+     "version": "act1autochess",
+     "home": "bonds",
+     "base": null
+    }
+   ]
+  },
+  {
+   "suffix": "_v2",
+   "canonicalId": "foresight_v2",
+   "mechanismHash": "a228ec229dbe8869c92964718f3b04732b46842fc9fe09cdb85d2c02638d9d69",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "visiShip",
+     "version": "act2autochess-v2_1",
+     "home": "bonds",
+     "base": null
+    }
+   ]
+  },
+  {
+   "suffix": "_v3",
+   "canonicalId": "foresight_v3",
+   "mechanismHash": "50f2a37a3aa224c9df65cf7551c0aab5b8c4dcb0c2393485ffef85304ac9eeb3",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "visiShip",
+     "version": "act2autochess",
+     "home": "bonds",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

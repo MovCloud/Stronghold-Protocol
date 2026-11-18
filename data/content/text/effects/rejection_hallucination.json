@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "排斥：致幻",
+ "canonicalId": "rejection_hallucination",
+ "displayName": "排斥：致幻",
+ "enName": "Rejection: Hallucination",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "enemydebuff_select_3",
+   "home": "effects",
+   "name": "排斥：致幻"
+  },
+  "act1autochess": {
+   "officialId": "enemydebuff_select_3",
+   "home": "effects",
+   "name": "排斥：致幻"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "enemydebuff_select_3",
+   "home": "effects",
+   "name": "排斥：致幻"
+  },
+  "act2autochess": {
+   "officialId": "enemydebuff_select_3",
+   "home": "effects",
+   "name": "排斥：致幻"
+  }
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "type": "effects",
+ "key": "优等生",
+ "canonicalId": "top_student",
+ "displayName": "优等生",
+ "enName": "Top Student",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "top_student",
+   "mechanismHash": "fbc93a249b1343cf49789b7a94f266f10915a8c4d03a2974eed8fc7445ba1674",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_42",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_42",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_42",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_42",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bands",
+  "key": "Pith",
+  "canonicalId": "pith"
+ }
+}

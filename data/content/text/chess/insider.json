@@ -1,0 +1,32 @@
+{
+ "type": "chess",
+ "key": "char_498_inside",
+ "canonicalId": "insider",
+ "displayName": "隐现",
+ "enName": "Insider",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_char_1_01_a",
+   "home": "chess",
+   "name": "隐现"
+  },
+  "act1autochess": {
+   "officialId": "chess_char_1_01_a",
+   "home": "chess",
+   "name": "隐现"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_1_01_a",
+   "home": "chess",
+   "name": "隐现"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_1_01_a",
+   "home": "chess",
+   "name": "隐现"
+  }
+ }
+}

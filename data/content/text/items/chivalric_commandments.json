@@ -1,0 +1,22 @@
+{
+ "type": "items",
+ "key": "骑士戒律",
+ "canonicalId": "chivalric_commandments",
+ "displayName": "骑士戒律",
+ "enName": "Chivalric Commandments",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "chess_item_6_10_e_a",
+   "home": "items",
+   "name": "骑士戒律"
+  },
+  "act2autochess": {
+   "officialId": "chess_item_6_10_e_a",
+   "home": "items",
+   "name": "骑士戒律"
+  }
+ }
+}

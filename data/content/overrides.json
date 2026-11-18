@@ -1,0 +1,12 @@
+{
+ "meta": {
+  "version": 1,
+  "note": "内容管理的人工决策层：人工维护，生成器只读取、不覆盖。键是稳定的身份键 type:key（chess 用 charId，其余用锚定的中文显示名）。",
+  "home": "token 的归属（tokens / backups.tokens）。未记录的按 recency 猜（§4.3），记录的优先 —— 上游新增版本不会改变已决定的归属。",
+  "pendingName": "还没有英文译名的身份（§8.1 的 33 个 tokens）。补上后 canonicalId 才能可寻址。",
+  "driftAck": "已确认的上游改名：记录确认说明，drift 报告仍保留。"
+ },
+ "home": {},
+ "pendingName": {},
+ "driftAck": {}
+}

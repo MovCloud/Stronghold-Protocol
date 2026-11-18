@@ -1,0 +1,52 @@
+{
+ "type": "effects",
+ "key": "责罚：乏力",
+ "canonicalId": "punishment_weakness",
+ "displayName": "责罚：乏力",
+ "enName": "Punishment: Weakness",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "punishment_weakness",
+   "mechanismHash": "02f92084c968d09277ca6b4775f7760f3d61b0da25957b2d67b70b9f782429d9",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "enemydebuff_select_4",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "enemydebuff_select_4",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "enemydebuff_select_4",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "enemydebuff_select_4",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": null
+}

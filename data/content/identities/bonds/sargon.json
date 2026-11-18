@@ -1,0 +1,58 @@
+{
+ "type": "bonds",
+ "key": "萨尔贡",
+ "canonicalId": "sargon",
+ "displayName": "萨尔贡",
+ "enName": "Sargon",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "sargon",
+   "mechanismHash": "657360d9cf1e06450c45dffb8fcef1629cfbc9f6e6d6ba1cb97e5d924b7fcb6f",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "sargonShip",
+     "version": "act1autochess-v1_1",
+     "home": "bonds",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "sargonShip",
+     "version": "act1autochess",
+     "home": "bonds",
+     "base": null
+    }
+   ]
+  },
+  {
+   "suffix": "_v2",
+   "canonicalId": "sargon_v2",
+   "mechanismHash": "e3950e22f45e7337a357eea968fb938841948f1859d381250f890aa271c06183",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "sargonShip",
+     "version": "act2autochess-v2_1",
+     "home": "bonds",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "sargonShip",
+     "version": "act2autochess",
+     "home": "bonds",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

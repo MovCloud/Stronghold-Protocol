@@ -1,0 +1,54 @@
+{
+ "type": "effects",
+ "key": "天马之枪",
+ "canonicalId": "pegasian_lance",
+ "displayName": "天马之枪",
+ "enName": "Pegasian Lance",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "pegasian_lance",
+   "mechanismHash": "7060761978c3a53865c4248b893f0a2fe9b51a44df0f2bd063aa00789394d64f",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "eff_acarm117",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acgarm117",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acarm117",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acgarm117",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "items",
+  "key": "天马之枪",
+  "canonicalId": "pegasian_lance"
+ }
+}

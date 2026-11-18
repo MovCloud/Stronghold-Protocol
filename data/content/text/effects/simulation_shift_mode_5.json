@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "模拟战场演变·模式五",
+ "canonicalId": "simulation_shift_mode_5",
+ "displayName": "模拟战场演变·模式五",
+ "enName": "Simulation Shift/Mode 5",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "map_m03_2",
+   "home": "effects",
+   "name": "模拟战场演变·模式五"
+  },
+  "act1autochess": {
+   "officialId": "map_m03_2",
+   "home": "effects",
+   "name": "模拟战场演变·模式五"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "map_m03_2",
+   "home": "effects",
+   "name": "模拟战场演变·模式五"
+  },
+  "act2autochess": {
+   "officialId": "map_m03_2",
+   "home": "effects",
+   "name": "模拟战场演变·模式五"
+  }
+ }
+}

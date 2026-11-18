@@ -1,0 +1,17 @@
+{
+ "type": "bands",
+ "key": "芬",
+ "canonicalId": "fang",
+ "displayName": "芬",
+ "enName": "Fang",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess": {
+   "officialId": "band_fang",
+   "home": "bands",
+   "name": "芬"
+  }
+ }
+}

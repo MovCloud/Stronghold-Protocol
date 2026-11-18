@@ -1,0 +1,22 @@
+{
+ "type": "chess",
+ "key": "char_4039_horn",
+ "canonicalId": "horn",
+ "displayName": "号角",
+ "enName": "Horn",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_5_08_a",
+   "home": "chess",
+   "name": "号角"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_5_08_a",
+   "home": "chess",
+   "name": "号角"
+  }
+ }
+}

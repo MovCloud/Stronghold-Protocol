@@ -1,0 +1,27 @@
+{
+ "type": "bands",
+ "key": "铃兰",
+ "canonicalId": "suzuran",
+ "displayName": "铃兰",
+ "enName": "Suzuran",
+ "pendingName": false,
+ "versions": [
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "suzuran",
+   "mechanismHash": "453e1d783023160ef7357f7e50fd9f64d6d20866f7fce189546263805a2bd005",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_lisa",
+     "version": "act2autochess",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

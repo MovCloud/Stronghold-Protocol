@@ -1,0 +1,35 @@
+{
+ "type": "bonds",
+ "key": "独行",
+ "canonicalId": "solo",
+ "displayName": "独行",
+ "enName": "Solo",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "solo",
+   "mechanismHash": "b5ada7ad090013e5b0bb9722e7773a73acd13a20599441c418dfb34113752f7a",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "soloShip",
+     "version": "act2autochess-v2_1",
+     "home": "bonds",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "soloShip",
+     "version": "act2autochess",
+     "home": "bonds",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

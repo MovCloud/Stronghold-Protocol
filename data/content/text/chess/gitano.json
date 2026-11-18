@@ -1,0 +1,22 @@
+{
+ "type": "chess",
+ "key": "char_109_fmout",
+ "canonicalId": "gitano",
+ "displayName": "远山",
+ "enName": "Gitano",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_char_1_11_a",
+   "home": "chess",
+   "name": "远山"
+  },
+  "act1autochess": {
+   "officialId": "chess_char_1_11_a",
+   "home": "chess",
+   "name": "远山"
+  }
+ }
+}

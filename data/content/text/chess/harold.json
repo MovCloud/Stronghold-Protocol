@@ -1,0 +1,32 @@
+{
+ "type": "chess",
+ "key": "char_4114_harold",
+ "canonicalId": "harold",
+ "displayName": "哈洛德",
+ "enName": "Harold",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_char_2_05_a",
+   "home": "chess",
+   "name": "哈洛德"
+  },
+  "act1autochess": {
+   "officialId": "chess_char_2_05_a",
+   "home": "chess",
+   "name": "哈洛德"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_2_05_a",
+   "home": "chess",
+   "name": "哈洛德"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_2_05_a",
+   "home": "chess",
+   "name": "哈洛德"
+  }
+ }
+}

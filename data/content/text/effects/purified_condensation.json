@@ -1,0 +1,22 @@
+{
+ "type": "effects",
+ "key": "至纯凝结",
+ "canonicalId": "purified_condensation",
+ "displayName": "至纯凝结",
+ "enName": "Purified Condensation",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "aceffect_band_55",
+   "home": "effects",
+   "name": "至纯凝结"
+  },
+  "act2autochess": {
+   "officialId": "aceffect_band_55",
+   "home": "effects",
+   "name": "至纯凝结"
+  }
+ }
+}

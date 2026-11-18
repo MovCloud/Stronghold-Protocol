@@ -1,0 +1,79 @@
+{
+ "type": "items",
+ "key": "有限加速器",
+ "canonicalId": "miniature_accelerator",
+ "displayName": "有限加速器",
+ "enName": "Miniature Accelerator",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "miniature_accelerator",
+   "mechanismHash": "72db5eeb568420dcf9dda9f266e5e029b91aaab6ac94293881ad7f5a099fc819",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_item_2_08_e_a",
+     "version": "act1autochess-v1_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_2_08_e_b",
+     "version": "act1autochess-v1_1",
+     "home": "items",
+     "base": "chess_item_2_08_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_2_08_e_a",
+     "version": "act1autochess",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_2_08_e_b",
+     "version": "act1autochess",
+     "home": "items",
+     "base": "chess_item_2_08_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_4_03_e_a",
+     "version": "act2autochess-v2_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_4_03_e_b",
+     "version": "act2autochess-v2_1",
+     "home": "items",
+     "base": "chess_item_4_03_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_4_03_e_a",
+     "version": "act2autochess",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_4_03_e_b",
+     "version": "act2autochess",
+     "home": "items",
+     "base": "chess_item_4_03_e_a"
+    }
+   ]
+  }
+ ]
+}

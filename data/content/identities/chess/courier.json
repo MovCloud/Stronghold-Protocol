@@ -1,0 +1,49 @@
+{
+ "type": "chess",
+ "key": "char_198_blackd",
+ "canonicalId": "courier",
+ "displayName": "讯使",
+ "enName": "Courier",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "courier",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_char_1_02_a",
+     "version": "act1autochess-v1_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_1_02_b",
+     "version": "act1autochess-v1_1",
+     "home": "chess",
+     "base": "chess_char_1_02_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_1_02_a",
+     "version": "act1autochess",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_1_02_b",
+     "version": "act1autochess",
+     "home": "chess",
+     "base": "chess_char_1_02_a"
+    }
+   ]
+  }
+ ]
+}

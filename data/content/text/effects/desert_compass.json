@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "黄沙罗盘",
+ "canonicalId": "desert_compass",
+ "displayName": "黄沙罗盘",
+ "enName": "Desert Compass",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "eff_acarm103",
+   "home": "effects",
+   "name": "黄沙罗盘"
+  },
+  "act1autochess": {
+   "officialId": "eff_acarm103",
+   "home": "effects",
+   "name": "黄沙罗盘"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "eff_acarm103",
+   "home": "effects",
+   "name": "黄沙罗盘"
+  },
+  "act2autochess": {
+   "officialId": "eff_acarm103",
+   "home": "effects",
+   "name": "黄沙罗盘"
+  }
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "type": "bands",
+ "key": "休谟斯",
+ "canonicalId": "humus",
+ "displayName": "休谟斯",
+ "enName": "Humus",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "humus",
+   "mechanismHash": "7c32ba1a65c7fe3f2b2fa8745f675df3467b7032f29faa2580c98a6f9fd70e1b",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_humus",
+     "version": "act1autochess-v1_1",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_humus",
+     "version": "act1autochess",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_humus",
+     "version": "act2autochess-v2_1",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_humus",
+     "version": "act2autochess",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

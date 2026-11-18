@@ -1,0 +1,3455 @@
+{
+ "meta": {
+  "key": "charId",
+  "source": "PRTS (prts.wiki) + data/i18n/en.json names",
+  "snapshot": "tools/i18n/prts-operators.json",
+  "count": 226,
+  "versions": [
+   "act1autochess",
+   "act1autochess-v1_1",
+   "act2autochess-v2_1"
+  ],
+  "audit": {
+   "match": 182,
+   "prts_only": 35,
+   "client_wins": 9
+  },
+  "namePolicy": "official EN client dictionary wins; PRTS fills the gaps (Cyrillic romanized)",
+  "slugCollisions": 2
+ },
+ "operators": {
+  "char_003_kalts": {
+   "charId": "char_003_kalts",
+   "zh": "凯尔希",
+   "en": "Kal'tsit",
+   "slug": "kal_tsit",
+   "canonicalId": "kal_tsit",
+   "nameSource": "client",
+   "versions": {}
+  },
+  "char_010_chen": {
+   "charId": "char_010_chen",
+   "zh": "陈",
+   "en": "Ch'en",
+   "slug": "ch_en",
+   "canonicalId": "ch_en",
+   "nameSource": "client",
+   "versions": {}
+  },
+  "char_017_huang": {
+   "charId": "char_017_huang",
+   "zh": "煌",
+   "en": "Blaze",
+   "slug": "blaze",
+   "canonicalId": "blaze",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_4_17_a",
+     "chess_char_4_17_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_4_17_a",
+     "chess_char_4_17_b"
+    ]
+   }
+  },
+  "char_1012_skadi2": {
+   "charId": "char_1012_skadi2",
+   "zh": "浊心斯卡蒂",
+   "en": "Skadi the Corrupting Heart",
+   "slug": "skadi_the_corrupting_heart",
+   "canonicalId": "skadi_the_corrupting_heart",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_6_04_a",
+     "chess_char_6_04_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_6_04_a",
+     "chess_char_6_04_b"
+    ],
+    "act2autochess-v2_1": [
+     "chess_char_6_04_a",
+     "chess_char_6_04_b"
+    ]
+   }
+  },
+  "char_1013_chen2": {
+   "charId": "char_1013_chen2",
+   "zh": "假日威龙陈",
+   "en": "Ch'en the Holungday",
+   "slug": "ch_en_the_holungday",
+   "canonicalId": "ch_en_the_holungday",
+   "nameSource": "client",
+   "versions": {}
+  },
+  "char_1014_nearl2": {
+   "charId": "char_1014_nearl2",
+   "zh": "耀骑士临光",
+   "en": "Nearl the Radiant Knight",
+   "slug": "nearl_the_radiant_knight",
+   "canonicalId": "nearl_the_radiant_knight",
+   "nameSource": "client",
+   "versions": {
+    "act2autochess-v2_1": [
+     "chess_char_6_17_a",
+     "chess_char_6_17_b"
+    ]
+   }
+  },
+  "char_1015_aglna2": {
+   "charId": "char_1015_aglna2",
+   "zh": "予愿安洁莉娜",
+   "en": "Angelina the Mellow Wish",
+   "slug": "angelina_the_mellow_wish",
+   "canonicalId": "angelina_the_mellow_wish",
+   "nameSource": "prts",
+   "versions": {}
+  },
+  "char_1016_agoat2": {
+   "charId": "char_1016_agoat2",
+   "zh": "纯烬艾雅法拉",
+   "en": "Eyjafjalla the Hvít Aska",
+   "slug": "eyjafjalla_the_hv_t_aska",
+   "canonicalId": "eyjafjalla_the_hv_t_aska",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_6_09_a",
+     "chess_char_6_09_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_6_09_a",
+     "chess_char_6_09_b"
+    ],
+    "act2autochess-v2_1": [
+     "chess_char_6_20_a",
+     "chess_char_6_20_b"
+    ]
+   }
+  },
+  "char_1019_siege2": {
+   "charId": "char_1019_siege2",
+   "zh": "维娜·维多利亚",
+   "en": "Vina Victoria",
+   "slug": "vina_victoria",
+   "canonicalId": "vina_victoria",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_6_07_a",
+     "chess_char_6_07_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_6_07_a",
+     "chess_char_6_07_b"
+    ],
+    "act2autochess-v2_1": [
+     "chess_char_6_07_a",
+     "chess_char_6_07_b"
+    ]
+   }
+  },
+  "char_1020_reed2": {
+   "charId": "char_1020_reed2",
+   "zh": "焰影苇草",
+   "en": "Reed the Flame Shadow",
+   "slug": "reed_the_flame_shadow",
+   "canonicalId": "reed_the_flame_shadow",
+   "nameSource": "client",
+   "versions": {
+    "act2autochess-v2_1": [
+     "chess_char_6_08_a",
+     "chess_char_6_08_b"
+    ]
+   },
+   "_prts": "Reed The Flame Shadow"
+  },
+  "char_1021_kroos2": {
+   "charId": "char_1021_kroos2",
+   "zh": "寒芒克洛丝",
+   "en": "Kroos the Keen Glint",
+   "slug": "kroos_the_keen_glint",
+   "canonicalId": "kroos_the_keen_glint",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_4_06_a",
+     "chess_char_4_06_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_4_06_a",
+     "chess_char_4_06_b"
+    ],
+    "act2autochess-v2_1": [
+     "chess_char_4_06_a",
+     "chess_char_4_06_b"
+    ]
+   }
+  },
+  "char_1023_ghost2": {
+   "charId": "char_1023_ghost2",
+   "zh": "归溟幽灵鲨",
+   "en": "Specter the Unchained",
+   "slug": "specter_the_unchained",
+   "canonicalId": "specter_the_unchained",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_5_13_a",
+     "chess_char_5_13_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_5_13_a",
+     "chess_char_5_13_b"
+    ],
+    "act2autochess-v2_1": [
+     "chess_char_5_13_a",
+     "chess_char_5_13_b"
+    ]
+   }
+  },
+  "char_1026_gvial2": {
+   "charId": "char_1026_gvial2",
+   "zh": "百炼嘉维尔",
+   "en": "Gavial the Invincible",
+   "slug": "gavial_the_invincible",
+   "canonicalId": "gavial_the_invincible",
+   "nameSource": "client",
+   "versions": {
+    "act2autochess-v2_1": [
+     "chess_char_5_18_a",
+     "chess_char_5_18_b"
+    ]
+   }
+  },
+  "char_1028_texas2": {
+   "charId": "char_1028_texas2",
+   "zh": "缄默德克萨斯",
+   "en": "Texas the Omertosa",
+   "slug": "texas_the_omertosa",
+   "canonicalId": "texas_the_omertosa",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_4_16_a",
+     "chess_char_4_16_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_4_16_a",
+     "chess_char_4_16_b"
+    ],
+    "act2autochess-v2_1": [
+     "chess_char_4_16_a",
+     "chess_char_4_16_b"
+    ]
+   }
+  },
+  "char_102_texas": {
+   "charId": "char_102_texas",
+   "zh": "德克萨斯",
+   "en": "Texas",
+   "slug": "texas",
+   "canonicalId": "texas",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_1_08_a",
+     "chess_char_1_08_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_1_08_a",
+     "chess_char_1_08_b"
+    ],
+    "act2autochess-v2_1": [
+     "chess_char_1_08_a",
+     "chess_char_1_08_b"
+    ]
+   }
+  },
+  "char_1031_slent2": {
+   "charId": "char_1031_slent2",
+   "zh": "淬羽赫默",
+   "en": "Silence the Paradigmatic",
+   "slug": "silence_the_paradigmatic",
+   "canonicalId": "silence_the_paradigmatic",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_6_15_a",
+     "chess_char_6_15_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_6_15_a",
+     "chess_char_6_15_b"
+    ]
+   }
+  },
+  "char_1032_excu2": {
+   "charId": "char_1032_excu2",
+   "zh": "圣约送葬人",
+   "en": "Executor the Ex Foedere",
+   "slug": "executor_the_ex_foedere",
+   "canonicalId": "executor_the_ex_foedere",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_5_01_a",
+     "chess_char_5_01_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_5_01_a",
+     "chess_char_5_01_b"
+    ],
+    "act2autochess-v2_1": [
+     "chess_char_5_01_a",
+     "chess_char_5_01_b"
+    ]
+   }
+  },
+  "char_1033_swire2": {
+   "charId": "char_1033_swire2",
+   "zh": "琳琅诗怀雅",
+   "en": "Swire the Elegant Wit",
+   "slug": "swire_the_elegant_wit",
+   "canonicalId": "swire_the_elegant_wit",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_3_04_a",
+     "chess_char_3_04_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_3_04_a",
+     "chess_char_3_04_b"
+    ],
+    "act2autochess-v2_1": [
+     "chess_char_3_04_a",
+     "chess_char_3_04_b"
+    ]
+   }
+  },
+  "char_1034_jesca2": {
+   "charId": "char_1034_jesca2",
+   "zh": "涤火杰西卡",
+   "en": "Jessica the Liberated",
+   "slug": "jessica_the_liberated",
+   "canonicalId": "jessica_the_liberated",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_5_08_a",
+     "chess_char_5_08_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_5_08_a",
+     "chess_char_5_08_b"
+    ]
+   }
+  },
+  "char_1035_wisdel": {
+   "charId": "char_1035_wisdel",
+   "zh": "维什戴尔",
+   "en": "Wiš'adel",
+   "slug": "wi_adel",
+   "canonicalId": "wi_adel",
+   "nameSource": "client",
+   "versions": {}
+  },
+  "char_1038_whitw2": {
+   "charId": "char_1038_whitw2",
+   "zh": "荒芜拉普兰德",
+   "en": "Lappland the Decadenza",
+   "slug": "lappland_the_decadenza",
+   "canonicalId": "lappland_the_decadenza",
+   "nameSource": "client",
+   "versions": {
+    "act2autochess-v2_1": [
+     "chess_char_6_18_a",
+     "chess_char_6_18_b"
+    ]
+   }
+  },
+  "char_1039_thorn2": {
+   "charId": "char_1039_thorn2",
+   "zh": "引星棘刺",
+   "en": "Thorns the Lodestar",
+   "slug": "thorns_the_lodestar",
+   "canonicalId": "thorns_the_lodestar",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_5_15_a",
+     "chess_char_5_15_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_5_15_a",
+     "chess_char_5_15_b"
+    ],
+    "act2autochess-v2_1": [
+     "chess_char_5_15_a",
+     "chess_char_5_15_b"
+    ]
+   }
+  },
+  "char_103_angel": {
+   "charId": "char_103_angel",
+   "zh": "能天使",
+   "en": "Exusiai",
+   "slug": "exusiai",
+   "canonicalId": "exusiai",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_3_01_a",
+     "chess_char_3_01_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_3_01_a",
+     "chess_char_3_01_b"
+    ],
+    "act2autochess-v2_1": [
+     "chess_char_3_01_a",
+     "chess_char_3_01_b"
+    ]
+   }
+  },
+  "char_1040_blaze2": {
+   "charId": "char_1040_blaze2",
+   "zh": "烛煌",
+   "en": "Blaze the Igniting Spark",
+   "slug": "blaze_the_igniting_spark",
+   "canonicalId": "blaze_the_igniting_spark",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_5_03_a",
+     "chess_char_5_03_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_5_03_a",
+     "chess_char_5_03_b"
+    ],
+    "act2autochess-v2_1": [
+     "chess_char_5_03_a",
+     "chess_char_5_03_b"
+    ]
+   }
+  },
+  "char_1041_angel2": {
+   "charId": "char_1041_angel2",
+   "zh": "新约能天使",
+   "en": "Exusiai the New Covenant",
+   "slug": "exusiai_the_new_covenant",
+   "canonicalId": "exusiai_the_new_covenant",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_6_13_a",
+     "chess_char_6_13_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_6_13_a",
+     "chess_char_6_13_b"
+    ],
+    "act2autochess-v2_1": [
+     "chess_char_6_13_a",
+     "chess_char_6_13_b"
+    ]
+   }
+  },
+  "char_1042_phatm2": {
+   "charId": "char_1042_phatm2",
+   "zh": "酒神",
+   "en": "Tragodia",
+   "slug": "tragodia",
+   "canonicalId": "tragodia",
+   "nameSource": "client",
+   "versions": {}
+  },
+  "char_1043_leizi2": {
+   "charId": "char_1043_leizi2",
+   "zh": "司霆惊蛰",
+   "en": "Leizi the Thunderbringer",
+   "slug": "leizi_the_thunderbringer",
+   "canonicalId": "leizi_the_thunderbringer",
+   "nameSource": "client",
+   "versions": {}
+  },
+  "char_1044_hsgma2": {
+   "charId": "char_1044_hsgma2",
+   "zh": "斩业星熊",
+   "en": "Hoshiguma the Breacher",
+   "slug": "hoshiguma_the_breacher",
+   "canonicalId": "hoshiguma_the_breacher",
+   "nameSource": "client",
+   "versions": {}
+  },
+  "char_1045_svash2": {
+   "charId": "char_1045_svash2",
+   "zh": "凛御银灰",
+   "en": "SilverAsh the Reignfrost",
+   "slug": "silverash_the_reignfrost",
+   "canonicalId": "silverash_the_reignfrost",
+   "nameSource": "client",
+   "versions": {
+    "act2autochess-v2_1": [
+     "chess_char_5_14_a",
+     "chess_char_5_14_b"
+    ]
+   }
+  },
+  "char_1046_sbell2": {
+   "charId": "char_1046_sbell2",
+   "zh": "圣聆初雪",
+   "en": "Pramanix the Prerita",
+   "slug": "pramanix_the_prerita",
+   "canonicalId": "pramanix_the_prerita",
+   "nameSource": "client",
+   "versions": {
+    "act2autochess-v2_1": [
+     "chess_char_6_02_a",
+     "chess_char_6_02_b"
+    ]
+   }
+  },
+  "char_1047_halo2": {
+   "charId": "char_1047_halo2",
+   "zh": "溯光星源",
+   "en": "Astgenne the Lightchaser",
+   "slug": "astgenne_the_lightchaser",
+   "canonicalId": "astgenne_the_lightchaser",
+   "nameSource": "client",
+   "versions": {
+    "act2autochess-v2_1": [
+     "chess_char_6_16_a",
+     "chess_char_6_16_b"
+    ]
+   }
+  },
+  "char_1050_chen3": {
+   "charId": "char_1050_chen3",
+   "zh": "赤刃明霄陈",
+   "en": "Ch'en the Dawnstreak",
+   "slug": "ch_en_the_dawnstreak",
+   "canonicalId": "ch_en_the_dawnstreak",
+   "nameSource": "client",
+   "versions": {}
+  },
+  "char_1051_headb2": {
+   "charId": "char_1051_headb2",
+   "zh": "怒潮凛冬",
+   "en": "Zima the Raging Tide",
+   "slug": "zima_the_raging_tide",
+   "canonicalId": "zima_the_raging_tide",
+   "nameSource": "client",
+   "versions": {}
+  },
+  "char_1052_kalts2": {
+   "charId": "char_1052_kalts2",
+   "zh": "凯尔希·思衡托",
+   "en": "Kal'tsit·Esperanta",
+   "slug": "kal_tsit_esperanta",
+   "canonicalId": "kal_tsit_esperanta",
+   "nameSource": "prts",
+   "versions": {}
+  },
+  "char_108_silent": {
+   "charId": "char_108_silent",
+   "zh": "赫默",
+   "en": "Silence",
+   "slug": "silence",
+   "canonicalId": "silence",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_2_02_a",
+     "chess_char_2_02_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_2_02_a",
+     "chess_char_2_02_b"
+    ],
+    "act2autochess-v2_1": [
+     "chess_char_2_02_a",
+     "chess_char_2_02_b"
+    ]
+   }
+  },
+  "char_109_fmout": {
+   "charId": "char_109_fmout",
+   "zh": "远山",
+   "en": "Gitano",
+   "slug": "gitano",
+   "canonicalId": "gitano",
+   "nameSource": "prts",
+   "versions": {
+    "act1autochess": [
+     "chess_char_1_11_a",
+     "chess_char_1_11_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_1_11_a",
+     "chess_char_1_11_b"
+    ]
+   }
+  },
+  "char_112_siege": {
+   "charId": "char_112_siege",
+   "zh": "推进之王",
+   "en": "Siege",
+   "slug": "siege",
+   "canonicalId": "siege",
+   "nameSource": "client",
+   "versions": {}
+  },
+  "char_113_cqbw": {
+   "charId": "char_113_cqbw",
+   "zh": "W",
+   "en": "W",
+   "slug": "w",
+   "canonicalId": "w",
+   "nameSource": "prts",
+   "versions": {}
+  },
+  "char_126_shotst": {
+   "charId": "char_126_shotst",
+   "zh": "流星",
+   "en": "Meteor",
+   "slug": "meteor",
+   "canonicalId": "meteor",
+   "nameSource": "client",
+   "versions": {
+    "act2autochess-v2_1": [
+     "chess_char_3_17_a",
+     "chess_char_3_17_b"
+    ]
+   }
+  },
+  "char_127_estell": {
+   "charId": "char_127_estell",
+   "zh": "艾丝黛尔",
+   "en": "Estelle",
+   "slug": "estelle",
+   "canonicalId": "estelle",
+   "nameSource": "client",
+   "versions": {
+    "act2autochess-v2_1": [
+     "chess_char_1_12_a",
+     "chess_char_1_12_b"
+    ]
+   }
+  },
+  "char_128_plosis": {
+   "charId": "char_128_plosis",
+   "zh": "白面鸮",
+   "en": "Ptilopsis",
+   "slug": "ptilopsis",
+   "canonicalId": "ptilopsis",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_5_16_a",
+     "chess_char_5_16_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_5_16_a",
+     "chess_char_5_16_b"
+    ],
+    "act2autochess-v2_1": [
+     "chess_char_5_16_a",
+     "chess_char_5_16_b"
+    ]
+   }
+  },
+  "char_133_mm": {
+   "charId": "char_133_mm",
+   "zh": "梅",
+   "en": "May",
+   "slug": "may",
+   "canonicalId": "may",
+   "nameSource": "prts",
+   "versions": {
+    "act1autochess": [
+     "chess_char_1_06_a",
+     "chess_char_1_06_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_1_06_a",
+     "chess_char_1_06_b"
+    ]
+   }
+  },
+  "char_134_ifrit": {
+   "charId": "char_134_ifrit",
+   "zh": "伊芙利特",
+   "en": "Ifrit",
+   "slug": "ifrit",
+   "canonicalId": "ifrit",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_6_12_a",
+     "chess_char_6_12_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_6_12_a",
+     "chess_char_6_12_b"
+    ]
+   }
+  },
+  "char_135_halo": {
+   "charId": "char_135_halo",
+   "zh": "星源",
+   "en": "Astgenne",
+   "slug": "astgenne",
+   "canonicalId": "astgenne",
+   "nameSource": "prts",
+   "versions": {
+    "act1autochess": [
+     "chess_char_4_12_a",
+     "chess_char_4_12_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_4_12_a",
+     "chess_char_4_12_b"
+    ]
+   }
+  },
+  "char_136_hsguma": {
+   "charId": "char_136_hsguma",
+   "zh": "星熊",
+   "en": "Hoshiguma",
+   "slug": "hoshiguma",
+   "canonicalId": "hoshiguma",
+   "nameSource": "client",
+   "versions": {
+    "act2autochess-v2_1": [
+     "chess_char_4_17_a",
+     "chess_char_4_17_b"
+    ]
+   }
+  },
+  "char_140_whitew": {
+   "charId": "char_140_whitew",
+   "zh": "拉普兰德",
+   "en": "Lappland",
+   "slug": "lappland",
+   "canonicalId": "lappland",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_1_07_a",
+     "chess_char_1_07_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_1_07_a",
+     "chess_char_1_07_b"
+    ],
+    "act2autochess-v2_1": [
+     "chess_char_2_16_a",
+     "chess_char_2_16_b"
+    ]
+   }
+  },
+  "char_143_ghost": {
+   "charId": "char_143_ghost",
+   "zh": "幽灵鲨",
+   "en": "Specter",
+   "slug": "specter",
+   "canonicalId": "specter",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_1_04_a",
+     "chess_char_1_04_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_1_04_a",
+     "chess_char_1_04_b"
+    ],
+    "act2autochess-v2_1": [
+     "chess_char_2_07_a",
+     "chess_char_2_07_b"
+    ]
+   }
+  },
+  "char_145_prove": {
+   "charId": "char_145_prove",
+   "zh": "普罗旺斯",
+   "en": "Provence",
+   "slug": "provence",
+   "canonicalId": "provence",
+   "nameSource": "client",
+   "versions": {
+    "act2autochess-v2_1": [
+     "chess_char_1_07_a",
+     "chess_char_1_07_b"
+    ]
+   }
+  },
+  "char_147_shining": {
+   "charId": "char_147_shining",
+   "zh": "闪灵",
+   "en": "Shining",
+   "slug": "shining",
+   "canonicalId": "shining",
+   "nameSource": "client",
+   "versions": {}
+  },
+  "char_1502_crosly": {
+   "charId": "char_1502_crosly",
+   "zh": "弑君者",
+   "en": "Crownslayer",
+   "slug": "crownslayer",
+   "canonicalId": "crownslayer",
+   "nameSource": "client",
+   "versions": {}
+  },
+  "char_150_snakek": {
+   "charId": "char_150_snakek",
+   "zh": "蛇屠箱",
+   "en": "Cuora",
+   "slug": "cuora",
+   "canonicalId": "cuora",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_1_10_a",
+     "chess_char_1_10_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_1_10_a",
+     "chess_char_1_10_b"
+    ],
+    "act2autochess-v2_1": [
+     "chess_char_3_16_a",
+     "chess_char_3_16_b"
+    ]
+   }
+  },
+  "char_171_bldsk": {
+   "charId": "char_171_bldsk",
+   "zh": "华法琳",
+   "en": "Warfarin",
+   "slug": "warfarin",
+   "canonicalId": "warfarin",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_4_11_a",
+     "chess_char_4_11_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_4_11_a",
+     "chess_char_4_11_b"
+    ],
+    "act2autochess-v2_1": [
+     "chess_char_5_04_a",
+     "chess_char_5_04_b"
+    ]
+   }
+  },
+  "char_172_svrash": {
+   "charId": "char_172_svrash",
+   "zh": "银灰",
+   "en": "SilverAsh",
+   "slug": "silverash",
+   "canonicalId": "silverash",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_5_14_a",
+     "chess_char_5_14_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_5_14_a",
+     "chess_char_5_14_b"
+    ]
+   }
+  },
+  "char_173_slchan": {
+   "charId": "char_173_slchan",
+   "zh": "崖心",
+   "en": "Cliffheart",
+   "slug": "cliffheart",
+   "canonicalId": "cliffheart",
+   "nameSource": "client",
+   "versions": {
+    "act2autochess-v2_1": [
+     "chess_char_2_03_a",
+     "chess_char_2_03_b"
+    ]
+   }
+  },
+  "char_174_slbell": {
+   "charId": "char_174_slbell",
+   "zh": "初雪",
+   "en": "Pramanix",
+   "slug": "pramanix",
+   "canonicalId": "pramanix",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_4_03_a",
+     "chess_char_4_03_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_4_03_a",
+     "chess_char_4_03_b"
+    ],
+    "act2autochess-v2_1": [
+     "chess_char_3_14_a",
+     "chess_char_3_14_b"
+    ]
+   }
+  },
+  "char_179_cgbird": {
+   "charId": "char_179_cgbird",
+   "zh": "夜莺",
+   "en": "Nightingale",
+   "slug": "nightingale",
+   "canonicalId": "nightingale",
+   "nameSource": "client",
+   "versions": {}
+  },
+  "char_180_amgoat": {
+   "charId": "char_180_amgoat",
+   "zh": "艾雅法拉",
+   "en": "Eyjafjalla",
+   "slug": "eyjafjalla",
+   "canonicalId": "eyjafjalla",
+   "nameSource": "client",
+   "versions": {}
+  },
+  "char_181_flower": {
+   "charId": "char_181_flower",
+   "zh": "调香师",
+   "en": "Perfumer",
+   "slug": "perfumer",
+   "canonicalId": "perfumer",
+   "nameSource": "client",
+   "versions": {
+    "act2autochess-v2_1": [
+     "chess_char_2_14_a",
+     "chess_char_2_14_b"
+    ]
+   }
+  },
+  "char_183_skgoat": {
+   "charId": "char_183_skgoat",
+   "zh": "地灵",
+   "en": "Earthspirit",
+   "slug": "earthspirit",
+   "canonicalId": "earthspirit",
+   "nameSource": "client",
+   "versions": {
+    "act2autochess-v2_1": [
+     "chess_char_1_11_a",
+     "chess_char_1_11_b"
+    ]
+   }
+  },
+  "char_188_helage": {
+   "charId": "char_188_helage",
+   "zh": "赫拉格",
+   "en": "Hellagur",
+   "slug": "hellagur",
+   "canonicalId": "hellagur",
+   "nameSource": "client",
+   "versions": {}
+  },
+  "char_196_sunbr": {
+   "charId": "char_196_sunbr",
+   "zh": "古米",
+   "en": "Gummy",
+   "slug": "gummy",
+   "canonicalId": "gummy",
+   "nameSource": "client",
+   "versions": {
+    "act2autochess-v2_1": [
+     "chess_char_1_10_a",
+     "chess_char_1_10_b"
+    ]
+   },
+   "_prts": "Гум"
+  },
+  "char_197_poca": {
+   "charId": "char_197_poca",
+   "zh": "早露",
+   "en": "Rosa",
+   "slug": "rosa",
+   "canonicalId": "rosa",
+   "nameSource": "client",
+   "versions": {},
+   "_prts": "Роса"
+  },
+  "char_198_blackd": {
+   "charId": "char_198_blackd",
+   "zh": "讯使",
+   "en": "Courier",
+   "slug": "courier",
+   "canonicalId": "courier",
+   "nameSource": "prts",
+   "versions": {
+    "act1autochess": [
+     "chess_char_1_02_a",
+     "chess_char_1_02_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_1_02_a",
+     "chess_char_1_02_b"
+    ]
+   }
+  },
+  "char_199_yak": {
+   "charId": "char_199_yak",
+   "zh": "角峰",
+   "en": "Matterhorn",
+   "slug": "matterhorn",
+   "canonicalId": "matterhorn",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_2_03_a",
+     "chess_char_2_03_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_2_03_a",
+     "chess_char_2_03_b"
+    ],
+    "act2autochess-v2_1": [
+     "chess_char_1_02_a",
+     "chess_char_1_02_b"
+    ]
+   }
+  },
+  "char_2012_typhon": {
+   "charId": "char_2012_typhon",
+   "zh": "提丰",
+   "en": "Typhon",
+   "slug": "typhon",
+   "canonicalId": "typhon",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_5_18_a",
+     "chess_char_5_18_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_5_18_a",
+     "chess_char_5_18_b"
+    ]
+   }
+  },
+  "char_2013_cerber": {
+   "charId": "char_2013_cerber",
+   "zh": "刻俄柏",
+   "en": "Ceobe",
+   "slug": "ceobe",
+   "canonicalId": "ceobe",
+   "nameSource": "client",
+   "versions": {}
+  },
+  "char_2014_nian": {
+   "charId": "char_2014_nian",
+   "zh": "年",
+   "en": "Nian",
+   "slug": "nian",
+   "canonicalId": "nian",
+   "nameSource": "client",
+   "versions": {}
+  },
+  "char_2015_dusk": {
+   "charId": "char_2015_dusk",
+   "zh": "夕",
+   "en": "Dusk",
+   "slug": "dusk",
+   "canonicalId": "dusk",
+   "nameSource": "client",
+   "versions": {
+    "act2autochess-v2_1": [
+     "chess_char_5_12_a",
+     "chess_char_5_12_b"
+    ]
+   }
+  },
+  "char_2023_ling": {
+   "charId": "char_2023_ling",
+   "zh": "令",
+   "en": "Ling",
+   "slug": "ling",
+   "canonicalId": "ling",
+   "nameSource": "client",
+   "versions": {}
+  },
+  "char_2024_chyue": {
+   "charId": "char_2024_chyue",
+   "zh": "重岳",
+   "en": "Chongyue",
+   "slug": "chongyue",
+   "canonicalId": "chongyue",
+   "nameSource": "client",
+   "versions": {}
+  },
+  "char_2025_shu": {
+   "charId": "char_2025_shu",
+   "zh": "黍",
+   "en": "Shu",
+   "slug": "shu",
+   "canonicalId": "shu",
+   "nameSource": "client",
+   "versions": {}
+  },
+  "char_2026_yu": {
+   "charId": "char_2026_yu",
+   "zh": "余",
+   "en": "Yu",
+   "slug": "yu",
+   "canonicalId": "yu",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_6_03_a",
+     "chess_char_6_03_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_6_03_a",
+     "chess_char_6_03_b"
+    ],
+    "act2autochess-v2_1": [
+     "chess_char_6_03_a",
+     "chess_char_6_03_b"
+    ]
+   }
+  },
+  "char_2027_wang": {
+   "charId": "char_2027_wang",
+   "zh": "望",
+   "en": "Wang",
+   "slug": "wang",
+   "canonicalId": "wang",
+   "nameSource": "client",
+   "versions": {}
+  },
+  "char_202_demkni": {
+   "charId": "char_202_demkni",
+   "zh": "塞雷娅",
+   "en": "Saria",
+   "slug": "saria",
+   "canonicalId": "saria",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_5_11_a",
+     "chess_char_5_11_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_5_11_a",
+     "chess_char_5_11_b"
+    ],
+    "act2autochess-v2_1": [
+     "chess_char_5_11_a",
+     "chess_char_5_11_b"
+    ]
+   }
+  },
+  "char_206_gnosis": {
+   "charId": "char_206_gnosis",
+   "zh": "灵知",
+   "en": "Gnosis",
+   "slug": "gnosis",
+   "canonicalId": "gnosis",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_4_13_a",
+     "chess_char_4_13_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_4_13_a",
+     "chess_char_4_13_b"
+    ],
+    "act2autochess-v2_1": [
+     "chess_char_4_13_a",
+     "chess_char_4_13_b"
+    ]
+   }
+  },
+  "char_213_mostma": {
+   "charId": "char_213_mostma",
+   "zh": "莫斯提马",
+   "en": "Mostima",
+   "slug": "mostima",
+   "canonicalId": "mostima",
+   "nameSource": "client",
+   "versions": {
+    "act2autochess-v2_1": [
+     "chess_char_4_02_a",
+     "chess_char_4_02_b"
+    ]
+   }
+  },
+  "char_215_mantic": {
+   "charId": "char_215_mantic",
+   "zh": "狮蝎",
+   "en": "Manticore",
+   "slug": "manticore",
+   "canonicalId": "manticore",
+   "nameSource": "prts",
+   "versions": {
+    "act1autochess": [
+     "chess_char_1_12_a",
+     "chess_char_1_12_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_1_12_a",
+     "chess_char_1_12_b"
+    ]
+   }
+  },
+  "char_218_cuttle": {
+   "charId": "char_218_cuttle",
+   "zh": "安哲拉",
+   "en": "Andreana",
+   "slug": "andreana",
+   "canonicalId": "andreana",
+   "nameSource": "prts",
+   "versions": {
+    "act1autochess": [
+     "chess_char_3_10_a",
+     "chess_char_3_10_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_3_10_a",
+     "chess_char_3_10_b"
+    ]
+   }
+  },
+  "char_222_bpipe": {
+   "charId": "char_222_bpipe",
+   "zh": "风笛",
+   "en": "Bagpipe",
+   "slug": "bagpipe",
+   "canonicalId": "bagpipe",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_4_07_a",
+     "chess_char_4_07_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_4_07_a",
+     "chess_char_4_07_b"
+    ],
+    "act2autochess-v2_1": [
+     "chess_char_4_07_a",
+     "chess_char_4_07_b"
+    ]
+   }
+  },
+  "char_225_haak": {
+   "charId": "char_225_haak",
+   "zh": "阿",
+   "en": "Aak",
+   "slug": "aak",
+   "canonicalId": "aak",
+   "nameSource": "client",
+   "versions": {}
+  },
+  "char_230_savage": {
+   "charId": "char_230_savage",
+   "zh": "暴行",
+   "en": "Savage",
+   "slug": "savage",
+   "canonicalId": "savage",
+   "nameSource": "prts",
+   "versions": {
+    "act1autochess": [
+     "chess_char_1_13_a",
+     "chess_char_1_13_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_1_13_a",
+     "chess_char_1_13_b"
+    ]
+   }
+  },
+  "char_237_gravel": {
+   "charId": "char_237_gravel",
+   "zh": "砾",
+   "en": "Gravel",
+   "slug": "gravel",
+   "canonicalId": "gravel",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_2_12_a",
+     "chess_char_2_12_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_2_12_a",
+     "chess_char_2_12_b"
+    ],
+    "act2autochess-v2_1": [
+     "chess_char_2_12_a",
+     "chess_char_2_12_b"
+    ]
+   }
+  },
+  "char_243_waaifu": {
+   "charId": "char_243_waaifu",
+   "zh": "槐琥",
+   "en": "Waai Fu",
+   "slug": "waai_fu",
+   "canonicalId": "waai_fu",
+   "nameSource": "prts",
+   "versions": {
+    "act1autochess": [
+     "chess_char_3_03_a",
+     "chess_char_3_03_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_3_03_a",
+     "chess_char_3_03_b"
+    ]
+   }
+  },
+  "char_245_cello": {
+   "charId": "char_245_cello",
+   "zh": "塑心",
+   "en": "Virtuosa",
+   "slug": "virtuosa",
+   "canonicalId": "virtuosa",
+   "nameSource": "client",
+   "versions": {
+    "act2autochess-v2_1": [
+     "chess_char_6_09_a",
+     "chess_char_6_09_b"
+    ]
+   }
+  },
+  "char_248_mgllan": {
+   "charId": "char_248_mgllan",
+   "zh": "麦哲伦",
+   "en": "Magallan",
+   "slug": "magallan",
+   "canonicalId": "magallan",
+   "nameSource": "client",
+   "versions": {}
+  },
+  "char_249_mlyss": {
+   "charId": "char_249_mlyss",
+   "zh": "缪尔赛思",
+   "en": "Muelsyse",
+   "slug": "muelsyse",
+   "canonicalId": "muelsyse",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_6_11_a",
+     "chess_char_6_11_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_6_11_a",
+     "chess_char_6_11_b"
+    ],
+    "act2autochess-v2_1": [
+     "chess_char_6_11_a",
+     "chess_char_6_11_b"
+    ]
+   }
+  },
+  "char_250_phatom": {
+   "charId": "char_250_phatom",
+   "zh": "傀影",
+   "en": "Phantom",
+   "slug": "phantom",
+   "canonicalId": "phantom",
+   "nameSource": "client",
+   "versions": {}
+  },
+  "char_253_greyy": {
+   "charId": "char_253_greyy",
+   "zh": "格雷伊",
+   "en": "Greyy",
+   "slug": "greyy",
+   "canonicalId": "greyy",
+   "nameSource": "client",
+   "versions": {
+    "act2autochess-v2_1": [
+     "chess_char_1_14_a",
+     "chess_char_1_14_b"
+    ]
+   }
+  },
+  "char_254_vodfox": {
+   "charId": "char_254_vodfox",
+   "zh": "巫恋",
+   "en": "Shamare",
+   "slug": "shamare",
+   "canonicalId": "shamare",
+   "nameSource": "client",
+   "versions": {
+    "act2autochess-v2_1": [
+     "chess_char_3_15_a",
+     "chess_char_3_15_b"
+    ]
+   }
+  },
+  "char_258_podego": {
+   "charId": "char_258_podego",
+   "zh": "波登可",
+   "en": "Podenco",
+   "slug": "podenco",
+   "canonicalId": "podenco",
+   "nameSource": "client",
+   "versions": {
+    "act2autochess-v2_1": [
+     "chess_char_1_13_a",
+     "chess_char_1_13_b"
+    ]
+   }
+  },
+  "char_263_skadi": {
+   "charId": "char_263_skadi",
+   "zh": "斯卡蒂",
+   "en": "Skadi",
+   "slug": "skadi",
+   "canonicalId": "skadi",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_3_05_a",
+     "chess_char_3_05_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_3_05_a",
+     "chess_char_3_05_b"
+    ],
+    "act2autochess-v2_1": [
+     "chess_char_3_05_a",
+     "chess_char_3_05_b"
+    ]
+   }
+  },
+  "char_264_f12yin": {
+   "charId": "char_264_f12yin",
+   "zh": "山",
+   "en": "Mountain",
+   "slug": "mountain",
+   "canonicalId": "mountain",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_4_08_a",
+     "chess_char_4_08_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_4_08_a",
+     "chess_char_4_08_b"
+    ],
+    "act2autochess-v2_1": [
+     "chess_char_5_17_a",
+     "chess_char_5_17_b"
+    ]
+   }
+  },
+  "char_271_spikes": {
+   "charId": "char_271_spikes",
+   "zh": "芳汀",
+   "en": "Arene",
+   "slug": "arene",
+   "canonicalId": "arene",
+   "nameSource": "prts",
+   "versions": {
+    "act1autochess": [
+     "chess_char_2_15_a",
+     "chess_char_2_15_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_2_15_a",
+     "chess_char_2_15_b"
+    ]
+   }
+  },
+  "char_279_excu": {
+   "charId": "char_279_excu",
+   "zh": "送葬人",
+   "en": "Executor",
+   "slug": "executor",
+   "canonicalId": "executor",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_2_01_a",
+     "chess_char_2_01_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_2_01_a",
+     "chess_char_2_01_b"
+    ],
+    "act2autochess-v2_1": [
+     "chess_char_2_01_a",
+     "chess_char_2_01_b"
+    ]
+   }
+  },
+  "char_290_vigna": {
+   "charId": "char_290_vigna",
+   "zh": "红豆",
+   "en": "Vigna",
+   "slug": "vigna",
+   "canonicalId": "vigna",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_1_05_a",
+     "chess_char_1_05_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_1_05_a",
+     "chess_char_1_05_b"
+    ],
+    "act2autochess-v2_1": [
+     "chess_char_1_05_a",
+     "chess_char_1_05_b"
+    ]
+   }
+  },
+  "char_291_aglina": {
+   "charId": "char_291_aglina",
+   "zh": "安洁莉娜",
+   "en": "Angelina",
+   "slug": "angelina",
+   "canonicalId": "angelina",
+   "nameSource": "client",
+   "versions": {
+    "act2autochess-v2_1": [
+     "chess_char_5_20_a",
+     "chess_char_5_20_b"
+    ]
+   }
+  },
+  "char_293_thorns": {
+   "charId": "char_293_thorns",
+   "zh": "棘刺",
+   "en": "Thorns",
+   "slug": "thorns",
+   "canonicalId": "thorns",
+   "nameSource": "client",
+   "versions": {}
+  },
+  "char_294_ayer": {
+   "charId": "char_294_ayer",
+   "zh": "断崖",
+   "en": "Ayerscarpe",
+   "slug": "ayerscarpe",
+   "canonicalId": "ayerscarpe",
+   "nameSource": "client",
+   "versions": {
+    "act2autochess-v2_1": [
+     "chess_char_3_02_a",
+     "chess_char_3_02_b"
+    ]
+   }
+  },
+  "char_300_phenxi": {
+   "charId": "char_300_phenxi",
+   "zh": "菲亚梅塔",
+   "en": "Fiammetta",
+   "slug": "fiammetta",
+   "canonicalId": "fiammetta",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_4_02_a",
+     "chess_char_4_02_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_4_02_a",
+     "chess_char_4_02_b"
+    ]
+   }
+  },
+  "char_304_zebra": {
+   "charId": "char_304_zebra",
+   "zh": "暴雨",
+   "en": "Heavyrain",
+   "slug": "heavyrain",
+   "canonicalId": "heavyrain",
+   "nameSource": "prts",
+   "versions": {
+    "act1autochess": [
+     "chess_char_2_08_a",
+     "chess_char_2_08_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_2_08_a",
+     "chess_char_2_08_b"
+    ]
+   }
+  },
+  "char_306_leizi": {
+   "charId": "char_306_leizi",
+   "zh": "惊蛰",
+   "en": "Leizi",
+   "slug": "leizi",
+   "canonicalId": "leizi",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_1_03_a",
+     "chess_char_1_03_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_1_03_a",
+     "chess_char_1_03_b"
+    ],
+    "act2autochess-v2_1": [
+     "chess_char_1_03_a",
+     "chess_char_1_03_b"
+    ]
+   }
+  },
+  "char_308_swire": {
+   "charId": "char_308_swire",
+   "zh": "诗怀雅",
+   "en": "Swire",
+   "slug": "swire",
+   "canonicalId": "swire",
+   "nameSource": "client",
+   "versions": {
+    "act2autochess-v2_1": [
+     "chess_char_3_03_a",
+     "chess_char_3_03_b"
+    ]
+   }
+  },
+  "char_311_mudrok": {
+   "charId": "char_311_mudrok",
+   "zh": "泥岩",
+   "en": "Mudrock",
+   "slug": "mudrock",
+   "canonicalId": "mudrock",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_6_16_a",
+     "chess_char_6_16_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_6_16_a",
+     "chess_char_6_16_b"
+    ],
+    "act2autochess-v2_1": [
+     "chess_char_4_18_a",
+     "chess_char_4_18_b"
+    ]
+   }
+  },
+  "char_322_lmlee": {
+   "charId": "char_322_lmlee",
+   "zh": "老鲤",
+   "en": "Lee",
+   "slug": "lee",
+   "canonicalId": "lee",
+   "nameSource": "client",
+   "versions": {}
+  },
+  "char_337_utage": {
+   "charId": "char_337_utage",
+   "zh": "宴",
+   "en": "Utage",
+   "slug": "utage",
+   "canonicalId": "utage",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_2_09_a",
+     "chess_char_2_09_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_2_09_a",
+     "chess_char_2_09_b"
+    ],
+    "act2autochess-v2_1": [
+     "chess_char_1_18_a",
+     "chess_char_1_18_b"
+    ]
+   }
+  },
+  "char_340_shwaz": {
+   "charId": "char_340_shwaz",
+   "zh": "黑",
+   "en": "Schwarz",
+   "slug": "schwarz",
+   "canonicalId": "schwarz",
+   "nameSource": "client",
+   "versions": {}
+  },
+  "char_341_sntlla": {
+   "charId": "char_341_sntlla",
+   "zh": "寒檀",
+   "en": "Santalla",
+   "slug": "santalla",
+   "canonicalId": "santalla",
+   "nameSource": "client",
+   "versions": {
+    "act2autochess-v2_1": [
+     "chess_char_5_21_a",
+     "chess_char_5_21_b"
+    ]
+   }
+  },
+  "char_344_beewax": {
+   "charId": "char_344_beewax",
+   "zh": "蜜蜡",
+   "en": "Beeswax",
+   "slug": "beeswax",
+   "canonicalId": "beeswax",
+   "nameSource": "client",
+   "versions": {
+    "act2autochess-v2_1": [
+     "chess_char_4_05_a",
+     "chess_char_4_05_b"
+    ]
+   }
+  },
+  "char_345_folnic": {
+   "charId": "char_345_folnic",
+   "zh": "亚叶",
+   "en": "Folinic",
+   "slug": "folinic",
+   "canonicalId": "folinic",
+   "nameSource": "prts",
+   "versions": {
+    "act1autochess": [
+     "chess_char_4_18_a",
+     "chess_char_4_18_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_4_18_a",
+     "chess_char_4_18_b"
+    ]
+   }
+  },
+  "char_348_ceylon": {
+   "charId": "char_348_ceylon",
+   "zh": "锡兰",
+   "en": "Ceylon",
+   "slug": "ceylon",
+   "canonicalId": "ceylon",
+   "nameSource": "prts",
+   "versions": {
+    "act1autochess": [
+     "chess_char_2_14_a",
+     "chess_char_2_14_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_2_14_a",
+     "chess_char_2_14_b"
+    ]
+   }
+  },
+  "char_350_surtr": {
+   "charId": "char_350_surtr",
+   "zh": "史尔特尔",
+   "en": "Surtr",
+   "slug": "surtr",
+   "canonicalId": "surtr",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_5_07_a",
+     "chess_char_5_07_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_5_07_a",
+     "chess_char_5_07_b"
+    ],
+    "act2autochess-v2_1": [
+     "chess_char_5_07_a",
+     "chess_char_5_07_b"
+    ]
+   }
+  },
+  "char_355_ethan": {
+   "charId": "char_355_ethan",
+   "zh": "伊桑",
+   "en": "Ethan",
+   "slug": "ethan",
+   "canonicalId": "ethan",
+   "nameSource": "prts",
+   "versions": {
+    "act1autochess": [
+     "chess_char_3_12_a",
+     "chess_char_3_12_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_3_12_a",
+     "chess_char_3_12_b"
+    ]
+   }
+  },
+  "char_358_lisa": {
+   "charId": "char_358_lisa",
+   "zh": "铃兰",
+   "en": "Suzuran",
+   "slug": "suzuran",
+   "canonicalId": "suzuran",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_5_10_a",
+     "chess_char_5_10_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_5_10_a",
+     "chess_char_5_10_b"
+    ],
+    "act2autochess-v2_1": [
+     "chess_char_5_10_a",
+     "chess_char_5_10_b"
+    ]
+   }
+  },
+  "char_362_saga": {
+   "charId": "char_362_saga",
+   "zh": "嵯峨",
+   "en": "Saga",
+   "slug": "saga",
+   "canonicalId": "saga",
+   "nameSource": "client",
+   "versions": {}
+  },
+  "char_373_lionhd": {
+   "charId": "char_373_lionhd",
+   "zh": "莱恩哈特",
+   "en": "Leonhardt",
+   "slug": "leonhardt",
+   "canonicalId": "leonhardt",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_4_14_a",
+     "chess_char_4_14_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_4_14_a",
+     "chess_char_4_14_b"
+    ],
+    "act2autochess-v2_1": [
+     "chess_char_4_14_a",
+     "chess_char_4_14_b"
+    ]
+   }
+  },
+  "char_377_gdglow": {
+   "charId": "char_377_gdglow",
+   "zh": "澄闪",
+   "en": "Goldenglow",
+   "slug": "goldenglow",
+   "canonicalId": "goldenglow",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_6_08_a",
+     "chess_char_6_08_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_6_08_a",
+     "chess_char_6_08_b"
+    ]
+   }
+  },
+  "char_381_bubble": {
+   "charId": "char_381_bubble",
+   "zh": "泡泡",
+   "en": "Bubble",
+   "slug": "bubble",
+   "canonicalId": "bubble",
+   "nameSource": "client",
+   "versions": {
+    "act2autochess-v2_1": [
+     "chess_char_2_08_a",
+     "chess_char_2_08_b"
+    ]
+   }
+  },
+  "char_388_mint": {
+   "charId": "char_388_mint",
+   "zh": "薄绿",
+   "en": "Mint",
+   "slug": "mint",
+   "canonicalId": "mint",
+   "nameSource": "client",
+   "versions": {
+    "act2autochess-v2_1": [
+     "chess_char_3_08_a",
+     "chess_char_3_08_b"
+    ]
+   }
+  },
+  "char_391_rosmon": {
+   "charId": "char_391_rosmon",
+   "zh": "迷迭香",
+   "en": "Rosmontis",
+   "slug": "rosmontis",
+   "canonicalId": "rosmontis",
+   "nameSource": "client",
+   "versions": {
+    "act2autochess-v2_1": [
+     "chess_char_6_12_a",
+     "chess_char_6_12_b"
+    ]
+   }
+  },
+  "char_4004_pudd": {
+   "charId": "char_4004_pudd",
+   "zh": "布丁",
+   "en": "Pudding",
+   "slug": "pudding",
+   "canonicalId": "pudding",
+   "nameSource": "prts",
+   "versions": {
+    "act1autochess": [
+     "chess_char_1_14_a",
+     "chess_char_1_14_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_1_14_a",
+     "chess_char_1_14_b"
+    ]
+   }
+  },
+  "char_4009_irene": {
+   "charId": "char_4009_irene",
+   "zh": "艾丽妮",
+   "en": "Irene",
+   "slug": "irene",
+   "canonicalId": "irene",
+   "nameSource": "client",
+   "versions": {}
+  },
+  "char_400_weedy": {
+   "charId": "char_400_weedy",
+   "zh": "温蒂",
+   "en": "Weedy",
+   "slug": "weedy",
+   "canonicalId": "weedy",
+   "nameSource": "client",
+   "versions": {}
+  },
+  "char_4010_etlchi": {
+   "charId": "char_4010_etlchi",
+   "zh": "隐德来希",
+   "en": "Entelechia",
+   "slug": "entelechia",
+   "canonicalId": "entelechia",
+   "nameSource": "client",
+   "versions": {
+    "act2autochess-v2_1": [
+     "chess_char_5_06_a",
+     "chess_char_5_06_b"
+    ]
+   }
+  },
+  "char_4011_lessng": {
+   "charId": "char_4011_lessng",
+   "zh": "止颂",
+   "en": "Lessing",
+   "slug": "lessing",
+   "canonicalId": "lessing",
+   "nameSource": "client",
+   "versions": {}
+  },
+  "char_4013_kjera": {
+   "charId": "char_4013_kjera",
+   "zh": "耶拉",
+   "en": "Kjera",
+   "slug": "kjera",
+   "canonicalId": "kjera",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_3_14_a",
+     "chess_char_3_14_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_3_14_a",
+     "chess_char_3_14_b"
+    ],
+    "act2autochess-v2_1": [
+     "chess_char_4_03_a",
+     "chess_char_4_03_b"
+    ]
+   }
+  },
+  "char_4016_kazema": {
+   "charId": "char_4016_kazema",
+   "zh": "风丸",
+   "en": "Kazemaru",
+   "slug": "kazemaru",
+   "canonicalId": "kazemaru",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_2_11_a",
+     "chess_char_2_11_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_2_11_a",
+     "chess_char_2_11_b"
+    ],
+    "act2autochess-v2_1": [
+     "chess_char_2_11_a",
+     "chess_char_2_11_b"
+    ]
+   }
+  },
+  "char_4026_vulpis": {
+   "charId": "char_4026_vulpis",
+   "zh": "忍冬",
+   "en": "Vulpisfoglia",
+   "slug": "vulpisfoglia",
+   "canonicalId": "vulpisfoglia",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_4_10_a",
+     "chess_char_4_10_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_4_10_a",
+     "chess_char_4_10_b"
+    ],
+    "act2autochess-v2_1": [
+     "chess_char_3_18_a",
+     "chess_char_3_18_b"
+    ]
+   }
+  },
+  "char_4027_heyak": {
+   "charId": "char_4027_heyak",
+   "zh": "霍尔海雅",
+   "en": "Ho'olheyak",
+   "slug": "ho_olheyak",
+   "canonicalId": "ho_olheyak",
+   "nameSource": "client",
+   "versions": {}
+  },
+  "char_4036_forcer": {
+   "charId": "char_4036_forcer",
+   "zh": "见行者",
+   "en": "Enforcer",
+   "slug": "enforcer",
+   "canonicalId": "enforcer",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_3_07_a",
+     "chess_char_3_07_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_3_07_a",
+     "chess_char_3_07_b"
+    ],
+    "act2autochess-v2_1": [
+     "chess_char_3_07_a",
+     "chess_char_3_07_b"
+    ]
+   }
+  },
+  "char_4037_demetr": {
+   "charId": "char_4037_demetr",
+   "zh": "贝洛内",
+   "en": "Bellone",
+   "slug": "bellone",
+   "canonicalId": "bellone",
+   "nameSource": "client",
+   "versions": {}
+  },
+  "char_4039_horn": {
+   "charId": "char_4039_horn",
+   "zh": "号角",
+   "en": "Horn",
+   "slug": "horn",
+   "canonicalId": "horn",
+   "nameSource": "client",
+   "versions": {
+    "act2autochess-v2_1": [
+     "chess_char_5_08_a",
+     "chess_char_5_08_b"
+    ]
+   }
+  },
+  "char_4040_rockr": {
+   "charId": "char_4040_rockr",
+   "zh": "洛洛",
+   "en": "Rockrock",
+   "slug": "rockrock",
+   "canonicalId": "rockrock",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_2_10_a",
+     "chess_char_2_10_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_2_10_a",
+     "chess_char_2_10_b"
+    ],
+    "act2autochess-v2_1": [
+     "chess_char_2_10_a",
+     "chess_char_2_10_b"
+    ]
+   }
+  },
+  "char_4042_lumen": {
+   "charId": "char_4042_lumen",
+   "zh": "流明",
+   "en": "Lumen",
+   "slug": "lumen",
+   "canonicalId": "lumen",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_6_14_a",
+     "chess_char_6_14_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_6_14_a",
+     "chess_char_6_14_b"
+    ],
+    "act2autochess-v2_1": [
+     "chess_char_6_14_a",
+     "chess_char_6_14_b"
+    ]
+   }
+  },
+  "char_4045_heidi": {
+   "charId": "char_4045_heidi",
+   "zh": "海蒂",
+   "en": "Heidi",
+   "slug": "heidi",
+   "canonicalId": "heidi",
+   "nameSource": "prts",
+   "versions": {
+    "act1autochess": [
+     "chess_char_3_08_a",
+     "chess_char_3_08_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_3_08_a",
+     "chess_char_3_08_b"
+    ]
+   }
+  },
+  "char_4046_ebnhlz": {
+   "charId": "char_4046_ebnhlz",
+   "zh": "黑键",
+   "en": "Ebenholz",
+   "slug": "ebenholz",
+   "canonicalId": "ebenholz",
+   "nameSource": "client",
+   "versions": {}
+  },
+  "char_4048_doroth": {
+   "charId": "char_4048_doroth",
+   "zh": "多萝西",
+   "en": "Dorothy",
+   "slug": "dorothy",
+   "canonicalId": "dorothy",
+   "nameSource": "client",
+   "versions": {}
+  },
+  "char_4051_akkord": {
+   "charId": "char_4051_akkord",
+   "zh": "协律",
+   "en": "Akkord",
+   "slug": "akkord",
+   "canonicalId": "akkord",
+   "nameSource": "client",
+   "versions": {
+    "act2autochess-v2_1": [
+     "chess_char_2_15_a",
+     "chess_char_2_15_b"
+    ]
+   }
+  },
+  "char_4054_malist": {
+   "charId": "char_4054_malist",
+   "zh": "至简",
+   "en": "Minimalist",
+   "slug": "minimalist",
+   "canonicalId": "minimalist",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_3_13_a",
+     "chess_char_3_13_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_3_13_a",
+     "chess_char_3_13_b"
+    ],
+    "act2autochess-v2_1": [
+     "chess_char_3_13_a",
+     "chess_char_3_13_b"
+    ]
+   }
+  },
+  "char_4055_bgsnow": {
+   "charId": "char_4055_bgsnow",
+   "zh": "鸿雪",
+   "en": "Pozëmka",
+   "slug": "poz_mka",
+   "canonicalId": "poz_mka",
+   "nameSource": "client",
+   "versions": {},
+   "_prts": "Позёмка"
+  },
+  "char_4056_titi": {
+   "charId": "char_4056_titi",
+   "zh": "缇缇",
+   "en": "Titi",
+   "slug": "titi",
+   "canonicalId": "titi",
+   "nameSource": "client",
+   "versions": {
+    "act2autochess-v2_1": [
+     "chess_char_5_02_a",
+     "chess_char_5_02_b"
+    ]
+   }
+  },
+  "char_4058_pepe": {
+   "charId": "char_4058_pepe",
+   "zh": "佩佩",
+   "en": "Pepe",
+   "slug": "pepe",
+   "canonicalId": "pepe",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_6_06_a",
+     "chess_char_6_06_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_6_06_a",
+     "chess_char_6_06_b"
+    ],
+    "act2autochess-v2_1": [
+     "chess_char_6_06_a",
+     "chess_char_6_06_b"
+    ]
+   }
+  },
+  "char_4064_mlynar": {
+   "charId": "char_4064_mlynar",
+   "zh": "玛恩纳",
+   "en": "Młynar",
+   "slug": "m_ynar",
+   "canonicalId": "m_ynar",
+   "nameSource": "client",
+   "versions": {
+    "act2autochess-v2_1": [
+     "chess_char_5_19_a",
+     "chess_char_5_19_b"
+    ]
+   }
+  },
+  "char_4065_judge": {
+   "charId": "char_4065_judge",
+   "zh": "斥罪",
+   "en": "Penance",
+   "slug": "penance",
+   "canonicalId": "penance",
+   "nameSource": "client",
+   "versions": {}
+  },
+  "char_4072_ironmn": {
+   "charId": "char_4072_ironmn",
+   "zh": "白铁",
+   "en": "Stainless",
+   "slug": "stainless",
+   "canonicalId": "stainless",
+   "nameSource": "client",
+   "versions": {}
+  },
+  "char_4079_haini": {
+   "charId": "char_4079_haini",
+   "zh": "海霓",
+   "en": "Lucilla",
+   "slug": "lucilla",
+   "canonicalId": "lucilla",
+   "nameSource": "client",
+   "versions": {
+    "act2autochess-v2_1": [
+     "chess_char_3_09_a",
+     "chess_char_3_09_b"
+    ]
+   }
+  },
+  "char_4080_lin": {
+   "charId": "char_4080_lin",
+   "zh": "林",
+   "en": "Lin",
+   "slug": "lin",
+   "canonicalId": "lin",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_5_12_a",
+     "chess_char_5_12_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_5_12_a",
+     "chess_char_5_12_b"
+    ]
+   }
+  },
+  "char_4082_qiubai": {
+   "charId": "char_4082_qiubai",
+   "zh": "仇白",
+   "en": "Qiubai",
+   "slug": "qiubai",
+   "canonicalId": "qiubai",
+   "nameSource": "client",
+   "versions": {
+    "act2autochess-v2_1": [
+     "chess_char_6_15_a",
+     "chess_char_6_15_b"
+    ]
+   }
+  },
+  "char_4087_ines": {
+   "charId": "char_4087_ines",
+   "zh": "伊内丝",
+   "en": "Ines",
+   "slug": "ines",
+   "canonicalId": "ines",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_4_04_a",
+     "chess_char_4_04_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_4_04_a",
+     "chess_char_4_04_b"
+    ],
+    "act2autochess-v2_1": [
+     "chess_char_4_04_a",
+     "chess_char_4_04_b"
+    ]
+   }
+  },
+  "char_4088_hodrer": {
+   "charId": "char_4088_hodrer",
+   "zh": "赫德雷",
+   "en": "Hoederer",
+   "slug": "hoederer",
+   "canonicalId": "hoederer",
+   "nameSource": "client",
+   "versions": {}
+  },
+  "char_4098_vvana": {
+   "charId": "char_4098_vvana",
+   "zh": "薇薇安娜",
+   "en": "Viviana",
+   "slug": "viviana",
+   "canonicalId": "viviana",
+   "nameSource": "client",
+   "versions": {}
+  },
+  "char_4100_caper": {
+   "charId": "char_4100_caper",
+   "zh": "跃跃",
+   "en": "Caper",
+   "slug": "caper",
+   "canonicalId": "caper",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_1_09_a",
+     "chess_char_1_09_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_1_09_a",
+     "chess_char_1_09_b"
+    ],
+    "act2autochess-v2_1": [
+     "chess_char_1_09_a",
+     "chess_char_1_09_b"
+    ]
+   }
+  },
+  "char_4114_harold": {
+   "charId": "char_4114_harold",
+   "zh": "哈洛德",
+   "en": "Harold",
+   "slug": "harold",
+   "canonicalId": "harold",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_2_05_a",
+     "chess_char_2_05_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_2_05_a",
+     "chess_char_2_05_b"
+    ],
+    "act2autochess-v2_1": [
+     "chess_char_2_05_a",
+     "chess_char_2_05_b"
+    ]
+   }
+  },
+  "char_4116_blkkgt": {
+   "charId": "char_4116_blkkgt",
+   "zh": "锏",
+   "en": "Degenbrecher",
+   "slug": "degenbrecher",
+   "canonicalId": "degenbrecher",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_6_02_a",
+     "chess_char_6_02_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_6_02_a",
+     "chess_char_6_02_b"
+    ],
+    "act2autochess-v2_1": [
+     "chess_char_6_19_a",
+     "chess_char_6_19_b"
+    ]
+   }
+  },
+  "char_4117_ray": {
+   "charId": "char_4117_ray",
+   "zh": "莱伊",
+   "en": "Ray",
+   "slug": "ray",
+   "canonicalId": "ray",
+   "nameSource": "client",
+   "versions": {}
+  },
+  "char_4119_wanqin": {
+   "charId": "char_4119_wanqin",
+   "zh": "万顷",
+   "en": "Wanqing",
+   "slug": "wanqing",
+   "canonicalId": "wanqing",
+   "nameSource": "prts",
+   "versions": {
+    "act1autochess": [
+     "chess_char_2_04_a",
+     "chess_char_2_04_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_2_04_a",
+     "chess_char_2_04_b"
+    ]
+   }
+  },
+  "char_4121_zuole": {
+   "charId": "char_4121_zuole",
+   "zh": "左乐",
+   "en": "Zuo Le",
+   "slug": "zuo_le",
+   "canonicalId": "zuo_le",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_5_04_a",
+     "chess_char_5_04_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_5_04_a",
+     "chess_char_5_04_b"
+    ]
+   }
+  },
+  "char_4122_grabds": {
+   "charId": "char_4122_grabds",
+   "zh": "小满",
+   "en": "Grain Buds",
+   "slug": "grain_buds",
+   "canonicalId": "grain_buds",
+   "nameSource": "client",
+   "versions": {
+    "act2autochess-v2_1": [
+     "chess_char_2_04_a",
+     "chess_char_2_04_b"
+    ]
+   }
+  },
+  "char_4132_ascln": {
+   "charId": "char_4132_ascln",
+   "zh": "阿斯卡纶",
+   "en": "Ascalon",
+   "slug": "ascalon",
+   "canonicalId": "ascalon",
+   "nameSource": "client",
+   "versions": {}
+  },
+  "char_4133_logos": {
+   "charId": "char_4133_logos",
+   "zh": "逻各斯",
+   "en": "Logos",
+   "slug": "logos",
+   "canonicalId": "logos",
+   "nameSource": "client",
+   "versions": {}
+  },
+  "char_4134_cetsyr": {
+   "charId": "char_4134_cetsyr",
+   "zh": "魔王",
+   "en": "Civilight Eterna",
+   "slug": "civilight_eterna",
+   "canonicalId": "civilight_eterna",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_5_09_a",
+     "chess_char_5_09_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_5_09_a",
+     "chess_char_5_09_b"
+    ],
+    "act2autochess-v2_1": [
+     "chess_char_5_09_a",
+     "chess_char_5_09_b"
+    ]
+   }
+  },
+  "char_4137_udflow": {
+   "charId": "char_4137_udflow",
+   "zh": "深巡",
+   "en": "Underflow",
+   "slug": "underflow",
+   "canonicalId": "underflow",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_2_07_a",
+     "chess_char_2_07_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_2_07_a",
+     "chess_char_2_07_b"
+    ],
+    "act2autochess-v2_1": [
+     "chess_char_1_04_a",
+     "chess_char_1_04_b"
+    ]
+   }
+  },
+  "char_4138_narant": {
+   "charId": "char_4138_narant",
+   "zh": "娜仁图亚",
+   "en": "Narantuya",
+   "slug": "narantuya",
+   "canonicalId": "narantuya",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_6_05_a",
+     "chess_char_6_05_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_6_05_a",
+     "chess_char_6_05_b"
+    ]
+   }
+  },
+  "char_4139_papyrs": {
+   "charId": "char_4139_papyrs",
+   "zh": "莎草",
+   "en": "Papyrus",
+   "slug": "papyrus",
+   "canonicalId": "papyrus",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_2_06_a",
+     "chess_char_2_06_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_2_06_a",
+     "chess_char_2_06_b"
+    ],
+    "act2autochess-v2_1": [
+     "chess_char_2_06_a",
+     "chess_char_2_06_b"
+    ]
+   }
+  },
+  "char_4145_ulpia": {
+   "charId": "char_4145_ulpia",
+   "zh": "乌尔比安",
+   "en": "Ulpianus",
+   "slug": "ulpianus",
+   "canonicalId": "ulpianus",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_5_05_a",
+     "chess_char_5_05_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_5_05_a",
+     "chess_char_5_05_b"
+    ],
+    "act2autochess-v2_1": [
+     "chess_char_5_05_a",
+     "chess_char_5_05_b"
+    ]
+   }
+  },
+  "char_4146_nymph": {
+   "charId": "char_4146_nymph",
+   "zh": "妮芙",
+   "en": "Nymph",
+   "slug": "nymph",
+   "canonicalId": "nymph",
+   "nameSource": "client",
+   "versions": {
+    "act2autochess-v2_1": [
+     "chess_char_6_10_a",
+     "chess_char_6_10_b"
+    ]
+   }
+  },
+  "char_4148_philae": {
+   "charId": "char_4148_philae",
+   "zh": "菲莱",
+   "en": "Philae",
+   "slug": "philae",
+   "canonicalId": "philae",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_3_06_a",
+     "chess_char_3_06_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_3_06_a",
+     "chess_char_3_06_b"
+    ],
+    "act2autochess-v2_1": [
+     "chess_char_3_06_a",
+     "chess_char_3_06_b"
+    ]
+   }
+  },
+  "char_4151_tinman": {
+   "charId": "char_4151_tinman",
+   "zh": "锡人",
+   "en": "Tin Man",
+   "slug": "tin_man",
+   "canonicalId": "tin_man",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_2_13_a",
+     "chess_char_2_13_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_2_13_a",
+     "chess_char_2_13_b"
+    ],
+    "act2autochess-v2_1": [
+     "chess_char_1_16_a",
+     "chess_char_1_16_b"
+    ]
+   }
+  },
+  "char_4162_cathy": {
+   "charId": "char_4162_cathy",
+   "zh": "凯瑟琳",
+   "en": "Catherine",
+   "slug": "catherine",
+   "canonicalId": "catherine",
+   "nameSource": "client",
+   "versions": {
+    "act2autochess-v2_1": [
+     "chess_char_4_11_a",
+     "chess_char_4_11_b"
+    ]
+   }
+  },
+  "char_4163_rosesa": {
+   "charId": "char_4163_rosesa",
+   "zh": "瑰盐",
+   "en": "Rose Salt",
+   "slug": "rose_salt",
+   "canonicalId": "rose_salt",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_5_17_a",
+     "chess_char_5_17_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_5_17_a",
+     "chess_char_5_17_b"
+    ],
+    "act2autochess-v2_1": [
+     "chess_char_4_08_a",
+     "chess_char_4_08_b"
+    ]
+   }
+  },
+  "char_416_zumama": {
+   "charId": "char_416_zumama",
+   "zh": "森蚺",
+   "en": "Eunectes",
+   "slug": "eunectes",
+   "canonicalId": "eunectes",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_4_05_a",
+     "chess_char_4_05_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_4_05_a",
+     "chess_char_4_05_b"
+    ]
+   }
+  },
+  "char_4179_monstr": {
+   "charId": "char_4179_monstr",
+   "zh": "Mon3tr",
+   "en": "Mon3tr",
+   "slug": "mon3tr",
+   "canonicalId": "mon3tr",
+   "nameSource": "prts",
+   "versions": {}
+  },
+  "char_4182_oblvns": {
+   "charId": "char_4182_oblvns",
+   "zh": "丰川祥子",
+   "en": "Togawa Sakiko",
+   "slug": "togawa_sakiko",
+   "canonicalId": "togawa_sakiko",
+   "nameSource": "prts",
+   "versions": {}
+  },
+  "char_4191_tippi": {
+   "charId": "char_4191_tippi",
+   "zh": "蒂比",
+   "en": "Tippi",
+   "slug": "tippi",
+   "canonicalId": "tippi",
+   "nameSource": "client",
+   "versions": {
+    "act2autochess-v2_1": [
+     "chess_char_2_13_a",
+     "chess_char_2_13_b"
+    ]
+   }
+  },
+  "char_4193_lemuen": {
+   "charId": "char_4193_lemuen",
+   "zh": "蕾缪安",
+   "en": "Lemuen",
+   "slug": "lemuen",
+   "canonicalId": "lemuen",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_6_01_a",
+     "chess_char_6_01_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_6_01_a",
+     "chess_char_6_01_b"
+    ],
+    "act2autochess-v2_1": [
+     "chess_char_6_01_a",
+     "chess_char_6_01_b"
+    ]
+   }
+  },
+  "char_4194_rmixer": {
+   "charId": "char_4194_rmixer",
+   "zh": "信仰搅拌机",
+   "en": "Sankta Miksaparato",
+   "slug": "sankta_miksaparato",
+   "canonicalId": "sankta_miksaparato",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_4_01_a",
+     "chess_char_4_01_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_4_01_a",
+     "chess_char_4_01_b"
+    ],
+    "act2autochess-v2_1": [
+     "chess_char_4_01_a",
+     "chess_char_4_01_b"
+    ]
+   }
+  },
+  "char_4195_radian": {
+   "charId": "char_4195_radian",
+   "zh": "电弧",
+   "en": "Raidian",
+   "slug": "raidian",
+   "canonicalId": "raidian",
+   "nameSource": "client",
+   "versions": {}
+  },
+  "char_4196_reckpr": {
+   "charId": "char_4196_reckpr",
+   "zh": "录武官",
+   "en": "Record Keeper",
+   "slug": "record_keeper",
+   "canonicalId": "record_keeper",
+   "nameSource": "client",
+   "versions": {
+    "act2autochess-v2_1": [
+     "chess_char_4_15_a",
+     "chess_char_4_15_b"
+    ]
+   }
+  },
+  "char_4202_haruka": {
+   "charId": "char_4202_haruka",
+   "zh": "遥",
+   "en": "Haruka",
+   "slug": "haruka",
+   "canonicalId": "haruka",
+   "nameSource": "client",
+   "versions": {}
+  },
+  "char_4204_mantra": {
+   "charId": "char_4204_mantra",
+   "zh": "真言",
+   "en": "Mantra",
+   "slug": "mantra",
+   "canonicalId": "mantra",
+   "nameSource": "client",
+   "versions": {}
+  },
+  "char_4207_branch": {
+   "charId": "char_4207_branch",
+   "zh": "折桠",
+   "en": "Vetochki",
+   "slug": "vetochki",
+   "canonicalId": "vetochki",
+   "nameSource": "client",
+   "versions": {
+    "act2autochess-v2_1": [
+     "chess_char_2_17_a",
+     "chess_char_2_17_b"
+    ]
+   },
+   "_prts": "Веточки"
+  },
+  "char_420_flamtl": {
+   "charId": "char_420_flamtl",
+   "zh": "焰尾",
+   "en": "Flametail",
+   "slug": "flametail",
+   "canonicalId": "flametail",
+   "nameSource": "client",
+   "versions": {
+    "act2autochess-v2_1": [
+     "chess_char_4_19_a",
+     "chess_char_4_19_b"
+    ]
+   }
+  },
+  "char_4211_snhunt": {
+   "charId": "char_4211_snhunt",
+   "zh": "雪猎",
+   "en": "Snow Hunter",
+   "slug": "snow_hunter",
+   "canonicalId": "snow_hunter",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_3_11_a",
+     "chess_char_3_11_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_3_11_a",
+     "chess_char_3_11_b"
+    ],
+    "act2autochess-v2_1": [
+     "chess_char_3_11_a",
+     "chess_char_3_11_b"
+    ]
+   }
+  },
+  "char_4212_nasti": {
+   "charId": "char_4212_nasti",
+   "zh": "娜斯提",
+   "en": "Nasti",
+   "slug": "nasti",
+   "canonicalId": "nasti",
+   "nameSource": "client",
+   "versions": {}
+  },
+  "char_4226_veen": {
+   "charId": "char_4226_veen",
+   "zh": "维伊",
+   "en": "Viy",
+   "slug": "viy",
+   "canonicalId": "viy",
+   "nameSource": "prts",
+   "versions": {},
+   "_prts": "Вий"
+  },
+  "char_4228_closur": {
+   "charId": "char_4228_closur",
+   "zh": "可露希尔",
+   "en": "Closure",
+   "slug": "closure",
+   "canonicalId": "closure",
+   "nameSource": "prts",
+   "versions": {}
+  },
+  "char_4229_aphris": {
+   "charId": "char_4229_aphris",
+   "zh": "谬因",
+   "en": "Aphrissa",
+   "slug": "aphrissa",
+   "canonicalId": "aphrissa",
+   "nameSource": "prts",
+   "versions": {}
+  },
+  "char_422_aurora": {
+   "charId": "char_422_aurora",
+   "zh": "极光",
+   "en": "Aurora",
+   "slug": "aurora",
+   "canonicalId": "aurora",
+   "nameSource": "prts",
+   "versions": {
+    "act1autochess": [
+     "chess_char_3_02_a",
+     "chess_char_3_02_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_3_02_a",
+     "chess_char_3_02_b"
+    ]
+   }
+  },
+  "char_4230_mcnist": {
+   "charId": "char_4230_mcnist",
+   "zh": "机械师",
+   "en": "Mechanist",
+   "slug": "mechanist",
+   "canonicalId": "mechanist",
+   "nameSource": "prts",
+   "versions": {}
+  },
+  "char_4231_clemnt": {
+   "charId": "char_4231_clemnt",
+   "zh": "克莱门莎",
+   "en": "Clementia",
+   "slug": "clementia",
+   "canonicalId": "clementia",
+   "nameSource": "client",
+   "versions": {}
+  },
+  "char_4235_thumpy": {
+   "charId": "char_4235_thumpy",
+   "zh": "珊比",
+   "en": "Thumpy",
+   "slug": "thumpy",
+   "canonicalId": "thumpy",
+   "nameSource": "prts",
+   "versions": {}
+  },
+  "char_423_blemsh": {
+   "charId": "char_423_blemsh",
+   "zh": "瑕光",
+   "en": "Blemishine",
+   "slug": "blemishine",
+   "canonicalId": "blemishine",
+   "nameSource": "client",
+   "versions": {
+    "act2autochess-v2_1": [
+     "chess_char_3_12_a",
+     "chess_char_3_12_b"
+    ]
+   }
+  },
+  "char_430_fartth": {
+   "charId": "char_430_fartth",
+   "zh": "远牙",
+   "en": "Fartooth",
+   "slug": "fartooth",
+   "canonicalId": "fartooth",
+   "nameSource": "client",
+   "versions": {
+    "act2autochess-v2_1": [
+     "chess_char_4_20_a",
+     "chess_char_4_20_b"
+    ]
+   }
+  },
+  "char_431_ashlok": {
+   "charId": "char_431_ashlok",
+   "zh": "灰毫",
+   "en": "Ashlock",
+   "slug": "ashlock",
+   "canonicalId": "ashlock",
+   "nameSource": "client",
+   "versions": {
+    "act2autochess-v2_1": [
+     "chess_char_2_18_a",
+     "chess_char_2_18_b"
+    ]
+   }
+  },
+  "char_437_mizuki": {
+   "charId": "char_437_mizuki",
+   "zh": "水月",
+   "en": "Mizuki",
+   "slug": "mizuki",
+   "canonicalId": "mizuki",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_4_09_a",
+     "chess_char_4_09_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_4_09_a",
+     "chess_char_4_09_b"
+    ],
+    "act2autochess-v2_1": [
+     "chess_char_4_09_a",
+     "chess_char_4_09_b"
+    ]
+   }
+  },
+  "char_440_pinecn": {
+   "charId": "char_440_pinecn",
+   "zh": "松果",
+   "en": "Pinecone",
+   "slug": "pinecone",
+   "canonicalId": "pinecone",
+   "nameSource": "client",
+   "versions": {
+    "act2autochess-v2_1": [
+     "chess_char_3_10_a",
+     "chess_char_3_10_b"
+    ]
+   }
+  },
+  "char_446_aroma": {
+   "charId": "char_446_aroma",
+   "zh": "阿罗玛",
+   "en": "Aroma",
+   "slug": "aroma",
+   "canonicalId": "aroma",
+   "nameSource": "client",
+   "versions": {
+    "act2autochess-v2_1": [
+     "chess_char_4_10_a",
+     "chess_char_4_10_b"
+    ]
+   }
+  },
+  "char_449_glider": {
+   "charId": "char_449_glider",
+   "zh": "蜜莓",
+   "en": "Honeyberry",
+   "slug": "honeyberry",
+   "canonicalId": "honeyberry",
+   "nameSource": "prts",
+   "versions": {
+    "act1autochess": [
+     "chess_char_3_09_a",
+     "chess_char_3_09_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_3_09_a",
+     "chess_char_3_09_b"
+    ]
+   }
+  },
+  "char_450_necras": {
+   "charId": "char_450_necras",
+   "zh": "死芒",
+   "en": "Necrass",
+   "slug": "necrass",
+   "canonicalId": "necrass",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_6_10_a",
+     "chess_char_6_10_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_6_10_a",
+     "chess_char_6_10_b"
+    ]
+   }
+  },
+  "char_469_indigo": {
+   "charId": "char_469_indigo",
+   "zh": "深靛",
+   "en": "Indigo",
+   "slug": "indigo",
+   "canonicalId": "indigo",
+   "nameSource": "client",
+   "versions": {
+    "act2autochess-v2_1": [
+     "chess_char_1_17_a",
+     "chess_char_1_17_b"
+    ]
+   }
+  },
+  "char_472_pasngr": {
+   "charId": "char_472_pasngr",
+   "zh": "异客",
+   "en": "Passenger",
+   "slug": "passenger",
+   "canonicalId": "passenger",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_5_02_a",
+     "chess_char_5_02_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_5_02_a",
+     "chess_char_5_02_b"
+    ],
+    "act2autochess-v2_1": [
+     "chess_char_6_05_a",
+     "chess_char_6_05_b"
+    ]
+   }
+  },
+  "char_473_mberry": {
+   "charId": "char_473_mberry",
+   "zh": "桑葚",
+   "en": "Mulberry",
+   "slug": "mulberry",
+   "canonicalId": "mulberry",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_4_15_a",
+     "chess_char_4_15_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_4_15_a",
+     "chess_char_4_15_b"
+    ]
+   }
+  },
+  "char_474_glady": {
+   "charId": "char_474_glady",
+   "zh": "歌蕾蒂娅",
+   "en": "Gladiia",
+   "slug": "gladiia",
+   "canonicalId": "gladiia",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_5_06_a",
+     "chess_char_5_06_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_5_06_a",
+     "chess_char_5_06_b"
+    ],
+    "act2autochess-v2_1": [
+     "chess_char_4_12_a",
+     "chess_char_4_12_b"
+    ]
+   }
+  },
+  "char_479_sleach": {
+   "charId": "char_479_sleach",
+   "zh": "琴柳",
+   "en": "Saileach",
+   "slug": "saileach",
+   "canonicalId": "saileach",
+   "nameSource": "client",
+   "versions": {}
+  },
+  "char_485_pallas": {
+   "charId": "char_485_pallas",
+   "zh": "帕拉斯",
+   "en": "Pallas",
+   "slug": "pallas",
+   "canonicalId": "pallas",
+   "nameSource": "client",
+   "versions": {}
+  },
+  "char_491_humus": {
+   "charId": "char_491_humus",
+   "zh": "休谟斯",
+   "en": "Humus",
+   "slug": "humus",
+   "canonicalId": "humus",
+   "nameSource": "client",
+   "versions": {
+    "act2autochess-v2_1": [
+     "chess_char_2_09_a",
+     "chess_char_2_09_b"
+    ]
+   }
+  },
+  "char_494_vendla": {
+   "charId": "char_494_vendla",
+   "zh": "刺玫",
+   "en": "Vendela",
+   "slug": "vendela",
+   "canonicalId": "vendela",
+   "nameSource": "client",
+   "versions": {
+    "act2autochess-v2_1": [
+     "chess_char_1_06_a",
+     "chess_char_1_06_b"
+    ]
+   }
+  },
+  "char_496_wildmn": {
+   "charId": "char_496_wildmn",
+   "zh": "野鬃",
+   "en": "Wild Mane",
+   "slug": "wild_mane",
+   "canonicalId": "wild_mane",
+   "nameSource": "client",
+   "versions": {
+    "act2autochess-v2_1": [
+     "chess_char_1_19_a",
+     "chess_char_1_19_b"
+    ]
+   }
+  },
+  "char_498_inside": {
+   "charId": "char_498_inside",
+   "zh": "隐现",
+   "en": "Insider",
+   "slug": "insider",
+   "canonicalId": "insider",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_1_01_a",
+     "chess_char_1_01_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_1_01_a",
+     "chess_char_1_01_b"
+    ],
+    "act2autochess-v2_1": [
+     "chess_char_1_01_a",
+     "chess_char_1_01_b"
+    ]
+   }
+  },
+  "char_600_cpione": {
+   "charId": "char_600_cpione",
+   "zh": "预备干员-先锋",
+   "en": "Reserve Operator - Vanguard",
+   "slug": "reserve_operator_vanguard",
+   "canonicalId": "reserve_operator_vanguard",
+   "nameSource": "client",
+   "versions": {}
+  },
+  "char_601_cguard": {
+   "charId": "char_601_cguard",
+   "zh": "预备干员-近卫",
+   "en": "Reserve Operator - Guard",
+   "slug": "reserve_operator_guard",
+   "canonicalId": "reserve_operator_guard",
+   "nameSource": "client",
+   "versions": {}
+  },
+  "char_602_cdfend": {
+   "charId": "char_602_cdfend",
+   "zh": "预备干员-重装",
+   "en": "Reserve Operator - Defender",
+   "slug": "reserve_operator_defender",
+   "canonicalId": "reserve_operator_defender",
+   "nameSource": "client",
+   "versions": {},
+   "_prts": "Reserve (Defender)",
+   "_prtsPage": "char_514_rdfend"
+  },
+  "char_603_csnipe": {
+   "charId": "char_603_csnipe",
+   "zh": "预备干员-狙击",
+   "en": "Reserve Operator - Sniper",
+   "slug": "reserve_operator_sniper",
+   "canonicalId": "reserve_operator_sniper",
+   "nameSource": "client",
+   "versions": {},
+   "_prts": "Reserve (Sniper)",
+   "_prtsPage": "char_507_rsnipe"
+  },
+  "char_604_ccast": {
+   "charId": "char_604_ccast",
+   "zh": "预备干员-术师",
+   "en": "Reserve Operator - Caster",
+   "slug": "reserve_operator_caster",
+   "canonicalId": "reserve_operator_caster",
+   "nameSource": "client",
+   "versions": {},
+   "_prts": "Reserve (Caster)",
+   "_prtsPage": "char_505_rcast"
+  },
+  "char_605_cmedic": {
+   "charId": "char_605_cmedic",
+   "zh": "预备干员-医疗",
+   "en": "Reserve Operator - Medic",
+   "slug": "reserve_operator_medic",
+   "canonicalId": "reserve_operator_medic",
+   "nameSource": "client",
+   "versions": {}
+  },
+  "char_606_csuppo": {
+   "charId": "char_606_csuppo",
+   "zh": "预备干员-辅助",
+   "en": "Reserve Operator - Supporter",
+   "slug": "reserve_operator_supporter",
+   "canonicalId": "reserve_operator_supporter",
+   "nameSource": "client",
+   "versions": {}
+  },
+  "char_607_cspec": {
+   "charId": "char_607_cspec",
+   "zh": "预备干员-特种",
+   "en": "Reserve Operator - Specialist",
+   "slug": "reserve_operator_specialist",
+   "canonicalId": "reserve_operator_specialist",
+   "nameSource": "client",
+   "versions": {}
+  },
+  "char_608_acpion": {
+   "charId": "char_608_acpion",
+   "zh": "郁金香",
+   "en": "Tulip",
+   "slug": "tulip",
+   "canonicalId": "tulip",
+   "nameSource": "client",
+   "versions": {},
+   "_prtsPage": "char_513_apionr"
+  },
+  "char_609_acguad": {
+   "charId": "char_609_acguad",
+   "zh": "Sharp",
+   "en": "Sharp",
+   "slug": "sharp",
+   "canonicalId": "sharp",
+   "nameSource": "prts",
+   "versions": {},
+   "_prtsPage": "char_508_aguard"
+  },
+  "char_610_acfend": {
+   "charId": "char_610_acfend",
+   "zh": "Mechanist",
+   "en": "Mechanist",
+   "slug": "mechanist",
+   "canonicalId": "mechanist_v2",
+   "nameSource": "prts",
+   "versions": {}
+  },
+  "char_611_acnipe": {
+   "charId": "char_611_acnipe",
+   "zh": "Stormeye",
+   "en": "Stormeye",
+   "slug": "stormeye",
+   "canonicalId": "stormeye",
+   "nameSource": "prts",
+   "versions": {},
+   "_prtsPage": "char_511_asnipe"
+  },
+  "char_612_accast": {
+   "charId": "char_612_accast",
+   "zh": "Pith",
+   "en": "Pith",
+   "slug": "pith",
+   "canonicalId": "pith",
+   "nameSource": "prts",
+   "versions": {},
+   "_prtsPage": "char_509_acast"
+  },
+  "char_613_acmedc": {
+   "charId": "char_613_acmedc",
+   "zh": "Touch",
+   "en": "Touch",
+   "slug": "touch",
+   "canonicalId": "touch",
+   "nameSource": "prts",
+   "versions": {},
+   "_prtsPage": "char_510_amedic"
+  },
+  "char_614_acsupo": {
+   "charId": "char_614_acsupo",
+   "zh": "Raidian",
+   "en": "Raidian",
+   "slug": "raidian",
+   "canonicalId": "raidian_v2",
+   "nameSource": "prts",
+   "versions": {},
+   "_prtsPage": "char_4195_radian"
+  },
+  "char_615_acspec": {
+   "charId": "char_615_acspec",
+   "zh": "Misery",
+   "en": "Misery",
+   "slug": "misery",
+   "canonicalId": "misery",
+   "nameSource": "prts",
+   "versions": {}
+  },
+  "char_616_pithst": {
+   "charId": "char_616_pithst",
+   "zh": "盟约·辅助干员",
+   "en": "Alliance/Supportive Operator",
+   "slug": "alliance_supportive_operator",
+   "canonicalId": "alliance_supportive_operator",
+   "nameSource": "client",
+   "versions": {
+    "act1autochess": [
+     "chess_char_1_15_a",
+     "chess_char_1_15_b"
+    ],
+    "act1autochess-v1_1": [
+     "chess_char_1_15_a",
+     "chess_char_1_15_b"
+    ],
+    "act2autochess-v2_1": [
+     "chess_char_1_15_a",
+     "chess_char_1_15_b"
+    ]
+   },
+   "_prts": "Alliance/Supportive Opertator"
+  },
+  "char_617_sharp2": {
+   "charId": "char_617_sharp2",
+   "zh": "领主·Sharp",
+   "en": "Lord/Sharp",
+   "slug": "lord_sharp",
+   "canonicalId": "lord_sharp",
+   "nameSource": "client",
+   "versions": {}
+  }
+ }
+}

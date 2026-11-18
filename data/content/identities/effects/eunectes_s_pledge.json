@@ -1,0 +1,36 @@
+{
+ "type": "effects",
+ "key": "森蚺的盟誓",
+ "canonicalId": "eunectes_s_pledge",
+ "displayName": "森蚺的盟誓",
+ "enName": "Eunectes's Pledge",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "eunectes_s_pledge",
+   "mechanismHash": "2b1c4032f2f4a86702be507421cbbe7c48555742ff96268307266fce5089bc97",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "allybuff_select_2_6",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "allybuff_select_2_6",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": null
+}

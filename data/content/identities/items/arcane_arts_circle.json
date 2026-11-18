@@ -1,0 +1,56 @@
+{
+ "type": "items",
+ "key": "奥术法阵",
+ "canonicalId": "arcane_arts_circle",
+ "displayName": "奥术法阵",
+ "enName": "Arcane Arts Circle",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "arcane_arts_circle",
+   "mechanismHash": "15b1c11a29f8a639e270cd0713b20e464f38095bf3817336abfe97eafc2c1880",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_item_3_08_e_a",
+     "version": "act2autochess-v2_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_3_08_e_b",
+     "version": "act2autochess-v2_1",
+     "home": "items",
+     "base": "chess_item_3_08_e_a"
+    }
+   ]
+  },
+  {
+   "suffix": "_v2",
+   "canonicalId": "arcane_arts_circle_v2",
+   "mechanismHash": "4c826ae0812ce21f15c688cdfa0044bc6b4e1bb4924fc94bf0d4cd3d0b1ee563",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_item_3_08_e_a",
+     "version": "act2autochess",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_3_08_e_b",
+     "version": "act2autochess",
+     "home": "items",
+     "base": "chess_item_3_08_e_a"
+    }
+   ]
+  }
+ ]
+}

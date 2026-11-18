@@ -1,0 +1,51 @@
+{
+ "type": "tokens",
+ "key": "夜灯",
+ "canonicalId": "night_banisher",
+ "displayName": "夜灯",
+ "enName": "Night Banisher",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "night_banisher",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "token_10029_slent2_protrb",
+     "version": "act1autochess-v1_1",
+     "home": "tokens",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "token_10029_slent2_protrb",
+     "version": "act1autochess",
+     "home": "tokens",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "token_10029_slent2_protrb",
+     "version": "act2autochess-v2_1",
+     "home": "backups.tokens",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "token_10029_slent2_protrb",
+     "version": "act2autochess",
+     "home": "backups.tokens",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

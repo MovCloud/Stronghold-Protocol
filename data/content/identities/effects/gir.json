@@ -1,0 +1,56 @@
+{
+ "type": "effects",
+ "key": "阿戈尔",
+ "canonicalId": "gir",
+ "displayName": "阿戈尔",
+ "enName": "Ægir",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "gir",
+   "mechanismHash": "2867aa4f56cc3d1dcb783bca46caf1f72a2c043a9ad0e0753bb743cbcb3a1d27",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_egir",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_egir",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_egir",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_egir",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bonds",
+  "key": "阿戈尔",
+  "canonicalId": "gir"
+ }
+}

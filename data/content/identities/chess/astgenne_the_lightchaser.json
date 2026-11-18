@@ -1,0 +1,49 @@
+{
+ "type": "chess",
+ "key": "char_1047_halo2",
+ "canonicalId": "astgenne_the_lightchaser",
+ "displayName": "溯光星源",
+ "enName": "Astgenne the Lightchaser",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "astgenne_the_lightchaser",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_char_6_16_a",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_6_16_b",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": "chess_char_6_16_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_6_16_a",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_6_16_b",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": "chess_char_6_16_a"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "type": "bands",
+ "key": "Pith",
+ "canonicalId": "pith",
+ "displayName": "Pith",
+ "enName": "Pith",
+ "pendingName": false,
+ "versions": [
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "pith",
+   "mechanismHash": "d919c4142ca0e510c1755441a1b83aff13cb6f2a5258acef6497414f9f80da67",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_pith",
+     "version": "act1autochess",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_pith",
+     "version": "act2autochess-v2_1",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_pith",
+     "version": "act2autochess",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

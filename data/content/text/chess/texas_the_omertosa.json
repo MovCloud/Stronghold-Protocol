@@ -1,0 +1,32 @@
+{
+ "type": "chess",
+ "key": "char_1028_texas2",
+ "canonicalId": "texas_the_omertosa",
+ "displayName": "缄默德克萨斯",
+ "enName": "Texas the Omertosa",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_char_4_16_a",
+   "home": "chess",
+   "name": "缄默德克萨斯"
+  },
+  "act1autochess": {
+   "officialId": "chess_char_4_16_a",
+   "home": "chess",
+   "name": "缄默德克萨斯"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_4_16_a",
+   "home": "chess",
+   "name": "缄默德克萨斯"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_4_16_a",
+   "home": "chess",
+   "name": "缄默德克萨斯"
+  }
+ }
+}

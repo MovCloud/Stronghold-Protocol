@@ -1,0 +1,40 @@
+{
+ "type": "effects",
+ "key": "统御号令",
+ "canonicalId": "governing_order",
+ "displayName": "统御号令",
+ "enName": "Governing Order",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "governing_order",
+   "mechanismHash": "377c9eccb4f87edd347adccfef29390d0f14455122285645069a0943b8d02469",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_53",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_53",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bands",
+  "key": "伊奥莱塔·罗素",
+  "canonicalId": "ioleta_russell"
+ }
+}

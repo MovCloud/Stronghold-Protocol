@@ -1,0 +1,49 @@
+{
+ "type": "chess",
+ "key": "char_4162_cathy",
+ "canonicalId": "catherine",
+ "displayName": "凯瑟琳",
+ "enName": "Catherine",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "catherine",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_char_4_11_a",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_4_11_b",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": "chess_char_4_11_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_4_11_a",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_4_11_b",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": "chess_char_4_11_a"
+    }
+   ]
+  }
+ ]
+}

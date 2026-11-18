@@ -1,0 +1,56 @@
+{
+ "type": "effects",
+ "key": "不稳定要素",
+ "canonicalId": "unstable_element",
+ "displayName": "不稳定要素",
+ "enName": "Unstable Element",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "unstable_element",
+   "mechanismHash": "61cc13c785f3bec5ddeefc0fc745f1fc43294176f4482baaedaa61ebe6f04dda",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_41",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_41",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_41",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_41",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bands",
+  "key": "昆图斯",
+  "canonicalId": "quintus"
+ }
+}

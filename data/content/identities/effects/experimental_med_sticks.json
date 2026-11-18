@@ -1,0 +1,56 @@
+{
+ "type": "effects",
+ "key": "药枚实验",
+ "canonicalId": "experimental_med_sticks",
+ "displayName": "药枚实验",
+ "enName": "Experimental Med. Sticks",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "experimental_med_sticks",
+   "mechanismHash": "163e71ee45094c4f544104ea1d4dcde7a80dc64e458f183095f9feb4d692212e",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_37",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_37",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_37",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_37",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bands",
+  "key": "桑葚",
+  "canonicalId": "mulberry"
+ }
+}

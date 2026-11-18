@@ -1,0 +1,63 @@
+{
+ "type": "effects",
+ "key": "利滚利",
+ "canonicalId": "compound_interest",
+ "displayName": "利滚利",
+ "enName": "Compound Interest",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "compound_interest",
+   "mechanismHash": "624c544687c947d489b89c92f5f1df139ec49bfe20fc8d6df3239fb2698ef29f",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_34",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  },
+  {
+   "suffix": "_v2",
+   "canonicalId": "compound_interest_v2",
+   "mechanismHash": "8d0af1a00af5fbd53cc5b1eae7143fc3af63d57b5f7330fcf94c2827a39c71a8",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_34",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_34",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_34",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bands",
+  "key": "坎诺特",
+  "canonicalId": "cannot"
+ }
+}

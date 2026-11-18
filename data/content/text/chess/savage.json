@@ -1,0 +1,22 @@
+{
+ "type": "chess",
+ "key": "char_230_savage",
+ "canonicalId": "savage",
+ "displayName": "暴行",
+ "enName": "Savage",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_char_1_13_a",
+   "home": "chess",
+   "name": "暴行"
+  },
+  "act1autochess": {
+   "officialId": "chess_char_1_13_a",
+   "home": "chess",
+   "name": "暴行"
+  }
+ }
+}

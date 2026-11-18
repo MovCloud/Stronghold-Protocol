@@ -1,0 +1,22 @@
+{
+ "type": "chess",
+ "key": "char_348_ceylon",
+ "canonicalId": "ceylon",
+ "displayName": "锡兰",
+ "enName": "Ceylon",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_char_2_14_a",
+   "home": "chess",
+   "name": "锡兰"
+  },
+  "act1autochess": {
+   "officialId": "chess_char_2_14_a",
+   "home": "chess",
+   "name": "锡兰"
+  }
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "type": "items",
+ "key": "迅捷作战粮",
+ "canonicalId": "quick_combat_rations",
+ "displayName": "迅捷作战粮",
+ "enName": "Quick Combat Rations",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "quick_combat_rations",
+   "mechanismHash": "b31a0315349049124b23c8a37f64d3a53bc3556e895c2ea3cce733bf6a571cea",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_item_2_07_e_a",
+     "version": "act1autochess-v1_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_2_07_e_b",
+     "version": "act1autochess-v1_1",
+     "home": "items",
+     "base": "chess_item_2_07_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_2_07_e_a",
+     "version": "act1autochess",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_2_07_e_b",
+     "version": "act1autochess",
+     "home": "items",
+     "base": "chess_item_2_07_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_3_05_e_a",
+     "version": "act2autochess-v2_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_3_05_e_b",
+     "version": "act2autochess-v2_1",
+     "home": "items",
+     "base": "chess_item_3_05_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_3_05_e_a",
+     "version": "act2autochess",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_3_05_e_b",
+     "version": "act2autochess",
+     "home": "items",
+     "base": "chess_item_3_05_e_a"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "type": "effects",
+ "key": "得闲饮茶",
+ "canonicalId": "idle_teatime",
+ "displayName": "得闲饮茶",
+ "enName": "Idle Teatime",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "idle_teatime",
+   "mechanismHash": "33d24f01fe074b3b7ba5af7a53970a5163569df1a3a6257b9477872dcaaf7be9",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_46",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_46",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_46",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_46",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bands",
+  "key": "老鲤",
+  "canonicalId": "lee"
+ }
+}

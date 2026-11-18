@@ -1,0 +1,52 @@
+{
+ "type": "effects",
+ "key": "补给",
+ "canonicalId": "resupply",
+ "displayName": "补给",
+ "enName": "Resupply",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "resupply",
+   "mechanismHash": "55e52c7ca95976396236268a6f3198ff832b03ce1134849aea13becfa920108d",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "allybuff_select_4",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "allybuff_select_4",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "allybuff_select_4",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "allybuff_select_4",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": null
+}

@@ -1,0 +1,22 @@
+{
+ "type": "effects",
+ "key": "墨色真颜",
+ "canonicalId": "inky_visage",
+ "displayName": "墨色真颜",
+ "enName": "Inky Visage",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "aceffect_band_45",
+   "home": "effects",
+   "name": "墨色真颜"
+  },
+  "act2autochess": {
+   "officialId": "aceffect_band_45",
+   "home": "effects",
+   "name": "墨色真颜"
+  }
+ }
+}

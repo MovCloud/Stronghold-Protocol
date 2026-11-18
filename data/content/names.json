@@ -1,0 +1,8 @@
+{
+ "meta": {
+  "version": 1,
+  "note": "内容管理的展示名字典（人工层）。按 type:key 存 —— key 是稳定的身份键（chess 用 charId，其余用锚定的中文显示名），不是上游的展示名，所以上游改名不会移动这里的内容。优先级高于 data/operators.json 与 data/i18n/en.json names。",
+  "usage": "node tools/content/build-text.mjs 读取这里；补一个名字后重跑生成器，canonicalId 与文本层一起更新。"
+ },
+ "names": {}
+}

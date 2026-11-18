@@ -1,0 +1,91 @@
+{
+ "type": "effects",
+ "key": "伪装服",
+ "canonicalId": "disguise_outfit",
+ "displayName": "伪装服",
+ "enName": "Disguise Outfit",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "disguise_outfit",
+   "mechanismHash": "09010d70435f6d5d2d54f35ea2fd9467bf861af3b43aaa29514c2ccd52fb48a2",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "eff_acarm055",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acgarm055",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acarm055",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acgarm055",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  },
+  {
+   "suffix": "_v2",
+   "canonicalId": "disguise_outfit_v2",
+   "mechanismHash": "d5b379310cac091c365cdd4779895aba8c84c1fa29f0fd48d6658d302bc03d55",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "eff_acarm055",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acgarm055",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acarm055",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acgarm055",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "items",
+  "key": "伪装服",
+  "canonicalId": "disguise_outfit"
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "type": "tokens",
+ "key": "“耀阳”",
+ "canonicalId": "blazing_sun",
+ "displayName": "“耀阳”",
+ "enName": "'Blazing Sun'",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "token_10019_nearl2_sword",
+   "home": "backups.tokens",
+   "name": "“耀阳”"
+  },
+  "act1autochess": {
+   "officialId": "token_10019_nearl2_sword",
+   "home": "backups.tokens",
+   "name": "“耀阳”"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "token_10019_nearl2_sword",
+   "home": "tokens",
+   "name": "“耀阳”"
+  },
+  "act2autochess": {
+   "officialId": "token_10019_nearl2_sword",
+   "home": "tokens",
+   "name": "“耀阳”"
+  }
+ }
+}

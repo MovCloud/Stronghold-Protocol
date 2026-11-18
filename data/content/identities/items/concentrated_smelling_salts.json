@@ -1,0 +1,79 @@
+{
+ "type": "items",
+ "key": "浓缩嗅盐",
+ "canonicalId": "concentrated_smelling_salts",
+ "displayName": "浓缩嗅盐",
+ "enName": "Concentrated Smelling Salts",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "concentrated_smelling_salts",
+   "mechanismHash": "3475d8fc58ed3b7cba4d6886a8a9b7753d261e873d9e106fd2b0f3e94895ea41",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_item_4_05_e_a",
+     "version": "act1autochess-v1_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_4_05_e_b",
+     "version": "act1autochess-v1_1",
+     "home": "items",
+     "base": "chess_item_4_05_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_4_05_e_a",
+     "version": "act1autochess",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_4_05_e_b",
+     "version": "act1autochess",
+     "home": "items",
+     "base": "chess_item_4_05_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_4_10_e_a",
+     "version": "act2autochess-v2_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_4_10_e_b",
+     "version": "act2autochess-v2_1",
+     "home": "items",
+     "base": "chess_item_4_10_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_4_10_e_a",
+     "version": "act2autochess",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_4_10_e_b",
+     "version": "act2autochess",
+     "home": "items",
+     "base": "chess_item_4_10_e_a"
+    }
+   ]
+  }
+ ]
+}

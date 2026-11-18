@@ -1,0 +1,22 @@
+{
+ "type": "chess",
+ "key": "char_4056_titi",
+ "canonicalId": "titi",
+ "displayName": "缇缇",
+ "enName": "Titi",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_5_02_a",
+   "home": "chess",
+   "name": "缇缇"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_5_02_a",
+   "home": "chess",
+   "name": "缇缇"
+  }
+ }
+}

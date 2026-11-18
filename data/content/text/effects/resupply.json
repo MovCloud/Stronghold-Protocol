@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "补给",
+ "canonicalId": "resupply",
+ "displayName": "补给",
+ "enName": "Resupply",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "allybuff_select_4",
+   "home": "effects",
+   "name": "补给"
+  },
+  "act1autochess": {
+   "officialId": "allybuff_select_4",
+   "home": "effects",
+   "name": "补给"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "allybuff_select_4",
+   "home": "effects",
+   "name": "补给"
+  },
+  "act2autochess": {
+   "officialId": "allybuff_select_4",
+   "home": "effects",
+   "name": "补给"
+  }
+ }
+}

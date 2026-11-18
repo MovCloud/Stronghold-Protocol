@@ -1,0 +1,22 @@
+{
+ "type": "chess",
+ "key": "char_4004_pudd",
+ "canonicalId": "pudding",
+ "displayName": "布丁",
+ "enName": "Pudding",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_char_1_14_a",
+   "home": "chess",
+   "name": "布丁"
+  },
+  "act1autochess": {
+   "officialId": "chess_char_1_14_a",
+   "home": "chess",
+   "name": "布丁"
+  }
+ }
+}

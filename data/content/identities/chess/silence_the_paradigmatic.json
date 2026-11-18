@@ -1,0 +1,49 @@
+{
+ "type": "chess",
+ "key": "char_1031_slent2",
+ "canonicalId": "silence_the_paradigmatic",
+ "displayName": "淬羽赫默",
+ "enName": "Silence the Paradigmatic",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "silence_the_paradigmatic",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_char_6_15_a",
+     "version": "act1autochess-v1_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_6_15_b",
+     "version": "act1autochess-v1_1",
+     "home": "chess",
+     "base": "chess_char_6_15_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_6_15_a",
+     "version": "act1autochess",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_6_15_b",
+     "version": "act1autochess",
+     "home": "chess",
+     "base": "chess_char_6_15_a"
+    }
+   ]
+  }
+ ]
+}

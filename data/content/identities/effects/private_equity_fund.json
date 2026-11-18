@@ -1,0 +1,56 @@
+{
+ "type": "effects",
+ "key": "私募基金",
+ "canonicalId": "private_equity_fund",
+ "displayName": "私募基金",
+ "enName": "Private Equity Fund",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "private_equity_fund",
+   "mechanismHash": "fb07a5df39c13b4d4aefc8ba0a22907997a014bab7c7f86fdd08d37d35390c9c",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_47",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_47",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_47",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_47",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bands",
+  "key": "小贾斯汀",
+  "canonicalId": "justin_jr"
+ }
+}

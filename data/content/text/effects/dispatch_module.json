@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "寻呼模块",
+ "canonicalId": "dispatch_module",
+ "displayName": "寻呼模块",
+ "enName": "Dispatch Module",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "eff_acarm075",
+   "home": "effects",
+   "name": "寻呼模块"
+  },
+  "act1autochess": {
+   "officialId": "eff_acarm075",
+   "home": "effects",
+   "name": "寻呼模块"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "eff_acarm075",
+   "home": "effects",
+   "name": "寻呼模块"
+  },
+  "act2autochess": {
+   "officialId": "eff_acarm075",
+   "home": "effects",
+   "name": "寻呼模块"
+  }
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "type": "chess",
+ "key": "char_1020_reed2",
+ "canonicalId": "reed_the_flame_shadow",
+ "displayName": "焰影苇草",
+ "enName": "Reed the Flame Shadow",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "reed_the_flame_shadow",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_char_6_08_a",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_6_08_b",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": "chess_char_6_08_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_6_08_a",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_6_08_b",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": "chess_char_6_08_a"
+    }
+   ]
+  }
+ ]
+}

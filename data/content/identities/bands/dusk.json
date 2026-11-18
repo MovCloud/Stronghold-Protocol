@@ -1,0 +1,50 @@
+{
+ "type": "bands",
+ "key": "夕",
+ "canonicalId": "dusk",
+ "displayName": "夕",
+ "enName": "Dusk",
+ "pendingName": false,
+ "versions": [
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "dusk",
+   "mechanismHash": "c7c7c1822f8bec2f9708313901aa6b34352d96aa74688dc518f62a3197f1adbf",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_dusk",
+     "version": "act1autochess",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  },
+  {
+   "suffix": "_v2",
+   "canonicalId": "dusk_v2",
+   "mechanismHash": "126469a39d7f1226dc7af19602e9da2b863243c2ed5922ba06c5083a643638a0",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_dusk",
+     "version": "act2autochess-v2_1",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_dusk",
+     "version": "act2autochess",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

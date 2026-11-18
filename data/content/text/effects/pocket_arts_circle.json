@@ -1,0 +1,22 @@
+{
+ "type": "effects",
+ "key": "口袋法阵",
+ "canonicalId": "pocket_arts_circle",
+ "displayName": "口袋法阵",
+ "enName": "Pocket Arts Circle",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "eff_acarm048",
+   "home": "effects",
+   "name": "口袋法阵"
+  },
+  "act1autochess": {
+   "officialId": "eff_acarm048",
+   "home": "effects",
+   "name": "口袋法阵"
+  }
+ }
+}

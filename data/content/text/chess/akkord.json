@@ -1,0 +1,22 @@
+{
+ "type": "chess",
+ "key": "char_4051_akkord",
+ "canonicalId": "akkord",
+ "displayName": "协律",
+ "enName": "Akkord",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_2_15_a",
+   "home": "chess",
+   "name": "协律"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_2_15_a",
+   "home": "chess",
+   "name": "协律"
+  }
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "type": "chess",
+ "key": "char_496_wildmn",
+ "canonicalId": "wild_mane",
+ "displayName": "野鬃",
+ "enName": "Wild Mane",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_1_19_a",
+   "home": "chess",
+   "name": "野鬃"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_1_19_a",
+   "home": "chess",
+   "name": "野鬃"
+  }
+ }
+}

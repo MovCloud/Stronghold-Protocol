@@ -1,0 +1,1537 @@
+[
+ {
+  "type": "tokens",
+  "key": "“一会儿见！”",
+  "canonicalId": null,
+  "displayName": "“一会儿见！”",
+  "enName": null,
+  "pendingName": true,
+  "versions": [
+   "act2autochess"
+  ],
+  "implementations": [
+   {
+    "suffix": "",
+    "canonicalId": null,
+    "mechanismHash": null,
+    "variants": [
+     {
+      "kind": "tier",
+      "officialId": "token_10071_aglna2_agairp",
+      "version": "act2autochess",
+      "home": "backups.tokens",
+      "base": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "type": "tokens",
+  "key": "“应急承重小组”",
+  "canonicalId": null,
+  "displayName": "“应急承重小组”",
+  "enName": null,
+  "pendingName": true,
+  "versions": [
+   "act1autochess",
+   "act2autochess-v2_1",
+   "act2autochess"
+  ],
+  "implementations": [
+   {
+    "suffix": "",
+    "canonicalId": null,
+    "mechanismHash": null,
+    "variants": [
+     {
+      "kind": "tier",
+      "officialId": "token_10061_nasti_nstbld",
+      "version": "act1autochess",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10061_nasti_nstbld",
+      "version": "act2autochess-v2_1",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10061_nasti_nstbld",
+      "version": "act2autochess",
+      "home": "backups.tokens",
+      "base": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "type": "tokens",
+  "key": "“弦惊”",
+  "canonicalId": null,
+  "displayName": "“弦惊”",
+  "enName": null,
+  "pendingName": true,
+  "versions": [
+   "act1autochess-v1_1",
+   "act1autochess",
+   "act2autochess-v2_1",
+   "act2autochess"
+  ],
+  "implementations": [
+   {
+    "suffix": "",
+    "canonicalId": null,
+    "mechanismHash": null,
+    "variants": [
+     {
+      "kind": "tier",
+      "officialId": "token_10020_ling_soul3",
+      "version": "act1autochess-v1_1",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10020_ling_soul3",
+      "version": "act1autochess",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10020_ling_soul3",
+      "version": "act2autochess-v2_1",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10020_ling_soul3",
+      "version": "act2autochess",
+      "home": "backups.tokens",
+      "base": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "type": "tokens",
+  "key": "“打字机”",
+  "canonicalId": null,
+  "displayName": "“打字机”",
+  "enName": null,
+  "pendingName": true,
+  "versions": [
+   "act1autochess-v1_1",
+   "act1autochess",
+   "act2autochess-v2_1",
+   "act2autochess"
+  ],
+  "implementations": [
+   {
+    "suffix": "",
+    "canonicalId": null,
+    "mechanismHash": null,
+    "variants": [
+     {
+      "kind": "tier",
+      "officialId": "token_10026_bgsnow_subbow",
+      "version": "act1autochess-v1_1",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10026_bgsnow_subbow",
+      "version": "act1autochess",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10026_bgsnow_subbow",
+      "version": "act2autochess-v2_1",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10026_bgsnow_subbow",
+      "version": "act2autochess",
+      "home": "backups.tokens",
+      "base": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "type": "tokens",
+  "key": "“清平”",
+  "canonicalId": null,
+  "displayName": "“清平”",
+  "enName": null,
+  "pendingName": true,
+  "versions": [
+   "act1autochess-v1_1",
+   "act1autochess",
+   "act2autochess-v2_1",
+   "act2autochess"
+  ],
+  "implementations": [
+   {
+    "suffix": "",
+    "canonicalId": null,
+    "mechanismHash": null,
+    "variants": [
+     {
+      "kind": "tier",
+      "officialId": "token_10020_ling_soul1",
+      "version": "act1autochess-v1_1",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10020_ling_soul1",
+      "version": "act1autochess",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10020_ling_soul1",
+      "version": "act2autochess-v2_1",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10020_ling_soul1",
+      "version": "act2autochess",
+      "home": "backups.tokens",
+      "base": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "type": "tokens",
+  "key": "“监工专员”",
+  "canonicalId": null,
+  "displayName": "“监工专员”",
+  "enName": null,
+  "pendingName": true,
+  "versions": [
+   "act1autochess",
+   "act2autochess-v2_1",
+   "act2autochess"
+  ],
+  "implementations": [
+   {
+    "suffix": "",
+    "canonicalId": null,
+    "mechanismHash": null,
+    "variants": [
+     {
+      "kind": "tier",
+      "officialId": "token_10060_nasti_nstchr",
+      "version": "act1autochess",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10060_nasti_nstchr",
+      "version": "act2autochess-v2_1",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10060_nasti_nstchr",
+      "version": "act2autochess",
+      "home": "backups.tokens",
+      "base": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "type": "tokens",
+  "key": "“质检专员”",
+  "canonicalId": null,
+  "displayName": "“质检专员”",
+  "enName": null,
+  "pendingName": true,
+  "versions": [
+   "act1autochess",
+   "act2autochess-v2_1",
+   "act2autochess"
+  ],
+  "implementations": [
+   {
+    "suffix": "",
+    "canonicalId": null,
+    "mechanismHash": null,
+    "variants": [
+     {
+      "kind": "tier",
+      "officialId": "token_10059_nasti_nstdef",
+      "version": "act1autochess",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10059_nasti_nstdef",
+      "version": "act2autochess-v2_1",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10059_nasti_nstdef",
+      "version": "act2autochess",
+      "home": "backups.tokens",
+      "base": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "type": "tokens",
+  "key": "“逍遥”",
+  "canonicalId": null,
+  "displayName": "“逍遥”",
+  "enName": null,
+  "pendingName": true,
+  "versions": [
+   "act1autochess-v1_1",
+   "act1autochess",
+   "act2autochess-v2_1",
+   "act2autochess"
+  ],
+  "implementations": [
+   {
+    "suffix": "",
+    "canonicalId": null,
+    "mechanismHash": null,
+    "variants": [
+     {
+      "kind": "tier",
+      "officialId": "token_10020_ling_soul2",
+      "version": "act1autochess-v1_1",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10020_ling_soul2",
+      "version": "act1autochess",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10020_ling_soul2",
+      "version": "act2autochess-v2_1",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10020_ling_soul2",
+      "version": "act2autochess",
+      "home": "backups.tokens",
+      "base": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "type": "tokens",
+  "key": "中继器",
+  "canonicalId": null,
+  "displayName": "中继器",
+  "enName": null,
+  "pendingName": true,
+  "versions": [
+   "act2autochess"
+  ],
+  "implementations": [
+   {
+    "suffix": "",
+    "canonicalId": null,
+    "mechanismHash": null,
+    "variants": [
+     {
+      "kind": "tier",
+      "officialId": "token_10070_aphris_pc",
+      "version": "act2autochess",
+      "home": "backups.tokens",
+      "base": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "type": "tokens",
+  "key": "共振装置",
+  "canonicalId": null,
+  "displayName": "共振装置",
+  "enName": null,
+  "pendingName": true,
+  "versions": [
+   "act1autochess-v1_1",
+   "act1autochess",
+   "act2autochess-v2_1",
+   "act2autochess"
+  ],
+  "implementations": [
+   {
+    "suffix": "",
+    "canonicalId": null,
+    "mechanismHash": null,
+    "variants": [
+     {
+      "kind": "tier",
+      "officialId": "token_10025_doroth_recttp",
+      "version": "act1autochess-v1_1",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10025_doroth_recttp",
+      "version": "act1autochess",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10025_doroth_recttp",
+      "version": "act2autochess-v2_1",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10025_doroth_recttp",
+      "version": "act2autochess",
+      "home": "backups.tokens",
+      "base": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "type": "tokens",
+  "key": "工程蓄水炮",
+  "canonicalId": null,
+  "displayName": "工程蓄水炮",
+  "enName": null,
+  "pendingName": true,
+  "versions": [
+   "act1autochess-v1_1",
+   "act1autochess",
+   "act2autochess-v2_1",
+   "act2autochess"
+  ],
+  "implementations": [
+   {
+    "suffix": "",
+    "canonicalId": null,
+    "mechanismHash": null,
+    "variants": [
+     {
+      "kind": "tier",
+      "officialId": "token_10009_weedy_cannon",
+      "version": "act1autochess-v1_1",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10009_weedy_cannon",
+      "version": "act1autochess",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10009_weedy_cannon",
+      "version": "act2autochess-v2_1",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10009_weedy_cannon",
+      "version": "act2autochess",
+      "home": "backups.tokens",
+      "base": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "type": "tokens",
+  "key": "幻影",
+  "canonicalId": null,
+  "displayName": "幻影",
+  "enName": null,
+  "pendingName": true,
+  "versions": [
+   "act1autochess-v1_1",
+   "act1autochess",
+   "act2autochess-v2_1",
+   "act2autochess"
+  ],
+  "implementations": [
+   {
+    "suffix": "",
+    "canonicalId": null,
+    "mechanismHash": null,
+    "variants": [
+     {
+      "kind": "tier",
+      "officialId": "token_10003_cgbird_bird",
+      "version": "act1autochess-v1_1",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10003_cgbird_bird",
+      "version": "act1autochess",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10003_cgbird_bird",
+      "version": "act2autochess-v2_1",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10003_cgbird_bird",
+      "version": "act2autochess",
+      "home": "backups.tokens",
+      "base": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "type": "tokens",
+  "key": "战术锚点",
+  "canonicalId": null,
+  "displayName": "战术锚点",
+  "enName": null,
+  "pendingName": true,
+  "versions": [
+   "act2autochess"
+  ],
+  "implementations": [
+   {
+    "suffix": "",
+    "canonicalId": null,
+    "mechanismHash": null,
+    "variants": [
+     {
+      "kind": "tier",
+      "officialId": "token_10068_kalts2_mtship",
+      "version": "act2autochess",
+      "home": "backups.tokens",
+      "base": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "type": "tokens",
+  "key": "戴乌",
+  "canonicalId": null,
+  "displayName": "戴乌",
+  "enName": null,
+  "pendingName": true,
+  "versions": [
+   "act1autochess-v1_1",
+   "act1autochess",
+   "act2autochess-v2_1",
+   "act2autochess"
+  ],
+  "implementations": [
+   {
+    "suffix": "",
+    "canonicalId": null,
+    "mechanismHash": null,
+    "variants": [
+     {
+      "kind": "tier",
+      "officialId": "token_10051_radian_tower1",
+      "version": "act1autochess-v1_1",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10051_radian_tower1",
+      "version": "act1autochess",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10051_radian_tower1",
+      "version": "act2autochess-v2_1",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10051_radian_tower1",
+      "version": "act2autochess",
+      "home": "backups.tokens",
+      "base": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "type": "tokens",
+  "key": "指挥中心",
+  "canonicalId": null,
+  "displayName": "指挥中心",
+  "enName": null,
+  "pendingName": true,
+  "versions": [
+   "act2autochess"
+  ],
+  "implementations": [
+   {
+    "suffix": "",
+    "canonicalId": null,
+    "mechanismHash": null,
+    "variants": [
+     {
+      "kind": "tier",
+      "officialId": "token_10066_closur_ourbase",
+      "version": "act2autochess",
+      "home": "backups.tokens",
+      "base": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "type": "tokens",
+  "key": "旧日残影",
+  "canonicalId": null,
+  "displayName": "旧日残影",
+  "enName": null,
+  "pendingName": true,
+  "versions": [
+   "act1autochess-v1_1",
+   "act1autochess",
+   "act2autochess-v2_1",
+   "act2autochess"
+  ],
+  "implementations": [
+   {
+    "suffix": "",
+    "canonicalId": null,
+    "mechanismHash": null,
+    "variants": [
+     {
+      "kind": "tier",
+      "officialId": "token_10024_ebnhlz_rcube",
+      "version": "act1autochess-v1_1",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10024_ebnhlz_rcube",
+      "version": "act1autochess",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10024_ebnhlz_rcube",
+      "version": "act2autochess-v2_1",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10024_ebnhlz_rcube",
+      "version": "act2autochess",
+      "home": "backups.tokens",
+      "base": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "type": "tokens",
+  "key": "本能的召唤",
+  "canonicalId": null,
+  "displayName": "本能的召唤",
+  "enName": null,
+  "pendingName": true,
+  "versions": [
+   "act1autochess-v1_1",
+   "act1autochess",
+   "act2autochess-v2_1",
+   "act2autochess"
+  ],
+  "implementations": [
+   {
+    "suffix": "",
+    "canonicalId": null,
+    "mechanismHash": null,
+    "variants": [
+     {
+      "kind": "tier",
+      "officialId": "token_10054_phatm2_encdool",
+      "version": "act1autochess-v1_1",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10054_phatm2_encdool",
+      "version": "act1autochess",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10054_phatm2_encdool",
+      "version": "act2autochess-v2_1",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10054_phatm2_encdool",
+      "version": "act2autochess",
+      "home": "backups.tokens",
+      "base": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "type": "tokens",
+  "key": "桑特拉",
+  "canonicalId": null,
+  "displayName": "桑特拉",
+  "enName": null,
+  "pendingName": true,
+  "versions": [
+   "act1autochess-v1_1",
+   "act1autochess",
+   "act2autochess-v2_1",
+   "act2autochess"
+  ],
+  "implementations": [
+   {
+    "suffix": "",
+    "canonicalId": null,
+    "mechanismHash": null,
+    "variants": [
+     {
+      "kind": "tier",
+      "officialId": "token_10053_radian_tower3",
+      "version": "act1autochess-v1_1",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10053_radian_tower3",
+      "version": "act1autochess",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10053_radian_tower3",
+      "version": "act2autochess-v2_1",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10053_radian_tower3",
+      "version": "act2autochess",
+      "home": "backups.tokens",
+      "base": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "type": "tokens",
+  "key": "棋子",
+  "canonicalId": null,
+  "displayName": "棋子",
+  "enName": null,
+  "pendingName": true,
+  "versions": [
+   "act2autochess-v2_1",
+   "act2autochess"
+  ],
+  "implementations": [
+   {
+    "suffix": "",
+    "canonicalId": null,
+    "mechanismHash": null,
+    "variants": [
+     {
+      "kind": "tier",
+      "officialId": "token_10064_wang_stone1",
+      "version": "act2autochess-v2_1",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10064_wang_stone1",
+      "version": "act2autochess",
+      "home": "backups.tokens",
+      "base": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "type": "tokens",
+  "key": "此面向敌",
+  "canonicalId": null,
+  "displayName": "此面向敌",
+  "enName": null,
+  "pendingName": true,
+  "versions": [
+   "act1autochess-v1_1",
+   "act1autochess",
+   "act2autochess-v2_1",
+   "act2autochess"
+  ],
+  "implementations": [
+   {
+    "suffix": "",
+    "canonicalId": null,
+    "mechanismHash": null,
+    "variants": [
+     {
+      "kind": "tier",
+      "officialId": "token_10008_cqbw_box",
+      "version": "act1autochess-v1_1",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10008_cqbw_box",
+      "version": "act1autochess",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10008_cqbw_box",
+      "version": "act2autochess-v2_1",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10008_cqbw_box",
+      "version": "act2autochess",
+      "home": "backups.tokens",
+      "base": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "type": "tokens",
+  "key": "沙地兽",
+  "canonicalId": null,
+  "displayName": "沙地兽",
+  "enName": null,
+  "pendingName": true,
+  "versions": [
+   "act1autochess-v1_1",
+   "act1autochess",
+   "act2autochess-v2_1",
+   "act2autochess"
+  ],
+  "implementations": [
+   {
+    "suffix": "",
+    "canonicalId": null,
+    "mechanismHash": null,
+    "variants": [
+     {
+      "kind": "tier",
+      "officialId": "token_10034_ray_sndbst",
+      "version": "act1autochess-v1_1",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10034_ray_sndbst",
+      "version": "act1autochess",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10034_ray_sndbst",
+      "version": "act2autochess-v2_1",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10034_ray_sndbst",
+      "version": "act2autochess",
+      "home": "backups.tokens",
+      "base": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "type": "tokens",
+  "key": "牵绊",
+  "canonicalId": null,
+  "displayName": "牵绊",
+  "enName": null,
+  "pendingName": true,
+  "versions": [
+   "act2autochess-v2_1",
+   "act2autochess"
+  ],
+  "implementations": [
+   {
+    "suffix": "",
+    "canonicalId": null,
+    "mechanismHash": null,
+    "variants": [
+     {
+      "kind": "tier",
+      "officialId": "token_10065_demetr_dmtpos",
+      "version": "act2autochess-v2_1",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10065_demetr_dmtpos",
+      "version": "act2autochess",
+      "home": "backups.tokens",
+      "base": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "type": "tokens",
+  "key": "白铁™多功能平台",
+  "canonicalId": null,
+  "displayName": "白铁™多功能平台",
+  "enName": null,
+  "pendingName": true,
+  "versions": [
+   "act1autochess-v1_1",
+   "act1autochess",
+   "act2autochess-v2_1",
+   "act2autochess"
+  ],
+  "implementations": [
+   {
+    "suffix": "",
+    "canonicalId": null,
+    "mechanismHash": null,
+    "variants": [
+     {
+      "kind": "tier",
+      "officialId": "token_10027_ironmn_pile1",
+      "version": "act1autochess-v1_1",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10027_ironmn_pile2",
+      "version": "act1autochess-v1_1",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10027_ironmn_pile1",
+      "version": "act1autochess",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10027_ironmn_pile2",
+      "version": "act1autochess",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10027_ironmn_pile1",
+      "version": "act2autochess-v2_1",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10027_ironmn_pile2",
+      "version": "act2autochess-v2_1",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10027_ironmn_pile1",
+      "version": "act2autochess",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10027_ironmn_pile2",
+      "version": "act2autochess",
+      "home": "backups.tokens",
+      "base": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "type": "tokens",
+  "key": "结构性原理",
+  "canonicalId": null,
+  "displayName": "结构性原理",
+  "enName": null,
+  "pendingName": true,
+  "versions": [
+   "act2autochess"
+  ],
+  "implementations": [
+   {
+    "suffix": "",
+    "canonicalId": null,
+    "mechanismHash": null,
+    "variants": [
+     {
+      "kind": "tier",
+      "officialId": "token_10069_mcnist_mcgraf",
+      "version": "act2autochess",
+      "home": "backups.tokens",
+      "base": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "type": "tokens",
+  "key": "赛柯",
+  "canonicalId": null,
+  "displayName": "赛柯",
+  "enName": null,
+  "pendingName": true,
+  "versions": [
+   "act1autochess-v1_1",
+   "act1autochess",
+   "act2autochess-v2_1",
+   "act2autochess"
+  ],
+  "implementations": [
+   {
+    "suffix": "",
+    "canonicalId": null,
+    "mechanismHash": null,
+    "variants": [
+     {
+      "kind": "tier",
+      "officialId": "token_10052_radian_tower2",
+      "version": "act1autochess-v1_1",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10052_radian_tower2",
+      "version": "act1autochess",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10052_radian_tower2",
+      "version": "act2autochess-v2_1",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10052_radian_tower2",
+      "version": "act2autochess",
+      "home": "backups.tokens",
+      "base": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "type": "tokens",
+  "key": "迷狂牢笼",
+  "canonicalId": null,
+  "displayName": "迷狂牢笼",
+  "enName": null,
+  "pendingName": true,
+  "versions": [
+   "act1autochess-v1_1",
+   "act1autochess",
+   "act2autochess-v2_1",
+   "act2autochess"
+  ],
+  "implementations": [
+   {
+    "suffix": "",
+    "canonicalId": null,
+    "mechanismHash": null,
+    "variants": [
+     {
+      "kind": "tier",
+      "officialId": "token_10055_phatm2_mndclv",
+      "version": "act1autochess-v1_1",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10055_phatm2_mndclv",
+      "version": "act1autochess",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10055_phatm2_mndclv",
+      "version": "act2autochess-v2_1",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10055_phatm2_mndclv",
+      "version": "act2autochess",
+      "home": "backups.tokens",
+      "base": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "type": "tokens",
+  "key": "重构体",
+  "canonicalId": null,
+  "displayName": "重构体",
+  "enName": null,
+  "pendingName": true,
+  "versions": [
+   "act1autochess-v1_1",
+   "act1autochess",
+   "act2autochess-v2_1",
+   "act2autochess"
+  ],
+  "implementations": [
+   {
+    "suffix": "",
+    "canonicalId": null,
+    "mechanismHash": null,
+    "variants": [
+     {
+      "kind": "tier",
+      "officialId": "token_10050_monstr_prosts",
+      "version": "act1autochess-v1_1",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10050_monstr_prosts",
+      "version": "act1autochess",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10050_monstr_prosts",
+      "version": "act2autochess-v2_1",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10050_monstr_prosts",
+      "version": "act2autochess",
+      "home": "backups.tokens",
+      "base": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "type": "tokens",
+  "key": "铁钳号·原型机",
+  "canonicalId": null,
+  "displayName": "铁钳号·原型机",
+  "enName": null,
+  "pendingName": true,
+  "versions": [
+   "act1autochess-v1_1",
+   "act1autochess",
+   "act2autochess-v2_1",
+   "act2autochess"
+  ],
+  "implementations": [
+   {
+    "suffix": "",
+    "canonicalId": null,
+    "mechanismHash": null,
+    "variants": [
+     {
+      "kind": "tier",
+      "officialId": "token_10027_ironmn_pile3",
+      "version": "act1autochess-v1_1",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10027_ironmn_pile3",
+      "version": "act1autochess",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10027_ironmn_pile3",
+      "version": "act2autochess-v2_1",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10027_ironmn_pile3",
+      "version": "act2autochess",
+      "home": "backups.tokens",
+      "base": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "type": "tokens",
+  "key": "镜中虚影",
+  "canonicalId": null,
+  "displayName": "镜中虚影",
+  "enName": null,
+  "pendingName": true,
+  "versions": [
+   "act1autochess-v1_1",
+   "act1autochess",
+   "act2autochess-v2_1",
+   "act2autochess"
+  ],
+  "implementations": [
+   {
+    "suffix": "",
+    "canonicalId": null,
+    "mechanismHash": null,
+    "variants": [
+     {
+      "kind": "tier",
+      "officialId": "token_10007_phatom_twin",
+      "version": "act1autochess-v1_1",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10007_phatom_twin",
+      "version": "act1autochess",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10007_phatom_twin",
+      "version": "act2autochess-v2_1",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10007_phatom_twin",
+      "version": "act2autochess",
+      "home": "backups.tokens",
+      "base": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "type": "tokens",
+  "key": "魂灵之影",
+  "canonicalId": null,
+  "displayName": "魂灵之影",
+  "enName": null,
+  "pendingName": true,
+  "versions": [
+   "act1autochess-v1_1",
+   "act1autochess",
+   "act2autochess-v2_1",
+   "act2autochess"
+  ],
+  "implementations": [
+   {
+    "suffix": "",
+    "canonicalId": null,
+    "mechanismHash": null,
+    "variants": [
+     {
+      "kind": "tier",
+      "officialId": "token_10035_wisdel_wward",
+      "version": "act1autochess-v1_1",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10035_wisdel_wward",
+      "version": "act1autochess",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10035_wisdel_wward",
+      "version": "act2autochess-v2_1",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10035_wisdel_wward",
+      "version": "act2autochess",
+      "home": "backups.tokens",
+      "base": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "type": "tokens",
+  "key": "龙腾.A",
+  "canonicalId": null,
+  "displayName": "龙腾.A",
+  "enName": null,
+  "pendingName": true,
+  "versions": [
+   "act1autochess-v1_1",
+   "act1autochess",
+   "act2autochess-v2_1",
+   "act2autochess"
+  ],
+  "implementations": [
+   {
+    "suffix": "",
+    "canonicalId": null,
+    "mechanismHash": null,
+    "variants": [
+     {
+      "kind": "tier",
+      "officialId": "token_10005_mgllan_drone3",
+      "version": "act1autochess-v1_1",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10005_mgllan_drone3",
+      "version": "act1autochess",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10005_mgllan_drone3",
+      "version": "act2autochess-v2_1",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10005_mgllan_drone3",
+      "version": "act2autochess",
+      "home": "backups.tokens",
+      "base": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "type": "tokens",
+  "key": "龙腾.F",
+  "canonicalId": null,
+  "displayName": "龙腾.F",
+  "enName": null,
+  "pendingName": true,
+  "versions": [
+   "act1autochess-v1_1",
+   "act1autochess",
+   "act2autochess-v2_1",
+   "act2autochess"
+  ],
+  "implementations": [
+   {
+    "suffix": "",
+    "canonicalId": null,
+    "mechanismHash": null,
+    "variants": [
+     {
+      "kind": "tier",
+      "officialId": "token_10005_mgllan_drone1",
+      "version": "act1autochess-v1_1",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10005_mgllan_drone1",
+      "version": "act1autochess",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10005_mgllan_drone1",
+      "version": "act2autochess-v2_1",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10005_mgllan_drone1",
+      "version": "act2autochess",
+      "home": "backups.tokens",
+      "base": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "type": "tokens",
+  "key": "龙腾.L",
+  "canonicalId": null,
+  "displayName": "龙腾.L",
+  "enName": null,
+  "pendingName": true,
+  "versions": [
+   "act1autochess-v1_1",
+   "act1autochess",
+   "act2autochess-v2_1",
+   "act2autochess"
+  ],
+  "implementations": [
+   {
+    "suffix": "",
+    "canonicalId": null,
+    "mechanismHash": null,
+    "variants": [
+     {
+      "kind": "tier",
+      "officialId": "token_10005_mgllan_drone2",
+      "version": "act1autochess-v1_1",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10005_mgllan_drone2",
+      "version": "act1autochess",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10005_mgllan_drone2",
+      "version": "act2autochess-v2_1",
+      "home": "backups.tokens",
+      "base": null
+     },
+     {
+      "kind": "tier",
+      "officialId": "token_10005_mgllan_drone2",
+      "version": "act2autochess",
+      "home": "backups.tokens",
+      "base": null
+     }
+    ]
+   }
+  ]
+ }
+]

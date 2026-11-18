@@ -1,0 +1,22 @@
+{
+ "type": "effects",
+ "key": "森蚺的盟誓",
+ "canonicalId": "eunectes_s_pledge",
+ "displayName": "森蚺的盟誓",
+ "enName": "Eunectes's Pledge",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "allybuff_select_2_6",
+   "home": "effects",
+   "name": "森蚺的盟誓"
+  },
+  "act1autochess": {
+   "officialId": "allybuff_select_2_6",
+   "home": "effects",
+   "name": "森蚺的盟誓"
+  }
+ }
+}

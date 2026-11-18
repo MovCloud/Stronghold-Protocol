@@ -1,0 +1,35 @@
+{
+ "type": "bands",
+ "key": "巫恋",
+ "canonicalId": "shamare",
+ "displayName": "巫恋",
+ "enName": "Shamare",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "shamare",
+   "mechanismHash": "0cedf303db916d6923b364d2828241239e21655764e686c4bd7baa2a301a6615",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_vodfox",
+     "version": "act2autochess-v2_1",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_vodfox",
+     "version": "act2autochess",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

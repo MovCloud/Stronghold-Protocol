@@ -1,0 +1,32 @@
+{
+ "type": "tokens",
+ "key": "迷迭香的战术装备",
+ "canonicalId": "rosmontis_s_tactical_equipment",
+ "displayName": "迷迭香的战术装备",
+ "enName": "Rosmontis's Tactical Equipment",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "token_10012_rosmon_shield",
+   "home": "backups.tokens",
+   "name": "迷迭香的战术装备"
+  },
+  "act1autochess": {
+   "officialId": "token_10012_rosmon_shield",
+   "home": "backups.tokens",
+   "name": "迷迭香的战术装备"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "token_10012_rosmon_shield",
+   "home": "tokens",
+   "name": "迷迭香的战术装备"
+  },
+  "act2autochess": {
+   "officialId": "token_10012_rosmon_shield",
+   "home": "tokens",
+   "name": "迷迭香的战术装备"
+  }
+ }
+}

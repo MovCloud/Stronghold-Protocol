@@ -1,0 +1,32 @@
+{
+ "type": "chess",
+ "key": "char_264_f12yin",
+ "canonicalId": "mountain",
+ "displayName": "山",
+ "enName": "Mountain",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_char_4_08_a",
+   "home": "chess",
+   "name": "山"
+  },
+  "act1autochess": {
+   "officialId": "chess_char_4_08_a",
+   "home": "chess",
+   "name": "山"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_5_17_a",
+   "home": "chess",
+   "name": "山"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_5_17_a",
+   "home": "chess",
+   "name": "山"
+  }
+ }
+}

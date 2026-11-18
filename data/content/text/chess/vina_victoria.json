@@ -1,0 +1,32 @@
+{
+ "type": "chess",
+ "key": "char_1019_siege2",
+ "canonicalId": "vina_victoria",
+ "displayName": "维娜·维多利亚",
+ "enName": "Vina Victoria",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_char_6_07_a",
+   "home": "chess",
+   "name": "维娜·维多利亚"
+  },
+  "act1autochess": {
+   "officialId": "chess_char_6_07_a",
+   "home": "chess",
+   "name": "维娜·维多利亚"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_6_07_a",
+   "home": "chess",
+   "name": "维娜·维多利亚"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_6_07_a",
+   "home": "chess",
+   "name": "维娜·维多利亚"
+  }
+ }
+}

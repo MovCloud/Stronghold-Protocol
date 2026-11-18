@@ -1,0 +1,22 @@
+{
+ "type": "chess",
+ "key": "char_126_shotst",
+ "canonicalId": "meteor",
+ "displayName": "流星",
+ "enName": "Meteor",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_3_17_a",
+   "home": "chess",
+   "name": "流星"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_3_17_a",
+   "home": "chess",
+   "name": "流星"
+  }
+ }
+}

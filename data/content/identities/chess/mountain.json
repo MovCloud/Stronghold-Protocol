@@ -1,0 +1,79 @@
+{
+ "type": "chess",
+ "key": "char_264_f12yin",
+ "canonicalId": "mountain",
+ "displayName": "山",
+ "enName": "Mountain",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "mountain",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_char_4_08_a",
+     "version": "act1autochess-v1_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_4_08_b",
+     "version": "act1autochess-v1_1",
+     "home": "chess",
+     "base": "chess_char_4_08_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_4_08_a",
+     "version": "act1autochess",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_4_08_b",
+     "version": "act1autochess",
+     "home": "chess",
+     "base": "chess_char_4_08_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_5_17_a",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_5_17_b",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": "chess_char_5_17_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_5_17_a",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_5_17_b",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": "chess_char_5_17_a"
+    }
+   ]
+  }
+ ]
+}

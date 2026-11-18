@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "银灰的盟誓",
+ "canonicalId": "silverash_s_pledge",
+ "displayName": "银灰的盟誓",
+ "enName": "SilverAsh's Pledge",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "allybuff_select_2_4",
+   "home": "effects",
+   "name": "银灰的盟誓"
+  },
+  "act1autochess": {
+   "officialId": "allybuff_select_2_4",
+   "home": "effects",
+   "name": "银灰的盟誓"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "allybuff_select_2_4",
+   "home": "effects",
+   "name": "银灰的盟誓"
+  },
+  "act2autochess": {
+   "officialId": "allybuff_select_2_4",
+   "home": "effects",
+   "name": "银灰的盟誓"
+  }
+ }
+}

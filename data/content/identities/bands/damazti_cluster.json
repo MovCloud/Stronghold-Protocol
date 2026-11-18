@@ -1,0 +1,50 @@
+{
+ "type": "bands",
+ "key": "“变形者集群”",
+ "canonicalId": "damazti_cluster",
+ "displayName": "“变形者集群”",
+ "enName": "'Damazti Cluster'",
+ "pendingName": false,
+ "versions": [
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "damazti_cluster",
+   "mechanismHash": "83af4bfeeeb56b0a574a92dc29fba78368dfbb172355e1c3c34faaed132759e2",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_damaztic",
+     "version": "act1autochess",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  },
+  {
+   "suffix": "_v2",
+   "canonicalId": "damazti_cluster_v2",
+   "mechanismHash": "d84740be480cb44e39104cd07c55a873eb60d250f7748aaf8aa3980f32631409",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_damaztic",
+     "version": "act2autochess-v2_1",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_damaztic",
+     "version": "act2autochess",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

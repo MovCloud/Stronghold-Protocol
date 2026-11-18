@@ -1,0 +1,22 @@
+{
+ "type": "items",
+ "key": "天马之盔",
+ "canonicalId": "pegasian_helm",
+ "displayName": "天马之盔",
+ "enName": "Pegasian Helm",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "chess_item_5_09_e_a",
+   "home": "items",
+   "name": "天马之盔"
+  },
+  "act2autochess": {
+   "officialId": "chess_item_5_09_e_a",
+   "home": "items",
+   "name": "天马之盔"
+  }
+ }
+}

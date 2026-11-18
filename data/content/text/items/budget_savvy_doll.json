@@ -1,0 +1,22 @@
+{
+ "type": "items",
+ "key": "精打细算玩偶",
+ "canonicalId": "budget_savvy_doll",
+ "displayName": "精打细算玩偶",
+ "enName": "Budget-Savvy Doll",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "chess_item_2_05_e_a",
+   "home": "items",
+   "name": "精打细算玩偶"
+  },
+  "act2autochess": {
+   "officialId": "chess_item_2_05_e_a",
+   "home": "items",
+   "name": "精打细算玩偶"
+  }
+ }
+}

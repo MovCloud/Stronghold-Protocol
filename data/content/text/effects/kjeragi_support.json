@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "谢拉格驰援",
+ "canonicalId": "kjeragi_support",
+ "displayName": "谢拉格驰援",
+ "enName": "Kjeragi Support",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "allybuff_select_7_2",
+   "home": "effects",
+   "name": "谢拉格驰援"
+  },
+  "act1autochess": {
+   "officialId": "allybuff_select_7_2",
+   "home": "effects",
+   "name": "谢拉格驰援"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "allybuff_select_7_2",
+   "home": "effects",
+   "name": "谢拉格驰援"
+  },
+  "act2autochess": {
+   "officialId": "allybuff_select_7_2",
+   "home": "effects",
+   "name": "谢拉格驰援"
+  }
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "type": "effects",
+ "key": "见钱眼开玩偶",
+ "canonicalId": "money_grubbing_doll",
+ "displayName": "见钱眼开玩偶",
+ "enName": "Money-Grubbing Doll",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "money_grubbing_doll",
+   "mechanismHash": "5586ca734d7e06fbed12a01681c351b59581891b9e259ec87d47ea465fe34d2a",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "eff_acarm116",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acgarm116",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acarm116",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acgarm116",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "items",
+  "key": "见钱眼开玩偶",
+  "canonicalId": "money_grubbing_doll"
+ }
+}

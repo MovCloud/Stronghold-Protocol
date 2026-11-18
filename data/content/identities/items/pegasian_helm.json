@@ -1,0 +1,49 @@
+{
+ "type": "items",
+ "key": "天马之盔",
+ "canonicalId": "pegasian_helm",
+ "displayName": "天马之盔",
+ "enName": "Pegasian Helm",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "pegasian_helm",
+   "mechanismHash": "fdc79a872cbadb513ed1bca2bf70f7a3addc0f7cc4ce36b22e4ba336a39d4682",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_item_5_09_e_a",
+     "version": "act2autochess-v2_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_5_09_e_b",
+     "version": "act2autochess-v2_1",
+     "home": "items",
+     "base": "chess_item_5_09_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_5_09_e_a",
+     "version": "act2autochess",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_5_09_e_b",
+     "version": "act2autochess",
+     "home": "items",
+     "base": "chess_item_5_09_e_a"
+    }
+   ]
+  }
+ ]
+}

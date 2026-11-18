@@ -1,0 +1,49 @@
+{
+ "type": "chess",
+ "key": "char_213_mostma",
+ "canonicalId": "mostima",
+ "displayName": "莫斯提马",
+ "enName": "Mostima",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "mostima",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_char_4_02_a",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_4_02_b",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": "chess_char_4_02_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_4_02_a",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_4_02_b",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": "chess_char_4_02_a"
+    }
+   ]
+  }
+ ]
+}

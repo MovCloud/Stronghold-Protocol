@@ -1,0 +1,49 @@
+{
+ "type": "chess",
+ "key": "char_136_hsguma",
+ "canonicalId": "hoshiguma",
+ "displayName": "星熊",
+ "enName": "Hoshiguma",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "hoshiguma",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_char_4_17_a",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_4_17_b",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": "chess_char_4_17_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_4_17_a",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_4_17_b",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": "chess_char_4_17_a"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "补给线II",
+ "canonicalId": "supply_route_ii",
+ "displayName": "补给线II",
+ "enName": "Supply Route II",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "aceffect_enemy_2_2",
+   "home": "effects",
+   "name": "补给线II"
+  },
+  "act1autochess": {
+   "officialId": "aceffect_enemy_2_2",
+   "home": "effects",
+   "name": "补给线II"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "aceffect_enemy_2_2",
+   "home": "effects",
+   "name": "补给线II"
+  },
+  "act2autochess": {
+   "officialId": "aceffect_enemy_2_2",
+   "home": "effects",
+   "name": "补给线II"
+  }
+ }
+}

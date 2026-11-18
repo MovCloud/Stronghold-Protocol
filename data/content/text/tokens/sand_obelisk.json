@@ -1,0 +1,22 @@
+{
+ "type": "tokens",
+ "key": "沙之碑",
+ "canonicalId": "sand_obelisk",
+ "displayName": "沙之碑",
+ "enName": "Sand Obelisk",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "token_10011_beewax_oblisk",
+   "home": "tokens",
+   "name": "沙之碑"
+  },
+  "act2autochess": {
+   "officialId": "token_10011_beewax_oblisk",
+   "home": "tokens",
+   "name": "沙之碑"
+  }
+ }
+}

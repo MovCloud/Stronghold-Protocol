@@ -1,0 +1,32 @@
+{
+ "type": "bonds",
+ "key": "不屈",
+ "canonicalId": "resilient",
+ "displayName": "不屈",
+ "enName": "Resilient",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "indomShip",
+   "home": "bonds",
+   "name": "不屈"
+  },
+  "act1autochess": {
+   "officialId": "indomShip",
+   "home": "bonds",
+   "name": "不屈"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "indomShip",
+   "home": "bonds",
+   "name": "不屈"
+  },
+  "act2autochess": {
+   "officialId": "indomShip",
+   "home": "bonds",
+   "name": "不屈"
+  }
+ }
+}

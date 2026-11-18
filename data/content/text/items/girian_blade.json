@@ -1,0 +1,32 @@
+{
+ "type": "items",
+ "key": "阿戈尔重刃",
+ "canonicalId": "girian_blade",
+ "displayName": "阿戈尔重刃",
+ "enName": "Ægirian Blade",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_item_1_02_e_a",
+   "home": "items",
+   "name": "阿戈尔重刃"
+  },
+  "act1autochess": {
+   "officialId": "chess_item_1_02_e_a",
+   "home": "items",
+   "name": "阿戈尔重刃"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "chess_item_3_07_e_a",
+   "home": "items",
+   "name": "阿戈尔重刃"
+  },
+  "act2autochess": {
+   "officialId": "chess_item_3_07_e_a",
+   "home": "items",
+   "name": "阿戈尔重刃"
+  }
+ }
+}

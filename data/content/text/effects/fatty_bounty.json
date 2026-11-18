@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "圆仔·悬赏",
+ "canonicalId": "fatty_bounty",
+ "displayName": "圆仔·悬赏",
+ "enName": "Fatty/Bounty",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "enemyeffect_8",
+   "home": "effects",
+   "name": "圆仔·悬赏"
+  },
+  "act1autochess": {
+   "officialId": "enemyeffect_8",
+   "home": "effects",
+   "name": "圆仔·悬赏"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "enemyeffect_8",
+   "home": "effects",
+   "name": "圆仔·悬赏"
+  },
+  "act2autochess": {
+   "officialId": "enemyeffect_8",
+   "home": "effects",
+   "name": "圆仔·悬赏"
+  }
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "type": "items",
+ "key": "加速维式重锤",
+ "canonicalId": "speedy_victorian_hammer",
+ "displayName": "加速维式重锤",
+ "enName": "Speedy Victorian Hammer",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "speedy_victorian_hammer",
+   "mechanismHash": "2d7867f035ff5ca28475168315dbb19bed867fa90257f36569ae43fff2443f35",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_item_2_05_e_a",
+     "version": "act1autochess-v1_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_2_05_e_b",
+     "version": "act1autochess-v1_1",
+     "home": "items",
+     "base": "chess_item_2_05_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_2_05_e_a",
+     "version": "act1autochess",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_2_05_e_b",
+     "version": "act1autochess",
+     "home": "items",
+     "base": "chess_item_2_05_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_3_10_e_a",
+     "version": "act2autochess-v2_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_3_10_e_b",
+     "version": "act2autochess-v2_1",
+     "home": "items",
+     "base": "chess_item_3_10_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_3_10_e_a",
+     "version": "act2autochess",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_3_10_e_b",
+     "version": "act2autochess",
+     "home": "items",
+     "base": "chess_item_3_10_e_a"
+    }
+   ]
+  }
+ ]
+}

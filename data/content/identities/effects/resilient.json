@@ -1,0 +1,56 @@
+{
+ "type": "effects",
+ "key": "不屈",
+ "canonicalId": "resilient",
+ "displayName": "不屈",
+ "enName": "Resilient",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "resilient",
+   "mechanismHash": "9f1fdfe68fd2d8b156e56367be18435a190278042da508c6ba98ddb415c6ada9",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_indom",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_indom",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_indom",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_indom",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bonds",
+  "key": "不屈",
+  "canonicalId": "resilient"
+ }
+}

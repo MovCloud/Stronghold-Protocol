@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "突变细胞",
+ "canonicalId": "mutated_cells",
+ "displayName": "突变细胞",
+ "enName": "Mutated Cells",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "eff_acarm072",
+   "home": "effects",
+   "name": "突变细胞"
+  },
+  "act1autochess": {
+   "officialId": "eff_acarm072",
+   "home": "effects",
+   "name": "突变细胞"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "eff_acarm072",
+   "home": "effects",
+   "name": "突变细胞"
+  },
+  "act2autochess": {
+   "officialId": "eff_acarm072",
+   "home": "effects",
+   "name": "突变细胞"
+  }
+ }
+}

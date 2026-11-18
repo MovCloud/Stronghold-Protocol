@@ -1,0 +1,51 @@
+{
+ "type": "bonds",
+ "key": "迅捷",
+ "canonicalId": "swift",
+ "displayName": "迅捷",
+ "enName": "Swift",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "swift",
+   "mechanismHash": "76b7fb10912f4fc4c37abfc674dd029b38cf41af86f67d2e6a01fa49430b1e75",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "swiftShip",
+     "version": "act1autochess-v1_1",
+     "home": "bonds",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "swiftShip",
+     "version": "act1autochess",
+     "home": "bonds",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "swiftShip",
+     "version": "act2autochess-v2_1",
+     "home": "bonds",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "swiftShip",
+     "version": "act2autochess",
+     "home": "bonds",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

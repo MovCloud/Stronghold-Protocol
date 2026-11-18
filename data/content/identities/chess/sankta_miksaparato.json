@@ -1,0 +1,79 @@
+{
+ "type": "chess",
+ "key": "char_4194_rmixer",
+ "canonicalId": "sankta_miksaparato",
+ "displayName": "信仰搅拌机",
+ "enName": "Sankta Miksaparato",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "sankta_miksaparato",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_char_4_01_a",
+     "version": "act1autochess-v1_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_4_01_b",
+     "version": "act1autochess-v1_1",
+     "home": "chess",
+     "base": "chess_char_4_01_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_4_01_a",
+     "version": "act1autochess",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_4_01_b",
+     "version": "act1autochess",
+     "home": "chess",
+     "base": "chess_char_4_01_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_4_01_a",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_4_01_b",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": "chess_char_4_01_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_4_01_a",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_4_01_b",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": "chess_char_4_01_a"
+    }
+   ]
+  }
+ ]
+}

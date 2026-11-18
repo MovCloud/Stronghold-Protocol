@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "崇高牺牲",
+ "canonicalId": "noble_sacrifice",
+ "displayName": "崇高牺牲",
+ "enName": "Noble Sacrifice",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "aceffect_band_33",
+   "home": "effects",
+   "name": "崇高牺牲"
+  },
+  "act1autochess": {
+   "officialId": "aceffect_band_33",
+   "home": "effects",
+   "name": "崇高牺牲"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "aceffect_band_33",
+   "home": "effects",
+   "name": "崇高牺牲"
+  },
+  "act2autochess": {
+   "officialId": "aceffect_band_33",
+   "home": "effects",
+   "name": "崇高牺牲"
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "type": "tokens",
+ "key": "投递坐标",
+ "canonicalId": "delivery_coordinates",
+ "displayName": "投递坐标",
+ "enName": "Delivery Coordinates",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "token_10056_angel2_target",
+   "home": "tokens",
+   "name": "投递坐标"
+  },
+  "act1autochess": {
+   "officialId": "token_10056_angel2_target",
+   "home": "tokens",
+   "name": "投递坐标"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "token_10056_angel2_target",
+   "home": "tokens",
+   "name": "投递坐标"
+  },
+  "act2autochess": {
+   "officialId": "token_10056_angel2_target",
+   "home": "tokens",
+   "name": "投递坐标"
+  }
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "type": "chess",
+ "key": "char_1038_whitw2",
+ "canonicalId": "lappland_the_decadenza",
+ "displayName": "荒芜拉普兰德",
+ "enName": "Lappland the Decadenza",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_6_18_a",
+   "home": "chess",
+   "name": "荒芜拉普兰德"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_6_18_a",
+   "home": "chess",
+   "name": "荒芜拉普兰德"
+  }
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "type": "chess",
+ "key": "char_172_svrash",
+ "canonicalId": "silverash",
+ "displayName": "银灰",
+ "enName": "SilverAsh",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "silverash",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_char_5_14_a",
+     "version": "act1autochess-v1_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_5_14_b",
+     "version": "act1autochess-v1_1",
+     "home": "chess",
+     "base": "chess_char_5_14_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_5_14_a",
+     "version": "act1autochess",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_5_14_b",
+     "version": "act1autochess",
+     "home": "chess",
+     "base": "chess_char_5_14_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_4_22_a",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_4_22_b",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": "chess_char_4_22_a"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "type": "bands",
+ "key": "玛恩纳",
+ "canonicalId": "m_ynar",
+ "displayName": "玛恩纳",
+ "enName": "Młynar",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "m_ynar",
+   "mechanismHash": "9e926c29b94427c47f9ce036d1b9bb5d899f35d6fdb461b4cd0f6d55765ae185",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_mlynar",
+     "version": "act2autochess-v2_1",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_mlynar",
+     "version": "act2autochess",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

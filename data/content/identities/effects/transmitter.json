@@ -1,0 +1,91 @@
+{
+ "type": "effects",
+ "key": "信标",
+ "canonicalId": "transmitter",
+ "displayName": "信标",
+ "enName": "Transmitter",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "transmitter",
+   "mechanismHash": "d15b17d1ec3451990ebba1ecfde3184023dd4fa279ba30c4f393a9b306be3d95",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "eff_acarm109",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acgarm109",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acarm109",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acgarm109",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  },
+  {
+   "suffix": "_v2",
+   "canonicalId": "transmitter_v2",
+   "mechanismHash": "944b5798b49fae1c274a08ebb3a01c4ed4b4a780c73d8cc8d0a1cad774cd858e",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "eff_acarm109",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acgarm109",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acarm109",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acgarm109",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "items",
+  "key": "信标",
+  "canonicalId": "transmitter"
+ }
+}

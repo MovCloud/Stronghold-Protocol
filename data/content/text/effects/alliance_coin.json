@@ -1,0 +1,22 @@
+{
+ "type": "effects",
+ "key": "盟约之币",
+ "canonicalId": "alliance_coin",
+ "displayName": "盟约之币",
+ "enName": "Alliance Coin",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "eff_acarm066",
+   "home": "effects",
+   "name": "盟约之币"
+  },
+  "act2autochess": {
+   "officialId": "eff_acarm066",
+   "home": "effects",
+   "name": "盟约之币"
+  }
+ }
+}

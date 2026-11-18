@@ -1,0 +1,95 @@
+{
+ "type": "effects",
+ "key": "“神秘顾客”",
+ "canonicalId": "mystery_customer_v2",
+ "displayName": "“神秘顾客”",
+ "enName": "'Mystery Customer'",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "_v2",
+   "canonicalId": "mystery_customer_v2",
+   "mechanismHash": "f681fe920b40542b4e64e8da1abfa06cbaaa01600cf450f3433271145ee42fb7",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_49",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_49",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_49",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_49",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  },
+  {
+   "suffix": "",
+   "canonicalId": "mystery_customer",
+   "mechanismHash": "c86071633d38080bbf7fa0de4905327161c579337130b074238757a011d4976c",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "eff_acdisney",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acdisney",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acdisney",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acdisney",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "items",
+  "key": "“神秘顾客”",
+  "canonicalId": "mystery_customer"
+ },
+ "parents": [
+  "duck_lord",
+  "mystery_customer"
+ ]
+}

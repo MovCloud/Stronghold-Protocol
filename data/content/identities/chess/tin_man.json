@@ -1,0 +1,93 @@
+{
+ "type": "chess",
+ "key": "char_4151_tinman",
+ "canonicalId": "tin_man",
+ "displayName": "锡人",
+ "enName": "Tin Man",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "tin_man",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_char_2_13_a",
+     "version": "act1autochess-v1_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_2_13_b",
+     "version": "act1autochess-v1_1",
+     "home": "chess",
+     "base": "chess_char_2_13_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_2_13_a",
+     "version": "act1autochess",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_2_13_b",
+     "version": "act1autochess",
+     "home": "chess",
+     "base": "chess_char_2_13_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_1_16_a",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_1_16_b",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": "chess_char_1_16_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_1_16_a",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_1_16_b",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": "chess_char_1_16_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_2_19_a",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_2_19_b",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": "chess_char_2_19_a"
+    }
+   ]
+  }
+ ]
+}

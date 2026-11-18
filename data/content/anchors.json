@@ -1,0 +1,3046 @@
+{
+ "meta": {
+  "version": 1,
+  "note": "append-only：canonicalId 与显示名一旦锚定就不重算，上游改名只作为 drift 记录",
+  "count": 605
+ },
+ "anchors": {
+  "bands": {
+   "Pith": {
+    "canonicalId": "pith",
+    "displayName": "Pith",
+    "hash": "d919c4142ca0e510c1755441a1b83aff13cb6f2a5258acef6497414f9f80da67"
+   },
+   "Touch": {
+    "canonicalId": "touch",
+    "displayName": "Touch",
+    "hash": "b859b1137924553dd69b6215d1c41a1e6f2aec1fdcff733ccdd2885ee4ebafd6"
+   },
+   "“变形者集群”": {
+    "canonicalId": "damazti_cluster",
+    "displayName": "“变形者集群”",
+    "hash": "83af4bfeeeb56b0a574a92dc29fba78368dfbb172355e1c3c34faaed132759e2"
+   },
+   "伊奥莱塔·罗素": {
+    "canonicalId": "ioleta_russell",
+    "displayName": "伊奥莱塔·罗素",
+    "hash": "cfc9d5f870cc18c40ca83aa4b06c4793799cbb9d42b204078240bd5548cb19eb"
+   },
+   "休谟斯": {
+    "canonicalId": "humus",
+    "displayName": "休谟斯",
+    "hash": "7c32ba1a65c7fe3f2b2fa8745f675df3467b7032f29faa2580c98a6f9fd70e1b"
+   },
+   "休露丝": {
+    "canonicalId": "sciurus",
+    "displayName": "休露丝",
+    "hash": "b483912ebd9ab42e51ef4555fa5543dd69acc5d61b210a8db18742302ade7b50"
+   },
+   "余": {
+    "canonicalId": "yu",
+    "displayName": "余",
+    "hash": "ceed5d41f561bff586be4e0251268b4623a827fc2deaabc9c910309cd7bb1dec"
+   },
+   "佩佩": {
+    "canonicalId": "pepe",
+    "displayName": "佩佩",
+    "hash": "96b6fcfb18792767f28b17f30021d3dc21d15a66fbcf3987e50e923b1938a8ea"
+   },
+   "克莱门莎": {
+    "canonicalId": "clementia",
+    "displayName": "克莱门莎",
+    "hash": "220958b01ed3d71d5aff14e04fa6d15d7c8ba19f8edd7b57cd15e597e5abe090"
+   },
+   "凯瑟琳": {
+    "canonicalId": "catherine",
+    "displayName": "凯瑟琳",
+    "hash": "1b0f24736ff59c334f8e98991bc54d8d2d514a710f946e249c8033cc7c353cb9"
+   },
+   "华法琳": {
+    "canonicalId": "warfarin",
+    "displayName": "华法琳",
+    "hash": "2b70e4b56ebd37ff43256b55e3e1e85ae2b0e45486da3a8cefdd58a67f23de38"
+   },
+   "卡莱莎": {
+    "canonicalId": "qalai_a",
+    "displayName": "卡莱莎",
+    "hash": "b6f9b37e78050ec1f661b25c3ed38e2fb3548e4a92e15da8cb53e83c8850908e"
+   },
+   "哈洛德": {
+    "canonicalId": "harold",
+    "displayName": "哈洛德",
+    "hash": "de570892b91c9e453ebca08ef40c403fc36d712c82c34b1f19f843d68aeff3ac"
+   },
+   "坎诺特": {
+    "canonicalId": "cannot",
+    "displayName": "坎诺特",
+    "hash": "1ae60fafaec41b11db52a92dcafeab6081ddc7b1b7a8dc618864fb6c16da9ea3"
+   },
+   "埃芒加德": {
+    "canonicalId": "ermengarde",
+    "displayName": "埃芒加德",
+    "hash": "3ec3354adb64e53ac9f7a4f274686e27f099c8a4b47171f58b39f98dad7594b0"
+   },
+   "夕": {
+    "canonicalId": "dusk",
+    "displayName": "夕",
+    "hash": "c7c7c1822f8bec2f9708313901aa6b34352d96aa74688dc518f62a3197f1adbf"
+   },
+   "大帝": {
+    "canonicalId": "emperor",
+    "displayName": "大帝",
+    "hash": "eb27bf69b78f0b5f919dd4ee7c9881b065c43919dd38a6f711c0d76f9eb8a70a"
+   },
+   "娜仁图亚": {
+    "canonicalId": "narantuya",
+    "displayName": "娜仁图亚",
+    "hash": "6716cbb5481bd5a0084bc1693aaaba7490fcb74aee141cec47ce9a19094c75ed"
+   },
+   "小贾斯汀": {
+    "canonicalId": "justin_jr",
+    "displayName": "小贾斯汀",
+    "hash": "7e4971e821ece047424834d5e18915bf469382cab6eff9f69b977f2d83ec9dda"
+   },
+   "巫恋": {
+    "canonicalId": "shamare",
+    "displayName": "巫恋",
+    "hash": "0cedf303db916d6923b364d2828241239e21655764e686c4bd7baa2a301a6615"
+   },
+   "昆图斯": {
+    "canonicalId": "quintus",
+    "displayName": "昆图斯",
+    "hash": "83af4bfeeeb56b0a574a92dc29fba78368dfbb172355e1c3c34faaed132759e2"
+   },
+   "杜宾": {
+    "canonicalId": "dobermann",
+    "displayName": "杜宾",
+    "hash": "61fa00de3ceb81d50c449c294d8f252c655a4a1152135ecac79fe315923a2abd"
+   },
+   "杜遥夜": {
+    "canonicalId": "du_yaoye",
+    "displayName": "杜遥夜",
+    "hash": "421604237223ef151ca9ce768b1afd29b0942d75bf7d550f10e1c375801b45fe"
+   },
+   "杰西卡": {
+    "canonicalId": "jessica",
+    "displayName": "杰西卡",
+    "hash": "7e4971e821ece047424834d5e18915bf469382cab6eff9f69b977f2d83ec9dda"
+   },
+   "松桐": {
+    "canonicalId": "matsukiri",
+    "displayName": "松桐",
+    "hash": "c293e9803f199728680c77ee71bd16470d03668eef702a75d69c2783afa2bd6e"
+   },
+   "桑葚": {
+    "canonicalId": "mulberry",
+    "displayName": "桑葚",
+    "hash": "a7d8e47e34c56a09d8d535bf1da2176594e648d1a67ab4370fe8506870ac760b"
+   },
+   "梓兰": {
+    "canonicalId": "orchid",
+    "displayName": "梓兰",
+    "hash": "73374bffb70d4b92fe61c0adf2ecfcd8e439c12b730dc47513004226a88a1497"
+   },
+   "森蚺": {
+    "canonicalId": "eunectes",
+    "displayName": "森蚺",
+    "hash": "c083c635a2caf4689da329cee10a7439d2540b8734fde89436f5676a31f2eeae"
+   },
+   "歌利亚": {
+    "canonicalId": "goliath",
+    "displayName": "歌利亚",
+    "hash": "9804e4ae76656f0fe73a18edf311fc852118dd56c2a46c613263b4c19abe2612"
+   },
+   "潘格尼尼": {
+    "canonicalId": "paganini",
+    "displayName": "潘格尼尼",
+    "hash": "a71c5ec7f0f726cee42fc30e65e7cbe80f40a0420f2075766230dcfca7ceab78"
+   },
+   "玛恩纳": {
+    "canonicalId": "m_ynar",
+    "displayName": "玛恩纳",
+    "hash": "9e926c29b94427c47f9ce036d1b9bb5d899f35d6fdb461b4cd0f6d55765ae185"
+   },
+   "绮良": {
+    "canonicalId": "kirara",
+    "displayName": "绮良",
+    "hash": "40d08eb5b5ab33128a4f6876ba23f5e58e8a349e8d938ae97d3898f274cf1256"
+   },
+   "缪尔赛思": {
+    "canonicalId": "muelsyse",
+    "displayName": "缪尔赛思",
+    "hash": "83af4bfeeeb56b0a574a92dc29fba78368dfbb172355e1c3c34faaed132759e2"
+   },
+   "老鲤": {
+    "canonicalId": "lee",
+    "displayName": "老鲤",
+    "hash": "1346c6906ee50ab36fa491e0226c35d101dd06f31844ad184de504c3dec4a36b"
+   },
+   "芬": {
+    "canonicalId": "fang",
+    "displayName": "芬",
+    "hash": "7e4971e821ece047424834d5e18915bf469382cab6eff9f69b977f2d83ec9dda"
+   },
+   "贾维": {
+    "canonicalId": "chiave",
+    "displayName": "贾维",
+    "hash": "c8c44c7918b94539a51c7ab90b7cfbbbbd5f28aa3a2b60f92891e40fa5aa56f5"
+   },
+   "铃兰": {
+    "canonicalId": "suzuran",
+    "displayName": "铃兰",
+    "hash": "453e1d783023160ef7357f7e50fd9f64d6d20866f7fce189546263805a2bd005"
+   },
+   "阿米娅": {
+    "canonicalId": "amiya",
+    "displayName": "阿米娅",
+    "hash": "de39a4c864afbddd206304ce8a8b943930fd473631789610a0eb9d9f04fa23e9"
+   },
+   "陈": {
+    "canonicalId": "ch_en",
+    "displayName": "陈",
+    "hash": "ee3229911b5b26d17ba3390442ad81ae44cd4eaa0dc3c01431a756cc0bdec7e9"
+   },
+   "马克维茨": {
+    "canonicalId": "malkiewicz",
+    "displayName": "马克维茨",
+    "hash": "83af4bfeeeb56b0a574a92dc29fba78368dfbb172355e1c3c34faaed132759e2"
+   },
+   "鸭爵": {
+    "canonicalId": "duck_lord",
+    "displayName": "鸭爵",
+    "hash": "f174b577a7a78cdb436ab00eb9010da2a35c7917b3d3426e902624c75872dc54"
+   }
+  },
+  "bonds": {
+   "不屈": {
+    "canonicalId": "resilient",
+    "displayName": "不屈",
+    "hash": "d179aa6e13146caeb4d2b1d1659b0510e51d21365d3cd647386f15e02dc59a09"
+   },
+   "助力": {
+    "canonicalId": "aid",
+    "displayName": "助力",
+    "hash": "e3556a5b853f87ab536fe52c667019fc82b7cc8593ff8d6a572845d43d832932"
+   },
+   "协防干员": {
+    "canonicalId": "assist_operator",
+    "displayName": "协防干员",
+    "hash": "224e867e5475f661648d653659c369cade7fd2c182f08bd109b9ecb8aef016f9"
+   },
+   "卡西米尔": {
+    "canonicalId": "kazimierz",
+    "displayName": "卡西米尔",
+    "hash": "6dd65214bd5b7981d2b52fa97df1aadd3b17876da7f0c301f5d8b19337977a26"
+   },
+   "叙拉古": {
+    "canonicalId": "siracusa",
+    "displayName": "叙拉古",
+    "hash": "3113725be2b03318fd648fdcabf084b1a554d10f1d8e5994240d6cb45a1e18b6"
+   },
+   "坚守": {
+    "canonicalId": "durable",
+    "displayName": "坚守",
+    "hash": "d9a60062a99c24941b1623be1511f0f3b38df0a51d256967ff974678a2447299"
+   },
+   "奇迹": {
+    "canonicalId": "marvel",
+    "displayName": "奇迹",
+    "hash": "e13ac852b1572c1d80629de4795279e5edd75b6d1dd4e3cc88922a52eb5c64f7"
+   },
+   "奥术": {
+    "canonicalId": "arcane",
+    "displayName": "奥术",
+    "hash": "9b70ded0a18c02400791d89b3a46caa5bca6a3ed97ba08a56cbc71b7df8c72fb"
+   },
+   "投资人": {
+    "canonicalId": "investor",
+    "displayName": "投资人",
+    "hash": "32b543cb66e32b5e494bcf1231bd0209849a55ec4a1c11724802a29fdc78c061"
+   },
+   "拉特兰": {
+    "canonicalId": "laterano",
+    "displayName": "拉特兰",
+    "hash": "04178c31a9472494bedc57d917034720966fb7478c8edb9d6b6cd6188413339f"
+   },
+   "灵巧": {
+    "canonicalId": "agile",
+    "displayName": "灵巧",
+    "hash": "60af0c4811f2155b9f35b758399f4cf836c373fdff1f6160295430e6f45c4092"
+   },
+   "炎": {
+    "canonicalId": "yan",
+    "displayName": "炎",
+    "hash": "fd031cbbd23e1e99f2ace65f41e867f2f543a71d55352219bc3f59108bcd0750"
+   },
+   "独行": {
+    "canonicalId": "solo",
+    "displayName": "独行",
+    "hash": "b5ada7ad090013e5b0bb9722e7773a73acd13a20599441c418dfb34113752f7a"
+   },
+   "突袭": {
+    "canonicalId": "raid",
+    "displayName": "突袭",
+    "hash": "9da9edc8127617c355fd351d41b6fd534987a032462a26cae5bcddafb3106ee9"
+   },
+   "精准": {
+    "canonicalId": "precision",
+    "displayName": "精准",
+    "hash": "6f3dd6b63059f5f8c2f3c1b0deb34746f35ada1dadcb9b3550b6ac89f93fb434"
+   },
+   "绝技": {
+    "canonicalId": "elite",
+    "displayName": "绝技",
+    "hash": "e460197b4c1df0e493ef46f9d832d48918040ca4b306418075acba680aada375"
+   },
+   "维多利亚": {
+    "canonicalId": "victoria",
+    "displayName": "维多利亚",
+    "hash": "8f0ef01f4c9c15487a986084a3a0794b99d6cc455d3ba906c4cf792f4ea5be27"
+   },
+   "萨尔贡": {
+    "canonicalId": "sargon",
+    "displayName": "萨尔贡",
+    "hash": "657360d9cf1e06450c45dffb8fcef1629cfbc9f6e6d6ba1cb97e5d924b7fcb6f"
+   },
+   "调和": {
+    "canonicalId": "harmony",
+    "displayName": "调和",
+    "hash": "de5a975326dd71989f0af259ef10dc1eb2fc7bddc705eadf814d291e64aee8f0"
+   },
+   "谢拉格": {
+    "canonicalId": "kjerag",
+    "displayName": "谢拉格",
+    "hash": "fa69d0a771aa9d8830d24a524b9321c74354edc49f964dc83a241c4b291a3f0c"
+   },
+   "迅捷": {
+    "canonicalId": "swift",
+    "displayName": "迅捷",
+    "hash": "76b7fb10912f4fc4c37abfc674dd029b38cf41af86f67d2e6a01fa49430b1e75"
+   },
+   "远见": {
+    "canonicalId": "foresight",
+    "displayName": "远见",
+    "hash": "069f08b7f5e6e833282746d794987b8acb53bf9d297157958d65b6000ed9fe0c"
+   },
+   "阿戈尔": {
+    "canonicalId": "gir",
+    "displayName": "阿戈尔",
+    "hash": "2c404e9be99c4326cd741209219e4c626d321a9fd13fbfef5610cbaeaf06c0ac"
+   }
+  },
+  "chess": {
+   "char_017_huang": {
+    "canonicalId": "blaze",
+    "displayName": "煌",
+    "hash": null
+   },
+   "char_1012_skadi2": {
+    "canonicalId": "skadi_the_corrupting_heart",
+    "displayName": "浊心斯卡蒂",
+    "hash": null
+   },
+   "char_1014_nearl2": {
+    "canonicalId": "nearl_the_radiant_knight",
+    "displayName": "耀骑士临光",
+    "hash": null
+   },
+   "char_1016_agoat2": {
+    "canonicalId": "eyjafjalla_the_hv_t_aska",
+    "displayName": "纯烬艾雅法拉",
+    "hash": null
+   },
+   "char_1019_siege2": {
+    "canonicalId": "vina_victoria",
+    "displayName": "维娜·维多利亚",
+    "hash": null
+   },
+   "char_1020_reed2": {
+    "canonicalId": "reed_the_flame_shadow",
+    "displayName": "焰影苇草",
+    "hash": null
+   },
+   "char_1021_kroos2": {
+    "canonicalId": "kroos_the_keen_glint",
+    "displayName": "寒芒克洛丝",
+    "hash": null
+   },
+   "char_1023_ghost2": {
+    "canonicalId": "specter_the_unchained",
+    "displayName": "归溟幽灵鲨",
+    "hash": null
+   },
+   "char_1026_gvial2": {
+    "canonicalId": "gavial_the_invincible",
+    "displayName": "百炼嘉维尔",
+    "hash": null
+   },
+   "char_1028_texas2": {
+    "canonicalId": "texas_the_omertosa",
+    "displayName": "缄默德克萨斯",
+    "hash": null
+   },
+   "char_102_texas": {
+    "canonicalId": "texas",
+    "displayName": "德克萨斯",
+    "hash": null
+   },
+   "char_1031_slent2": {
+    "canonicalId": "silence_the_paradigmatic",
+    "displayName": "淬羽赫默",
+    "hash": null
+   },
+   "char_1032_excu2": {
+    "canonicalId": "executor_the_ex_foedere",
+    "displayName": "圣约送葬人",
+    "hash": null
+   },
+   "char_1033_swire2": {
+    "canonicalId": "swire_the_elegant_wit",
+    "displayName": "琳琅诗怀雅",
+    "hash": null
+   },
+   "char_1034_jesca2": {
+    "canonicalId": "jessica_the_liberated",
+    "displayName": "涤火杰西卡",
+    "hash": null
+   },
+   "char_1038_whitw2": {
+    "canonicalId": "lappland_the_decadenza",
+    "displayName": "荒芜拉普兰德",
+    "hash": null
+   },
+   "char_1039_thorn2": {
+    "canonicalId": "thorns_the_lodestar",
+    "displayName": "引星棘刺",
+    "hash": null
+   },
+   "char_103_angel": {
+    "canonicalId": "exusiai",
+    "displayName": "能天使",
+    "hash": null
+   },
+   "char_1040_blaze2": {
+    "canonicalId": "blaze_the_igniting_spark",
+    "displayName": "烛煌",
+    "hash": null
+   },
+   "char_1041_angel2": {
+    "canonicalId": "exusiai_the_new_covenant",
+    "displayName": "新约能天使",
+    "hash": null
+   },
+   "char_1045_svash2": {
+    "canonicalId": "silverash_the_reignfrost",
+    "displayName": "凛御银灰",
+    "hash": null
+   },
+   "char_1046_sbell2": {
+    "canonicalId": "pramanix_the_prerita",
+    "displayName": "圣聆初雪",
+    "hash": null
+   },
+   "char_1047_halo2": {
+    "canonicalId": "astgenne_the_lightchaser",
+    "displayName": "溯光星源",
+    "hash": null
+   },
+   "char_107_liskam": {
+    "canonicalId": "liskarm",
+    "displayName": "雷蛇",
+    "hash": null
+   },
+   "char_108_silent": {
+    "canonicalId": "silence",
+    "displayName": "赫默",
+    "hash": null
+   },
+   "char_109_fmout": {
+    "canonicalId": "gitano",
+    "displayName": "远山",
+    "hash": null
+   },
+   "char_126_shotst": {
+    "canonicalId": "meteor",
+    "displayName": "流星",
+    "hash": null
+   },
+   "char_127_estell": {
+    "canonicalId": "estelle",
+    "displayName": "艾丝黛尔",
+    "hash": null
+   },
+   "char_128_plosis": {
+    "canonicalId": "ptilopsis",
+    "displayName": "白面鸮",
+    "hash": null
+   },
+   "char_133_mm": {
+    "canonicalId": "may",
+    "displayName": "梅",
+    "hash": null
+   },
+   "char_134_ifrit": {
+    "canonicalId": "ifrit",
+    "displayName": "伊芙利特",
+    "hash": null
+   },
+   "char_135_halo": {
+    "canonicalId": "astgenne",
+    "displayName": "星源",
+    "hash": null
+   },
+   "char_136_hsguma": {
+    "canonicalId": "hoshiguma",
+    "displayName": "星熊",
+    "hash": null
+   },
+   "char_140_whitew": {
+    "canonicalId": "lappland",
+    "displayName": "拉普兰德",
+    "hash": null
+   },
+   "char_143_ghost": {
+    "canonicalId": "specter",
+    "displayName": "幽灵鲨",
+    "hash": null
+   },
+   "char_145_prove": {
+    "canonicalId": "provence",
+    "displayName": "普罗旺斯",
+    "hash": null
+   },
+   "char_150_snakek": {
+    "canonicalId": "cuora",
+    "displayName": "蛇屠箱",
+    "hash": null
+   },
+   "char_171_bldsk": {
+    "canonicalId": "warfarin",
+    "displayName": "华法琳",
+    "hash": null
+   },
+   "char_172_svrash": {
+    "canonicalId": "silverash",
+    "displayName": "银灰",
+    "hash": null
+   },
+   "char_173_slchan": {
+    "canonicalId": "cliffheart",
+    "displayName": "崖心",
+    "hash": null
+   },
+   "char_174_slbell": {
+    "canonicalId": "pramanix",
+    "displayName": "初雪",
+    "hash": null
+   },
+   "char_181_flower": {
+    "canonicalId": "perfumer",
+    "displayName": "调香师",
+    "hash": null
+   },
+   "char_183_skgoat": {
+    "canonicalId": "earthspirit",
+    "displayName": "地灵",
+    "hash": null
+   },
+   "char_196_sunbr": {
+    "canonicalId": "gummy",
+    "displayName": "古米",
+    "hash": null
+   },
+   "char_198_blackd": {
+    "canonicalId": "courier",
+    "displayName": "讯使",
+    "hash": null
+   },
+   "char_199_yak": {
+    "canonicalId": "matterhorn",
+    "displayName": "角峰",
+    "hash": null
+   },
+   "char_2012_typhon": {
+    "canonicalId": "typhon",
+    "displayName": "提丰",
+    "hash": null
+   },
+   "char_2015_dusk": {
+    "canonicalId": "dusk",
+    "displayName": "夕",
+    "hash": null
+   },
+   "char_2026_yu": {
+    "canonicalId": "yu",
+    "displayName": "余",
+    "hash": null
+   },
+   "char_202_demkni": {
+    "canonicalId": "saria",
+    "displayName": "塞雷娅",
+    "hash": null
+   },
+   "char_206_gnosis": {
+    "canonicalId": "gnosis",
+    "displayName": "灵知",
+    "hash": null
+   },
+   "char_213_mostma": {
+    "canonicalId": "mostima",
+    "displayName": "莫斯提马",
+    "hash": null
+   },
+   "char_215_mantic": {
+    "canonicalId": "manticore",
+    "displayName": "狮蝎",
+    "hash": null
+   },
+   "char_218_cuttle": {
+    "canonicalId": "andreana",
+    "displayName": "安哲拉",
+    "hash": null
+   },
+   "char_222_bpipe": {
+    "canonicalId": "bagpipe",
+    "displayName": "风笛",
+    "hash": null
+   },
+   "char_230_savage": {
+    "canonicalId": "savage",
+    "displayName": "暴行",
+    "hash": null
+   },
+   "char_237_gravel": {
+    "canonicalId": "gravel",
+    "displayName": "砾",
+    "hash": null
+   },
+   "char_243_waaifu": {
+    "canonicalId": "waai_fu",
+    "displayName": "槐琥",
+    "hash": null
+   },
+   "char_245_cello": {
+    "canonicalId": "virtuosa",
+    "displayName": "塑心",
+    "hash": null
+   },
+   "char_249_mlyss": {
+    "canonicalId": "muelsyse",
+    "displayName": "缪尔赛思",
+    "hash": null
+   },
+   "char_253_greyy": {
+    "canonicalId": "greyy",
+    "displayName": "格雷伊",
+    "hash": null
+   },
+   "char_254_vodfox": {
+    "canonicalId": "shamare",
+    "displayName": "巫恋",
+    "hash": null
+   },
+   "char_258_podego": {
+    "canonicalId": "podenco",
+    "displayName": "波登可",
+    "hash": null
+   },
+   "char_263_skadi": {
+    "canonicalId": "skadi",
+    "displayName": "斯卡蒂",
+    "hash": null
+   },
+   "char_264_f12yin": {
+    "canonicalId": "mountain",
+    "displayName": "山",
+    "hash": null
+   },
+   "char_271_spikes": {
+    "canonicalId": "arene",
+    "displayName": "芳汀",
+    "hash": null
+   },
+   "char_279_excu": {
+    "canonicalId": "executor",
+    "displayName": "送葬人",
+    "hash": null
+   },
+   "char_290_vigna": {
+    "canonicalId": "vigna",
+    "displayName": "红豆",
+    "hash": null
+   },
+   "char_291_aglina": {
+    "canonicalId": "angelina",
+    "displayName": "安洁莉娜",
+    "hash": null
+   },
+   "char_294_ayer": {
+    "canonicalId": "ayerscarpe",
+    "displayName": "断崖",
+    "hash": null
+   },
+   "char_300_phenxi": {
+    "canonicalId": "fiammetta",
+    "displayName": "菲亚梅塔",
+    "hash": null
+   },
+   "char_304_zebra": {
+    "canonicalId": "heavyrain",
+    "displayName": "暴雨",
+    "hash": null
+   },
+   "char_306_leizi": {
+    "canonicalId": "leizi",
+    "displayName": "惊蛰",
+    "hash": null
+   },
+   "char_308_swire": {
+    "canonicalId": "swire",
+    "displayName": "诗怀雅",
+    "hash": null
+   },
+   "char_311_mudrok": {
+    "canonicalId": "mudrock",
+    "displayName": "泥岩",
+    "hash": null
+   },
+   "char_332_archet": {
+    "canonicalId": "archetto",
+    "displayName": "空弦",
+    "hash": null
+   },
+   "char_337_utage": {
+    "canonicalId": "utage",
+    "displayName": "宴",
+    "hash": null
+   },
+   "char_341_sntlla": {
+    "canonicalId": "santalla",
+    "displayName": "寒檀",
+    "hash": null
+   },
+   "char_344_beewax": {
+    "canonicalId": "beeswax",
+    "displayName": "蜜蜡",
+    "hash": null
+   },
+   "char_345_folnic": {
+    "canonicalId": "folinic",
+    "displayName": "亚叶",
+    "hash": null
+   },
+   "char_348_ceylon": {
+    "canonicalId": "ceylon",
+    "displayName": "锡兰",
+    "hash": null
+   },
+   "char_350_surtr": {
+    "canonicalId": "surtr",
+    "displayName": "史尔特尔",
+    "hash": null
+   },
+   "char_355_ethan": {
+    "canonicalId": "ethan",
+    "displayName": "伊桑",
+    "hash": null
+   },
+   "char_358_lisa": {
+    "canonicalId": "suzuran",
+    "displayName": "铃兰",
+    "hash": null
+   },
+   "char_373_lionhd": {
+    "canonicalId": "leonhardt",
+    "displayName": "莱恩哈特",
+    "hash": null
+   },
+   "char_377_gdglow": {
+    "canonicalId": "goldenglow",
+    "displayName": "澄闪",
+    "hash": null
+   },
+   "char_381_bubble": {
+    "canonicalId": "bubble",
+    "displayName": "泡泡",
+    "hash": null
+   },
+   "char_388_mint": {
+    "canonicalId": "mint",
+    "displayName": "薄绿",
+    "hash": null
+   },
+   "char_391_rosmon": {
+    "canonicalId": "rosmontis",
+    "displayName": "迷迭香",
+    "hash": null
+   },
+   "char_4004_pudd": {
+    "canonicalId": "pudding",
+    "displayName": "布丁",
+    "hash": null
+   },
+   "char_4010_etlchi": {
+    "canonicalId": "entelechia",
+    "displayName": "隐德来希",
+    "hash": null
+   },
+   "char_4013_kjera": {
+    "canonicalId": "kjera",
+    "displayName": "耶拉",
+    "hash": null
+   },
+   "char_4016_kazema": {
+    "canonicalId": "kazemaru",
+    "displayName": "风丸",
+    "hash": null
+   },
+   "char_4026_vulpis": {
+    "canonicalId": "vulpisfoglia",
+    "displayName": "忍冬",
+    "hash": null
+   },
+   "char_4036_forcer": {
+    "canonicalId": "enforcer",
+    "displayName": "见行者",
+    "hash": null
+   },
+   "char_4039_horn": {
+    "canonicalId": "horn",
+    "displayName": "号角",
+    "hash": null
+   },
+   "char_4040_rockr": {
+    "canonicalId": "rockrock",
+    "displayName": "洛洛",
+    "hash": null
+   },
+   "char_4042_lumen": {
+    "canonicalId": "lumen",
+    "displayName": "流明",
+    "hash": null
+   },
+   "char_4045_heidi": {
+    "canonicalId": "heidi",
+    "displayName": "海蒂",
+    "hash": null
+   },
+   "char_4051_akkord": {
+    "canonicalId": "akkord",
+    "displayName": "协律",
+    "hash": null
+   },
+   "char_4054_malist": {
+    "canonicalId": "minimalist",
+    "displayName": "至简",
+    "hash": null
+   },
+   "char_4056_titi": {
+    "canonicalId": "titi",
+    "displayName": "缇缇",
+    "hash": null
+   },
+   "char_4058_pepe": {
+    "canonicalId": "pepe",
+    "displayName": "佩佩",
+    "hash": null
+   },
+   "char_4064_mlynar": {
+    "canonicalId": "m_ynar",
+    "displayName": "玛恩纳",
+    "hash": null
+   },
+   "char_4079_haini": {
+    "canonicalId": "lucilla",
+    "displayName": "海霓",
+    "hash": null
+   },
+   "char_4080_lin": {
+    "canonicalId": "lin",
+    "displayName": "林",
+    "hash": null
+   },
+   "char_4082_qiubai": {
+    "canonicalId": "qiubai",
+    "displayName": "仇白",
+    "hash": null
+   },
+   "char_4087_ines": {
+    "canonicalId": "ines",
+    "displayName": "伊内丝",
+    "hash": null
+   },
+   "char_4100_caper": {
+    "canonicalId": "caper",
+    "displayName": "跃跃",
+    "hash": null
+   },
+   "char_4114_harold": {
+    "canonicalId": "harold",
+    "displayName": "哈洛德",
+    "hash": null
+   },
+   "char_4116_blkkgt": {
+    "canonicalId": "degenbrecher",
+    "displayName": "锏",
+    "hash": null
+   },
+   "char_4119_wanqin": {
+    "canonicalId": "wanqing",
+    "displayName": "万顷",
+    "hash": null
+   },
+   "char_4121_zuole": {
+    "canonicalId": "zuo_le",
+    "displayName": "左乐",
+    "hash": null
+   },
+   "char_4122_grabds": {
+    "canonicalId": "grain_buds",
+    "displayName": "小满",
+    "hash": null
+   },
+   "char_4134_cetsyr": {
+    "canonicalId": "civilight_eterna",
+    "displayName": "魔王",
+    "hash": null
+   },
+   "char_4137_udflow": {
+    "canonicalId": "underflow",
+    "displayName": "深巡",
+    "hash": null
+   },
+   "char_4138_narant": {
+    "canonicalId": "narantuya",
+    "displayName": "娜仁图亚",
+    "hash": null
+   },
+   "char_4139_papyrs": {
+    "canonicalId": "papyrus",
+    "displayName": "莎草",
+    "hash": null
+   },
+   "char_4145_ulpia": {
+    "canonicalId": "ulpianus",
+    "displayName": "乌尔比安",
+    "hash": null
+   },
+   "char_4146_nymph": {
+    "canonicalId": "nymph",
+    "displayName": "妮芙",
+    "hash": null
+   },
+   "char_4148_philae": {
+    "canonicalId": "philae",
+    "displayName": "菲莱",
+    "hash": null
+   },
+   "char_4151_tinman": {
+    "canonicalId": "tin_man",
+    "displayName": "锡人",
+    "hash": null
+   },
+   "char_4162_cathy": {
+    "canonicalId": "catherine",
+    "displayName": "凯瑟琳",
+    "hash": null
+   },
+   "char_4163_rosesa": {
+    "canonicalId": "rose_salt",
+    "displayName": "瑰盐",
+    "hash": null
+   },
+   "char_416_zumama": {
+    "canonicalId": "eunectes",
+    "displayName": "森蚺",
+    "hash": null
+   },
+   "char_4191_tippi": {
+    "canonicalId": "tippi",
+    "displayName": "蒂比",
+    "hash": null
+   },
+   "char_4193_lemuen": {
+    "canonicalId": "lemuen",
+    "displayName": "蕾缪安",
+    "hash": null
+   },
+   "char_4194_rmixer": {
+    "canonicalId": "sankta_miksaparato",
+    "displayName": "信仰搅拌机",
+    "hash": null
+   },
+   "char_4196_reckpr": {
+    "canonicalId": "record_keeper",
+    "displayName": "录武官",
+    "hash": null
+   },
+   "char_4207_branch": {
+    "canonicalId": "vetochki",
+    "displayName": "折桠",
+    "hash": null
+   },
+   "char_420_flamtl": {
+    "canonicalId": "flametail",
+    "displayName": "焰尾",
+    "hash": null
+   },
+   "char_4211_snhunt": {
+    "canonicalId": "snow_hunter",
+    "displayName": "雪猎",
+    "hash": null
+   },
+   "char_422_aurora": {
+    "canonicalId": "aurora",
+    "displayName": "极光",
+    "hash": null
+   },
+   "char_423_blemsh": {
+    "canonicalId": "blemishine",
+    "displayName": "瑕光",
+    "hash": null
+   },
+   "char_426_billro": {
+    "canonicalId": "carnelian",
+    "displayName": "卡涅利安",
+    "hash": null
+   },
+   "char_427_vigil": {
+    "canonicalId": "vigil",
+    "displayName": "伺夜",
+    "hash": null
+   },
+   "char_430_fartth": {
+    "canonicalId": "fartooth",
+    "displayName": "远牙",
+    "hash": null
+   },
+   "char_431_ashlok": {
+    "canonicalId": "ashlock",
+    "displayName": "灰毫",
+    "hash": null
+   },
+   "char_437_mizuki": {
+    "canonicalId": "mizuki",
+    "displayName": "水月",
+    "hash": null
+   },
+   "char_440_pinecn": {
+    "canonicalId": "pinecone",
+    "displayName": "松果",
+    "hash": null
+   },
+   "char_446_aroma": {
+    "canonicalId": "aroma",
+    "displayName": "阿罗玛",
+    "hash": null
+   },
+   "char_449_glider": {
+    "canonicalId": "honeyberry",
+    "displayName": "蜜莓",
+    "hash": null
+   },
+   "char_450_necras": {
+    "canonicalId": "necrass",
+    "displayName": "死芒",
+    "hash": null
+   },
+   "char_469_indigo": {
+    "canonicalId": "indigo",
+    "displayName": "深靛",
+    "hash": null
+   },
+   "char_472_pasngr": {
+    "canonicalId": "passenger",
+    "displayName": "异客",
+    "hash": null
+   },
+   "char_473_mberry": {
+    "canonicalId": "mulberry",
+    "displayName": "桑葚",
+    "hash": null
+   },
+   "char_474_glady": {
+    "canonicalId": "gladiia",
+    "displayName": "歌蕾蒂娅",
+    "hash": null
+   },
+   "char_491_humus": {
+    "canonicalId": "humus",
+    "displayName": "休谟斯",
+    "hash": null
+   },
+   "char_494_vendla": {
+    "canonicalId": "vendela",
+    "displayName": "刺玫",
+    "hash": null
+   },
+   "char_496_wildmn": {
+    "canonicalId": "wild_mane",
+    "displayName": "野鬃",
+    "hash": null
+   },
+   "char_498_inside": {
+    "canonicalId": "insider",
+    "displayName": "隐现",
+    "hash": null
+   },
+   "char_616_pithst": {
+    "canonicalId": "alliance_supportive_operator",
+    "displayName": "盟约·辅助干员",
+    "hash": null
+   }
+  },
+  "effects": {
+   "M3茧甲": {
+    "canonicalId": "m3_cocoon_shell",
+    "displayName": "M3茧甲",
+    "hash": "9ea8042f8e62bdfa9ee167061b65637799afa9ab269846a494db4a90daa6040f"
+   },
+   "W·悬赏": {
+    "canonicalId": "w_bounty",
+    "displayName": "W·悬赏",
+    "hash": "101279705b8ade85823329d3be9f26ac9982aee58e519389dbb2d34f8ee1a5f8"
+   },
+   "“墓碑”·悬赏": {
+    "canonicalId": "gravestone_bounty",
+    "displayName": "“墓碑”·悬赏",
+    "hash": "101279705b8ade85823329d3be9f26ac9982aee58e519389dbb2d34f8ee1a5f8"
+   },
+   "“复仇者”·悬赏": {
+    "canonicalId": "hateful_avenger_bounty",
+    "displayName": "“复仇者”·悬赏",
+    "hash": "101279705b8ade85823329d3be9f26ac9982aee58e519389dbb2d34f8ee1a5f8"
+   },
+   "“巨大的丑东西”·悬赏": {
+    "canonicalId": "the_big_ugly_thing_bounty",
+    "displayName": "“巨大的丑东西”·悬赏",
+    "hash": "101279705b8ade85823329d3be9f26ac9982aee58e519389dbb2d34f8ee1a5f8"
+   },
+   "“庞贝”·悬赏": {
+    "canonicalId": "pompeii_bounty",
+    "displayName": "“庞贝”·悬赏",
+    "hash": "101279705b8ade85823329d3be9f26ac9982aee58e519389dbb2d34f8ee1a5f8"
+   },
+   "“神秘顾客”": {
+    "canonicalId": "mystery_customer_v2",
+    "displayName": "“神秘顾客”",
+    "hash": "f681fe920b40542b4e64e8da1abfa06cbaaa01600cf450f3433271145ee42fb7"
+   },
+   "“自在”·悬赏": {
+    "canonicalId": "free_bounty",
+    "displayName": "“自在”·悬赏",
+    "hash": "101279705b8ade85823329d3be9f26ac9982aee58e519389dbb2d34f8ee1a5f8"
+   },
+   "“萨科塔之眼”·悬赏": {
+    "canonicalId": "eyes_of_the_sankta_bounty",
+    "displayName": "“萨科塔之眼”·悬赏",
+    "hash": "101279705b8ade85823329d3be9f26ac9982aee58e519389dbb2d34f8ee1a5f8"
+   },
+   "“遗弃者”·悬赏": {
+    "canonicalId": "forsaken_one_bounty",
+    "displayName": "“遗弃者”·悬赏",
+    "hash": "101279705b8ade85823329d3be9f26ac9982aee58e519389dbb2d34f8ee1a5f8"
+   },
+   "“邪魔的利刃”·悬赏": {
+    "canonicalId": "demon_s_blade_bounty",
+    "displayName": "“邪魔的利刃”·悬赏",
+    "hash": "101279705b8ade85823329d3be9f26ac9982aee58e519389dbb2d34f8ee1a5f8"
+   },
+   "“鼠王”·悬赏": {
+    "canonicalId": "rat_king_bounty",
+    "displayName": "“鼠王”·悬赏",
+    "hash": "101279705b8ade85823329d3be9f26ac9982aee58e519389dbb2d34f8ee1a5f8"
+   },
+   "不屈": {
+    "canonicalId": "resilient",
+    "displayName": "不屈",
+    "hash": "9f1fdfe68fd2d8b156e56367be18435a190278042da508c6ba98ddb415c6ada9"
+   },
+   "不屈弹射器": {
+    "canonicalId": "tough_launcher",
+    "displayName": "不屈弹射器",
+    "hash": "75ca2a8d4848691600fc1e7ce31535eb6daff6510e86e0730211c87791000986"
+   },
+   "不稳定要素": {
+    "canonicalId": "unstable_element",
+    "displayName": "不稳定要素",
+    "hash": "61cc13c785f3bec5ddeefc0fc745f1fc43294176f4482baaedaa61ebe6f04dda"
+   },
+   "业务指标": {
+    "canonicalId": "work_quota",
+    "displayName": "业务指标",
+    "hash": "ac96d8c29e989f48a3656c6acc369303f94b3070901fc083188eedf61b3ddced"
+   },
+   "九流之缘": {
+    "canonicalId": "streetwise_ties",
+    "displayName": "九流之缘",
+    "hash": "84d3e73c5dc99c7fc5b0700fd01a20d323b0080e257868867f1c69760afc5304"
+   },
+   "人事部文档": {
+    "canonicalId": "hr_file",
+    "displayName": "人事部文档",
+    "hash": "70b7f41da9730dd255232d1bafbead0c06da15ff7b5ddf02d00abe4b993886b4"
+   },
+   "人才盲盒": {
+    "canonicalId": "talent_blind_box",
+    "displayName": "人才盲盒",
+    "hash": "e455fb8f6b3536e8b27f606eb5f7de997bff36500ee3a5ba574461e8e3f6dca2"
+   },
+   "以己之长": {
+    "canonicalId": "personal_power",
+    "displayName": "以己之长",
+    "hash": "03f7fe05100484a8864d073634c627715c5b4f75b2da02091f53a9c6641149c7"
+   },
+   "伊内丝的盟誓": {
+    "canonicalId": "ines_s_pledge",
+    "displayName": "伊内丝的盟誓",
+    "hash": "2b1c4032f2f4a86702be507421cbbe7c48555742ff96268307266fce5089bc97"
+   },
+   "休眠子裔": {
+    "canonicalId": "dormant_heir",
+    "displayName": "休眠子裔",
+    "hash": "c11b2cce830c9daee47c91202f564aae34563ec9413c3d641d2da1e0882995c0"
+   },
+   "众志合一": {
+    "canonicalId": "wills_as_one",
+    "displayName": "众志合一",
+    "hash": "7ee13e949b1b872fd57562348248e516ab2ea60f4475341bb3c63e9c9a158c52"
+   },
+   "优等生": {
+    "canonicalId": "top_student",
+    "displayName": "优等生",
+    "hash": "fbc93a249b1343cf49789b7a94f266f10915a8c4d03a2974eed8fc7445ba1674"
+   },
+   "伪装服": {
+    "canonicalId": "disguise_outfit",
+    "displayName": "伪装服",
+    "hash": "09010d70435f6d5d2d54f35ea2fd9467bf861af3b43aaa29514c2ccd52fb48a2"
+   },
+   "信标": {
+    "canonicalId": "transmitter",
+    "displayName": "信标",
+    "hash": "d15b17d1ec3451990ebba1ecfde3184023dd4fa279ba30c4f393a9b306be3d95"
+   },
+   "催泪瓦斯": {
+    "canonicalId": "teargas_can",
+    "displayName": "催泪瓦斯",
+    "hash": "522d991d763a0eb3086929db4bc4e992f1c31bea697815593425c08ac2148211"
+   },
+   "元核孽生者·悬赏": {
+    "canonicalId": "nucleic_maleficient_bounty",
+    "displayName": "元核孽生者·悬赏",
+    "hash": "101279705b8ade85823329d3be9f26ac9982aee58e519389dbb2d34f8ee1a5f8"
+   },
+   "凋零骑士·悬赏": {
+    "canonicalId": "withered_knight_bounty",
+    "displayName": "凋零骑士·悬赏",
+    "hash": "101279705b8ade85823329d3be9f26ac9982aee58e519389dbb2d34f8ee1a5f8"
+   },
+   "列装": {
+    "canonicalId": "equip",
+    "displayName": "列装",
+    "hash": "73b92c0440e2ffb6f63f3e815920731ae9229d94da4f6b0d7e92c17d53e8ec87"
+   },
+   "利滚利": {
+    "canonicalId": "compound_interest",
+    "displayName": "利滚利",
+    "hash": "624c544687c947d489b89c92f5f1df139ec49bfe20fc8d6df3239fb2698ef29f"
+   },
+   "加急调派": {
+    "canonicalId": "express_dispatch",
+    "displayName": "加急调派",
+    "hash": "e59b8ca9be6a9417882bcfc0701a5d3b0dacc6922186a11ff92a181d0104ff82"
+   },
+   "加练！": {
+    "canonicalId": "extra_training",
+    "displayName": "加练！",
+    "hash": "cbc11c5658d0d71e2f6a1e408c2a1f9d282ab36fecb4fb135ca41b46be1b96a0"
+   },
+   "加速维式重锤": {
+    "canonicalId": "speedy_victorian_hammer",
+    "displayName": "加速维式重锤",
+    "hash": "2d7867f035ff5ca28475168315dbb19bed867fa90257f36569ae43fff2443f35"
+   },
+   "助力": {
+    "canonicalId": "aid",
+    "displayName": "助力",
+    "hash": "c40edbd161570b5dabff30ee83a1676a287e9aa7903233f6b6654633ef13b6a4"
+   },
+   "升华": {
+    "canonicalId": "sublimation",
+    "displayName": "升华",
+    "hash": "78ecf91683046cf8c509e5b3dc9f145bcc033b31efa04326b1664554b14ca616"
+   },
+   "协力共进": {
+    "canonicalId": "joint_advance",
+    "displayName": "协力共进",
+    "hash": "fb07a5df39c13b4d4aefc8ba0a22907997a014bab7c7f86fdd08d37d35390c9c"
+   },
+   "协防干员": {
+    "canonicalId": "assist_operator",
+    "displayName": "协防干员",
+    "hash": "9d1562baabd445f9777007c9474281acc9e043c0dc6839804e9727dea90c948c"
+   },
+   "协防驰援": {
+    "canonicalId": "assisting_support",
+    "displayName": "协防驰援",
+    "hash": "a402dad3c9903b38f9f7a28b9a992cc6ab9b58ac69bb0384f80360f393939791"
+   },
+   "博士投影": {
+    "canonicalId": "doctor_hologram_v2",
+    "displayName": "博士投影",
+    "hash": "a23f86a87111adb969f49c28087e3033d40e7edf3cbbf5645f0899e91d6c3b0f"
+   },
+   "博学多通": {
+    "canonicalId": "erudite_and_versatile",
+    "displayName": "博学多通",
+    "hash": "7c9a1f625a9105d822c053e4237e6c52605b6cb4f3948132cdd7787e3a193c99"
+   },
+   "卡西米尔": {
+    "canonicalId": "kazimierz",
+    "displayName": "卡西米尔",
+    "hash": "bf6d4832938d24d57e529f4acde9fa284c21bbfc86a2063409b1f6387c44d641"
+   },
+   "卡西米尔竞技旗": {
+    "canonicalId": "kazimierz_knightclub_pennant",
+    "displayName": "卡西米尔竞技旗",
+    "hash": "a2a73f49eecc4854b5bcb8f0f5111968d9d2e0cc5def5da64ef0ee752d2fe9df"
+   },
+   "卡西米尔驰援": {
+    "canonicalId": "kazimierzian_support",
+    "displayName": "卡西米尔驰援",
+    "hash": "a402dad3c9903b38f9f7a28b9a992cc6ab9b58ac69bb0384f80360f393939791"
+   },
+   "双模机械臂": {
+    "canonicalId": "bimodule_robotic_arm",
+    "displayName": "双模机械臂",
+    "hash": "81c3cc608f96ba7f17073686d73f6208ea8200bb3d2faffa89c50cd254f7bc2c"
+   },
+   "变形同构": {
+    "canonicalId": "damazti_isomorphism",
+    "displayName": "变形同构",
+    "hash": "61cc13c785f3bec5ddeefc0fc745f1fc43294176f4482baaedaa61ebe6f04dda"
+   },
+   "变形同构体": {
+    "canonicalId": "damazti_isomorph",
+    "displayName": "变形同构体",
+    "hash": "1b4391316ac31663d446bfcb57419b490b9c691b60e34510e9882fb22b7ec6c3"
+   },
+   "叙拉古": {
+    "canonicalId": "siracusa",
+    "displayName": "叙拉古",
+    "hash": "9ed76b247b99b7868a7e2a1e9ea99954eb585935d5430560ed8dd9aa269cb504"
+   },
+   "叙拉古正装": {
+    "canonicalId": "siracusan_formalwear",
+    "displayName": "叙拉古正装",
+    "hash": "416734525d31dde146d32a225a554c12a06c6f6221ad397b15b034017b73cd8f"
+   },
+   "叙拉古驰援": {
+    "canonicalId": "siracusan_support",
+    "displayName": "叙拉古驰援",
+    "hash": "a402dad3c9903b38f9f7a28b9a992cc6ab9b58ac69bb0384f80360f393939791"
+   },
+   "口袋法阵": {
+    "canonicalId": "pocket_arts_circle",
+    "displayName": "口袋法阵",
+    "hash": "15b1c11a29f8a639e270cd0713b20e464f38095bf3817336abfe97eafc2c1880"
+   },
+   "命结之秘": {
+    "canonicalId": "knot_s_secret",
+    "displayName": "命结之秘",
+    "hash": "b775e0ae1e4f660726cbe4eea8877753ad295d9964297eafa1b4a4ff154a3a88"
+   },
+   "商业包装": {
+    "canonicalId": "commercial_packaging",
+    "displayName": "商业包装",
+    "hash": "61cc13c785f3bec5ddeefc0fc745f1fc43294176f4482baaedaa61ebe6f04dda"
+   },
+   "商业包装方案": {
+    "canonicalId": "commercial_packaging_plan",
+    "displayName": "商业包装方案",
+    "hash": "77ff8d97a5a8bf1f088d9470220d91035320feb5ffc5b045440ccd77a8f20317"
+   },
+   "喷气人·悬赏": {
+    "canonicalId": "jetman_bounty",
+    "displayName": "喷气人·悬赏",
+    "hash": "101279705b8ade85823329d3be9f26ac9982aee58e519389dbb2d34f8ee1a5f8"
+   },
+   "回收利用": {
+    "canonicalId": "recycling",
+    "displayName": "回收利用",
+    "hash": "d54cf459dfcea9a97dbfc61c62e34a3fceea53f28fbcbe271ca39c03c7544aa7"
+   },
+   "团伙行动": {
+    "canonicalId": "gang_activity",
+    "displayName": "团伙行动",
+    "hash": "1252df829a9794f9fc82f9041a614143d9af0249073304054f291dc48da56a93"
+   },
+   "圆仔·悬赏": {
+    "canonicalId": "fatty_bounty",
+    "displayName": "圆仔·悬赏",
+    "hash": "101279705b8ade85823329d3be9f26ac9982aee58e519389dbb2d34f8ee1a5f8"
+   },
+   "坚不可摧": {
+    "canonicalId": "indestructible",
+    "displayName": "坚不可摧",
+    "hash": "b90a2387fd5ba96bfe4c7da85ca8d62b9c55942d979e970e3ebfbae83ce609b9"
+   },
+   "坚固维式重锤": {
+    "canonicalId": "durable_victorian_hammer",
+    "displayName": "坚固维式重锤",
+    "hash": "06d24e91259b0bba841a2cd5a7ed8c8be0614c944bb98f8672f51cad7c288461"
+   },
+   "坚守": {
+    "canonicalId": "durable",
+    "displayName": "坚守",
+    "hash": "74b664e94b18787803c786e31c1c01289ad865cab8ebb1551d9da62be780cf6d"
+   },
+   "坚守盾牌": {
+    "canonicalId": "durable_shield",
+    "displayName": "坚守盾牌",
+    "hash": "5b9fc31172921b191149f43370ea19d95e33a7cdbc22f5af35d96f7e859a8676"
+   },
+   "墨色真颜": {
+    "canonicalId": "inky_visage",
+    "displayName": "墨色真颜",
+    "hash": "edbcd984a74e59a8b783d439f3d037d72f8eff6c12c0bebaaa2b596d64dce3e8"
+   },
+   "外勤医疗": {
+    "canonicalId": "field_medic",
+    "displayName": "外勤医疗",
+    "hash": "0077fe23d840502435fb48a80427fbcff1b996184ec9b3aeff4fbce8cb0ff9a4"
+   },
+   "多轮悬赏 · 假想敌：再生": {
+    "canonicalId": "multi_round_bounties_opfor_rebirth",
+    "displayName": "多轮悬赏 · 假想敌：再生",
+    "hash": "101279705b8ade85823329d3be9f26ac9982aee58e519389dbb2d34f8ee1a5f8"
+   },
+   "多轮悬赏 · 假想敌：淤困": {
+    "canonicalId": "multi_round_bounties_opfor_quagmire",
+    "displayName": "多轮悬赏 · 假想敌：淤困",
+    "hash": "101279705b8ade85823329d3be9f26ac9982aee58e519389dbb2d34f8ee1a5f8"
+   },
+   "多轮悬赏 · 假想敌：蚀裂": {
+    "canonicalId": "multi_round_bounties_opfor_fissure",
+    "displayName": "多轮悬赏 · 假想敌：蚀裂",
+    "hash": "101279705b8ade85823329d3be9f26ac9982aee58e519389dbb2d34f8ee1a5f8"
+   },
+   "多轮悬赏 · 假想敌：镜膜": {
+    "canonicalId": "multi_round_bounties_opfor_mirror",
+    "displayName": "多轮悬赏 · 假想敌：镜膜",
+    "hash": "101279705b8ade85823329d3be9f26ac9982aee58e519389dbb2d34f8ee1a5f8"
+   },
+   "多轮悬赏 · 假想敌：骨刺": {
+    "canonicalId": "multi_round_bounties_opfor_bonespur",
+    "displayName": "多轮悬赏 · 假想敌：骨刺",
+    "hash": "101279705b8ade85823329d3be9f26ac9982aee58e519389dbb2d34f8ee1a5f8"
+   },
+   "多轮悬赏 · 假想敌：黑云": {
+    "canonicalId": "multi_round_bounties_opfor_blackcloud",
+    "displayName": "多轮悬赏 · 假想敌：黑云",
+    "hash": "101279705b8ade85823329d3be9f26ac9982aee58e519389dbb2d34f8ee1a5f8"
+   },
+   "大鲍勃·悬赏": {
+    "canonicalId": "big_bob_bounty",
+    "displayName": "大鲍勃·悬赏",
+    "hash": "101279705b8ade85823329d3be9f26ac9982aee58e519389dbb2d34f8ee1a5f8"
+   },
+   "天师古鼎": {
+    "canonicalId": "tianshi_s_cauldron",
+    "displayName": "天师古鼎",
+    "hash": "28843bd5bd132e6843bcc1093266268a320969be34b8bc63a8c0a4837c32f63a"
+   },
+   "天马之枪": {
+    "canonicalId": "pegasian_lance",
+    "displayName": "天马之枪",
+    "hash": "7060761978c3a53865c4248b893f0a2fe9b51a44df0f2bd063aa00789394d64f"
+   },
+   "天马之盔": {
+    "canonicalId": "pegasian_helm",
+    "displayName": "天马之盔",
+    "hash": "fdc79a872cbadb513ed1bca2bf70f7a3addc0f7cc4ce36b22e4ba336a39d4682"
+   },
+   "奇迹": {
+    "canonicalId": "marvel",
+    "displayName": "奇迹",
+    "hash": "8c4e3d20bc1b700d9dbc4088755a8ab690003231a67995bdd99ccd203c6419e9"
+   },
+   "奥术": {
+    "canonicalId": "arcane",
+    "displayName": "奥术",
+    "hash": "d368f9878b8ce5b67520a417afa0041ee7bfd1229f14c6c73aa36d727a55225d"
+   },
+   "奥术法阵": {
+    "canonicalId": "arcane_arts_circle",
+    "displayName": "奥术法阵",
+    "hash": "15b1c11a29f8a639e270cd0713b20e464f38095bf3817336abfe97eafc2c1880"
+   },
+   "定制铳械": {
+    "canonicalId": "customized_firearm",
+    "displayName": "定制铳械",
+    "hash": "6c040827f212eaa2c5ac6a2a4c89c7205f1ca29bd5642a9baf9605adceadef0e"
+   },
+   "定向投放": {
+    "canonicalId": "targeted_drop",
+    "displayName": "定向投放",
+    "hash": "d4d70f27f3d88a1ef5b028e16ee3de711f96b3367bf923bbe4539e7ff295b0bb"
+   },
+   "家族徽章": {
+    "canonicalId": "famiglia_insignia",
+    "displayName": "家族徽章",
+    "hash": "1c40e3170eb7302bd158d67f2a17fb2e9e934afe55b1d12602bc5780bada0921"
+   },
+   "寻呼模块": {
+    "canonicalId": "dispatch_module",
+    "displayName": "寻呼模块",
+    "hash": "c2280fa66c97564c996be863f5574ddd5c8c65f32eadcc72407eef9bd50fb6ed"
+   },
+   "山海众头目·多轮悬赏": {
+    "canonicalId": "shanhaizhong_ringleader_multi_round_bounties",
+    "displayName": "山海众头目·多轮悬赏",
+    "hash": "101279705b8ade85823329d3be9f26ac9982aee58e519389dbb2d34f8ee1a5f8"
+   },
+   "山海众头目·悬赏": {
+    "canonicalId": "shanhaizhong_ringleader_bounty",
+    "displayName": "山海众头目·悬赏",
+    "hash": "101279705b8ade85823329d3be9f26ac9982aee58e519389dbb2d34f8ee1a5f8"
+   },
+   "崇高牺牲": {
+    "canonicalId": "noble_sacrifice",
+    "displayName": "崇高牺牲",
+    "hash": "0705c47e09d45264662680ca71d96770a21bff6aa94bc1a4b3723dc895e53632"
+   },
+   "幸运硬币": {
+    "canonicalId": "lucky_coin",
+    "displayName": "幸运硬币",
+    "hash": "e91971dd756478e3a843c91d7fdd7ca4d4622cd1d5b3517e6cfd9af19523c497"
+   },
+   "幻画为真": {
+    "canonicalId": "painted_into_reality",
+    "displayName": "幻画为真",
+    "hash": "7950f144546c3f78bc39f0bd10c10186d1423e89e477765ba1078a72d073e7a5"
+   },
+   "幽灵组长·悬赏": {
+    "canonicalId": "wraith_leader_bounty",
+    "displayName": "幽灵组长·悬赏",
+    "hash": "101279705b8ade85823329d3be9f26ac9982aee58e519389dbb2d34f8ee1a5f8"
+   },
+   "广交豪杰": {
+    "canonicalId": "heroes_all_around",
+    "displayName": "广交豪杰",
+    "hash": "ef19741ab471a74a835e362ec7940ab18b17e55838f2d002f1fafc81685f8cb5"
+   },
+   "弑君者·悬赏": {
+    "canonicalId": "crownslayer_bounty",
+    "displayName": "弑君者·悬赏",
+    "hash": "101279705b8ade85823329d3be9f26ac9982aee58e519389dbb2d34f8ee1a5f8"
+   },
+   "征召": {
+    "canonicalId": "draft",
+    "displayName": "征召",
+    "hash": "68d62d04b4c3d21a479b69000ceb7696cff269a2f82dfbd15a0d534a2d41e5ec"
+   },
+   "得闲饮茶": {
+    "canonicalId": "idle_teatime",
+    "displayName": "得闲饮茶",
+    "hash": "33d24f01fe074b3b7ba5af7a53970a5163569df1a3a6257b9477872dcaaf7be9"
+   },
+   "御守之力": {
+    "canonicalId": "omamori_s_blessing",
+    "displayName": "御守之力",
+    "hash": "becf10666a27f9ea6a0d14b668fcde10e01fba30c5956255215cfd4339568aae"
+   },
+   "德克萨斯的盟誓": {
+    "canonicalId": "texas_s_pledge",
+    "displayName": "德克萨斯的盟誓",
+    "hash": "2b1c4032f2f4a86702be507421cbbe7c48555742ff96268307266fce5089bc97"
+   },
+   "急行军": {
+    "canonicalId": "forced_march",
+    "displayName": "急行军",
+    "hash": "9d4d2b5894959fc84e180355a38337ca43c258d96148d3ef9af09ef3f396e801"
+   },
+   "悬赏·折射I": {
+    "canonicalId": "bounty_refraction_i",
+    "displayName": "悬赏·折射I",
+    "hash": "101279705b8ade85823329d3be9f26ac9982aee58e519389dbb2d34f8ee1a5f8"
+   },
+   "悬赏·折射II": {
+    "canonicalId": "bounty_refraction_ii",
+    "displayName": "悬赏·折射II",
+    "hash": "101279705b8ade85823329d3be9f26ac9982aee58e519389dbb2d34f8ee1a5f8"
+   },
+   "悬赏·折射III": {
+    "canonicalId": "bounty_refraction_iii",
+    "displayName": "悬赏·折射III",
+    "hash": "101279705b8ade85823329d3be9f26ac9982aee58e519389dbb2d34f8ee1a5f8"
+   },
+   "悬赏·持续I": {
+    "canonicalId": "bounty_continuous_i",
+    "displayName": "悬赏·持续I",
+    "hash": "101279705b8ade85823329d3be9f26ac9982aee58e519389dbb2d34f8ee1a5f8"
+   },
+   "悬赏·持续II": {
+    "canonicalId": "bounty_continuous_ii",
+    "displayName": "悬赏·持续II",
+    "hash": "101279705b8ade85823329d3be9f26ac9982aee58e519389dbb2d34f8ee1a5f8"
+   },
+   "悬赏·持续III": {
+    "canonicalId": "bounty_continuous_iii",
+    "displayName": "悬赏·持续III",
+    "hash": "101279705b8ade85823329d3be9f26ac9982aee58e519389dbb2d34f8ee1a5f8"
+   },
+   "悬赏·损伤I": {
+    "canonicalId": "bounty_injury_i",
+    "displayName": "悬赏·损伤I",
+    "hash": "101279705b8ade85823329d3be9f26ac9982aee58e519389dbb2d34f8ee1a5f8"
+   },
+   "悬赏·损伤II": {
+    "canonicalId": "bounty_injury_ii",
+    "displayName": "悬赏·损伤II",
+    "hash": "101279705b8ade85823329d3be9f26ac9982aee58e519389dbb2d34f8ee1a5f8"
+   },
+   "悬赏·损伤III": {
+    "canonicalId": "bounty_injury_iii",
+    "displayName": "悬赏·损伤III",
+    "hash": "101279705b8ade85823329d3be9f26ac9982aee58e519389dbb2d34f8ee1a5f8"
+   },
+   "悬赏·特异I": {
+    "canonicalId": "bounty_special_i",
+    "displayName": "悬赏·特异I",
+    "hash": "101279705b8ade85823329d3be9f26ac9982aee58e519389dbb2d34f8ee1a5f8"
+   },
+   "悬赏·特异II": {
+    "canonicalId": "bounty_special_ii",
+    "displayName": "悬赏·特异II",
+    "hash": "101279705b8ade85823329d3be9f26ac9982aee58e519389dbb2d34f8ee1a5f8"
+   },
+   "悬赏·特异III": {
+    "canonicalId": "bounty_special_iii",
+    "displayName": "悬赏·特异III",
+    "hash": "101279705b8ade85823329d3be9f26ac9982aee58e519389dbb2d34f8ee1a5f8"
+   },
+   "悬赏·隐匿I": {
+    "canonicalId": "bounty_invisible_i",
+    "displayName": "悬赏·隐匿I",
+    "hash": "101279705b8ade85823329d3be9f26ac9982aee58e519389dbb2d34f8ee1a5f8"
+   },
+   "悬赏·隐匿II": {
+    "canonicalId": "bounty_invisible_ii",
+    "displayName": "悬赏·隐匿II",
+    "hash": "101279705b8ade85823329d3be9f26ac9982aee58e519389dbb2d34f8ee1a5f8"
+   },
+   "悬赏·隐匿III": {
+    "canonicalId": "bounty_invisible_iii",
+    "displayName": "悬赏·隐匿III",
+    "hash": "101279705b8ade85823329d3be9f26ac9982aee58e519389dbb2d34f8ee1a5f8"
+   },
+   "悬赏·频次I": {
+    "canonicalId": "bounty_frequency_i",
+    "displayName": "悬赏·频次I",
+    "hash": "101279705b8ade85823329d3be9f26ac9982aee58e519389dbb2d34f8ee1a5f8"
+   },
+   "悬赏·频次II": {
+    "canonicalId": "bounty_frequency_ii",
+    "displayName": "悬赏·频次II",
+    "hash": "101279705b8ade85823329d3be9f26ac9982aee58e519389dbb2d34f8ee1a5f8"
+   },
+   "悬赏·频次III": {
+    "canonicalId": "bounty_frequency_iii",
+    "displayName": "悬赏·频次III",
+    "hash": "101279705b8ade85823329d3be9f26ac9982aee58e519389dbb2d34f8ee1a5f8"
+   },
+   "悬赏·飞行I": {
+    "canonicalId": "bounty_flying_i",
+    "displayName": "悬赏·飞行I",
+    "hash": "101279705b8ade85823329d3be9f26ac9982aee58e519389dbb2d34f8ee1a5f8"
+   },
+   "悬赏·飞行II": {
+    "canonicalId": "bounty_flying_ii",
+    "displayName": "悬赏·飞行II",
+    "hash": "101279705b8ade85823329d3be9f26ac9982aee58e519389dbb2d34f8ee1a5f8"
+   },
+   "悬赏·飞行III": {
+    "canonicalId": "bounty_flying_iii",
+    "displayName": "悬赏·飞行III",
+    "hash": "101279705b8ade85823329d3be9f26ac9982aee58e519389dbb2d34f8ee1a5f8"
+   },
+   "战术特训·折射I": {
+    "canonicalId": "tactical_training_refraction_i",
+    "displayName": "战术特训·折射I",
+    "hash": "0582ed81c63ef7a6c6b0b4e1d4503603e784f5e23367d3e0ab44526f2b3cea3e"
+   },
+   "战术特训·折射II": {
+    "canonicalId": "tactical_training_refraction_ii",
+    "displayName": "战术特训·折射II",
+    "hash": "0582ed81c63ef7a6c6b0b4e1d4503603e784f5e23367d3e0ab44526f2b3cea3e"
+   },
+   "战术特训·折射III": {
+    "canonicalId": "tactical_training_refraction_iii",
+    "displayName": "战术特训·折射III",
+    "hash": "0582ed81c63ef7a6c6b0b4e1d4503603e784f5e23367d3e0ab44526f2b3cea3e"
+   },
+   "战术特训·持续I": {
+    "canonicalId": "tactical_training_continuous_i",
+    "displayName": "战术特训·持续I",
+    "hash": "0582ed81c63ef7a6c6b0b4e1d4503603e784f5e23367d3e0ab44526f2b3cea3e"
+   },
+   "战术特训·持续II": {
+    "canonicalId": "tactical_training_continuous_ii",
+    "displayName": "战术特训·持续II",
+    "hash": "0582ed81c63ef7a6c6b0b4e1d4503603e784f5e23367d3e0ab44526f2b3cea3e"
+   },
+   "战术特训·持续III": {
+    "canonicalId": "tactical_training_continuous_iii",
+    "displayName": "战术特训·持续III",
+    "hash": "0582ed81c63ef7a6c6b0b4e1d4503603e784f5e23367d3e0ab44526f2b3cea3e"
+   },
+   "战术特训·损伤I": {
+    "canonicalId": "tactical_training_injury_i",
+    "displayName": "战术特训·损伤I",
+    "hash": "0582ed81c63ef7a6c6b0b4e1d4503603e784f5e23367d3e0ab44526f2b3cea3e"
+   },
+   "战术特训·损伤II": {
+    "canonicalId": "tactical_training_injury_ii",
+    "displayName": "战术特训·损伤II",
+    "hash": "0582ed81c63ef7a6c6b0b4e1d4503603e784f5e23367d3e0ab44526f2b3cea3e"
+   },
+   "战术特训·损伤III": {
+    "canonicalId": "tactical_training_injury_iii",
+    "displayName": "战术特训·损伤III",
+    "hash": "0582ed81c63ef7a6c6b0b4e1d4503603e784f5e23367d3e0ab44526f2b3cea3e"
+   },
+   "战术特训·隐匿I": {
+    "canonicalId": "tactical_training_invisible_i",
+    "displayName": "战术特训·隐匿I",
+    "hash": "0582ed81c63ef7a6c6b0b4e1d4503603e784f5e23367d3e0ab44526f2b3cea3e"
+   },
+   "战术特训·隐匿II": {
+    "canonicalId": "tactical_training_invisible_ii",
+    "displayName": "战术特训·隐匿II",
+    "hash": "0582ed81c63ef7a6c6b0b4e1d4503603e784f5e23367d3e0ab44526f2b3cea3e"
+   },
+   "战术特训·隐匿III": {
+    "canonicalId": "tactical_training_invisible_iii",
+    "displayName": "战术特训·隐匿III",
+    "hash": "0582ed81c63ef7a6c6b0b4e1d4503603e784f5e23367d3e0ab44526f2b3cea3e"
+   },
+   "战术特训·频次I": {
+    "canonicalId": "tactical_training_frequency_i",
+    "displayName": "战术特训·频次I",
+    "hash": "0582ed81c63ef7a6c6b0b4e1d4503603e784f5e23367d3e0ab44526f2b3cea3e"
+   },
+   "战术特训·频次II": {
+    "canonicalId": "tactical_training_frequency_ii",
+    "displayName": "战术特训·频次II",
+    "hash": "0582ed81c63ef7a6c6b0b4e1d4503603e784f5e23367d3e0ab44526f2b3cea3e"
+   },
+   "战术特训·频次III": {
+    "canonicalId": "tactical_training_frequency_iii",
+    "displayName": "战术特训·频次III",
+    "hash": "0582ed81c63ef7a6c6b0b4e1d4503603e784f5e23367d3e0ab44526f2b3cea3e"
+   },
+   "战术特训·飞行I": {
+    "canonicalId": "tactical_training_flying_i",
+    "displayName": "战术特训·飞行I",
+    "hash": "0582ed81c63ef7a6c6b0b4e1d4503603e784f5e23367d3e0ab44526f2b3cea3e"
+   },
+   "战术特训·飞行II": {
+    "canonicalId": "tactical_training_flying_ii",
+    "displayName": "战术特训·飞行II",
+    "hash": "0582ed81c63ef7a6c6b0b4e1d4503603e784f5e23367d3e0ab44526f2b3cea3e"
+   },
+   "战术特训·飞行III": {
+    "canonicalId": "tactical_training_flying_iii",
+    "displayName": "战术特训·飞行III",
+    "hash": "0582ed81c63ef7a6c6b0b4e1d4503603e784f5e23367d3e0ab44526f2b3cea3e"
+   },
+   "战栗维式重锤": {
+    "canonicalId": "frightening_victorian_hammer",
+    "displayName": "战栗维式重锤",
+    "hash": "131fb365189b46cf296b7c510e4e217c343f33ea183953c83e1f2a56db159382"
+   },
+   "扎罗，“狼之主”·悬赏": {
+    "canonicalId": "zaaro_signore_dei_lupi_bounty",
+    "displayName": "扎罗，“狼之主”·悬赏",
+    "hash": "101279705b8ade85823329d3be9f26ac9982aee58e519389dbb2d34f8ee1a5f8"
+   },
+   "投资人": {
+    "canonicalId": "investor",
+    "displayName": "投资人",
+    "hash": "41d3992e3ead72973fa92c8247c951ae1d1d4b03c4747405f142e75b8a14c251"
+   },
+   "投资人驰援": {
+    "canonicalId": "investors_support",
+    "displayName": "投资人驰援",
+    "hash": "a402dad3c9903b38f9f7a28b9a992cc6ab9b58ac69bb0384f80360f393939791"
+   },
+   "护盾无人机": {
+    "canonicalId": "protection_drone",
+    "displayName": "护盾无人机",
+    "hash": "401d9f19276cb71773bc12fefa20e87c8681fa88403ca06fdbedb1497a5f17fb"
+   },
+   "拉特兰": {
+    "canonicalId": "laterano",
+    "displayName": "拉特兰",
+    "hash": "b54b64d7dcc92c540220d021d10a871785084db8d38070c4eb83b623529c8bb9"
+   },
+   "拉特兰桥夹": {
+    "canonicalId": "lateran_clip",
+    "displayName": "拉特兰桥夹",
+    "hash": "4cafb0b47e5a912d46dd65be13fd8ec6c2f50f07fc3278fece22738b912d983a"
+   },
+   "拉特兰驰援": {
+    "canonicalId": "lateran_support",
+    "displayName": "拉特兰驰援",
+    "hash": "a402dad3c9903b38f9f7a28b9a992cc6ab9b58ac69bb0384f80360f393939791"
+   },
+   "拟态物质": {
+    "canonicalId": "mimic_matter",
+    "displayName": "拟态物质",
+    "hash": "9b27a69af7a4287a021033d3a48136fcdf8165804adeb9ddeeb587e984a80f0e"
+   },
+   "排斥：乏力": {
+    "canonicalId": "rejection_weakness",
+    "displayName": "排斥：乏力",
+    "hash": "c27e346f81307240d625f8f11bed8144ed2842a549ea6d7415ca67af1809321c"
+   },
+   "排斥：脆弱": {
+    "canonicalId": "rejection_fragility",
+    "displayName": "排斥：脆弱",
+    "hash": "429b217a96ead773bc3d25485d3794ee853814030e506c9525f99be306dc06a2"
+   },
+   "排斥：致幻": {
+    "canonicalId": "rejection_hallucination",
+    "displayName": "排斥：致幻",
+    "hash": "3c2de21716719b40f1c0dd47d199d538d4aaa7796a4eead35d395fda6e3d503f"
+   },
+   "攻坚装备": {
+    "canonicalId": "breaching_gear",
+    "displayName": "攻坚装备",
+    "hash": "a35299916b6ed7c2466686779539e3cb9436aeef512ead3c7ce6a2b4ec5934e0"
+   },
+   "攻坚装备II": {
+    "canonicalId": "breaching_gear_ii",
+    "displayName": "攻坚装备II",
+    "hash": "a35299916b6ed7c2466686779539e3cb9436aeef512ead3c7ce6a2b4ec5934e0"
+   },
+   "攻坚装备III": {
+    "canonicalId": "breaching_gear_iii",
+    "displayName": "攻坚装备III",
+    "hash": "a35299916b6ed7c2466686779539e3cb9436aeef512ead3c7ce6a2b4ec5934e0"
+   },
+   "教鞭": {
+    "canonicalId": "pointing_stick",
+    "displayName": "教鞭",
+    "hash": "8e353324bbdc4ac8b1236275208ba7529873b95df835ab176bddee5a33ec6e17"
+   },
+   "整备": {
+    "canonicalId": "preparation",
+    "displayName": "整备",
+    "hash": "e8b32050d105c1be5da93248a7061d3891a5f4f7b0409ca3a748b0f4f1a2c66d"
+   },
+   "文火慢炖": {
+    "canonicalId": "slow_simmer",
+    "displayName": "文火慢炖",
+    "hash": "b60ad39df9b5f9ec231eac6fca73898a7d1ceef45d0a73d7882dac3c5073f379"
+   },
+   "斯卡蒂的盟誓": {
+    "canonicalId": "skadi_s_pledge",
+    "displayName": "斯卡蒂的盟誓",
+    "hash": "2b1c4032f2f4a86702be507421cbbe7c48555742ff96268307266fce5089bc97"
+   },
+   "无人机护障·P·战术特训": {
+    "canonicalId": "drone_blocker_p_tactical_training",
+    "displayName": "无人机护障·P·战术特训",
+    "hash": "7f9403940721767bf0b5cb29912d1b41790427842b6dc82c8a55420c153fa5cd"
+   },
+   "无瑕": {
+    "canonicalId": "flawless",
+    "displayName": "无瑕",
+    "hash": "d215742202d189c31ae0663471fa475da2d16f970ddc356d124afd036a19a17d"
+   },
+   "替身娃娃": {
+    "canonicalId": "substitute_doll",
+    "displayName": "替身娃娃",
+    "hash": "69d923450f3a5c9117f524655149cc5159b114c49f3c550c674435340239f57d"
+   },
+   "有限加速器": {
+    "canonicalId": "miniature_accelerator",
+    "displayName": "有限加速器",
+    "hash": "72db5eeb568420dcf9dda9f266e5e029b91aaab6ac94293881ad7f5a099fc819"
+   },
+   "未精英化": {
+    "canonicalId": "non_elite",
+    "displayName": "未精英化",
+    "hash": "8e1e7b3b64d50fa1d28e2064550bd83c5d45c30a58b3bdb31d5ac85d07ba1165"
+   },
+   "机械援助": {
+    "canonicalId": "machine_assistance",
+    "displayName": "机械援助",
+    "hash": "859c025405789516f964078ef2c88973f51ec760107bae26565ca55010250164"
+   },
+   "杰斯顿·威廉姆斯·悬赏": {
+    "canonicalId": "jesselton_williams_bounty",
+    "displayName": "杰斯顿·威廉姆斯·悬赏",
+    "hash": "101279705b8ade85823329d3be9f26ac9982aee58e519389dbb2d34f8ee1a5f8"
+   },
+   "森蚺的盟誓": {
+    "canonicalId": "eunectes_s_pledge",
+    "displayName": "森蚺的盟誓",
+    "hash": "2b1c4032f2f4a86702be507421cbbe7c48555742ff96268307266fce5089bc97"
+   },
+   "模拟战场演变·模式一": {
+    "canonicalId": "simulation_shift_mode_1",
+    "displayName": "模拟战场演变·模式一",
+    "hash": "cc010319959961e92825a1434e399db02eeb2810f04d58c3e898aa573928e19d"
+   },
+   "模拟战场演变·模式三": {
+    "canonicalId": "simulation_shift_mode_3",
+    "displayName": "模拟战场演变·模式三",
+    "hash": "d8697037e2029e6f06da205cdcf836309f1c041675c4fe21e9567b5b35ed21b7"
+   },
+   "模拟战场演变·模式九": {
+    "canonicalId": "simulation_shift_mode_9",
+    "displayName": "模拟战场演变·模式九",
+    "hash": "7e877f4fea4031ee8f4c4f2ef69d3b5bf97a57896b83e1b3a790c7f57fa65644"
+   },
+   "模拟战场演变·模式二": {
+    "canonicalId": "simulation_shift_mode_2",
+    "displayName": "模拟战场演变·模式二",
+    "hash": "e00ceea17aa50b992ed7fc698e65944f09ac1f56011683e589ece48e6ea31d93"
+   },
+   "模拟战场演变·模式五": {
+    "canonicalId": "simulation_shift_mode_5",
+    "displayName": "模拟战场演变·模式五",
+    "hash": "83113dd8088d6373797d976c1e30364d053746dfa609a00b7310339273a6c0d0"
+   },
+   "模拟战场演变·模式八": {
+    "canonicalId": "simulation_shift_mode_8",
+    "displayName": "模拟战场演变·模式八",
+    "hash": "780372eb2048afaf328771845a1f9eabb5d84dbb5ddff256b571c25e606ca9a3"
+   },
+   "模拟战场演变·模式六": {
+    "canonicalId": "simulation_shift_mode_6",
+    "displayName": "模拟战场演变·模式六",
+    "hash": "cc010319959961e92825a1434e399db02eeb2810f04d58c3e898aa573928e19d"
+   },
+   "模拟战场演变·模式四": {
+    "canonicalId": "simulation_shift_mode_4",
+    "displayName": "模拟战场演变·模式四",
+    "hash": "079cedf55e3bdfab87d4a0a2a425792a795e910a9dbbd88e66b17a89073e6d8d"
+   },
+   "歌利亚头盔": {
+    "canonicalId": "goliath_helmet",
+    "displayName": "歌利亚头盔",
+    "hash": "d977c3243248068a26041ebec605fa64a2b89c708e5cb22b05dd4b711a2fa387"
+   },
+   "法术大师A2·多轮战术特训": {
+    "canonicalId": "arts_master_a2_multi_round_tactical_training",
+    "displayName": "法术大师A2·多轮战术特训",
+    "hash": "0582ed81c63ef7a6c6b0b4e1d4503603e784f5e23367d3e0ab44526f2b3cea3e"
+   },
+   "法术大师A2·悬赏": {
+    "canonicalId": "arts_master_a2_bounty",
+    "displayName": "法术大师A2·悬赏",
+    "hash": "101279705b8ade85823329d3be9f26ac9982aee58e519389dbb2d34f8ee1a5f8"
+   },
+   "泥岩·悬赏": {
+    "canonicalId": "mudrock_bounty",
+    "displayName": "泥岩·悬赏",
+    "hash": "101279705b8ade85823329d3be9f26ac9982aee58e519389dbb2d34f8ee1a5f8"
+   },
+   "流泪小子·悬赏": {
+    "canonicalId": "crying_thief_bounty",
+    "displayName": "流泪小子·悬赏",
+    "hash": "101279705b8ade85823329d3be9f26ac9982aee58e519389dbb2d34f8ee1a5f8"
+   },
+   "浓缩嗅盐": {
+    "canonicalId": "concentrated_smelling_salts",
+    "displayName": "浓缩嗅盐",
+    "hash": "3475d8fc58ed3b7cba4d6886a8a9b7753d261e873d9e106fd2b0f3e94895ea41"
+   },
+   "海沟实验体": {
+    "canonicalId": "trench_test_subject",
+    "displayName": "海沟实验体",
+    "hash": "00b93c0b154b7bedccf9be83d084eb13e0b16c92e68ce5289ad28c17bc6e7881"
+   },
+   "源石溶剂": {
+    "canonicalId": "originium_solvent",
+    "displayName": "源石溶剂",
+    "hash": "aa709ddf09f6b9fd3551bff1aa61994a59ef21d55e74756c9c28f5fa28df5292"
+   },
+   "源石虫·特训": {
+    "canonicalId": "originium_slug_training",
+    "displayName": "源石虫·特训",
+    "hash": "101279705b8ade85823329d3be9f26ac9982aee58e519389dbb2d34f8ee1a5f8"
+   },
+   "澪·悬赏": {
+    "canonicalId": "mio_bounty",
+    "displayName": "澪·悬赏",
+    "hash": "101279705b8ade85823329d3be9f26ac9982aee58e519389dbb2d34f8ee1a5f8"
+   },
+   "激光发射器": {
+    "canonicalId": "laser_sighter",
+    "displayName": "激光发射器",
+    "hash": "91ecc771f38ef7ea914693150194ccd351481c426ac7171838117e09daa45c96"
+   },
+   "火力": {
+    "canonicalId": "firepower",
+    "displayName": "火力",
+    "hash": "8c94e74ee4986b4a66f7b11daf11d413bf9e3fa2cefc9efec4459c84e00b2fff"
+   },
+   "灵巧": {
+    "canonicalId": "agile",
+    "displayName": "灵巧",
+    "hash": "e6e0cd46766bf05215bd29f340d46cf8a34281a5576d4d0be44c09ef701fa5f7"
+   },
+   "灼燃维式重锤": {
+    "canonicalId": "burning_victorian_hammer",
+    "displayName": "灼燃维式重锤",
+    "hash": "f66a9b2816f4a5323545d89b2952b0a6eaa90686d027974094fed839c3f68209"
+   },
+   "炎": {
+    "canonicalId": "yan",
+    "displayName": "炎",
+    "hash": "b09d6c7a411eb6d796b1418b2d72d1e08e1577fea25d87e4544df712d33714b8"
+   },
+   "炎国短刀": {
+    "canonicalId": "yanese_dagger",
+    "displayName": "炎国短刀",
+    "hash": "c23cd95adbc2daaec5797111f97e43a7d2c93fd87d6837a8946c0fec4f3e23e3"
+   },
+   "炎盟约驰援": {
+    "canonicalId": "yanese_support",
+    "displayName": "炎盟约驰援",
+    "hash": "a402dad3c9903b38f9f7a28b9a992cc6ab9b58ac69bb0384f80360f393939791"
+   },
+   "独行": {
+    "canonicalId": "solo",
+    "displayName": "独行",
+    "hash": "74bcebfb104bf73a94f63fab3efe8bcc1f1e8c152b17b229a9a72276ecc5093d"
+   },
+   "猎头顾问": {
+    "canonicalId": "hr_consultant",
+    "displayName": "猎头顾问",
+    "hash": "c3626311d77580bcd4c95287b090b638db1aa34c636a3a20a3ad263c3b041187"
+   },
+   "玛恩纳的盟誓": {
+    "canonicalId": "m_ynar_s_pledge",
+    "displayName": "玛恩纳的盟誓",
+    "hash": "2b1c4032f2f4a86702be507421cbbe7c48555742ff96268307266fce5089bc97"
+   },
+   "琳琅诗怀雅的盟誓": {
+    "canonicalId": "swire_the_elegant_wit_s_pledge",
+    "displayName": "琳琅诗怀雅的盟誓",
+    "hash": "2b1c4032f2f4a86702be507421cbbe7c48555742ff96268307266fce5089bc97"
+   },
+   "画卷": {
+    "canonicalId": "dusk_s_scroll",
+    "displayName": "画卷",
+    "hash": "8d9af3700df4b67608117c21b6f6740b611e49a201b20b0e84ff103feccfa487"
+   },
+   "盟约之币": {
+    "canonicalId": "alliance_coin",
+    "displayName": "盟约之币",
+    "hash": "e91971dd756478e3a843c91d7fdd7ca4d4622cd1d5b3517e6cfd9af19523c497"
+   },
+   "碎骨·悬赏": {
+    "canonicalId": "skullshatterer_bounty",
+    "displayName": "碎骨·悬赏",
+    "hash": "101279705b8ade85823329d3be9f26ac9982aee58e519389dbb2d34f8ee1a5f8"
+   },
+   "私募基金": {
+    "canonicalId": "private_equity_fund",
+    "displayName": "私募基金",
+    "hash": "fb07a5df39c13b4d4aefc8ba0a22907997a014bab7c7f86fdd08d37d35390c9c"
+   },
+   "突击战术": {
+    "canonicalId": "assault_tactics",
+    "displayName": "突击战术",
+    "hash": "80b3b4d85c0a0bea106b9b7f85ca6c155f587acc4180f72a0a7b5034e787daf9"
+   },
+   "突变细胞": {
+    "canonicalId": "mutated_cells",
+    "displayName": "突变细胞",
+    "hash": "6db1eb1aa3ce68b8d60291abc43f51336ec15ea33baa4f6cdd10fd216888cc57"
+   },
+   "突袭": {
+    "canonicalId": "raid",
+    "displayName": "突袭",
+    "hash": "950221782c92ae4ab839ea9efc3c70a306102f7d9d5ae3e13403e5bc31893a8d"
+   },
+   "突袭手雷": {
+    "canonicalId": "raid_grenade",
+    "displayName": "突袭手雷",
+    "hash": "e2220749005712644d3da8dbf7710877ba6a0faf86a878bf0adcc78c8177935c"
+   },
+   "简易通讯机": {
+    "canonicalId": "simple_communicator",
+    "displayName": "简易通讯机",
+    "hash": "bc5265cb9749e48da1a34581b9b8b7d1ca3c72d34749fc55b13a6a226cd19c74"
+   },
+   "精准": {
+    "canonicalId": "precision",
+    "displayName": "精准",
+    "hash": "9d3a4d42f1a2b78f76e8c0d740ef8d7c3983a074bd1cf6d41f2bb26a77ba3b2c"
+   },
+   "精准狙击镜": {
+    "canonicalId": "precision_scope",
+    "displayName": "精准狙击镜",
+    "hash": "ec15500648e304b2e291f0934b55aea987acebe97788d9e17e3e90ad6dd61eaf"
+   },
+   "精打细算玩偶": {
+    "canonicalId": "budget_savvy_doll",
+    "displayName": "精打细算玩偶",
+    "hash": "bb2e4b96f562dd538f651df612b0e2d78dd9ad3d95b54db5c4b331a2eec6583d"
+   },
+   "精英阶段1": {
+    "canonicalId": "elite_1",
+    "displayName": "精英阶段1",
+    "hash": "382ad6aafe43e85be951dea82017d0253c47afa33e922d3baae9b20114b59369"
+   },
+   "精英阶段2": {
+    "canonicalId": "elite_2",
+    "displayName": "精英阶段2",
+    "hash": "a3dbd35ec314c3c990bb96d8146489e16fcbc39b17f1084ba88ba650501e0928"
+   },
+   "精英阶段2-60级": {
+    "canonicalId": "elite_2_lv_60",
+    "displayName": "精英阶段2-60级",
+    "hash": "a3dbd35ec314c3c990bb96d8146489e16fcbc39b17f1084ba88ba650501e0928"
+   },
+   "紧急调度券": {
+    "canonicalId": "emergency_dispatch_ticket",
+    "displayName": "紧急调度券",
+    "hash": "dc1ffc5b43c55bacae2f589bf5511d81c7b954e821f4e9daa187fcb86957dabf"
+   },
+   "纠缠藤蔓·悬赏": {
+    "canonicalId": "weaving_vinecreeps_bounty",
+    "displayName": "纠缠藤蔓·悬赏",
+    "hash": "101279705b8ade85823329d3be9f26ac9982aee58e519389dbb2d34f8ee1a5f8"
+   },
+   "绝技": {
+    "canonicalId": "elite",
+    "displayName": "绝技",
+    "hash": "442ad31d2ab57b0d1a02c35bb717c9ea08e57ac7889fe7781007e4eea107660a"
+   },
+   "统御号令": {
+    "canonicalId": "governing_order",
+    "displayName": "统御号令",
+    "hash": "377c9eccb4f87edd347adccfef29390d0f14455122285645069a0943b8d02469"
+   },
+   "维多利亚": {
+    "canonicalId": "victoria",
+    "displayName": "维多利亚",
+    "hash": "78a1f6fed26465adab46ef7e0634fc797ca43d2a6f7f649fa8439ef1bbf1b66e"
+   },
+   "维多利亚驰援": {
+    "canonicalId": "victorian_support",
+    "displayName": "维多利亚驰援",
+    "hash": "a402dad3c9903b38f9f7a28b9a992cc6ab9b58ac69bb0384f80360f393939791"
+   },
+   "维式重锤": {
+    "canonicalId": "victorian_hammer",
+    "displayName": "维式重锤",
+    "hash": "08577ee2cae75f4dd5f8ede473af2967b41552e9735af9a434d62f4fe2c9e539"
+   },
+   "缇缇的盟誓": {
+    "canonicalId": "titi_s_pledge",
+    "displayName": "缇缇的盟誓",
+    "hash": "2b1c4032f2f4a86702be507421cbbe7c48555742ff96268307266fce5089bc97"
+   },
+   "耶拉冈德之泪": {
+    "canonicalId": "kjeragandr_s_tears",
+    "displayName": "耶拉冈德之泪",
+    "hash": "1bcf2577b2505d97230ec9794d0b33efa3692068bd86cea3fa56594e51605218"
+   },
+   "腐败骑士·悬赏": {
+    "canonicalId": "corrupted_knight_bounty",
+    "displayName": "腐败骑士·悬赏",
+    "hash": "101279705b8ade85823329d3be9f26ac9982aee58e519389dbb2d34f8ee1a5f8"
+   },
+   "自愈": {
+    "canonicalId": "recovery",
+    "displayName": "自愈",
+    "hash": "2d4cbfaa146cedd5471a0571d86f4c6651e0d002875c94a852620a9f440ebccb"
+   },
+   "至纯凝结": {
+    "canonicalId": "purified_condensation",
+    "displayName": "至纯凝结",
+    "hash": "61cc13c785f3bec5ddeefc0fc745f1fc43294176f4482baaedaa61ebe6f04dda"
+   },
+   "药枚实验": {
+    "canonicalId": "experimental_med_sticks",
+    "displayName": "药枚实验",
+    "hash": "163e71ee45094c4f544104ea1d4dcde7a80dc64e458f183095f9feb4d692212e"
+   },
+   "莫斯提马的盟誓": {
+    "canonicalId": "mostima_s_pledge",
+    "displayName": "莫斯提马的盟誓",
+    "hash": "2b1c4032f2f4a86702be507421cbbe7c48555742ff96268307266fce5089bc97"
+   },
+   "萨卡兹百夫长·悬赏": {
+    "canonicalId": "sarkaz_centurion_bounty",
+    "displayName": "萨卡兹百夫长·悬赏",
+    "hash": "101279705b8ade85823329d3be9f26ac9982aee58e519389dbb2d34f8ee1a5f8"
+   },
+   "萨尔贡": {
+    "canonicalId": "sargon",
+    "displayName": "萨尔贡",
+    "hash": "c0f7bbc1695715bde927a29d0e0f7fe580cc947e815b0cf8908629ec8ed4b939"
+   },
+   "萨尔贡浓茶": {
+    "canonicalId": "sargonian_teaspresso",
+    "displayName": "萨尔贡浓茶",
+    "hash": "636035695ed187c3b2bfdbc5bf5818017caf8a0fd82f460042df1d38d8d7b3cf"
+   },
+   "萨尔贡驰援": {
+    "canonicalId": "sargonian_support",
+    "displayName": "萨尔贡驰援",
+    "hash": "a402dad3c9903b38f9f7a28b9a992cc6ab9b58ac69bb0384f80360f393939791"
+   },
+   "蒸汽之心": {
+    "canonicalId": "steam_heart",
+    "displayName": "蒸汽之心",
+    "hash": "f7797280f22602b45dd860cc06b032f9a93910f553e5f2f30591d2e17598d8f6"
+   },
+   "蜂鸣器": {
+    "canonicalId": "buzzer",
+    "displayName": "蜂鸣器",
+    "hash": "46a602bf93e2818ba6ec1042116548c8c22b645eeeba78e66a5f0c3fddcd9ba5"
+   },
+   "补给": {
+    "canonicalId": "resupply",
+    "displayName": "补给",
+    "hash": "55e52c7ca95976396236268a6f3198ff832b03ce1134849aea13becfa920108d"
+   },
+   "补给线": {
+    "canonicalId": "supply_route",
+    "displayName": "补给线",
+    "hash": "d59ae8ef247ad1d51f8031a5a9823fbe172cca51235eb1efe3b6ec2d24793b61"
+   },
+   "补给线II": {
+    "canonicalId": "supply_route_ii",
+    "displayName": "补给线II",
+    "hash": "d59ae8ef247ad1d51f8031a5a9823fbe172cca51235eb1efe3b6ec2d24793b61"
+   },
+   "裁决：乏力": {
+    "canonicalId": "verdict_weakness",
+    "displayName": "裁决：乏力",
+    "hash": "02f92084c968d09277ca6b4775f7760f3d61b0da25957b2d67b70b9f782429d9"
+   },
+   "裁决：脆弱": {
+    "canonicalId": "verdict_fragility",
+    "displayName": "裁决：脆弱",
+    "hash": "1b5410f131115f8b64718cb7fa1cae5f628d2cbeb749a7109f9887249ff89885"
+   },
+   "裁决：致幻": {
+    "canonicalId": "verdict_hallucination",
+    "displayName": "裁决：致幻",
+    "hash": "5f275092d717f1b1d49e4463086b84a0946f25ac0c349acbfb1700830d077df4"
+   },
+   "见者有份": {
+    "canonicalId": "passing_down_the_profit",
+    "displayName": "见者有份",
+    "hash": "363cfea8186e06295abb5be9f606176c8cc761cc9bd200e7dd27be93e7e1b485"
+   },
+   "见钱眼开玩偶": {
+    "canonicalId": "money_grubbing_doll",
+    "displayName": "见钱眼开玩偶",
+    "hash": "5586ca734d7e06fbed12a01681c351b59581891b9e259ec87d47ea465fe34d2a"
+   },
+   "诗怀雅的盟誓": {
+    "canonicalId": "swire_s_pledge",
+    "displayName": "诗怀雅的盟誓",
+    "hash": "2b1c4032f2f4a86702be507421cbbe7c48555742ff96268307266fce5089bc97"
+   },
+   "调和": {
+    "canonicalId": "harmony",
+    "displayName": "调和",
+    "hash": "531f511ec6b96f9c5c91d2623e0078834abaed79197de9aef6b1c8e643bc9a4d"
+   },
+   "谢拉格": {
+    "canonicalId": "kjerag",
+    "displayName": "谢拉格",
+    "hash": "683f9e64e25c54d67ee5fb19d6a1aa746ce92d17ac981b4ea713cdfead23e115"
+   },
+   "谢拉格不融冰": {
+    "canonicalId": "kjeragi_nevermeltice",
+    "displayName": "谢拉格不融冰",
+    "hash": "45d67af458bbbf40eb36cdc94e89242c9d846277650ae7b9ae5dec30ba0edd0f"
+   },
+   "谢拉格驰援": {
+    "canonicalId": "kjeragi_support",
+    "displayName": "谢拉格驰援",
+    "hash": "a402dad3c9903b38f9f7a28b9a992cc6ab9b58ac69bb0384f80360f393939791"
+   },
+   "财富": {
+    "canonicalId": "wealth",
+    "displayName": "财富",
+    "hash": "c213d4db6592945b141bbfad7b73e7282286919b98087359528ffc2598e6f5c4"
+   },
+   "责罚：乏力": {
+    "canonicalId": "punishment_weakness",
+    "displayName": "责罚：乏力",
+    "hash": "02f92084c968d09277ca6b4775f7760f3d61b0da25957b2d67b70b9f782429d9"
+   },
+   "责罚：脆弱": {
+    "canonicalId": "punishment_fragility",
+    "displayName": "责罚：脆弱",
+    "hash": "1b5410f131115f8b64718cb7fa1cae5f628d2cbeb749a7109f9887249ff89885"
+   },
+   "责罚：致幻": {
+    "canonicalId": "punishment_hallucination",
+    "displayName": "责罚：致幻",
+    "hash": "5f275092d717f1b1d49e4463086b84a0946f25ac0c349acbfb1700830d077df4"
+   },
+   "迅捷": {
+    "canonicalId": "swift",
+    "displayName": "迅捷",
+    "hash": "c99b86afd9e36acd6bf618dd6ee13fcb972edf1a784d5758f588d914506f1441"
+   },
+   "迅捷作战粮": {
+    "canonicalId": "quick_combat_rations",
+    "displayName": "迅捷作战粮",
+    "hash": "b31a0315349049124b23c8a37f64d3a53bc3556e895c2ea3cce733bf6a571cea"
+   },
+   "远见": {
+    "canonicalId": "foresight",
+    "displayName": "远见",
+    "hash": "9f47c309bdddb3947ae7c0450af4ff1732b0a68f49b6b376ad98d2460316d35c"
+   },
+   "远见驰援": {
+    "canonicalId": "farsighted_support",
+    "displayName": "远见驰援",
+    "hash": "a402dad3c9903b38f9f7a28b9a992cc6ab9b58ac69bb0384f80360f393939791"
+   },
+   "迷路的巨像·悬赏": {
+    "canonicalId": "lost_colossus_bounty",
+    "displayName": "迷路的巨像·悬赏",
+    "hash": "101279705b8ade85823329d3be9f26ac9982aee58e519389dbb2d34f8ee1a5f8"
+   },
+   "送葬人的盟誓": {
+    "canonicalId": "executor_s_pledge",
+    "displayName": "送葬人的盟誓",
+    "hash": "2b1c4032f2f4a86702be507421cbbe7c48555742ff96268307266fce5089bc97"
+   },
+   "通关奖励": {
+    "canonicalId": "completion_reward",
+    "displayName": "通关奖励",
+    "hash": "df4228867194eb2225c528f7511b15712a875fbd5b9a2372189df880fd0b4c90"
+   },
+   "重弩突袭者·悬赏": {
+    "canonicalId": "heavy_crossbowman_ambusher_bounty",
+    "displayName": "重弩突袭者·悬赏",
+    "hash": "101279705b8ade85823329d3be9f26ac9982aee58e519389dbb2d34f8ee1a5f8"
+   },
+   "重点监护": {
+    "canonicalId": "intensive_monitoring",
+    "displayName": "重点监护",
+    "hash": "b21e17e83bd171e9b8bb963bb742273f8cf28b4b9baba7344e37c736aa902526"
+   },
+   "重装防御者·悬赏": {
+    "canonicalId": "heavy_defender_bounty",
+    "displayName": "重装防御者·悬赏",
+    "hash": "101279705b8ade85823329d3be9f26ac9982aee58e519389dbb2d34f8ee1a5f8"
+   },
+   "铳骑之威": {
+    "canonicalId": "gun_knight_s_might",
+    "displayName": "铳骑之威",
+    "hash": "f9bd9ee3675176d35ed1edbcd1cf1eceb6dbb714ce40ed429b2f9e0f44083ef5"
+   },
+   "银灰的盟誓": {
+    "canonicalId": "silverash_s_pledge",
+    "displayName": "银灰的盟誓",
+    "hash": "2b1c4032f2f4a86702be507421cbbe7c48555742ff96268307266fce5089bc97"
+   },
+   "锏·悬赏": {
+    "canonicalId": "degenbrecher_bounty",
+    "displayName": "锏·悬赏",
+    "hash": "101279705b8ade85823329d3be9f26ac9982aee58e519389dbb2d34f8ee1a5f8"
+   },
+   "锐利": {
+    "canonicalId": "acute",
+    "displayName": "锐利",
+    "hash": "965d3969f31bed8209590e0db42c4bcc10a9d17810e6ec6f53b6437bdcd04341"
+   },
+   "防暴盾": {
+    "canonicalId": "riot_shield",
+    "displayName": "防暴盾",
+    "hash": "516fb5a486d70399542c6edfe2041c11e6cb7b2e5523b2c497f7af51b526e9dd"
+   },
+   "阿戈尔": {
+    "canonicalId": "gir",
+    "displayName": "阿戈尔",
+    "hash": "2867aa4f56cc3d1dcb783bca46caf1f72a2c043a9ad0e0753bb743cbcb3a1d27"
+   },
+   "阿戈尔重刃": {
+    "canonicalId": "girian_blade",
+    "displayName": "阿戈尔重刃",
+    "hash": "51c3ff2439cb68db796c3823b4865eb8d03888f5077c5fedefb1230a4d31299e"
+   },
+   "阿戈尔驰援": {
+    "canonicalId": "girian_support",
+    "displayName": "阿戈尔驰援",
+    "hash": "a402dad3c9903b38f9f7a28b9a992cc6ab9b58ac69bb0384f80360f393939791"
+   },
+   "陷落雪祀·悬赏": {
+    "canonicalId": "fallen_snowpriest_bounty",
+    "displayName": "陷落雪祀·悬赏",
+    "hash": "101279705b8ade85823329d3be9f26ac9982aee58e519389dbb2d34f8ee1a5f8"
+   },
+   "随身身份牌": {
+    "canonicalId": "identification_device",
+    "displayName": "随身身份牌",
+    "hash": "4b447c7da04c3f9d6cae151c8937ba5fed6d64029898e1cd11e79d557b555b5a"
+   },
+   "集结指示": {
+    "canonicalId": "rally_directive",
+    "displayName": "集结指示",
+    "hash": "fb07a5df39c13b4d4aefc8ba0a22907997a014bab7c7f86fdd08d37d35390c9c"
+   },
+   "雪域礼赠": {
+    "canonicalId": "snowfield_s_gift",
+    "displayName": "雪域礼赠",
+    "hash": "b203213f5563dc7432dafb28539008ea723400a4eef54dc4be9543e4c353cd48"
+   },
+   "风笛的盟誓": {
+    "canonicalId": "bagpipe_s_pledge",
+    "displayName": "风笛的盟誓",
+    "hash": "2b1c4032f2f4a86702be507421cbbe7c48555742ff96268307266fce5089bc97"
+   },
+   "食腐之蝶": {
+    "canonicalId": "scavenger_butterfly",
+    "displayName": "食腐之蝶",
+    "hash": "20b715c1833618b37c7f357fcebeaf30bee35bed7866d4f65d2b3b799c4276b5"
+   },
+   "骑士储蓄罐": {
+    "canonicalId": "knightly_savings",
+    "displayName": "骑士储蓄罐",
+    "hash": "e91971dd756478e3a843c91d7fdd7ca4d4622cd1d5b3517e6cfd9af19523c497"
+   },
+   "骑士戒律": {
+    "canonicalId": "chivalric_commandments",
+    "displayName": "骑士戒律",
+    "hash": "5a4d93cc95d89f2e36955c191409faa4c78d07f83ce9e2c7ef9d9ac5497cb52c"
+   },
+   "高普尼克·悬赏": {
+    "canonicalId": "gopnik_bounty",
+    "displayName": "高普尼克·悬赏",
+    "hash": "101279705b8ade85823329d3be9f26ac9982aee58e519389dbb2d34f8ee1a5f8"
+   },
+   "鸭爵·悬赏": {
+    "canonicalId": "duck_lord_bounty",
+    "displayName": "鸭爵·悬赏",
+    "hash": "101279705b8ade85823329d3be9f26ac9982aee58e519389dbb2d34f8ee1a5f8"
+   },
+   "黄沙罗盘": {
+    "canonicalId": "desert_compass",
+    "displayName": "黄沙罗盘",
+    "hash": "f6d4b366a12b8af5272c0569dcc2c7d0dc396ce89932eba05f6af01509c95fa4"
+   }
+  },
+  "items": {
+   "M3茧甲": {
+    "canonicalId": "m3_cocoon_shell",
+    "displayName": "M3茧甲",
+    "hash": "9ea8042f8e62bdfa9ee167061b65637799afa9ab269846a494db4a90daa6040f"
+   },
+   "“神秘顾客”": {
+    "canonicalId": "mystery_customer",
+    "displayName": "“神秘顾客”",
+    "hash": "c86071633d38080bbf7fa0de4905327161c579337130b074238757a011d4976c"
+   },
+   "不屈弹射器": {
+    "canonicalId": "tough_launcher",
+    "displayName": "不屈弹射器",
+    "hash": "75ca2a8d4848691600fc1e7ce31535eb6daff6510e86e0730211c87791000986"
+   },
+   "人事部文档": {
+    "canonicalId": "hr_file",
+    "displayName": "人事部文档",
+    "hash": "70b7f41da9730dd255232d1bafbead0c06da15ff7b5ddf02d00abe4b993886b4"
+   },
+   "休眠子裔": {
+    "canonicalId": "dormant_heir",
+    "displayName": "休眠子裔",
+    "hash": "c11b2cce830c9daee47c91202f564aae34563ec9413c3d641d2da1e0882995c0"
+   },
+   "伪装服": {
+    "canonicalId": "disguise_outfit",
+    "displayName": "伪装服",
+    "hash": "09010d70435f6d5d2d54f35ea2fd9467bf861af3b43aaa29514c2ccd52fb48a2"
+   },
+   "信标": {
+    "canonicalId": "transmitter",
+    "displayName": "信标",
+    "hash": "d15b17d1ec3451990ebba1ecfde3184023dd4fa279ba30c4f393a9b306be3d95"
+   },
+   "催泪瓦斯": {
+    "canonicalId": "teargas_can",
+    "displayName": "催泪瓦斯",
+    "hash": "522d991d763a0eb3086929db4bc4e992f1c31bea697815593425c08ac2148211"
+   },
+   "加速维式重锤": {
+    "canonicalId": "speedy_victorian_hammer",
+    "displayName": "加速维式重锤",
+    "hash": "2d7867f035ff5ca28475168315dbb19bed867fa90257f36569ae43fff2443f35"
+   },
+   "博士投影": {
+    "canonicalId": "doctor_hologram_v2",
+    "displayName": "博士投影",
+    "hash": "a23f86a87111adb969f49c28087e3033d40e7edf3cbbf5645f0899e91d6c3b0f"
+   },
+   "卡西米尔竞技旗": {
+    "canonicalId": "kazimierz_knightclub_pennant",
+    "displayName": "卡西米尔竞技旗",
+    "hash": "a2a73f49eecc4854b5bcb8f0f5111968d9d2e0cc5def5da64ef0ee752d2fe9df"
+   },
+   "双模机械臂": {
+    "canonicalId": "bimodule_robotic_arm",
+    "displayName": "双模机械臂",
+    "hash": "81c3cc608f96ba7f17073686d73f6208ea8200bb3d2faffa89c50cd254f7bc2c"
+   },
+   "变形同构体": {
+    "canonicalId": "damazti_isomorph",
+    "displayName": "变形同构体",
+    "hash": "1b4391316ac31663d446bfcb57419b490b9c691b60e34510e9882fb22b7ec6c3"
+   },
+   "叙拉古正装": {
+    "canonicalId": "siracusan_formalwear",
+    "displayName": "叙拉古正装",
+    "hash": "416734525d31dde146d32a225a554c12a06c6f6221ad397b15b034017b73cd8f"
+   },
+   "口袋法阵": {
+    "canonicalId": "pocket_arts_circle",
+    "displayName": "口袋法阵",
+    "hash": "15b1c11a29f8a639e270cd0713b20e464f38095bf3817336abfe97eafc2c1880"
+   },
+   "商业包装方案": {
+    "canonicalId": "commercial_packaging_plan",
+    "displayName": "商业包装方案",
+    "hash": "77ff8d97a5a8bf1f088d9470220d91035320feb5ffc5b045440ccd77a8f20317"
+   },
+   "坚固维式重锤": {
+    "canonicalId": "durable_victorian_hammer",
+    "displayName": "坚固维式重锤",
+    "hash": "06d24e91259b0bba841a2cd5a7ed8c8be0614c944bb98f8672f51cad7c288461"
+   },
+   "坚守盾牌": {
+    "canonicalId": "durable_shield",
+    "displayName": "坚守盾牌",
+    "hash": "5b9fc31172921b191149f43370ea19d95e33a7cdbc22f5af35d96f7e859a8676"
+   },
+   "坚定维式重锤": {
+    "canonicalId": "durable_victorian_hammer",
+    "displayName": "坚定维式重锤",
+    "hash": "06d24e91259b0bba841a2cd5a7ed8c8be0614c944bb98f8672f51cad7c288461"
+   },
+   "天师古鼎": {
+    "canonicalId": "tianshi_s_cauldron",
+    "displayName": "天师古鼎",
+    "hash": "28843bd5bd132e6843bcc1093266268a320969be34b8bc63a8c0a4837c32f63a"
+   },
+   "天马之枪": {
+    "canonicalId": "pegasian_lance",
+    "displayName": "天马之枪",
+    "hash": "7060761978c3a53865c4248b893f0a2fe9b51a44df0f2bd063aa00789394d64f"
+   },
+   "天马之盔": {
+    "canonicalId": "pegasian_helm",
+    "displayName": "天马之盔",
+    "hash": "fdc79a872cbadb513ed1bca2bf70f7a3addc0f7cc4ce36b22e4ba336a39d4682"
+   },
+   "奥术法阵": {
+    "canonicalId": "arcane_arts_circle",
+    "displayName": "奥术法阵",
+    "hash": "15b1c11a29f8a639e270cd0713b20e464f38095bf3817336abfe97eafc2c1880"
+   },
+   "家族徽章": {
+    "canonicalId": "famiglia_insignia",
+    "displayName": "家族徽章",
+    "hash": "1c40e3170eb7302bd158d67f2a17fb2e9e934afe55b1d12602bc5780bada0921"
+   },
+   "寻呼模块": {
+    "canonicalId": "dispatch_module",
+    "displayName": "寻呼模块",
+    "hash": "c2280fa66c97564c996be863f5574ddd5c8c65f32eadcc72407eef9bd50fb6ed"
+   },
+   "幸运硬币": {
+    "canonicalId": "lucky_coin",
+    "displayName": "幸运硬币",
+    "hash": "e91971dd756478e3a843c91d7fdd7ca4d4622cd1d5b3517e6cfd9af19523c497"
+   },
+   "战栗维式重锤": {
+    "canonicalId": "frightening_victorian_hammer",
+    "displayName": "战栗维式重锤",
+    "hash": "131fb365189b46cf296b7c510e4e217c343f33ea183953c83e1f2a56db159382"
+   },
+   "护盾无人机": {
+    "canonicalId": "protection_drone",
+    "displayName": "护盾无人机",
+    "hash": "401d9f19276cb71773bc12fefa20e87c8681fa88403ca06fdbedb1497a5f17fb"
+   },
+   "拉特兰桥夹": {
+    "canonicalId": "lateran_clip",
+    "displayName": "拉特兰桥夹",
+    "hash": "4cafb0b47e5a912d46dd65be13fd8ec6c2f50f07fc3278fece22738b912d983a"
+   },
+   "拟态物质": {
+    "canonicalId": "mimic_matter",
+    "displayName": "拟态物质",
+    "hash": "9b27a69af7a4287a021033d3a48136fcdf8165804adeb9ddeeb587e984a80f0e"
+   },
+   "教鞭": {
+    "canonicalId": "pointing_stick",
+    "displayName": "教鞭",
+    "hash": "8e353324bbdc4ac8b1236275208ba7529873b95df835ab176bddee5a33ec6e17"
+   },
+   "有限加速器": {
+    "canonicalId": "miniature_accelerator",
+    "displayName": "有限加速器",
+    "hash": "72db5eeb568420dcf9dda9f266e5e029b91aaab6ac94293881ad7f5a099fc819"
+   },
+   "歌利亚头盔": {
+    "canonicalId": "goliath_helmet",
+    "displayName": "歌利亚头盔",
+    "hash": "d977c3243248068a26041ebec605fa64a2b89c708e5cb22b05dd4b711a2fa387"
+   },
+   "浓缩嗅盐": {
+    "canonicalId": "concentrated_smelling_salts",
+    "displayName": "浓缩嗅盐",
+    "hash": "3475d8fc58ed3b7cba4d6886a8a9b7753d261e873d9e106fd2b0f3e94895ea41"
+   },
+   "海沟实验体": {
+    "canonicalId": "trench_test_subject",
+    "displayName": "海沟实验体",
+    "hash": "00b93c0b154b7bedccf9be83d084eb13e0b16c92e68ce5289ad28c17bc6e7881"
+   },
+   "源石溶剂": {
+    "canonicalId": "originium_solvent",
+    "displayName": "源石溶剂",
+    "hash": "aa709ddf09f6b9fd3551bff1aa61994a59ef21d55e74756c9c28f5fa28df5292"
+   },
+   "激光发射器": {
+    "canonicalId": "laser_sighter",
+    "displayName": "激光发射器",
+    "hash": "91ecc771f38ef7ea914693150194ccd351481c426ac7171838117e09daa45c96"
+   },
+   "灼燃维式重锤": {
+    "canonicalId": "burning_victorian_hammer",
+    "displayName": "灼燃维式重锤",
+    "hash": "f66a9b2816f4a5323545d89b2952b0a6eaa90686d027974094fed839c3f68209"
+   },
+   "炎国短刀": {
+    "canonicalId": "yanese_dagger",
+    "displayName": "炎国短刀",
+    "hash": "c23cd95adbc2daaec5797111f97e43a7d2c93fd87d6837a8946c0fec4f3e23e3"
+   },
+   "画卷": {
+    "canonicalId": "dusk_s_scroll",
+    "displayName": "画卷",
+    "hash": "8d9af3700df4b67608117c21b6f6740b611e49a201b20b0e84ff103feccfa487"
+   },
+   "盟约之币": {
+    "canonicalId": "alliance_coin",
+    "displayName": "盟约之币",
+    "hash": "e91971dd756478e3a843c91d7fdd7ca4d4622cd1d5b3517e6cfd9af19523c497"
+   },
+   "突变细胞": {
+    "canonicalId": "mutated_cells",
+    "displayName": "突变细胞",
+    "hash": "6db1eb1aa3ce68b8d60291abc43f51336ec15ea33baa4f6cdd10fd216888cc57"
+   },
+   "突袭手雷": {
+    "canonicalId": "raid_grenade",
+    "displayName": "突袭手雷",
+    "hash": "e2220749005712644d3da8dbf7710877ba6a0faf86a878bf0adcc78c8177935c"
+   },
+   "简易通讯机": {
+    "canonicalId": "simple_communicator",
+    "displayName": "简易通讯机",
+    "hash": "bc5265cb9749e48da1a34581b9b8b7d1ca3c72d34749fc55b13a6a226cd19c74"
+   },
+   "精准狙击镜": {
+    "canonicalId": "precision_scope",
+    "displayName": "精准狙击镜",
+    "hash": "ec15500648e304b2e291f0934b55aea987acebe97788d9e17e3e90ad6dd61eaf"
+   },
+   "精打细算玩偶": {
+    "canonicalId": "budget_savvy_doll",
+    "displayName": "精打细算玩偶",
+    "hash": "bb2e4b96f562dd538f651df612b0e2d78dd9ad3d95b54db5c4b331a2eec6583d"
+   },
+   "紧急调度券": {
+    "canonicalId": "emergency_dispatch_ticket",
+    "displayName": "紧急调度券",
+    "hash": "dc1ffc5b43c55bacae2f589bf5511d81c7b954e821f4e9daa187fcb86957dabf"
+   },
+   "维式重锤": {
+    "canonicalId": "victorian_hammer",
+    "displayName": "维式重锤",
+    "hash": "08577ee2cae75f4dd5f8ede473af2967b41552e9735af9a434d62f4fe2c9e539"
+   },
+   "耶拉冈德之泪": {
+    "canonicalId": "kjeragandr_s_tears",
+    "displayName": "耶拉冈德之泪",
+    "hash": "1bcf2577b2505d97230ec9794d0b33efa3692068bd86cea3fa56594e51605218"
+   },
+   "萨尔贡浓茶": {
+    "canonicalId": "sargonian_teaspresso",
+    "displayName": "萨尔贡浓茶",
+    "hash": "636035695ed187c3b2bfdbc5bf5818017caf8a0fd82f460042df1d38d8d7b3cf"
+   },
+   "蒸汽之心": {
+    "canonicalId": "steam_heart",
+    "displayName": "蒸汽之心",
+    "hash": "f7797280f22602b45dd860cc06b032f9a93910f553e5f2f30591d2e17598d8f6"
+   },
+   "蜂鸣器": {
+    "canonicalId": "buzzer",
+    "displayName": "蜂鸣器",
+    "hash": "46a602bf93e2818ba6ec1042116548c8c22b645eeeba78e66a5f0c3fddcd9ba5"
+   },
+   "见钱眼开玩偶": {
+    "canonicalId": "money_grubbing_doll",
+    "displayName": "见钱眼开玩偶",
+    "hash": "5586ca734d7e06fbed12a01681c351b59581891b9e259ec87d47ea465fe34d2a"
+   },
+   "谢拉格不融冰": {
+    "canonicalId": "kjeragi_nevermeltice",
+    "displayName": "谢拉格不融冰",
+    "hash": "45d67af458bbbf40eb36cdc94e89242c9d846277650ae7b9ae5dec30ba0edd0f"
+   },
+   "迅捷作战粮": {
+    "canonicalId": "quick_combat_rations",
+    "displayName": "迅捷作战粮",
+    "hash": "b31a0315349049124b23c8a37f64d3a53bc3556e895c2ea3cce733bf6a571cea"
+   },
+   "铳骑之威": {
+    "canonicalId": "gun_knight_s_might",
+    "displayName": "铳骑之威",
+    "hash": "f9bd9ee3675176d35ed1edbcd1cf1eceb6dbb714ce40ed429b2f9e0f44083ef5"
+   },
+   "防暴盾": {
+    "canonicalId": "riot_shield",
+    "displayName": "防暴盾",
+    "hash": "516fb5a486d70399542c6edfe2041c11e6cb7b2e5523b2c497f7af51b526e9dd"
+   },
+   "阿戈尔重刃": {
+    "canonicalId": "girian_blade",
+    "displayName": "阿戈尔重刃",
+    "hash": "51c3ff2439cb68db796c3823b4865eb8d03888f5077c5fedefb1230a4d31299e"
+   },
+   "随身身份牌": {
+    "canonicalId": "identification_device",
+    "displayName": "随身身份牌",
+    "hash": "4b447c7da04c3f9d6cae151c8937ba5fed6d64029898e1cd11e79d557b555b5a"
+   },
+   "骑士储蓄罐": {
+    "canonicalId": "knightly_savings",
+    "displayName": "骑士储蓄罐",
+    "hash": "e91971dd756478e3a843c91d7fdd7ca4d4622cd1d5b3517e6cfd9af19523c497"
+   },
+   "骑士戒律": {
+    "canonicalId": "chivalric_commandments",
+    "displayName": "骑士戒律",
+    "hash": "5a4d93cc95d89f2e36955c191409faa4c78d07f83ce9e2c7ef9d9ac5497cb52c"
+   },
+   "黄沙罗盘": {
+    "canonicalId": "desert_compass",
+    "displayName": "黄沙罗盘",
+    "hash": "f6d4b366a12b8af5272c0569dcc2c7d0dc396ce89932eba05f6af01509c95fa4"
+   }
+  },
+  "tokens": {
+   "\"炎佑\"": {
+    "canonicalId": "yan_s_protection",
+    "displayName": "\"炎佑\"",
+    "hash": null
+   },
+   "Mon3tr": {
+    "canonicalId": "mon3tr",
+    "displayName": "Mon3tr",
+    "hash": null
+   },
+   "Touch": {
+    "canonicalId": "touch",
+    "displayName": "Touch",
+    "hash": null
+   },
+   "“一会儿见！”": {
+    "canonicalId": null,
+    "displayName": "“一会儿见！”",
+    "hash": null
+   },
+   "“小自在”": {
+    "canonicalId": "freeling",
+    "displayName": "“小自在”",
+    "hash": null
+   },
+   "“应急承重小组”": {
+    "canonicalId": null,
+    "displayName": "“应急承重小组”",
+    "hash": null
+   },
+   "“弦惊”": {
+    "canonicalId": null,
+    "displayName": "“弦惊”",
+    "hash": null
+   },
+   "“打字机”": {
+    "canonicalId": null,
+    "displayName": "“打字机”",
+    "hash": null
+   },
+   "“清平”": {
+    "canonicalId": null,
+    "displayName": "“清平”",
+    "hash": null
+   },
+   "“监工专员”": {
+    "canonicalId": null,
+    "displayName": "“监工专员”",
+    "hash": null
+   },
+   "“耀阳”": {
+    "canonicalId": "blazing_sun",
+    "displayName": "“耀阳”",
+    "hash": null
+   },
+   "“质检专员”": {
+    "canonicalId": null,
+    "displayName": "“质检专员”",
+    "hash": null
+   },
+   "“逍遥”": {
+    "canonicalId": null,
+    "displayName": "“逍遥”",
+    "hash": null
+   },
+   "中继器": {
+    "canonicalId": null,
+    "displayName": "中继器",
+    "hash": null
+   },
+   "从不混淆的方向": {
+    "canonicalId": "undeviating_course",
+    "displayName": "从不混淆的方向",
+    "hash": null
+   },
+   "保护目标（冻结状态）": {
+    "canonicalId": "protection_objective_frozen",
+    "displayName": "保护目标（冻结状态）",
+    "hash": null
+   },
+   "共振装置": {
+    "canonicalId": null,
+    "displayName": "共振装置",
+    "hash": null
+   },
+   "医疗探机": {
+    "canonicalId": "medic_drone",
+    "displayName": "医疗探机",
+    "hash": null
+   },
+   "夜灯": {
+    "canonicalId": "night_banisher",
+    "displayName": "夜灯",
+    "hash": null
+   },
+   "工程蓄水炮": {
+    "canonicalId": null,
+    "displayName": "工程蓄水炮",
+    "hash": null
+   },
+   "幻影": {
+    "canonicalId": null,
+    "displayName": "幻影",
+    "hash": null
+   },
+   "悲叹的仆役": {
+    "canonicalId": "servant_of_lamentation",
+    "displayName": "悲叹的仆役",
+    "hash": null
+   },
+   "战术锚点": {
+    "canonicalId": null,
+    "displayName": "战术锚点",
+    "hash": null
+   },
+   "戴乌": {
+    "canonicalId": null,
+    "displayName": "戴乌",
+    "hash": null
+   },
+   "投递坐标": {
+    "canonicalId": "delivery_coordinates",
+    "displayName": "投递坐标",
+    "hash": null
+   },
+   "指挥中心": {
+    "canonicalId": null,
+    "displayName": "指挥中心",
+    "hash": null
+   },
+   "斯卡蒂的海嗣": {
+    "canonicalId": "skadi_s_seaborn",
+    "displayName": "斯卡蒂的海嗣",
+    "hash": null
+   },
+   "旧日残影": {
+    "canonicalId": null,
+    "displayName": "旧日残影",
+    "hash": null
+   },
+   "本能的召唤": {
+    "canonicalId": null,
+    "displayName": "本能的召唤",
+    "hash": null
+   },
+   "机动盾牌": {
+    "canonicalId": "mobile_riot_shield",
+    "displayName": "机动盾牌",
+    "hash": null
+   },
+   "桑特拉": {
+    "canonicalId": null,
+    "displayName": "桑特拉",
+    "hash": null
+   },
+   "棋子": {
+    "canonicalId": null,
+    "displayName": "棋子",
+    "hash": null
+   },
+   "此面向敌": {
+    "canonicalId": null,
+    "displayName": "此面向敌",
+    "hash": null
+   },
+   "沙之碑": {
+    "canonicalId": "sand_obelisk",
+    "displayName": "沙之碑",
+    "hash": null
+   },
+   "沙地兽": {
+    "canonicalId": null,
+    "displayName": "沙地兽",
+    "hash": null
+   },
+   "流形": {
+    "canonicalId": "flowing_shape",
+    "displayName": "流形",
+    "hash": null
+   },
+   "爬行号·防护单元": {
+    "canonicalId": "crawler_protection_unit",
+    "displayName": "爬行号·防护单元",
+    "hash": null
+   },
+   "牵绊": {
+    "canonicalId": null,
+    "displayName": "牵绊",
+    "hash": null
+   },
+   "狼群": {
+    "canonicalId": "wolfpack",
+    "displayName": "狼群",
+    "hash": null
+   },
+   "白铁™多功能平台": {
+    "canonicalId": null,
+    "displayName": "白铁™多功能平台",
+    "hash": null
+   },
+   "纸偶": {
+    "canonicalId": "kaminingyo",
+    "displayName": "纸偶",
+    "hash": null
+   },
+   "结构性原理": {
+    "canonicalId": null,
+    "displayName": "结构性原理",
+    "hash": null
+   },
+   "诅咒娃娃": {
+    "canonicalId": "cursed_doll",
+    "displayName": "诅咒娃娃",
+    "hash": null
+   },
+   "赛柯": {
+    "canonicalId": null,
+    "displayName": "赛柯",
+    "hash": null
+   },
+   "迷狂牢笼": {
+    "canonicalId": null,
+    "displayName": "迷狂牢笼",
+    "hash": null
+   },
+   "迷迭香的战术装备": {
+    "canonicalId": "rosmontis_s_tactical_equipment",
+    "displayName": "迷迭香的战术装备",
+    "hash": null
+   },
+   "重构体": {
+    "canonicalId": null,
+    "displayName": "重构体",
+    "hash": null
+   },
+   "铁钳号·原型机": {
+    "canonicalId": null,
+    "displayName": "铁钳号·原型机",
+    "hash": null
+   },
+   "镜中虚影": {
+    "canonicalId": null,
+    "displayName": "镜中虚影",
+    "hash": null
+   },
+   "预备干员-医疗": {
+    "canonicalId": "reserve_operator_medic",
+    "displayName": "预备干员-医疗",
+    "hash": null
+   },
+   "风雪之眼": {
+    "canonicalId": "eye_of_the_blizzard",
+    "displayName": "风雪之眼",
+    "hash": null
+   },
+   "香槟炸弹": {
+    "canonicalId": "champagne_bomb",
+    "displayName": "香槟炸弹",
+    "hash": null
+   },
+   "魂灵之影": {
+    "canonicalId": null,
+    "displayName": "魂灵之影",
+    "hash": null
+   },
+   "黄金盟誓": {
+    "canonicalId": "golden_vows",
+    "displayName": "黄金盟誓",
+    "hash": null
+   },
+   "龙腾.A": {
+    "canonicalId": null,
+    "displayName": "龙腾.A",
+    "hash": null
+   },
+   "龙腾.F": {
+    "canonicalId": null,
+    "displayName": "龙腾.F",
+    "hash": null
+   },
+   "龙腾.L": {
+    "canonicalId": null,
+    "displayName": "龙腾.L",
+    "hash": null
+   }
+  }
+ }
+}

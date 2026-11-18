@@ -1,0 +1,22 @@
+{
+ "type": "effects",
+ "key": "伊内丝的盟誓",
+ "canonicalId": "ines_s_pledge",
+ "displayName": "伊内丝的盟誓",
+ "enName": "Ines's Pledge",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "allybuff_select_2_7",
+   "home": "effects",
+   "name": "伊内丝的盟誓"
+  },
+  "act1autochess": {
+   "officialId": "allybuff_select_2_7",
+   "home": "effects",
+   "name": "伊内丝的盟誓"
+  }
+ }
+}

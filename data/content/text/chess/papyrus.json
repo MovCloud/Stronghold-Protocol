@@ -1,0 +1,32 @@
+{
+ "type": "chess",
+ "key": "char_4139_papyrs",
+ "canonicalId": "papyrus",
+ "displayName": "莎草",
+ "enName": "Papyrus",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_char_2_06_a",
+   "home": "chess",
+   "name": "莎草"
+  },
+  "act1autochess": {
+   "officialId": "chess_char_2_06_a",
+   "home": "chess",
+   "name": "莎草"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_2_06_a",
+   "home": "chess",
+   "name": "莎草"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_2_06_a",
+   "home": "chess",
+   "name": "莎草"
+  }
+ }
+}

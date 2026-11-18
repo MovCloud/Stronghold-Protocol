@@ -1,0 +1,63 @@
+{
+ "type": "effects",
+ "key": "灵巧",
+ "canonicalId": "agile",
+ "displayName": "灵巧",
+ "enName": "Agile",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "agile",
+   "mechanismHash": "e6e0cd46766bf05215bd29f340d46cf8a34281a5576d4d0be44c09ef701fa5f7",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_skillful",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_skillful",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  },
+  {
+   "suffix": "_v2",
+   "canonicalId": "agile_v2",
+   "mechanismHash": "8e0bfb05e9ed2be0917ccd1dff219c58d31e31b5407d50a0847fd9b80c4e8449",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_skillful",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_skillful",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bonds",
+  "key": "灵巧",
+  "canonicalId": "agile"
+ }
+}

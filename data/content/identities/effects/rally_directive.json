@@ -1,0 +1,40 @@
+{
+ "type": "effects",
+ "key": "集结指示",
+ "canonicalId": "rally_directive",
+ "displayName": "集结指示",
+ "enName": "Rally Directive",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "rally_directive",
+   "mechanismHash": "fb07a5df39c13b4d4aefc8ba0a22907997a014bab7c7f86fdd08d37d35390c9c",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_54",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_54",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bands",
+  "key": "杰西卡",
+  "canonicalId": "jessica"
+ }
+}

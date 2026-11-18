@@ -1,0 +1,51 @@
+{
+ "type": "bands",
+ "key": "余",
+ "canonicalId": "yu",
+ "displayName": "余",
+ "enName": "Yu",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "yu",
+   "mechanismHash": "ceed5d41f561bff586be4e0251268b4623a827fc2deaabc9c910309cd7bb1dec",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_yu",
+     "version": "act1autochess-v1_1",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_yu",
+     "version": "act1autochess",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_yu",
+     "version": "act2autochess-v2_1",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_yu",
+     "version": "act2autochess",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "type": "chess",
+ "key": "char_4042_lumen",
+ "canonicalId": "lumen",
+ "displayName": "流明",
+ "enName": "Lumen",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_char_6_14_a",
+   "home": "chess",
+   "name": "流明"
+  },
+  "act1autochess": {
+   "officialId": "chess_char_6_14_a",
+   "home": "chess",
+   "name": "流明"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_6_14_a",
+   "home": "chess",
+   "name": "流明"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_6_14_a",
+   "home": "chess",
+   "name": "流明"
+  }
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "type": "chess",
+ "key": "char_183_skgoat",
+ "canonicalId": "earthspirit",
+ "displayName": "地灵",
+ "enName": "Earthspirit",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "earthspirit",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_char_1_11_a",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_1_11_b",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": "chess_char_1_11_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_1_11_a",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_1_11_b",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": "chess_char_1_11_a"
+    }
+   ]
+  }
+ ]
+}

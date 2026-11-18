@@ -1,0 +1,63 @@
+{
+ "type": "effects",
+ "key": "精准",
+ "canonicalId": "precision",
+ "displayName": "精准",
+ "enName": "Precision",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "precision",
+   "mechanismHash": "9d3a4d42f1a2b78f76e8c0d740ef8d7c3983a074bd1cf6d41f2bb26a77ba3b2c",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_preci",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_preci",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  },
+  {
+   "suffix": "_v2",
+   "canonicalId": "precision_v2",
+   "mechanismHash": "2e92b64fa8c90622405632439a166917169a410f4b3dbf06f31a382308a75066",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_preci",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_preci",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bonds",
+  "key": "精准",
+  "canonicalId": "precision"
+ }
+}

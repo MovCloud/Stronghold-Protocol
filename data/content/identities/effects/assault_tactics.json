@@ -1,0 +1,36 @@
+{
+ "type": "effects",
+ "key": "突击战术",
+ "canonicalId": "assault_tactics",
+ "displayName": "突击战术",
+ "enName": "Assault Tactics",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "assault_tactics",
+   "mechanismHash": "80b3b4d85c0a0bea106b9b7f85ca6c155f587acc4180f72a0a7b5034e787daf9",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_enemy_1",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_enemy_1",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": null
+}

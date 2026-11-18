@@ -1,0 +1,79 @@
+{
+ "type": "chess",
+ "key": "char_1019_siege2",
+ "canonicalId": "vina_victoria",
+ "displayName": "维娜·维多利亚",
+ "enName": "Vina Victoria",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "vina_victoria",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_char_6_07_a",
+     "version": "act1autochess-v1_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_6_07_b",
+     "version": "act1autochess-v1_1",
+     "home": "chess",
+     "base": "chess_char_6_07_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_6_07_a",
+     "version": "act1autochess",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_6_07_b",
+     "version": "act1autochess",
+     "home": "chess",
+     "base": "chess_char_6_07_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_6_07_a",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_6_07_b",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": "chess_char_6_07_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_6_07_a",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_6_07_b",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": "chess_char_6_07_a"
+    }
+   ]
+  }
+ ]
+}

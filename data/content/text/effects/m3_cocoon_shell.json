@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "M3茧甲",
+ "canonicalId": "m3_cocoon_shell",
+ "displayName": "M3茧甲",
+ "enName": "M3 Cocoon Shell",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "eff_acarm068",
+   "home": "effects",
+   "name": "M3茧甲"
+  },
+  "act1autochess": {
+   "officialId": "eff_acarm068",
+   "home": "effects",
+   "name": "M3茧甲"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "eff_acarm068",
+   "home": "effects",
+   "name": "M3茧甲"
+  },
+  "act2autochess": {
+   "officialId": "eff_acarm068",
+   "home": "effects",
+   "name": "M3茧甲"
+  }
+ }
+}

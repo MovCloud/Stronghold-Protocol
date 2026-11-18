@@ -1,0 +1,56 @@
+{
+ "type": "effects",
+ "key": "投资人",
+ "canonicalId": "investor",
+ "displayName": "投资人",
+ "enName": "Investor",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "investor",
+   "mechanismHash": "41d3992e3ead72973fa92c8247c951ae1d1d4b03c4747405f142e75b8a14c251",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_invest",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_invest",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_invest",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_invest",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bonds",
+  "key": "投资人",
+  "canonicalId": "investor"
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "type": "effects",
+ "key": "猎头顾问",
+ "canonicalId": "hr_consultant",
+ "displayName": "猎头顾问",
+ "enName": "HR Consultant",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "hr_consultant",
+   "mechanismHash": "c3626311d77580bcd4c95287b090b638db1aa34c636a3a20a3ad263c3b041187",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_23",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_23",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_23",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_23",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bands",
+  "key": "梓兰",
+  "canonicalId": "orchid"
+ }
+}

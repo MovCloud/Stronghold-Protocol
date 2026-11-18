@@ -1,0 +1,22 @@
+{
+ "type": "effects",
+ "key": "送葬人的盟誓",
+ "canonicalId": "executor_s_pledge",
+ "displayName": "送葬人的盟誓",
+ "enName": "Executor's Pledge",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "allybuff_select_2_5",
+   "home": "effects",
+   "name": "送葬人的盟誓"
+  },
+  "act1autochess": {
+   "officialId": "allybuff_select_2_5",
+   "home": "effects",
+   "name": "送葬人的盟誓"
+  }
+ }
+}

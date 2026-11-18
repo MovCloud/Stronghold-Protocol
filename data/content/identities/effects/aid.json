@@ -1,0 +1,56 @@
+{
+ "type": "effects",
+ "key": "助力",
+ "canonicalId": "aid",
+ "displayName": "助力",
+ "enName": "Aid",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "aid",
+   "mechanismHash": "c40edbd161570b5dabff30ee83a1676a287e9aa7903233f6b6654633ef13b6a4",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_deput",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_deput",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_deput",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_deput",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bonds",
+  "key": "助力",
+  "canonicalId": "aid"
+ }
+}

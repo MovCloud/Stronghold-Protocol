@@ -1,0 +1,49 @@
+{
+ "type": "chess",
+ "key": "char_1046_sbell2",
+ "canonicalId": "pramanix_the_prerita",
+ "displayName": "圣聆初雪",
+ "enName": "Pramanix the Prerita",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "pramanix_the_prerita",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_char_6_02_a",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_6_02_b",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": "chess_char_6_02_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_6_02_a",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_6_02_b",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": "chess_char_6_02_a"
+    }
+   ]
+  }
+ ]
+}

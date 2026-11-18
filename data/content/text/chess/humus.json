@@ -1,0 +1,22 @@
+{
+ "type": "chess",
+ "key": "char_491_humus",
+ "canonicalId": "humus",
+ "displayName": "休谟斯",
+ "enName": "Humus",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_2_09_a",
+   "home": "chess",
+   "name": "休谟斯"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_2_09_a",
+   "home": "chess",
+   "name": "休谟斯"
+  }
+ }
+}

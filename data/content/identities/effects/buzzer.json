@@ -1,0 +1,91 @@
+{
+ "type": "effects",
+ "key": "蜂鸣器",
+ "canonicalId": "buzzer",
+ "displayName": "蜂鸣器",
+ "enName": "Buzzer",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "buzzer",
+   "mechanismHash": "46a602bf93e2818ba6ec1042116548c8c22b645eeeba78e66a5f0c3fddcd9ba5",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "eff_acarm054",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acarm054",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  },
+  {
+   "suffix": "_v2",
+   "canonicalId": "buzzer_v2",
+   "mechanismHash": "ffc932749c181c87c80ed6bf47598f567b7727701395459a30b5b17249fd4f68",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "eff_acgarm054",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acgarm054",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acarm054",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acgarm054",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acarm054",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acgarm054",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "items",
+  "key": "蜂鸣器",
+  "canonicalId": "buzzer"
+ }
+}

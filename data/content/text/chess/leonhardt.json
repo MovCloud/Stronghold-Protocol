@@ -1,0 +1,32 @@
+{
+ "type": "chess",
+ "key": "char_373_lionhd",
+ "canonicalId": "leonhardt",
+ "displayName": "莱恩哈特",
+ "enName": "Leonhardt",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_char_4_14_a",
+   "home": "chess",
+   "name": "莱恩哈特"
+  },
+  "act1autochess": {
+   "officialId": "chess_char_4_14_a",
+   "home": "chess",
+   "name": "莱恩哈特"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_4_14_a",
+   "home": "chess",
+   "name": "莱恩哈特"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_4_14_a",
+   "home": "chess",
+   "name": "莱恩哈特"
+  }
+ }
+}

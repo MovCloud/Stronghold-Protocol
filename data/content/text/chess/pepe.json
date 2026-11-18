@@ -1,0 +1,32 @@
+{
+ "type": "chess",
+ "key": "char_4058_pepe",
+ "canonicalId": "pepe",
+ "displayName": "佩佩",
+ "enName": "Pepe",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_char_6_06_a",
+   "home": "chess",
+   "name": "佩佩"
+  },
+  "act1autochess": {
+   "officialId": "chess_char_6_06_a",
+   "home": "chess",
+   "name": "佩佩"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_6_06_a",
+   "home": "chess",
+   "name": "佩佩"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_6_06_a",
+   "home": "chess",
+   "name": "佩佩"
+  }
+ }
+}

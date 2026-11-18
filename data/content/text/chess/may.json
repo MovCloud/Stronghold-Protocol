@@ -1,0 +1,22 @@
+{
+ "type": "chess",
+ "key": "char_133_mm",
+ "canonicalId": "may",
+ "displayName": "梅",
+ "enName": "May",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_char_1_06_a",
+   "home": "chess",
+   "name": "梅"
+  },
+  "act1autochess": {
+   "officialId": "chess_char_1_06_a",
+   "home": "chess",
+   "name": "梅"
+  }
+ }
+}

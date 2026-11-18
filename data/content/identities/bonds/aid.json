@@ -1,0 +1,51 @@
+{
+ "type": "bonds",
+ "key": "助力",
+ "canonicalId": "aid",
+ "displayName": "助力",
+ "enName": "Aid",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "aid",
+   "mechanismHash": "e3556a5b853f87ab536fe52c667019fc82b7cc8593ff8d6a572845d43d832932",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "deputShip",
+     "version": "act1autochess-v1_1",
+     "home": "bonds",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "deputShip",
+     "version": "act1autochess",
+     "home": "bonds",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "deputShip",
+     "version": "act2autochess-v2_1",
+     "home": "bonds",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "deputShip",
+     "version": "act2autochess",
+     "home": "bonds",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

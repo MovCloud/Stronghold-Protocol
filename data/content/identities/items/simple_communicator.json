@@ -1,0 +1,49 @@
+{
+ "type": "items",
+ "key": "简易通讯机",
+ "canonicalId": "simple_communicator",
+ "displayName": "简易通讯机",
+ "enName": "Simple Communicator",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "simple_communicator",
+   "mechanismHash": "bc5265cb9749e48da1a34581b9b8b7d1ca3c72d34749fc55b13a6a226cd19c74",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_item_2_06_e_a",
+     "version": "act2autochess-v2_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_2_06_e_b",
+     "version": "act2autochess-v2_1",
+     "home": "items",
+     "base": "chess_item_2_06_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_2_06_e_a",
+     "version": "act2autochess",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_2_06_e_b",
+     "version": "act2autochess",
+     "home": "items",
+     "base": "chess_item_2_06_e_a"
+    }
+   ]
+  }
+ ]
+}

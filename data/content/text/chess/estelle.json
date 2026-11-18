@@ -1,0 +1,22 @@
+{
+ "type": "chess",
+ "key": "char_127_estell",
+ "canonicalId": "estelle",
+ "displayName": "艾丝黛尔",
+ "enName": "Estelle",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_1_12_a",
+   "home": "chess",
+   "name": "艾丝黛尔"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_1_12_a",
+   "home": "chess",
+   "name": "艾丝黛尔"
+  }
+ }
+}

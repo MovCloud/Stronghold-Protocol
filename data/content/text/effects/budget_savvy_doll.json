@@ -1,0 +1,22 @@
+{
+ "type": "effects",
+ "key": "精打细算玩偶",
+ "canonicalId": "budget_savvy_doll",
+ "displayName": "精打细算玩偶",
+ "enName": "Budget-Savvy Doll",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "eff_acarm113",
+   "home": "effects",
+   "name": "精打细算玩偶"
+  },
+  "act2autochess": {
+   "officialId": "eff_acarm113",
+   "home": "effects",
+   "name": "精打细算玩偶"
+  }
+ }
+}

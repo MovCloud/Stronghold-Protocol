@@ -1,0 +1,51 @@
+{
+ "type": "bonds",
+ "key": "维多利亚",
+ "canonicalId": "victoria",
+ "displayName": "维多利亚",
+ "enName": "Victoria",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "victoria",
+   "mechanismHash": "8f0ef01f4c9c15487a986084a3a0794b99d6cc455d3ba906c4cf792f4ea5be27",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "victoriaShip",
+     "version": "act1autochess-v1_1",
+     "home": "bonds",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "victoriaShip",
+     "version": "act1autochess",
+     "home": "bonds",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "victoriaShip",
+     "version": "act2autochess-v2_1",
+     "home": "bonds",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "victoriaShip",
+     "version": "act2autochess",
+     "home": "bonds",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

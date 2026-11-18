@@ -1,0 +1,22 @@
+{
+ "type": "effects",
+ "key": "叙拉古",
+ "canonicalId": "siracusa",
+ "displayName": "叙拉古",
+ "enName": "Siracusa",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "bondeffect_siracusa",
+   "home": "effects",
+   "name": "叙拉古"
+  },
+  "act2autochess": {
+   "officialId": "bondeffect_siracusa",
+   "home": "effects",
+   "name": "叙拉古"
+  }
+ }
+}

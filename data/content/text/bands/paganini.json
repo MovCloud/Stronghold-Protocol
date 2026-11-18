@@ -1,0 +1,32 @@
+{
+ "type": "bands",
+ "key": "潘格尼尼",
+ "canonicalId": "paganini",
+ "displayName": "潘格尼尼",
+ "enName": "Paganini",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "band_paganini",
+   "home": "bands",
+   "name": "潘格尼尼"
+  },
+  "act1autochess": {
+   "officialId": "band_paganini",
+   "home": "bands",
+   "name": "潘格尼尼"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "band_paganini",
+   "home": "bands",
+   "name": "潘格尼尼"
+  },
+  "act2autochess": {
+   "officialId": "band_paganini",
+   "home": "bands",
+   "name": "潘格尼尼"
+  }
+ }
+}

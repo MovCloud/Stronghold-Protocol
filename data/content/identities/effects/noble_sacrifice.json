@@ -1,0 +1,56 @@
+{
+ "type": "effects",
+ "key": "崇高牺牲",
+ "canonicalId": "noble_sacrifice",
+ "displayName": "崇高牺牲",
+ "enName": "Noble Sacrifice",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "noble_sacrifice",
+   "mechanismHash": "0705c47e09d45264662680ca71d96770a21bff6aa94bc1a4b3723dc895e53632",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_33",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_33",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_33",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_33",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bands",
+  "key": "克莱门莎",
+  "canonicalId": "clementia"
+ }
+}

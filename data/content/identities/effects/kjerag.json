@@ -1,0 +1,56 @@
+{
+ "type": "effects",
+ "key": "谢拉格",
+ "canonicalId": "kjerag",
+ "displayName": "谢拉格",
+ "enName": "Kjerag",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "kjerag",
+   "mechanismHash": "683f9e64e25c54d67ee5fb19d6a1aa746ce92d17ac981b4ea713cdfead23e115",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_kjerag",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_kjerag",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_kjerag",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_kjerag",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bonds",
+  "key": "谢拉格",
+  "canonicalId": "kjerag"
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "type": "effects",
+ "key": "变形同构",
+ "canonicalId": "damazti_isomorphism",
+ "displayName": "变形同构",
+ "enName": "Damazti Isomorphism",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "damazti_isomorphism",
+   "mechanismHash": "61cc13c785f3bec5ddeefc0fc745f1fc43294176f4482baaedaa61ebe6f04dda",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_40",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_40",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  },
+  {
+   "suffix": "_v2",
+   "canonicalId": "damazti_isomorphism_v2",
+   "mechanismHash": "e491e808d918fb0de8881bfe22059acb894aa7e3f003e86c479ce7440ea941a2",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_40",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_40",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bands",
+  "key": "“变形者集群”",
+  "canonicalId": "damazti_cluster"
+ }
+}

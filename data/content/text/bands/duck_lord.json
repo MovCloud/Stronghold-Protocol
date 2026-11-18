@@ -1,0 +1,27 @@
+{
+ "type": "bands",
+ "key": "鸭爵",
+ "canonicalId": "duck_lord",
+ "displayName": "鸭爵",
+ "enName": "Duck Lord",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess": {
+   "officialId": "band_ducklord",
+   "home": "bands",
+   "name": "鸭爵"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "band_ducklord",
+   "home": "bands",
+   "name": "鸭爵"
+  },
+  "act2autochess": {
+   "officialId": "band_ducklord",
+   "home": "bands",
+   "name": "鸭爵"
+  }
+ }
+}

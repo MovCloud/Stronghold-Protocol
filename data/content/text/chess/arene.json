@@ -1,0 +1,22 @@
+{
+ "type": "chess",
+ "key": "char_271_spikes",
+ "canonicalId": "arene",
+ "displayName": "芳汀",
+ "enName": "Arene",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_char_2_15_a",
+   "home": "chess",
+   "name": "芳汀"
+  },
+  "act1autochess": {
+   "officialId": "chess_char_2_15_a",
+   "home": "chess",
+   "name": "芳汀"
+  }
+ }
+}

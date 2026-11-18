@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "私募基金",
+ "canonicalId": "private_equity_fund",
+ "displayName": "私募基金",
+ "enName": "Private Equity Fund",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "aceffect_band_47",
+   "home": "effects",
+   "name": "私募基金"
+  },
+  "act1autochess": {
+   "officialId": "aceffect_band_47",
+   "home": "effects",
+   "name": "私募基金"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "aceffect_band_47",
+   "home": "effects",
+   "name": "私募基金"
+  },
+  "act2autochess": {
+   "officialId": "aceffect_band_47",
+   "home": "effects",
+   "name": "私募基金"
+  }
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "type": "effects",
+ "key": "无瑕",
+ "canonicalId": "flawless",
+ "displayName": "无瑕",
+ "enName": "Flawless",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "flawless",
+   "mechanismHash": "d215742202d189c31ae0663471fa475da2d16f970ddc356d124afd036a19a17d",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "allybuff_select_18",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "allybuff_select_18",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "allybuff_select_18",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "allybuff_select_18",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": null
+}

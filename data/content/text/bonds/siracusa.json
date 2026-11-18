@@ -1,0 +1,22 @@
+{
+ "type": "bonds",
+ "key": "叙拉古",
+ "canonicalId": "siracusa",
+ "displayName": "叙拉古",
+ "enName": "Siracusa",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "siracusaShip",
+   "home": "bonds",
+   "name": "叙拉古"
+  },
+  "act2autochess": {
+   "officialId": "siracusaShip",
+   "home": "bonds",
+   "name": "叙拉古"
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "整备",
+ "canonicalId": "preparation",
+ "displayName": "整备",
+ "enName": "Preparation",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "allybuff_select_5",
+   "home": "effects",
+   "name": "整备"
+  },
+  "act1autochess": {
+   "officialId": "allybuff_select_5",
+   "home": "effects",
+   "name": "整备"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "allybuff_select_5",
+   "home": "effects",
+   "name": "整备"
+  },
+  "act2autochess": {
+   "officialId": "allybuff_select_5",
+   "home": "effects",
+   "name": "整备"
+  }
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "type": "effects",
+ "key": "见者有份",
+ "canonicalId": "passing_down_the_profit",
+ "displayName": "见者有份",
+ "enName": "Passing Down the Profit",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "aceffect_band_60",
+   "home": "effects",
+   "name": "见者有份"
+  },
+  "act2autochess": {
+   "officialId": "aceffect_band_60",
+   "home": "effects",
+   "name": "见者有份"
+  }
+ }
+}

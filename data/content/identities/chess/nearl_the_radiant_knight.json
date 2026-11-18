@@ -1,0 +1,49 @@
+{
+ "type": "chess",
+ "key": "char_1014_nearl2",
+ "canonicalId": "nearl_the_radiant_knight",
+ "displayName": "耀骑士临光",
+ "enName": "Nearl the Radiant Knight",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "nearl_the_radiant_knight",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_char_6_17_a",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_6_17_b",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": "chess_char_6_17_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_6_17_a",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_6_17_b",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": "chess_char_6_17_a"
+    }
+   ]
+  }
+ ]
+}

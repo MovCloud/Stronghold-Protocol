@@ -1,0 +1,56 @@
+{
+ "type": "effects",
+ "key": "加急调派",
+ "canonicalId": "express_dispatch",
+ "displayName": "加急调派",
+ "enName": "Express Dispatch",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "express_dispatch",
+   "mechanismHash": "e59b8ca9be6a9417882bcfc0701a5d3b0dacc6922186a11ff92a181d0104ff82",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_36",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_36",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_36",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_36",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bands",
+  "key": "大帝",
+  "canonicalId": "emperor"
+ }
+}

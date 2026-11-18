@@ -1,0 +1,43 @@
+{
+ "type": "bands",
+ "key": "马克维茨",
+ "canonicalId": "malkiewicz",
+ "displayName": "马克维茨",
+ "enName": "Malkiewicz",
+ "pendingName": false,
+ "versions": [
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "malkiewicz",
+   "mechanismHash": "83af4bfeeeb56b0a574a92dc29fba78368dfbb172355e1c3c34faaed132759e2",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_malkie",
+     "version": "act1autochess",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_malkie",
+     "version": "act2autochess-v2_1",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_malkie",
+     "version": "act2autochess",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

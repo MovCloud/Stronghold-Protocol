@@ -1,0 +1,52 @@
+{
+ "type": "effects",
+ "key": "裁决：脆弱",
+ "canonicalId": "verdict_fragility",
+ "displayName": "裁决：脆弱",
+ "enName": "Verdict: Fragility",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "verdict_fragility",
+   "mechanismHash": "1b5410f131115f8b64718cb7fa1cae5f628d2cbeb749a7109f9887249ff89885",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "enemydebuff_select_8",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "enemydebuff_select_8",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "enemydebuff_select_8",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "enemydebuff_select_8",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": null
+}

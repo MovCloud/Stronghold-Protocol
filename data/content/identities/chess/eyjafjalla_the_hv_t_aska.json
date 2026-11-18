@@ -1,0 +1,79 @@
+{
+ "type": "chess",
+ "key": "char_1016_agoat2",
+ "canonicalId": "eyjafjalla_the_hv_t_aska",
+ "displayName": "纯烬艾雅法拉",
+ "enName": "Eyjafjalla the Hvít Aska",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "eyjafjalla_the_hv_t_aska",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_char_6_09_a",
+     "version": "act1autochess-v1_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_6_09_b",
+     "version": "act1autochess-v1_1",
+     "home": "chess",
+     "base": "chess_char_6_09_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_6_09_a",
+     "version": "act1autochess",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_6_09_b",
+     "version": "act1autochess",
+     "home": "chess",
+     "base": "chess_char_6_09_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_6_20_a",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_6_20_b",
+     "version": "act2autochess-v2_1",
+     "home": "chess",
+     "base": "chess_char_6_20_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_6_20_a",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_6_20_b",
+     "version": "act2autochess",
+     "home": "chess",
+     "base": "chess_char_6_20_a"
+    }
+   ]
+  }
+ ]
+}

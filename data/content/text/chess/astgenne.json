@@ -1,0 +1,22 @@
+{
+ "type": "chess",
+ "key": "char_135_halo",
+ "canonicalId": "astgenne",
+ "displayName": "星源",
+ "enName": "Astgenne",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_char_4_12_a",
+   "home": "chess",
+   "name": "星源"
+  },
+  "act1autochess": {
+   "officialId": "chess_char_4_12_a",
+   "home": "chess",
+   "name": "星源"
+  }
+ }
+}

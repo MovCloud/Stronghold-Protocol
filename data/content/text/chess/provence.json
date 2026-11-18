@@ -1,0 +1,22 @@
+{
+ "type": "chess",
+ "key": "char_145_prove",
+ "canonicalId": "provence",
+ "displayName": "普罗旺斯",
+ "enName": "Provence",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_1_07_a",
+   "home": "chess",
+   "name": "普罗旺斯"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_1_07_a",
+   "home": "chess",
+   "name": "普罗旺斯"
+  }
+ }
+}

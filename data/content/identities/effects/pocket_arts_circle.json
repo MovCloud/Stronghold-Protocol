@@ -1,0 +1,54 @@
+{
+ "type": "effects",
+ "key": "口袋法阵",
+ "canonicalId": "pocket_arts_circle",
+ "displayName": "口袋法阵",
+ "enName": "Pocket Arts Circle",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "pocket_arts_circle",
+   "mechanismHash": "15b1c11a29f8a639e270cd0713b20e464f38095bf3817336abfe97eafc2c1880",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "eff_acarm048",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acgarm048",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acarm048",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acgarm048",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "items",
+  "key": "口袋法阵",
+  "canonicalId": "pocket_arts_circle"
+ }
+}

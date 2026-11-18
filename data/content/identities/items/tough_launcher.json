@@ -1,0 +1,79 @@
+{
+ "type": "items",
+ "key": "不屈弹射器",
+ "canonicalId": "tough_launcher",
+ "displayName": "不屈弹射器",
+ "enName": "Tough Launcher",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "tough_launcher",
+   "mechanismHash": "75ca2a8d4848691600fc1e7ce31535eb6daff6510e86e0730211c87791000986",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_item_1_05_e_a",
+     "version": "act1autochess-v1_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_1_05_e_b",
+     "version": "act1autochess-v1_1",
+     "home": "items",
+     "base": "chess_item_1_05_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_1_05_e_a",
+     "version": "act1autochess",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_1_05_e_b",
+     "version": "act1autochess",
+     "home": "items",
+     "base": "chess_item_1_05_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_2_01_e_a",
+     "version": "act2autochess-v2_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_2_01_e_b",
+     "version": "act2autochess-v2_1",
+     "home": "items",
+     "base": "chess_item_2_01_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_2_01_e_a",
+     "version": "act2autochess",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_2_01_e_b",
+     "version": "act2autochess",
+     "home": "items",
+     "base": "chess_item_2_01_e_a"
+    }
+   ]
+  }
+ ]
+}

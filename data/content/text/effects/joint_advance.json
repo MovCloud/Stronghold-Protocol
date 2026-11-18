@@ -1,0 +1,22 @@
+{
+ "type": "effects",
+ "key": "协力共进",
+ "canonicalId": "joint_advance",
+ "displayName": "协力共进",
+ "enName": "Joint Advance",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "aceffect_band_57",
+   "home": "effects",
+   "name": "协力共进"
+  },
+  "act2autochess": {
+   "officialId": "aceffect_band_57",
+   "home": "effects",
+   "name": "协力共进"
+  }
+ }
+}

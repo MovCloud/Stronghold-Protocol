@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "浓缩嗅盐",
+ "canonicalId": "concentrated_smelling_salts",
+ "displayName": "浓缩嗅盐",
+ "enName": "Concentrated Smelling Salts",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "eff_acarm059",
+   "home": "effects",
+   "name": "浓缩嗅盐"
+  },
+  "act1autochess": {
+   "officialId": "eff_acarm059",
+   "home": "effects",
+   "name": "浓缩嗅盐"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "eff_acarm059",
+   "home": "effects",
+   "name": "浓缩嗅盐"
+  },
+  "act2autochess": {
+   "officialId": "eff_acarm059",
+   "home": "effects",
+   "name": "浓缩嗅盐"
+  }
+ }
+}

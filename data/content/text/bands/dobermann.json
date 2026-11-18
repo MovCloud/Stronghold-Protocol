@@ -1,0 +1,27 @@
+{
+ "type": "bands",
+ "key": "杜宾",
+ "canonicalId": "dobermann",
+ "displayName": "杜宾",
+ "enName": "Dobermann",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess": {
+   "officialId": "band_doberm",
+   "home": "bands",
+   "name": "杜宾"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "band_doberm",
+   "home": "bands",
+   "name": "杜宾"
+  },
+  "act2autochess": {
+   "officialId": "band_doberm",
+   "home": "bands",
+   "name": "杜宾"
+  }
+ }
+}

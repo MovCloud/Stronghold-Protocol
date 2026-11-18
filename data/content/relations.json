@@ -1,0 +1,5730 @@
+{
+ "meta": {
+  "count": 635,
+  "byKind": {
+   "tier": 0,
+   "golden": 635,
+   "bounty": 0,
+   "fusion": 0
+  },
+  "crossIdentity": 0,
+  "unresolved": []
+ },
+ "edges": [
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_1_01_b",
+   "to": "chess:act1autochess-v1_1:chess_char_1_01_a",
+   "fromIdentity": "chess:char_498_inside",
+   "toIdentity": "chess:char_498_inside",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_1_02_b",
+   "to": "chess:act1autochess-v1_1:chess_char_1_02_a",
+   "fromIdentity": "chess:char_198_blackd",
+   "toIdentity": "chess:char_198_blackd",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_1_03_b",
+   "to": "chess:act1autochess-v1_1:chess_char_1_03_a",
+   "fromIdentity": "chess:char_306_leizi",
+   "toIdentity": "chess:char_306_leizi",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_1_04_b",
+   "to": "chess:act1autochess-v1_1:chess_char_1_04_a",
+   "fromIdentity": "chess:char_143_ghost",
+   "toIdentity": "chess:char_143_ghost",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_1_05_b",
+   "to": "chess:act1autochess-v1_1:chess_char_1_05_a",
+   "fromIdentity": "chess:char_290_vigna",
+   "toIdentity": "chess:char_290_vigna",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_1_06_b",
+   "to": "chess:act1autochess-v1_1:chess_char_1_06_a",
+   "fromIdentity": "chess:char_133_mm",
+   "toIdentity": "chess:char_133_mm",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_1_07_b",
+   "to": "chess:act1autochess-v1_1:chess_char_1_07_a",
+   "fromIdentity": "chess:char_140_whitew",
+   "toIdentity": "chess:char_140_whitew",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_1_08_b",
+   "to": "chess:act1autochess-v1_1:chess_char_1_08_a",
+   "fromIdentity": "chess:char_102_texas",
+   "toIdentity": "chess:char_102_texas",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_1_09_b",
+   "to": "chess:act1autochess-v1_1:chess_char_1_09_a",
+   "fromIdentity": "chess:char_4100_caper",
+   "toIdentity": "chess:char_4100_caper",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_1_10_b",
+   "to": "chess:act1autochess-v1_1:chess_char_1_10_a",
+   "fromIdentity": "chess:char_150_snakek",
+   "toIdentity": "chess:char_150_snakek",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_1_11_b",
+   "to": "chess:act1autochess-v1_1:chess_char_1_11_a",
+   "fromIdentity": "chess:char_109_fmout",
+   "toIdentity": "chess:char_109_fmout",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_1_12_b",
+   "to": "chess:act1autochess-v1_1:chess_char_1_12_a",
+   "fromIdentity": "chess:char_215_mantic",
+   "toIdentity": "chess:char_215_mantic",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_1_13_b",
+   "to": "chess:act1autochess-v1_1:chess_char_1_13_a",
+   "fromIdentity": "chess:char_230_savage",
+   "toIdentity": "chess:char_230_savage",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_1_14_b",
+   "to": "chess:act1autochess-v1_1:chess_char_1_14_a",
+   "fromIdentity": "chess:char_4004_pudd",
+   "toIdentity": "chess:char_4004_pudd",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_1_15_b",
+   "to": "chess:act1autochess-v1_1:chess_char_1_15_a",
+   "fromIdentity": "chess:char_616_pithst",
+   "toIdentity": "chess:char_616_pithst",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_2_01_b",
+   "to": "chess:act1autochess-v1_1:chess_char_2_01_a",
+   "fromIdentity": "chess:char_279_excu",
+   "toIdentity": "chess:char_279_excu",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_2_02_b",
+   "to": "chess:act1autochess-v1_1:chess_char_2_02_a",
+   "fromIdentity": "chess:char_108_silent",
+   "toIdentity": "chess:char_108_silent",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_2_03_b",
+   "to": "chess:act1autochess-v1_1:chess_char_2_03_a",
+   "fromIdentity": "chess:char_199_yak",
+   "toIdentity": "chess:char_199_yak",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_2_04_b",
+   "to": "chess:act1autochess-v1_1:chess_char_2_04_a",
+   "fromIdentity": "chess:char_4119_wanqin",
+   "toIdentity": "chess:char_4119_wanqin",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_2_05_b",
+   "to": "chess:act1autochess-v1_1:chess_char_2_05_a",
+   "fromIdentity": "chess:char_4114_harold",
+   "toIdentity": "chess:char_4114_harold",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_2_06_b",
+   "to": "chess:act1autochess-v1_1:chess_char_2_06_a",
+   "fromIdentity": "chess:char_4139_papyrs",
+   "toIdentity": "chess:char_4139_papyrs",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_2_07_b",
+   "to": "chess:act1autochess-v1_1:chess_char_2_07_a",
+   "fromIdentity": "chess:char_4137_udflow",
+   "toIdentity": "chess:char_4137_udflow",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_2_08_b",
+   "to": "chess:act1autochess-v1_1:chess_char_2_08_a",
+   "fromIdentity": "chess:char_304_zebra",
+   "toIdentity": "chess:char_304_zebra",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_2_09_b",
+   "to": "chess:act1autochess-v1_1:chess_char_2_09_a",
+   "fromIdentity": "chess:char_337_utage",
+   "toIdentity": "chess:char_337_utage",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_2_10_b",
+   "to": "chess:act1autochess-v1_1:chess_char_2_10_a",
+   "fromIdentity": "chess:char_4040_rockr",
+   "toIdentity": "chess:char_4040_rockr",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_2_11_b",
+   "to": "chess:act1autochess-v1_1:chess_char_2_11_a",
+   "fromIdentity": "chess:char_4016_kazema",
+   "toIdentity": "chess:char_4016_kazema",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_2_12_b",
+   "to": "chess:act1autochess-v1_1:chess_char_2_12_a",
+   "fromIdentity": "chess:char_237_gravel",
+   "toIdentity": "chess:char_237_gravel",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_2_13_b",
+   "to": "chess:act1autochess-v1_1:chess_char_2_13_a",
+   "fromIdentity": "chess:char_4151_tinman",
+   "toIdentity": "chess:char_4151_tinman",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_2_14_b",
+   "to": "chess:act1autochess-v1_1:chess_char_2_14_a",
+   "fromIdentity": "chess:char_348_ceylon",
+   "toIdentity": "chess:char_348_ceylon",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_2_15_b",
+   "to": "chess:act1autochess-v1_1:chess_char_2_15_a",
+   "fromIdentity": "chess:char_271_spikes",
+   "toIdentity": "chess:char_271_spikes",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_3_01_b",
+   "to": "chess:act1autochess-v1_1:chess_char_3_01_a",
+   "fromIdentity": "chess:char_103_angel",
+   "toIdentity": "chess:char_103_angel",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_3_02_b",
+   "to": "chess:act1autochess-v1_1:chess_char_3_02_a",
+   "fromIdentity": "chess:char_422_aurora",
+   "toIdentity": "chess:char_422_aurora",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_3_03_b",
+   "to": "chess:act1autochess-v1_1:chess_char_3_03_a",
+   "fromIdentity": "chess:char_243_waaifu",
+   "toIdentity": "chess:char_243_waaifu",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_3_04_b",
+   "to": "chess:act1autochess-v1_1:chess_char_3_04_a",
+   "fromIdentity": "chess:char_1033_swire2",
+   "toIdentity": "chess:char_1033_swire2",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_3_05_b",
+   "to": "chess:act1autochess-v1_1:chess_char_3_05_a",
+   "fromIdentity": "chess:char_263_skadi",
+   "toIdentity": "chess:char_263_skadi",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_3_06_b",
+   "to": "chess:act1autochess-v1_1:chess_char_3_06_a",
+   "fromIdentity": "chess:char_4148_philae",
+   "toIdentity": "chess:char_4148_philae",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_3_07_b",
+   "to": "chess:act1autochess-v1_1:chess_char_3_07_a",
+   "fromIdentity": "chess:char_4036_forcer",
+   "toIdentity": "chess:char_4036_forcer",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_3_08_b",
+   "to": "chess:act1autochess-v1_1:chess_char_3_08_a",
+   "fromIdentity": "chess:char_4045_heidi",
+   "toIdentity": "chess:char_4045_heidi",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_3_09_b",
+   "to": "chess:act1autochess-v1_1:chess_char_3_09_a",
+   "fromIdentity": "chess:char_449_glider",
+   "toIdentity": "chess:char_449_glider",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_3_10_b",
+   "to": "chess:act1autochess-v1_1:chess_char_3_10_a",
+   "fromIdentity": "chess:char_218_cuttle",
+   "toIdentity": "chess:char_218_cuttle",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_3_11_b",
+   "to": "chess:act1autochess-v1_1:chess_char_3_11_a",
+   "fromIdentity": "chess:char_4211_snhunt",
+   "toIdentity": "chess:char_4211_snhunt",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_3_12_b",
+   "to": "chess:act1autochess-v1_1:chess_char_3_12_a",
+   "fromIdentity": "chess:char_355_ethan",
+   "toIdentity": "chess:char_355_ethan",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_3_13_b",
+   "to": "chess:act1autochess-v1_1:chess_char_3_13_a",
+   "fromIdentity": "chess:char_4054_malist",
+   "toIdentity": "chess:char_4054_malist",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_3_14_b",
+   "to": "chess:act1autochess-v1_1:chess_char_3_14_a",
+   "fromIdentity": "chess:char_4013_kjera",
+   "toIdentity": "chess:char_4013_kjera",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_4_01_b",
+   "to": "chess:act1autochess-v1_1:chess_char_4_01_a",
+   "fromIdentity": "chess:char_4194_rmixer",
+   "toIdentity": "chess:char_4194_rmixer",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_4_02_b",
+   "to": "chess:act1autochess-v1_1:chess_char_4_02_a",
+   "fromIdentity": "chess:char_300_phenxi",
+   "toIdentity": "chess:char_300_phenxi",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_4_03_b",
+   "to": "chess:act1autochess-v1_1:chess_char_4_03_a",
+   "fromIdentity": "chess:char_174_slbell",
+   "toIdentity": "chess:char_174_slbell",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_4_04_b",
+   "to": "chess:act1autochess-v1_1:chess_char_4_04_a",
+   "fromIdentity": "chess:char_4087_ines",
+   "toIdentity": "chess:char_4087_ines",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_4_05_b",
+   "to": "chess:act1autochess-v1_1:chess_char_4_05_a",
+   "fromIdentity": "chess:char_416_zumama",
+   "toIdentity": "chess:char_416_zumama",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_4_06_b",
+   "to": "chess:act1autochess-v1_1:chess_char_4_06_a",
+   "fromIdentity": "chess:char_1021_kroos2",
+   "toIdentity": "chess:char_1021_kroos2",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_4_07_b",
+   "to": "chess:act1autochess-v1_1:chess_char_4_07_a",
+   "fromIdentity": "chess:char_222_bpipe",
+   "toIdentity": "chess:char_222_bpipe",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_4_08_b",
+   "to": "chess:act1autochess-v1_1:chess_char_4_08_a",
+   "fromIdentity": "chess:char_264_f12yin",
+   "toIdentity": "chess:char_264_f12yin",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_4_09_b",
+   "to": "chess:act1autochess-v1_1:chess_char_4_09_a",
+   "fromIdentity": "chess:char_437_mizuki",
+   "toIdentity": "chess:char_437_mizuki",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_4_10_b",
+   "to": "chess:act1autochess-v1_1:chess_char_4_10_a",
+   "fromIdentity": "chess:char_4026_vulpis",
+   "toIdentity": "chess:char_4026_vulpis",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_4_11_b",
+   "to": "chess:act1autochess-v1_1:chess_char_4_11_a",
+   "fromIdentity": "chess:char_171_bldsk",
+   "toIdentity": "chess:char_171_bldsk",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_4_12_b",
+   "to": "chess:act1autochess-v1_1:chess_char_4_12_a",
+   "fromIdentity": "chess:char_135_halo",
+   "toIdentity": "chess:char_135_halo",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_4_13_b",
+   "to": "chess:act1autochess-v1_1:chess_char_4_13_a",
+   "fromIdentity": "chess:char_206_gnosis",
+   "toIdentity": "chess:char_206_gnosis",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_4_14_b",
+   "to": "chess:act1autochess-v1_1:chess_char_4_14_a",
+   "fromIdentity": "chess:char_373_lionhd",
+   "toIdentity": "chess:char_373_lionhd",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_4_15_b",
+   "to": "chess:act1autochess-v1_1:chess_char_4_15_a",
+   "fromIdentity": "chess:char_473_mberry",
+   "toIdentity": "chess:char_473_mberry",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_4_16_b",
+   "to": "chess:act1autochess-v1_1:chess_char_4_16_a",
+   "fromIdentity": "chess:char_1028_texas2",
+   "toIdentity": "chess:char_1028_texas2",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_4_17_b",
+   "to": "chess:act1autochess-v1_1:chess_char_4_17_a",
+   "fromIdentity": "chess:char_017_huang",
+   "toIdentity": "chess:char_017_huang",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_4_18_b",
+   "to": "chess:act1autochess-v1_1:chess_char_4_18_a",
+   "fromIdentity": "chess:char_345_folnic",
+   "toIdentity": "chess:char_345_folnic",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_5_01_b",
+   "to": "chess:act1autochess-v1_1:chess_char_5_01_a",
+   "fromIdentity": "chess:char_1032_excu2",
+   "toIdentity": "chess:char_1032_excu2",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_5_02_b",
+   "to": "chess:act1autochess-v1_1:chess_char_5_02_a",
+   "fromIdentity": "chess:char_472_pasngr",
+   "toIdentity": "chess:char_472_pasngr",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_5_03_b",
+   "to": "chess:act1autochess-v1_1:chess_char_5_03_a",
+   "fromIdentity": "chess:char_1040_blaze2",
+   "toIdentity": "chess:char_1040_blaze2",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_5_04_b",
+   "to": "chess:act1autochess-v1_1:chess_char_5_04_a",
+   "fromIdentity": "chess:char_4121_zuole",
+   "toIdentity": "chess:char_4121_zuole",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_5_05_b",
+   "to": "chess:act1autochess-v1_1:chess_char_5_05_a",
+   "fromIdentity": "chess:char_4145_ulpia",
+   "toIdentity": "chess:char_4145_ulpia",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_5_06_b",
+   "to": "chess:act1autochess-v1_1:chess_char_5_06_a",
+   "fromIdentity": "chess:char_474_glady",
+   "toIdentity": "chess:char_474_glady",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_5_07_b",
+   "to": "chess:act1autochess-v1_1:chess_char_5_07_a",
+   "fromIdentity": "chess:char_350_surtr",
+   "toIdentity": "chess:char_350_surtr",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_5_08_b",
+   "to": "chess:act1autochess-v1_1:chess_char_5_08_a",
+   "fromIdentity": "chess:char_1034_jesca2",
+   "toIdentity": "chess:char_1034_jesca2",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_5_09_b",
+   "to": "chess:act1autochess-v1_1:chess_char_5_09_a",
+   "fromIdentity": "chess:char_4134_cetsyr",
+   "toIdentity": "chess:char_4134_cetsyr",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_5_10_b",
+   "to": "chess:act1autochess-v1_1:chess_char_5_10_a",
+   "fromIdentity": "chess:char_358_lisa",
+   "toIdentity": "chess:char_358_lisa",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_5_11_b",
+   "to": "chess:act1autochess-v1_1:chess_char_5_11_a",
+   "fromIdentity": "chess:char_202_demkni",
+   "toIdentity": "chess:char_202_demkni",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_5_12_b",
+   "to": "chess:act1autochess-v1_1:chess_char_5_12_a",
+   "fromIdentity": "chess:char_4080_lin",
+   "toIdentity": "chess:char_4080_lin",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_5_13_b",
+   "to": "chess:act1autochess-v1_1:chess_char_5_13_a",
+   "fromIdentity": "chess:char_1023_ghost2",
+   "toIdentity": "chess:char_1023_ghost2",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_5_14_b",
+   "to": "chess:act1autochess-v1_1:chess_char_5_14_a",
+   "fromIdentity": "chess:char_172_svrash",
+   "toIdentity": "chess:char_172_svrash",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_5_15_b",
+   "to": "chess:act1autochess-v1_1:chess_char_5_15_a",
+   "fromIdentity": "chess:char_1039_thorn2",
+   "toIdentity": "chess:char_1039_thorn2",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_5_16_b",
+   "to": "chess:act1autochess-v1_1:chess_char_5_16_a",
+   "fromIdentity": "chess:char_128_plosis",
+   "toIdentity": "chess:char_128_plosis",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_5_17_b",
+   "to": "chess:act1autochess-v1_1:chess_char_5_17_a",
+   "fromIdentity": "chess:char_4163_rosesa",
+   "toIdentity": "chess:char_4163_rosesa",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_5_18_b",
+   "to": "chess:act1autochess-v1_1:chess_char_5_18_a",
+   "fromIdentity": "chess:char_2012_typhon",
+   "toIdentity": "chess:char_2012_typhon",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_6_01_b",
+   "to": "chess:act1autochess-v1_1:chess_char_6_01_a",
+   "fromIdentity": "chess:char_4193_lemuen",
+   "toIdentity": "chess:char_4193_lemuen",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_6_02_b",
+   "to": "chess:act1autochess-v1_1:chess_char_6_02_a",
+   "fromIdentity": "chess:char_4116_blkkgt",
+   "toIdentity": "chess:char_4116_blkkgt",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_6_03_b",
+   "to": "chess:act1autochess-v1_1:chess_char_6_03_a",
+   "fromIdentity": "chess:char_2026_yu",
+   "toIdentity": "chess:char_2026_yu",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_6_04_b",
+   "to": "chess:act1autochess-v1_1:chess_char_6_04_a",
+   "fromIdentity": "chess:char_1012_skadi2",
+   "toIdentity": "chess:char_1012_skadi2",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_6_05_b",
+   "to": "chess:act1autochess-v1_1:chess_char_6_05_a",
+   "fromIdentity": "chess:char_4138_narant",
+   "toIdentity": "chess:char_4138_narant",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_6_06_b",
+   "to": "chess:act1autochess-v1_1:chess_char_6_06_a",
+   "fromIdentity": "chess:char_4058_pepe",
+   "toIdentity": "chess:char_4058_pepe",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_6_07_b",
+   "to": "chess:act1autochess-v1_1:chess_char_6_07_a",
+   "fromIdentity": "chess:char_1019_siege2",
+   "toIdentity": "chess:char_1019_siege2",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_6_08_b",
+   "to": "chess:act1autochess-v1_1:chess_char_6_08_a",
+   "fromIdentity": "chess:char_377_gdglow",
+   "toIdentity": "chess:char_377_gdglow",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_6_09_b",
+   "to": "chess:act1autochess-v1_1:chess_char_6_09_a",
+   "fromIdentity": "chess:char_1016_agoat2",
+   "toIdentity": "chess:char_1016_agoat2",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_6_10_b",
+   "to": "chess:act1autochess-v1_1:chess_char_6_10_a",
+   "fromIdentity": "chess:char_450_necras",
+   "toIdentity": "chess:char_450_necras",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_6_11_b",
+   "to": "chess:act1autochess-v1_1:chess_char_6_11_a",
+   "fromIdentity": "chess:char_249_mlyss",
+   "toIdentity": "chess:char_249_mlyss",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_6_12_b",
+   "to": "chess:act1autochess-v1_1:chess_char_6_12_a",
+   "fromIdentity": "chess:char_134_ifrit",
+   "toIdentity": "chess:char_134_ifrit",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_6_13_b",
+   "to": "chess:act1autochess-v1_1:chess_char_6_13_a",
+   "fromIdentity": "chess:char_1041_angel2",
+   "toIdentity": "chess:char_1041_angel2",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_6_14_b",
+   "to": "chess:act1autochess-v1_1:chess_char_6_14_a",
+   "fromIdentity": "chess:char_4042_lumen",
+   "toIdentity": "chess:char_4042_lumen",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_6_15_b",
+   "to": "chess:act1autochess-v1_1:chess_char_6_15_a",
+   "fromIdentity": "chess:char_1031_slent2",
+   "toIdentity": "chess:char_1031_slent2",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess-v1_1:chess_char_6_16_b",
+   "to": "chess:act1autochess-v1_1:chess_char_6_16_a",
+   "fromIdentity": "chess:char_311_mudrok",
+   "toIdentity": "chess:char_311_mudrok",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_1_01_b",
+   "to": "chess:act1autochess:chess_char_1_01_a",
+   "fromIdentity": "chess:char_498_inside",
+   "toIdentity": "chess:char_498_inside",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_1_02_b",
+   "to": "chess:act1autochess:chess_char_1_02_a",
+   "fromIdentity": "chess:char_198_blackd",
+   "toIdentity": "chess:char_198_blackd",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_1_03_b",
+   "to": "chess:act1autochess:chess_char_1_03_a",
+   "fromIdentity": "chess:char_306_leizi",
+   "toIdentity": "chess:char_306_leizi",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_1_04_b",
+   "to": "chess:act1autochess:chess_char_1_04_a",
+   "fromIdentity": "chess:char_143_ghost",
+   "toIdentity": "chess:char_143_ghost",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_1_05_b",
+   "to": "chess:act1autochess:chess_char_1_05_a",
+   "fromIdentity": "chess:char_290_vigna",
+   "toIdentity": "chess:char_290_vigna",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_1_06_b",
+   "to": "chess:act1autochess:chess_char_1_06_a",
+   "fromIdentity": "chess:char_133_mm",
+   "toIdentity": "chess:char_133_mm",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_1_07_b",
+   "to": "chess:act1autochess:chess_char_1_07_a",
+   "fromIdentity": "chess:char_140_whitew",
+   "toIdentity": "chess:char_140_whitew",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_1_08_b",
+   "to": "chess:act1autochess:chess_char_1_08_a",
+   "fromIdentity": "chess:char_102_texas",
+   "toIdentity": "chess:char_102_texas",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_1_09_b",
+   "to": "chess:act1autochess:chess_char_1_09_a",
+   "fromIdentity": "chess:char_4100_caper",
+   "toIdentity": "chess:char_4100_caper",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_1_10_b",
+   "to": "chess:act1autochess:chess_char_1_10_a",
+   "fromIdentity": "chess:char_150_snakek",
+   "toIdentity": "chess:char_150_snakek",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_1_11_b",
+   "to": "chess:act1autochess:chess_char_1_11_a",
+   "fromIdentity": "chess:char_109_fmout",
+   "toIdentity": "chess:char_109_fmout",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_1_12_b",
+   "to": "chess:act1autochess:chess_char_1_12_a",
+   "fromIdentity": "chess:char_215_mantic",
+   "toIdentity": "chess:char_215_mantic",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_1_13_b",
+   "to": "chess:act1autochess:chess_char_1_13_a",
+   "fromIdentity": "chess:char_230_savage",
+   "toIdentity": "chess:char_230_savage",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_1_14_b",
+   "to": "chess:act1autochess:chess_char_1_14_a",
+   "fromIdentity": "chess:char_4004_pudd",
+   "toIdentity": "chess:char_4004_pudd",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_1_15_b",
+   "to": "chess:act1autochess:chess_char_1_15_a",
+   "fromIdentity": "chess:char_616_pithst",
+   "toIdentity": "chess:char_616_pithst",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_2_01_b",
+   "to": "chess:act1autochess:chess_char_2_01_a",
+   "fromIdentity": "chess:char_279_excu",
+   "toIdentity": "chess:char_279_excu",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_2_02_b",
+   "to": "chess:act1autochess:chess_char_2_02_a",
+   "fromIdentity": "chess:char_108_silent",
+   "toIdentity": "chess:char_108_silent",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_2_03_b",
+   "to": "chess:act1autochess:chess_char_2_03_a",
+   "fromIdentity": "chess:char_199_yak",
+   "toIdentity": "chess:char_199_yak",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_2_04_b",
+   "to": "chess:act1autochess:chess_char_2_04_a",
+   "fromIdentity": "chess:char_4119_wanqin",
+   "toIdentity": "chess:char_4119_wanqin",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_2_05_b",
+   "to": "chess:act1autochess:chess_char_2_05_a",
+   "fromIdentity": "chess:char_4114_harold",
+   "toIdentity": "chess:char_4114_harold",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_2_06_b",
+   "to": "chess:act1autochess:chess_char_2_06_a",
+   "fromIdentity": "chess:char_4139_papyrs",
+   "toIdentity": "chess:char_4139_papyrs",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_2_07_b",
+   "to": "chess:act1autochess:chess_char_2_07_a",
+   "fromIdentity": "chess:char_4137_udflow",
+   "toIdentity": "chess:char_4137_udflow",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_2_08_b",
+   "to": "chess:act1autochess:chess_char_2_08_a",
+   "fromIdentity": "chess:char_304_zebra",
+   "toIdentity": "chess:char_304_zebra",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_2_09_b",
+   "to": "chess:act1autochess:chess_char_2_09_a",
+   "fromIdentity": "chess:char_337_utage",
+   "toIdentity": "chess:char_337_utage",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_2_10_b",
+   "to": "chess:act1autochess:chess_char_2_10_a",
+   "fromIdentity": "chess:char_4040_rockr",
+   "toIdentity": "chess:char_4040_rockr",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_2_11_b",
+   "to": "chess:act1autochess:chess_char_2_11_a",
+   "fromIdentity": "chess:char_4016_kazema",
+   "toIdentity": "chess:char_4016_kazema",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_2_12_b",
+   "to": "chess:act1autochess:chess_char_2_12_a",
+   "fromIdentity": "chess:char_237_gravel",
+   "toIdentity": "chess:char_237_gravel",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_2_13_b",
+   "to": "chess:act1autochess:chess_char_2_13_a",
+   "fromIdentity": "chess:char_4151_tinman",
+   "toIdentity": "chess:char_4151_tinman",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_2_14_b",
+   "to": "chess:act1autochess:chess_char_2_14_a",
+   "fromIdentity": "chess:char_348_ceylon",
+   "toIdentity": "chess:char_348_ceylon",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_2_15_b",
+   "to": "chess:act1autochess:chess_char_2_15_a",
+   "fromIdentity": "chess:char_271_spikes",
+   "toIdentity": "chess:char_271_spikes",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_3_01_b",
+   "to": "chess:act1autochess:chess_char_3_01_a",
+   "fromIdentity": "chess:char_103_angel",
+   "toIdentity": "chess:char_103_angel",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_3_02_b",
+   "to": "chess:act1autochess:chess_char_3_02_a",
+   "fromIdentity": "chess:char_422_aurora",
+   "toIdentity": "chess:char_422_aurora",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_3_03_b",
+   "to": "chess:act1autochess:chess_char_3_03_a",
+   "fromIdentity": "chess:char_243_waaifu",
+   "toIdentity": "chess:char_243_waaifu",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_3_04_b",
+   "to": "chess:act1autochess:chess_char_3_04_a",
+   "fromIdentity": "chess:char_1033_swire2",
+   "toIdentity": "chess:char_1033_swire2",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_3_05_b",
+   "to": "chess:act1autochess:chess_char_3_05_a",
+   "fromIdentity": "chess:char_263_skadi",
+   "toIdentity": "chess:char_263_skadi",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_3_06_b",
+   "to": "chess:act1autochess:chess_char_3_06_a",
+   "fromIdentity": "chess:char_4148_philae",
+   "toIdentity": "chess:char_4148_philae",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_3_07_b",
+   "to": "chess:act1autochess:chess_char_3_07_a",
+   "fromIdentity": "chess:char_4036_forcer",
+   "toIdentity": "chess:char_4036_forcer",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_3_08_b",
+   "to": "chess:act1autochess:chess_char_3_08_a",
+   "fromIdentity": "chess:char_4045_heidi",
+   "toIdentity": "chess:char_4045_heidi",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_3_09_b",
+   "to": "chess:act1autochess:chess_char_3_09_a",
+   "fromIdentity": "chess:char_449_glider",
+   "toIdentity": "chess:char_449_glider",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_3_10_b",
+   "to": "chess:act1autochess:chess_char_3_10_a",
+   "fromIdentity": "chess:char_218_cuttle",
+   "toIdentity": "chess:char_218_cuttle",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_3_11_b",
+   "to": "chess:act1autochess:chess_char_3_11_a",
+   "fromIdentity": "chess:char_4211_snhunt",
+   "toIdentity": "chess:char_4211_snhunt",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_3_12_b",
+   "to": "chess:act1autochess:chess_char_3_12_a",
+   "fromIdentity": "chess:char_355_ethan",
+   "toIdentity": "chess:char_355_ethan",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_3_13_b",
+   "to": "chess:act1autochess:chess_char_3_13_a",
+   "fromIdentity": "chess:char_4054_malist",
+   "toIdentity": "chess:char_4054_malist",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_3_14_b",
+   "to": "chess:act1autochess:chess_char_3_14_a",
+   "fromIdentity": "chess:char_4013_kjera",
+   "toIdentity": "chess:char_4013_kjera",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_4_01_b",
+   "to": "chess:act1autochess:chess_char_4_01_a",
+   "fromIdentity": "chess:char_4194_rmixer",
+   "toIdentity": "chess:char_4194_rmixer",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_4_02_b",
+   "to": "chess:act1autochess:chess_char_4_02_a",
+   "fromIdentity": "chess:char_300_phenxi",
+   "toIdentity": "chess:char_300_phenxi",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_4_03_b",
+   "to": "chess:act1autochess:chess_char_4_03_a",
+   "fromIdentity": "chess:char_174_slbell",
+   "toIdentity": "chess:char_174_slbell",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_4_04_b",
+   "to": "chess:act1autochess:chess_char_4_04_a",
+   "fromIdentity": "chess:char_4087_ines",
+   "toIdentity": "chess:char_4087_ines",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_4_05_b",
+   "to": "chess:act1autochess:chess_char_4_05_a",
+   "fromIdentity": "chess:char_416_zumama",
+   "toIdentity": "chess:char_416_zumama",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_4_06_b",
+   "to": "chess:act1autochess:chess_char_4_06_a",
+   "fromIdentity": "chess:char_1021_kroos2",
+   "toIdentity": "chess:char_1021_kroos2",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_4_07_b",
+   "to": "chess:act1autochess:chess_char_4_07_a",
+   "fromIdentity": "chess:char_222_bpipe",
+   "toIdentity": "chess:char_222_bpipe",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_4_08_b",
+   "to": "chess:act1autochess:chess_char_4_08_a",
+   "fromIdentity": "chess:char_264_f12yin",
+   "toIdentity": "chess:char_264_f12yin",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_4_09_b",
+   "to": "chess:act1autochess:chess_char_4_09_a",
+   "fromIdentity": "chess:char_437_mizuki",
+   "toIdentity": "chess:char_437_mizuki",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_4_10_b",
+   "to": "chess:act1autochess:chess_char_4_10_a",
+   "fromIdentity": "chess:char_4026_vulpis",
+   "toIdentity": "chess:char_4026_vulpis",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_4_11_b",
+   "to": "chess:act1autochess:chess_char_4_11_a",
+   "fromIdentity": "chess:char_171_bldsk",
+   "toIdentity": "chess:char_171_bldsk",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_4_12_b",
+   "to": "chess:act1autochess:chess_char_4_12_a",
+   "fromIdentity": "chess:char_135_halo",
+   "toIdentity": "chess:char_135_halo",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_4_13_b",
+   "to": "chess:act1autochess:chess_char_4_13_a",
+   "fromIdentity": "chess:char_206_gnosis",
+   "toIdentity": "chess:char_206_gnosis",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_4_14_b",
+   "to": "chess:act1autochess:chess_char_4_14_a",
+   "fromIdentity": "chess:char_373_lionhd",
+   "toIdentity": "chess:char_373_lionhd",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_4_15_b",
+   "to": "chess:act1autochess:chess_char_4_15_a",
+   "fromIdentity": "chess:char_473_mberry",
+   "toIdentity": "chess:char_473_mberry",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_4_16_b",
+   "to": "chess:act1autochess:chess_char_4_16_a",
+   "fromIdentity": "chess:char_1028_texas2",
+   "toIdentity": "chess:char_1028_texas2",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_4_17_b",
+   "to": "chess:act1autochess:chess_char_4_17_a",
+   "fromIdentity": "chess:char_017_huang",
+   "toIdentity": "chess:char_017_huang",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_4_18_b",
+   "to": "chess:act1autochess:chess_char_4_18_a",
+   "fromIdentity": "chess:char_345_folnic",
+   "toIdentity": "chess:char_345_folnic",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_5_01_b",
+   "to": "chess:act1autochess:chess_char_5_01_a",
+   "fromIdentity": "chess:char_1032_excu2",
+   "toIdentity": "chess:char_1032_excu2",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_5_02_b",
+   "to": "chess:act1autochess:chess_char_5_02_a",
+   "fromIdentity": "chess:char_472_pasngr",
+   "toIdentity": "chess:char_472_pasngr",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_5_03_b",
+   "to": "chess:act1autochess:chess_char_5_03_a",
+   "fromIdentity": "chess:char_1040_blaze2",
+   "toIdentity": "chess:char_1040_blaze2",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_5_04_b",
+   "to": "chess:act1autochess:chess_char_5_04_a",
+   "fromIdentity": "chess:char_4121_zuole",
+   "toIdentity": "chess:char_4121_zuole",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_5_05_b",
+   "to": "chess:act1autochess:chess_char_5_05_a",
+   "fromIdentity": "chess:char_4145_ulpia",
+   "toIdentity": "chess:char_4145_ulpia",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_5_06_b",
+   "to": "chess:act1autochess:chess_char_5_06_a",
+   "fromIdentity": "chess:char_474_glady",
+   "toIdentity": "chess:char_474_glady",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_5_07_b",
+   "to": "chess:act1autochess:chess_char_5_07_a",
+   "fromIdentity": "chess:char_350_surtr",
+   "toIdentity": "chess:char_350_surtr",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_5_08_b",
+   "to": "chess:act1autochess:chess_char_5_08_a",
+   "fromIdentity": "chess:char_1034_jesca2",
+   "toIdentity": "chess:char_1034_jesca2",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_5_09_b",
+   "to": "chess:act1autochess:chess_char_5_09_a",
+   "fromIdentity": "chess:char_4134_cetsyr",
+   "toIdentity": "chess:char_4134_cetsyr",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_5_10_b",
+   "to": "chess:act1autochess:chess_char_5_10_a",
+   "fromIdentity": "chess:char_358_lisa",
+   "toIdentity": "chess:char_358_lisa",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_5_11_b",
+   "to": "chess:act1autochess:chess_char_5_11_a",
+   "fromIdentity": "chess:char_202_demkni",
+   "toIdentity": "chess:char_202_demkni",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_5_12_b",
+   "to": "chess:act1autochess:chess_char_5_12_a",
+   "fromIdentity": "chess:char_4080_lin",
+   "toIdentity": "chess:char_4080_lin",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_5_13_b",
+   "to": "chess:act1autochess:chess_char_5_13_a",
+   "fromIdentity": "chess:char_1023_ghost2",
+   "toIdentity": "chess:char_1023_ghost2",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_5_14_b",
+   "to": "chess:act1autochess:chess_char_5_14_a",
+   "fromIdentity": "chess:char_172_svrash",
+   "toIdentity": "chess:char_172_svrash",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_5_15_b",
+   "to": "chess:act1autochess:chess_char_5_15_a",
+   "fromIdentity": "chess:char_1039_thorn2",
+   "toIdentity": "chess:char_1039_thorn2",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_5_16_b",
+   "to": "chess:act1autochess:chess_char_5_16_a",
+   "fromIdentity": "chess:char_128_plosis",
+   "toIdentity": "chess:char_128_plosis",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_5_17_b",
+   "to": "chess:act1autochess:chess_char_5_17_a",
+   "fromIdentity": "chess:char_4163_rosesa",
+   "toIdentity": "chess:char_4163_rosesa",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_5_18_b",
+   "to": "chess:act1autochess:chess_char_5_18_a",
+   "fromIdentity": "chess:char_2012_typhon",
+   "toIdentity": "chess:char_2012_typhon",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_6_01_b",
+   "to": "chess:act1autochess:chess_char_6_01_a",
+   "fromIdentity": "chess:char_4193_lemuen",
+   "toIdentity": "chess:char_4193_lemuen",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_6_02_b",
+   "to": "chess:act1autochess:chess_char_6_02_a",
+   "fromIdentity": "chess:char_4116_blkkgt",
+   "toIdentity": "chess:char_4116_blkkgt",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_6_03_b",
+   "to": "chess:act1autochess:chess_char_6_03_a",
+   "fromIdentity": "chess:char_2026_yu",
+   "toIdentity": "chess:char_2026_yu",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_6_04_b",
+   "to": "chess:act1autochess:chess_char_6_04_a",
+   "fromIdentity": "chess:char_1012_skadi2",
+   "toIdentity": "chess:char_1012_skadi2",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_6_05_b",
+   "to": "chess:act1autochess:chess_char_6_05_a",
+   "fromIdentity": "chess:char_4138_narant",
+   "toIdentity": "chess:char_4138_narant",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_6_06_b",
+   "to": "chess:act1autochess:chess_char_6_06_a",
+   "fromIdentity": "chess:char_4058_pepe",
+   "toIdentity": "chess:char_4058_pepe",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_6_07_b",
+   "to": "chess:act1autochess:chess_char_6_07_a",
+   "fromIdentity": "chess:char_1019_siege2",
+   "toIdentity": "chess:char_1019_siege2",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_6_08_b",
+   "to": "chess:act1autochess:chess_char_6_08_a",
+   "fromIdentity": "chess:char_377_gdglow",
+   "toIdentity": "chess:char_377_gdglow",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_6_09_b",
+   "to": "chess:act1autochess:chess_char_6_09_a",
+   "fromIdentity": "chess:char_1016_agoat2",
+   "toIdentity": "chess:char_1016_agoat2",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_6_10_b",
+   "to": "chess:act1autochess:chess_char_6_10_a",
+   "fromIdentity": "chess:char_450_necras",
+   "toIdentity": "chess:char_450_necras",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_6_11_b",
+   "to": "chess:act1autochess:chess_char_6_11_a",
+   "fromIdentity": "chess:char_249_mlyss",
+   "toIdentity": "chess:char_249_mlyss",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_6_12_b",
+   "to": "chess:act1autochess:chess_char_6_12_a",
+   "fromIdentity": "chess:char_134_ifrit",
+   "toIdentity": "chess:char_134_ifrit",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_6_13_b",
+   "to": "chess:act1autochess:chess_char_6_13_a",
+   "fromIdentity": "chess:char_1041_angel2",
+   "toIdentity": "chess:char_1041_angel2",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_6_14_b",
+   "to": "chess:act1autochess:chess_char_6_14_a",
+   "fromIdentity": "chess:char_4042_lumen",
+   "toIdentity": "chess:char_4042_lumen",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_6_15_b",
+   "to": "chess:act1autochess:chess_char_6_15_a",
+   "fromIdentity": "chess:char_1031_slent2",
+   "toIdentity": "chess:char_1031_slent2",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act1autochess:chess_char_6_16_b",
+   "to": "chess:act1autochess:chess_char_6_16_a",
+   "fromIdentity": "chess:char_311_mudrok",
+   "toIdentity": "chess:char_311_mudrok",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_1_01_b",
+   "to": "chess:act2autochess-v2_1:chess_char_1_01_a",
+   "fromIdentity": "chess:char_498_inside",
+   "toIdentity": "chess:char_498_inside",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_1_02_b",
+   "to": "chess:act2autochess-v2_1:chess_char_1_02_a",
+   "fromIdentity": "chess:char_199_yak",
+   "toIdentity": "chess:char_199_yak",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_1_03_b",
+   "to": "chess:act2autochess-v2_1:chess_char_1_03_a",
+   "fromIdentity": "chess:char_306_leizi",
+   "toIdentity": "chess:char_306_leizi",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_1_04_b",
+   "to": "chess:act2autochess-v2_1:chess_char_1_04_a",
+   "fromIdentity": "chess:char_4137_udflow",
+   "toIdentity": "chess:char_4137_udflow",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_1_05_b",
+   "to": "chess:act2autochess-v2_1:chess_char_1_05_a",
+   "fromIdentity": "chess:char_290_vigna",
+   "toIdentity": "chess:char_290_vigna",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_1_06_b",
+   "to": "chess:act2autochess-v2_1:chess_char_1_06_a",
+   "fromIdentity": "chess:char_494_vendla",
+   "toIdentity": "chess:char_494_vendla",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_1_07_b",
+   "to": "chess:act2autochess-v2_1:chess_char_1_07_a",
+   "fromIdentity": "chess:char_145_prove",
+   "toIdentity": "chess:char_145_prove",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_1_08_b",
+   "to": "chess:act2autochess-v2_1:chess_char_1_08_a",
+   "fromIdentity": "chess:char_102_texas",
+   "toIdentity": "chess:char_102_texas",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_1_09_b",
+   "to": "chess:act2autochess-v2_1:chess_char_1_09_a",
+   "fromIdentity": "chess:char_4100_caper",
+   "toIdentity": "chess:char_4100_caper",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_1_10_b",
+   "to": "chess:act2autochess-v2_1:chess_char_1_10_a",
+   "fromIdentity": "chess:char_196_sunbr",
+   "toIdentity": "chess:char_196_sunbr",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_1_11_b",
+   "to": "chess:act2autochess-v2_1:chess_char_1_11_a",
+   "fromIdentity": "chess:char_183_skgoat",
+   "toIdentity": "chess:char_183_skgoat",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_1_12_b",
+   "to": "chess:act2autochess-v2_1:chess_char_1_12_a",
+   "fromIdentity": "chess:char_127_estell",
+   "toIdentity": "chess:char_127_estell",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_1_13_b",
+   "to": "chess:act2autochess-v2_1:chess_char_1_13_a",
+   "fromIdentity": "chess:char_258_podego",
+   "toIdentity": "chess:char_258_podego",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_1_14_b",
+   "to": "chess:act2autochess-v2_1:chess_char_1_14_a",
+   "fromIdentity": "chess:char_253_greyy",
+   "toIdentity": "chess:char_253_greyy",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_1_15_b",
+   "to": "chess:act2autochess-v2_1:chess_char_1_15_a",
+   "fromIdentity": "chess:char_616_pithst",
+   "toIdentity": "chess:char_616_pithst",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_1_16_b",
+   "to": "chess:act2autochess-v2_1:chess_char_1_16_a",
+   "fromIdentity": "chess:char_4151_tinman",
+   "toIdentity": "chess:char_4151_tinman",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_1_17_b",
+   "to": "chess:act2autochess-v2_1:chess_char_1_17_a",
+   "fromIdentity": "chess:char_469_indigo",
+   "toIdentity": "chess:char_469_indigo",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_1_18_b",
+   "to": "chess:act2autochess-v2_1:chess_char_1_18_a",
+   "fromIdentity": "chess:char_337_utage",
+   "toIdentity": "chess:char_337_utage",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_1_19_b",
+   "to": "chess:act2autochess-v2_1:chess_char_1_19_a",
+   "fromIdentity": "chess:char_496_wildmn",
+   "toIdentity": "chess:char_496_wildmn",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_2_01_b",
+   "to": "chess:act2autochess-v2_1:chess_char_2_01_a",
+   "fromIdentity": "chess:char_279_excu",
+   "toIdentity": "chess:char_279_excu",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_2_02_b",
+   "to": "chess:act2autochess-v2_1:chess_char_2_02_a",
+   "fromIdentity": "chess:char_108_silent",
+   "toIdentity": "chess:char_108_silent",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_2_03_b",
+   "to": "chess:act2autochess-v2_1:chess_char_2_03_a",
+   "fromIdentity": "chess:char_173_slchan",
+   "toIdentity": "chess:char_173_slchan",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_2_04_b",
+   "to": "chess:act2autochess-v2_1:chess_char_2_04_a",
+   "fromIdentity": "chess:char_4122_grabds",
+   "toIdentity": "chess:char_4122_grabds",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_2_05_b",
+   "to": "chess:act2autochess-v2_1:chess_char_2_05_a",
+   "fromIdentity": "chess:char_4114_harold",
+   "toIdentity": "chess:char_4114_harold",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_2_06_b",
+   "to": "chess:act2autochess-v2_1:chess_char_2_06_a",
+   "fromIdentity": "chess:char_4139_papyrs",
+   "toIdentity": "chess:char_4139_papyrs",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_2_07_b",
+   "to": "chess:act2autochess-v2_1:chess_char_2_07_a",
+   "fromIdentity": "chess:char_143_ghost",
+   "toIdentity": "chess:char_143_ghost",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_2_08_b",
+   "to": "chess:act2autochess-v2_1:chess_char_2_08_a",
+   "fromIdentity": "chess:char_381_bubble",
+   "toIdentity": "chess:char_381_bubble",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_2_09_b",
+   "to": "chess:act2autochess-v2_1:chess_char_2_09_a",
+   "fromIdentity": "chess:char_491_humus",
+   "toIdentity": "chess:char_491_humus",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_2_10_b",
+   "to": "chess:act2autochess-v2_1:chess_char_2_10_a",
+   "fromIdentity": "chess:char_4040_rockr",
+   "toIdentity": "chess:char_4040_rockr",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_2_11_b",
+   "to": "chess:act2autochess-v2_1:chess_char_2_11_a",
+   "fromIdentity": "chess:char_4016_kazema",
+   "toIdentity": "chess:char_4016_kazema",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_2_12_b",
+   "to": "chess:act2autochess-v2_1:chess_char_2_12_a",
+   "fromIdentity": "chess:char_237_gravel",
+   "toIdentity": "chess:char_237_gravel",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_2_13_b",
+   "to": "chess:act2autochess-v2_1:chess_char_2_13_a",
+   "fromIdentity": "chess:char_4191_tippi",
+   "toIdentity": "chess:char_4191_tippi",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_2_14_b",
+   "to": "chess:act2autochess-v2_1:chess_char_2_14_a",
+   "fromIdentity": "chess:char_181_flower",
+   "toIdentity": "chess:char_181_flower",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_2_15_b",
+   "to": "chess:act2autochess-v2_1:chess_char_2_15_a",
+   "fromIdentity": "chess:char_4051_akkord",
+   "toIdentity": "chess:char_4051_akkord",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_2_16_b",
+   "to": "chess:act2autochess-v2_1:chess_char_2_16_a",
+   "fromIdentity": "chess:char_140_whitew",
+   "toIdentity": "chess:char_140_whitew",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_2_17_b",
+   "to": "chess:act2autochess-v2_1:chess_char_2_17_a",
+   "fromIdentity": "chess:char_4207_branch",
+   "toIdentity": "chess:char_4207_branch",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_2_18_b",
+   "to": "chess:act2autochess-v2_1:chess_char_2_18_a",
+   "fromIdentity": "chess:char_431_ashlok",
+   "toIdentity": "chess:char_431_ashlok",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_3_01_b",
+   "to": "chess:act2autochess-v2_1:chess_char_3_01_a",
+   "fromIdentity": "chess:char_103_angel",
+   "toIdentity": "chess:char_103_angel",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_3_02_b",
+   "to": "chess:act2autochess-v2_1:chess_char_3_02_a",
+   "fromIdentity": "chess:char_294_ayer",
+   "toIdentity": "chess:char_294_ayer",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_3_03_b",
+   "to": "chess:act2autochess-v2_1:chess_char_3_03_a",
+   "fromIdentity": "chess:char_308_swire",
+   "toIdentity": "chess:char_308_swire",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_3_04_b",
+   "to": "chess:act2autochess-v2_1:chess_char_3_04_a",
+   "fromIdentity": "chess:char_1033_swire2",
+   "toIdentity": "chess:char_1033_swire2",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_3_05_b",
+   "to": "chess:act2autochess-v2_1:chess_char_3_05_a",
+   "fromIdentity": "chess:char_263_skadi",
+   "toIdentity": "chess:char_263_skadi",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_3_06_b",
+   "to": "chess:act2autochess-v2_1:chess_char_3_06_a",
+   "fromIdentity": "chess:char_4148_philae",
+   "toIdentity": "chess:char_4148_philae",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_3_07_b",
+   "to": "chess:act2autochess-v2_1:chess_char_3_07_a",
+   "fromIdentity": "chess:char_4036_forcer",
+   "toIdentity": "chess:char_4036_forcer",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_3_08_b",
+   "to": "chess:act2autochess-v2_1:chess_char_3_08_a",
+   "fromIdentity": "chess:char_388_mint",
+   "toIdentity": "chess:char_388_mint",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_3_09_b",
+   "to": "chess:act2autochess-v2_1:chess_char_3_09_a",
+   "fromIdentity": "chess:char_4079_haini",
+   "toIdentity": "chess:char_4079_haini",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_3_10_b",
+   "to": "chess:act2autochess-v2_1:chess_char_3_10_a",
+   "fromIdentity": "chess:char_440_pinecn",
+   "toIdentity": "chess:char_440_pinecn",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_3_11_b",
+   "to": "chess:act2autochess-v2_1:chess_char_3_11_a",
+   "fromIdentity": "chess:char_4211_snhunt",
+   "toIdentity": "chess:char_4211_snhunt",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_3_12_b",
+   "to": "chess:act2autochess-v2_1:chess_char_3_12_a",
+   "fromIdentity": "chess:char_423_blemsh",
+   "toIdentity": "chess:char_423_blemsh",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_3_13_b",
+   "to": "chess:act2autochess-v2_1:chess_char_3_13_a",
+   "fromIdentity": "chess:char_4054_malist",
+   "toIdentity": "chess:char_4054_malist",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_3_14_b",
+   "to": "chess:act2autochess-v2_1:chess_char_3_14_a",
+   "fromIdentity": "chess:char_174_slbell",
+   "toIdentity": "chess:char_174_slbell",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_3_15_b",
+   "to": "chess:act2autochess-v2_1:chess_char_3_15_a",
+   "fromIdentity": "chess:char_254_vodfox",
+   "toIdentity": "chess:char_254_vodfox",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_3_16_b",
+   "to": "chess:act2autochess-v2_1:chess_char_3_16_a",
+   "fromIdentity": "chess:char_150_snakek",
+   "toIdentity": "chess:char_150_snakek",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_3_17_b",
+   "to": "chess:act2autochess-v2_1:chess_char_3_17_a",
+   "fromIdentity": "chess:char_126_shotst",
+   "toIdentity": "chess:char_126_shotst",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_3_18_b",
+   "to": "chess:act2autochess-v2_1:chess_char_3_18_a",
+   "fromIdentity": "chess:char_4026_vulpis",
+   "toIdentity": "chess:char_4026_vulpis",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_4_01_b",
+   "to": "chess:act2autochess-v2_1:chess_char_4_01_a",
+   "fromIdentity": "chess:char_4194_rmixer",
+   "toIdentity": "chess:char_4194_rmixer",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_4_02_b",
+   "to": "chess:act2autochess-v2_1:chess_char_4_02_a",
+   "fromIdentity": "chess:char_213_mostma",
+   "toIdentity": "chess:char_213_mostma",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_4_03_b",
+   "to": "chess:act2autochess-v2_1:chess_char_4_03_a",
+   "fromIdentity": "chess:char_4013_kjera",
+   "toIdentity": "chess:char_4013_kjera",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_4_04_b",
+   "to": "chess:act2autochess-v2_1:chess_char_4_04_a",
+   "fromIdentity": "chess:char_4087_ines",
+   "toIdentity": "chess:char_4087_ines",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_4_05_b",
+   "to": "chess:act2autochess-v2_1:chess_char_4_05_a",
+   "fromIdentity": "chess:char_344_beewax",
+   "toIdentity": "chess:char_344_beewax",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_4_06_b",
+   "to": "chess:act2autochess-v2_1:chess_char_4_06_a",
+   "fromIdentity": "chess:char_1021_kroos2",
+   "toIdentity": "chess:char_1021_kroos2",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_4_07_b",
+   "to": "chess:act2autochess-v2_1:chess_char_4_07_a",
+   "fromIdentity": "chess:char_222_bpipe",
+   "toIdentity": "chess:char_222_bpipe",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_4_08_b",
+   "to": "chess:act2autochess-v2_1:chess_char_4_08_a",
+   "fromIdentity": "chess:char_4163_rosesa",
+   "toIdentity": "chess:char_4163_rosesa",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_4_09_b",
+   "to": "chess:act2autochess-v2_1:chess_char_4_09_a",
+   "fromIdentity": "chess:char_437_mizuki",
+   "toIdentity": "chess:char_437_mizuki",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_4_10_b",
+   "to": "chess:act2autochess-v2_1:chess_char_4_10_a",
+   "fromIdentity": "chess:char_446_aroma",
+   "toIdentity": "chess:char_446_aroma",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_4_11_b",
+   "to": "chess:act2autochess-v2_1:chess_char_4_11_a",
+   "fromIdentity": "chess:char_4162_cathy",
+   "toIdentity": "chess:char_4162_cathy",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_4_12_b",
+   "to": "chess:act2autochess-v2_1:chess_char_4_12_a",
+   "fromIdentity": "chess:char_474_glady",
+   "toIdentity": "chess:char_474_glady",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_4_13_b",
+   "to": "chess:act2autochess-v2_1:chess_char_4_13_a",
+   "fromIdentity": "chess:char_206_gnosis",
+   "toIdentity": "chess:char_206_gnosis",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_4_14_b",
+   "to": "chess:act2autochess-v2_1:chess_char_4_14_a",
+   "fromIdentity": "chess:char_373_lionhd",
+   "toIdentity": "chess:char_373_lionhd",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_4_15_b",
+   "to": "chess:act2autochess-v2_1:chess_char_4_15_a",
+   "fromIdentity": "chess:char_4196_reckpr",
+   "toIdentity": "chess:char_4196_reckpr",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_4_16_b",
+   "to": "chess:act2autochess-v2_1:chess_char_4_16_a",
+   "fromIdentity": "chess:char_1028_texas2",
+   "toIdentity": "chess:char_1028_texas2",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_4_17_b",
+   "to": "chess:act2autochess-v2_1:chess_char_4_17_a",
+   "fromIdentity": "chess:char_136_hsguma",
+   "toIdentity": "chess:char_136_hsguma",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_4_18_b",
+   "to": "chess:act2autochess-v2_1:chess_char_4_18_a",
+   "fromIdentity": "chess:char_311_mudrok",
+   "toIdentity": "chess:char_311_mudrok",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_4_19_b",
+   "to": "chess:act2autochess-v2_1:chess_char_4_19_a",
+   "fromIdentity": "chess:char_420_flamtl",
+   "toIdentity": "chess:char_420_flamtl",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_4_20_b",
+   "to": "chess:act2autochess-v2_1:chess_char_4_20_a",
+   "fromIdentity": "chess:char_430_fartth",
+   "toIdentity": "chess:char_430_fartth",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_5_01_b",
+   "to": "chess:act2autochess-v2_1:chess_char_5_01_a",
+   "fromIdentity": "chess:char_1032_excu2",
+   "toIdentity": "chess:char_1032_excu2",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_5_02_b",
+   "to": "chess:act2autochess-v2_1:chess_char_5_02_a",
+   "fromIdentity": "chess:char_4056_titi",
+   "toIdentity": "chess:char_4056_titi",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_5_03_b",
+   "to": "chess:act2autochess-v2_1:chess_char_5_03_a",
+   "fromIdentity": "chess:char_1040_blaze2",
+   "toIdentity": "chess:char_1040_blaze2",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_5_04_b",
+   "to": "chess:act2autochess-v2_1:chess_char_5_04_a",
+   "fromIdentity": "chess:char_171_bldsk",
+   "toIdentity": "chess:char_171_bldsk",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_5_05_b",
+   "to": "chess:act2autochess-v2_1:chess_char_5_05_a",
+   "fromIdentity": "chess:char_4145_ulpia",
+   "toIdentity": "chess:char_4145_ulpia",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_5_06_b",
+   "to": "chess:act2autochess-v2_1:chess_char_5_06_a",
+   "fromIdentity": "chess:char_4010_etlchi",
+   "toIdentity": "chess:char_4010_etlchi",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_5_07_b",
+   "to": "chess:act2autochess-v2_1:chess_char_5_07_a",
+   "fromIdentity": "chess:char_350_surtr",
+   "toIdentity": "chess:char_350_surtr",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_5_08_b",
+   "to": "chess:act2autochess-v2_1:chess_char_5_08_a",
+   "fromIdentity": "chess:char_4039_horn",
+   "toIdentity": "chess:char_4039_horn",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_5_09_b",
+   "to": "chess:act2autochess-v2_1:chess_char_5_09_a",
+   "fromIdentity": "chess:char_4134_cetsyr",
+   "toIdentity": "chess:char_4134_cetsyr",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_5_10_b",
+   "to": "chess:act2autochess-v2_1:chess_char_5_10_a",
+   "fromIdentity": "chess:char_358_lisa",
+   "toIdentity": "chess:char_358_lisa",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_5_11_b",
+   "to": "chess:act2autochess-v2_1:chess_char_5_11_a",
+   "fromIdentity": "chess:char_202_demkni",
+   "toIdentity": "chess:char_202_demkni",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_5_12_b",
+   "to": "chess:act2autochess-v2_1:chess_char_5_12_a",
+   "fromIdentity": "chess:char_2015_dusk",
+   "toIdentity": "chess:char_2015_dusk",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_5_13_b",
+   "to": "chess:act2autochess-v2_1:chess_char_5_13_a",
+   "fromIdentity": "chess:char_1023_ghost2",
+   "toIdentity": "chess:char_1023_ghost2",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_5_14_b",
+   "to": "chess:act2autochess-v2_1:chess_char_5_14_a",
+   "fromIdentity": "chess:char_1045_svash2",
+   "toIdentity": "chess:char_1045_svash2",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_5_15_b",
+   "to": "chess:act2autochess-v2_1:chess_char_5_15_a",
+   "fromIdentity": "chess:char_1039_thorn2",
+   "toIdentity": "chess:char_1039_thorn2",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_5_16_b",
+   "to": "chess:act2autochess-v2_1:chess_char_5_16_a",
+   "fromIdentity": "chess:char_128_plosis",
+   "toIdentity": "chess:char_128_plosis",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_5_17_b",
+   "to": "chess:act2autochess-v2_1:chess_char_5_17_a",
+   "fromIdentity": "chess:char_264_f12yin",
+   "toIdentity": "chess:char_264_f12yin",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_5_18_b",
+   "to": "chess:act2autochess-v2_1:chess_char_5_18_a",
+   "fromIdentity": "chess:char_1026_gvial2",
+   "toIdentity": "chess:char_1026_gvial2",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_5_19_b",
+   "to": "chess:act2autochess-v2_1:chess_char_5_19_a",
+   "fromIdentity": "chess:char_4064_mlynar",
+   "toIdentity": "chess:char_4064_mlynar",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_5_20_b",
+   "to": "chess:act2autochess-v2_1:chess_char_5_20_a",
+   "fromIdentity": "chess:char_291_aglina",
+   "toIdentity": "chess:char_291_aglina",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_5_21_b",
+   "to": "chess:act2autochess-v2_1:chess_char_5_21_a",
+   "fromIdentity": "chess:char_341_sntlla",
+   "toIdentity": "chess:char_341_sntlla",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_6_01_b",
+   "to": "chess:act2autochess-v2_1:chess_char_6_01_a",
+   "fromIdentity": "chess:char_4193_lemuen",
+   "toIdentity": "chess:char_4193_lemuen",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_6_02_b",
+   "to": "chess:act2autochess-v2_1:chess_char_6_02_a",
+   "fromIdentity": "chess:char_1046_sbell2",
+   "toIdentity": "chess:char_1046_sbell2",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_6_03_b",
+   "to": "chess:act2autochess-v2_1:chess_char_6_03_a",
+   "fromIdentity": "chess:char_2026_yu",
+   "toIdentity": "chess:char_2026_yu",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_6_04_b",
+   "to": "chess:act2autochess-v2_1:chess_char_6_04_a",
+   "fromIdentity": "chess:char_1012_skadi2",
+   "toIdentity": "chess:char_1012_skadi2",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_6_05_b",
+   "to": "chess:act2autochess-v2_1:chess_char_6_05_a",
+   "fromIdentity": "chess:char_472_pasngr",
+   "toIdentity": "chess:char_472_pasngr",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_6_06_b",
+   "to": "chess:act2autochess-v2_1:chess_char_6_06_a",
+   "fromIdentity": "chess:char_4058_pepe",
+   "toIdentity": "chess:char_4058_pepe",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_6_07_b",
+   "to": "chess:act2autochess-v2_1:chess_char_6_07_a",
+   "fromIdentity": "chess:char_1019_siege2",
+   "toIdentity": "chess:char_1019_siege2",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_6_08_b",
+   "to": "chess:act2autochess-v2_1:chess_char_6_08_a",
+   "fromIdentity": "chess:char_1020_reed2",
+   "toIdentity": "chess:char_1020_reed2",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_6_09_b",
+   "to": "chess:act2autochess-v2_1:chess_char_6_09_a",
+   "fromIdentity": "chess:char_245_cello",
+   "toIdentity": "chess:char_245_cello",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_6_10_b",
+   "to": "chess:act2autochess-v2_1:chess_char_6_10_a",
+   "fromIdentity": "chess:char_4146_nymph",
+   "toIdentity": "chess:char_4146_nymph",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_6_11_b",
+   "to": "chess:act2autochess-v2_1:chess_char_6_11_a",
+   "fromIdentity": "chess:char_249_mlyss",
+   "toIdentity": "chess:char_249_mlyss",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_6_12_b",
+   "to": "chess:act2autochess-v2_1:chess_char_6_12_a",
+   "fromIdentity": "chess:char_391_rosmon",
+   "toIdentity": "chess:char_391_rosmon",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_6_13_b",
+   "to": "chess:act2autochess-v2_1:chess_char_6_13_a",
+   "fromIdentity": "chess:char_1041_angel2",
+   "toIdentity": "chess:char_1041_angel2",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_6_14_b",
+   "to": "chess:act2autochess-v2_1:chess_char_6_14_a",
+   "fromIdentity": "chess:char_4042_lumen",
+   "toIdentity": "chess:char_4042_lumen",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_6_15_b",
+   "to": "chess:act2autochess-v2_1:chess_char_6_15_a",
+   "fromIdentity": "chess:char_4082_qiubai",
+   "toIdentity": "chess:char_4082_qiubai",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_6_16_b",
+   "to": "chess:act2autochess-v2_1:chess_char_6_16_a",
+   "fromIdentity": "chess:char_1047_halo2",
+   "toIdentity": "chess:char_1047_halo2",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_6_17_b",
+   "to": "chess:act2autochess-v2_1:chess_char_6_17_a",
+   "fromIdentity": "chess:char_1014_nearl2",
+   "toIdentity": "chess:char_1014_nearl2",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_6_18_b",
+   "to": "chess:act2autochess-v2_1:chess_char_6_18_a",
+   "fromIdentity": "chess:char_1038_whitw2",
+   "toIdentity": "chess:char_1038_whitw2",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_6_19_b",
+   "to": "chess:act2autochess-v2_1:chess_char_6_19_a",
+   "fromIdentity": "chess:char_4116_blkkgt",
+   "toIdentity": "chess:char_4116_blkkgt",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess-v2_1:chess_char_6_20_b",
+   "to": "chess:act2autochess-v2_1:chess_char_6_20_a",
+   "fromIdentity": "chess:char_1016_agoat2",
+   "toIdentity": "chess:char_1016_agoat2",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_1_01_b",
+   "to": "chess:act2autochess:chess_char_1_01_a",
+   "fromIdentity": "chess:char_498_inside",
+   "toIdentity": "chess:char_498_inside",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_1_02_b",
+   "to": "chess:act2autochess:chess_char_1_02_a",
+   "fromIdentity": "chess:char_199_yak",
+   "toIdentity": "chess:char_199_yak",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_1_03_b",
+   "to": "chess:act2autochess:chess_char_1_03_a",
+   "fromIdentity": "chess:char_306_leizi",
+   "toIdentity": "chess:char_306_leizi",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_1_04_b",
+   "to": "chess:act2autochess:chess_char_1_04_a",
+   "fromIdentity": "chess:char_4137_udflow",
+   "toIdentity": "chess:char_4137_udflow",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_1_05_b",
+   "to": "chess:act2autochess:chess_char_1_05_a",
+   "fromIdentity": "chess:char_290_vigna",
+   "toIdentity": "chess:char_290_vigna",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_1_06_b",
+   "to": "chess:act2autochess:chess_char_1_06_a",
+   "fromIdentity": "chess:char_494_vendla",
+   "toIdentity": "chess:char_494_vendla",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_1_07_b",
+   "to": "chess:act2autochess:chess_char_1_07_a",
+   "fromIdentity": "chess:char_145_prove",
+   "toIdentity": "chess:char_145_prove",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_1_08_b",
+   "to": "chess:act2autochess:chess_char_1_08_a",
+   "fromIdentity": "chess:char_102_texas",
+   "toIdentity": "chess:char_102_texas",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_1_09_b",
+   "to": "chess:act2autochess:chess_char_1_09_a",
+   "fromIdentity": "chess:char_4100_caper",
+   "toIdentity": "chess:char_4100_caper",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_1_10_b",
+   "to": "chess:act2autochess:chess_char_1_10_a",
+   "fromIdentity": "chess:char_196_sunbr",
+   "toIdentity": "chess:char_196_sunbr",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_1_11_b",
+   "to": "chess:act2autochess:chess_char_1_11_a",
+   "fromIdentity": "chess:char_183_skgoat",
+   "toIdentity": "chess:char_183_skgoat",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_1_12_b",
+   "to": "chess:act2autochess:chess_char_1_12_a",
+   "fromIdentity": "chess:char_127_estell",
+   "toIdentity": "chess:char_127_estell",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_1_13_b",
+   "to": "chess:act2autochess:chess_char_1_13_a",
+   "fromIdentity": "chess:char_258_podego",
+   "toIdentity": "chess:char_258_podego",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_1_14_b",
+   "to": "chess:act2autochess:chess_char_1_14_a",
+   "fromIdentity": "chess:char_253_greyy",
+   "toIdentity": "chess:char_253_greyy",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_1_15_b",
+   "to": "chess:act2autochess:chess_char_1_15_a",
+   "fromIdentity": "chess:char_616_pithst",
+   "toIdentity": "chess:char_616_pithst",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_1_16_b",
+   "to": "chess:act2autochess:chess_char_1_16_a",
+   "fromIdentity": "chess:char_4151_tinman",
+   "toIdentity": "chess:char_4151_tinman",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_1_17_b",
+   "to": "chess:act2autochess:chess_char_1_17_a",
+   "fromIdentity": "chess:char_469_indigo",
+   "toIdentity": "chess:char_469_indigo",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_1_18_b",
+   "to": "chess:act2autochess:chess_char_1_18_a",
+   "fromIdentity": "chess:char_337_utage",
+   "toIdentity": "chess:char_337_utage",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_1_19_b",
+   "to": "chess:act2autochess:chess_char_1_19_a",
+   "fromIdentity": "chess:char_496_wildmn",
+   "toIdentity": "chess:char_496_wildmn",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_1_20_b",
+   "to": "chess:act2autochess:chess_char_1_20_a",
+   "fromIdentity": "chess:char_107_liskam",
+   "toIdentity": "chess:char_107_liskam",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_2_01_b",
+   "to": "chess:act2autochess:chess_char_2_01_a",
+   "fromIdentity": "chess:char_279_excu",
+   "toIdentity": "chess:char_279_excu",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_2_02_b",
+   "to": "chess:act2autochess:chess_char_2_02_a",
+   "fromIdentity": "chess:char_108_silent",
+   "toIdentity": "chess:char_108_silent",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_2_03_b",
+   "to": "chess:act2autochess:chess_char_2_03_a",
+   "fromIdentity": "chess:char_173_slchan",
+   "toIdentity": "chess:char_173_slchan",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_2_04_b",
+   "to": "chess:act2autochess:chess_char_2_04_a",
+   "fromIdentity": "chess:char_4122_grabds",
+   "toIdentity": "chess:char_4122_grabds",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_2_05_b",
+   "to": "chess:act2autochess:chess_char_2_05_a",
+   "fromIdentity": "chess:char_4114_harold",
+   "toIdentity": "chess:char_4114_harold",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_2_06_b",
+   "to": "chess:act2autochess:chess_char_2_06_a",
+   "fromIdentity": "chess:char_4139_papyrs",
+   "toIdentity": "chess:char_4139_papyrs",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_2_07_b",
+   "to": "chess:act2autochess:chess_char_2_07_a",
+   "fromIdentity": "chess:char_143_ghost",
+   "toIdentity": "chess:char_143_ghost",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_2_08_b",
+   "to": "chess:act2autochess:chess_char_2_08_a",
+   "fromIdentity": "chess:char_381_bubble",
+   "toIdentity": "chess:char_381_bubble",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_2_09_b",
+   "to": "chess:act2autochess:chess_char_2_09_a",
+   "fromIdentity": "chess:char_491_humus",
+   "toIdentity": "chess:char_491_humus",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_2_10_b",
+   "to": "chess:act2autochess:chess_char_2_10_a",
+   "fromIdentity": "chess:char_4040_rockr",
+   "toIdentity": "chess:char_4040_rockr",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_2_11_b",
+   "to": "chess:act2autochess:chess_char_2_11_a",
+   "fromIdentity": "chess:char_4016_kazema",
+   "toIdentity": "chess:char_4016_kazema",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_2_12_b",
+   "to": "chess:act2autochess:chess_char_2_12_a",
+   "fromIdentity": "chess:char_237_gravel",
+   "toIdentity": "chess:char_237_gravel",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_2_13_b",
+   "to": "chess:act2autochess:chess_char_2_13_a",
+   "fromIdentity": "chess:char_4191_tippi",
+   "toIdentity": "chess:char_4191_tippi",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_2_14_b",
+   "to": "chess:act2autochess:chess_char_2_14_a",
+   "fromIdentity": "chess:char_181_flower",
+   "toIdentity": "chess:char_181_flower",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_2_15_b",
+   "to": "chess:act2autochess:chess_char_2_15_a",
+   "fromIdentity": "chess:char_4051_akkord",
+   "toIdentity": "chess:char_4051_akkord",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_2_16_b",
+   "to": "chess:act2autochess:chess_char_2_16_a",
+   "fromIdentity": "chess:char_140_whitew",
+   "toIdentity": "chess:char_140_whitew",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_2_17_b",
+   "to": "chess:act2autochess:chess_char_2_17_a",
+   "fromIdentity": "chess:char_4207_branch",
+   "toIdentity": "chess:char_4207_branch",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_2_18_b",
+   "to": "chess:act2autochess:chess_char_2_18_a",
+   "fromIdentity": "chess:char_431_ashlok",
+   "toIdentity": "chess:char_431_ashlok",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_2_19_b",
+   "to": "chess:act2autochess:chess_char_2_19_a",
+   "fromIdentity": "chess:char_4151_tinman",
+   "toIdentity": "chess:char_4151_tinman",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_3_01_b",
+   "to": "chess:act2autochess:chess_char_3_01_a",
+   "fromIdentity": "chess:char_103_angel",
+   "toIdentity": "chess:char_103_angel",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_3_02_b",
+   "to": "chess:act2autochess:chess_char_3_02_a",
+   "fromIdentity": "chess:char_294_ayer",
+   "toIdentity": "chess:char_294_ayer",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_3_03_b",
+   "to": "chess:act2autochess:chess_char_3_03_a",
+   "fromIdentity": "chess:char_308_swire",
+   "toIdentity": "chess:char_308_swire",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_3_04_b",
+   "to": "chess:act2autochess:chess_char_3_04_a",
+   "fromIdentity": "chess:char_1033_swire2",
+   "toIdentity": "chess:char_1033_swire2",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_3_05_b",
+   "to": "chess:act2autochess:chess_char_3_05_a",
+   "fromIdentity": "chess:char_263_skadi",
+   "toIdentity": "chess:char_263_skadi",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_3_06_b",
+   "to": "chess:act2autochess:chess_char_3_06_a",
+   "fromIdentity": "chess:char_4148_philae",
+   "toIdentity": "chess:char_4148_philae",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_3_07_b",
+   "to": "chess:act2autochess:chess_char_3_07_a",
+   "fromIdentity": "chess:char_4036_forcer",
+   "toIdentity": "chess:char_4036_forcer",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_3_08_b",
+   "to": "chess:act2autochess:chess_char_3_08_a",
+   "fromIdentity": "chess:char_388_mint",
+   "toIdentity": "chess:char_388_mint",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_3_09_b",
+   "to": "chess:act2autochess:chess_char_3_09_a",
+   "fromIdentity": "chess:char_4079_haini",
+   "toIdentity": "chess:char_4079_haini",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_3_10_b",
+   "to": "chess:act2autochess:chess_char_3_10_a",
+   "fromIdentity": "chess:char_440_pinecn",
+   "toIdentity": "chess:char_440_pinecn",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_3_11_b",
+   "to": "chess:act2autochess:chess_char_3_11_a",
+   "fromIdentity": "chess:char_4211_snhunt",
+   "toIdentity": "chess:char_4211_snhunt",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_3_12_b",
+   "to": "chess:act2autochess:chess_char_3_12_a",
+   "fromIdentity": "chess:char_423_blemsh",
+   "toIdentity": "chess:char_423_blemsh",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_3_13_b",
+   "to": "chess:act2autochess:chess_char_3_13_a",
+   "fromIdentity": "chess:char_4054_malist",
+   "toIdentity": "chess:char_4054_malist",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_3_14_b",
+   "to": "chess:act2autochess:chess_char_3_14_a",
+   "fromIdentity": "chess:char_174_slbell",
+   "toIdentity": "chess:char_174_slbell",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_3_15_b",
+   "to": "chess:act2autochess:chess_char_3_15_a",
+   "fromIdentity": "chess:char_254_vodfox",
+   "toIdentity": "chess:char_254_vodfox",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_3_16_b",
+   "to": "chess:act2autochess:chess_char_3_16_a",
+   "fromIdentity": "chess:char_150_snakek",
+   "toIdentity": "chess:char_150_snakek",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_3_17_b",
+   "to": "chess:act2autochess:chess_char_3_17_a",
+   "fromIdentity": "chess:char_126_shotst",
+   "toIdentity": "chess:char_126_shotst",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_3_18_b",
+   "to": "chess:act2autochess:chess_char_3_18_a",
+   "fromIdentity": "chess:char_4026_vulpis",
+   "toIdentity": "chess:char_4026_vulpis",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_3_19_b",
+   "to": "chess:act2autochess:chess_char_3_19_a",
+   "fromIdentity": "chess:char_427_vigil",
+   "toIdentity": "chess:char_427_vigil",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_3_20_b",
+   "to": "chess:act2autochess:chess_char_3_20_a",
+   "fromIdentity": "chess:char_4013_kjera",
+   "toIdentity": "chess:char_4013_kjera",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_3_21_b",
+   "to": "chess:act2autochess:chess_char_3_21_a",
+   "fromIdentity": "chess:char_332_archet",
+   "toIdentity": "chess:char_332_archet",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_4_01_b",
+   "to": "chess:act2autochess:chess_char_4_01_a",
+   "fromIdentity": "chess:char_4194_rmixer",
+   "toIdentity": "chess:char_4194_rmixer",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_4_02_b",
+   "to": "chess:act2autochess:chess_char_4_02_a",
+   "fromIdentity": "chess:char_213_mostma",
+   "toIdentity": "chess:char_213_mostma",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_4_03_b",
+   "to": "chess:act2autochess:chess_char_4_03_a",
+   "fromIdentity": "chess:char_4013_kjera",
+   "toIdentity": "chess:char_4013_kjera",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_4_04_b",
+   "to": "chess:act2autochess:chess_char_4_04_a",
+   "fromIdentity": "chess:char_4087_ines",
+   "toIdentity": "chess:char_4087_ines",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_4_05_b",
+   "to": "chess:act2autochess:chess_char_4_05_a",
+   "fromIdentity": "chess:char_344_beewax",
+   "toIdentity": "chess:char_344_beewax",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_4_06_b",
+   "to": "chess:act2autochess:chess_char_4_06_a",
+   "fromIdentity": "chess:char_1021_kroos2",
+   "toIdentity": "chess:char_1021_kroos2",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_4_07_b",
+   "to": "chess:act2autochess:chess_char_4_07_a",
+   "fromIdentity": "chess:char_222_bpipe",
+   "toIdentity": "chess:char_222_bpipe",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_4_08_b",
+   "to": "chess:act2autochess:chess_char_4_08_a",
+   "fromIdentity": "chess:char_4163_rosesa",
+   "toIdentity": "chess:char_4163_rosesa",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_4_09_b",
+   "to": "chess:act2autochess:chess_char_4_09_a",
+   "fromIdentity": "chess:char_437_mizuki",
+   "toIdentity": "chess:char_437_mizuki",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_4_10_b",
+   "to": "chess:act2autochess:chess_char_4_10_a",
+   "fromIdentity": "chess:char_446_aroma",
+   "toIdentity": "chess:char_446_aroma",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_4_11_b",
+   "to": "chess:act2autochess:chess_char_4_11_a",
+   "fromIdentity": "chess:char_4162_cathy",
+   "toIdentity": "chess:char_4162_cathy",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_4_12_b",
+   "to": "chess:act2autochess:chess_char_4_12_a",
+   "fromIdentity": "chess:char_474_glady",
+   "toIdentity": "chess:char_474_glady",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_4_13_b",
+   "to": "chess:act2autochess:chess_char_4_13_a",
+   "fromIdentity": "chess:char_206_gnosis",
+   "toIdentity": "chess:char_206_gnosis",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_4_14_b",
+   "to": "chess:act2autochess:chess_char_4_14_a",
+   "fromIdentity": "chess:char_373_lionhd",
+   "toIdentity": "chess:char_373_lionhd",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_4_15_b",
+   "to": "chess:act2autochess:chess_char_4_15_a",
+   "fromIdentity": "chess:char_4196_reckpr",
+   "toIdentity": "chess:char_4196_reckpr",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_4_16_b",
+   "to": "chess:act2autochess:chess_char_4_16_a",
+   "fromIdentity": "chess:char_1028_texas2",
+   "toIdentity": "chess:char_1028_texas2",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_4_17_b",
+   "to": "chess:act2autochess:chess_char_4_17_a",
+   "fromIdentity": "chess:char_136_hsguma",
+   "toIdentity": "chess:char_136_hsguma",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_4_18_b",
+   "to": "chess:act2autochess:chess_char_4_18_a",
+   "fromIdentity": "chess:char_311_mudrok",
+   "toIdentity": "chess:char_311_mudrok",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_4_19_b",
+   "to": "chess:act2autochess:chess_char_4_19_a",
+   "fromIdentity": "chess:char_420_flamtl",
+   "toIdentity": "chess:char_420_flamtl",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_4_20_b",
+   "to": "chess:act2autochess:chess_char_4_20_a",
+   "fromIdentity": "chess:char_430_fartth",
+   "toIdentity": "chess:char_430_fartth",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_4_21_b",
+   "to": "chess:act2autochess:chess_char_4_21_a",
+   "fromIdentity": "chess:char_128_plosis",
+   "toIdentity": "chess:char_128_plosis",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_4_22_b",
+   "to": "chess:act2autochess:chess_char_4_22_a",
+   "fromIdentity": "chess:char_172_svrash",
+   "toIdentity": "chess:char_172_svrash",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_4_23_b",
+   "to": "chess:act2autochess:chess_char_4_23_a",
+   "fromIdentity": "chess:char_1026_gvial2",
+   "toIdentity": "chess:char_1026_gvial2",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_4_24_b",
+   "to": "chess:act2autochess:chess_char_4_24_a",
+   "fromIdentity": "chess:char_426_billro",
+   "toIdentity": "chess:char_426_billro",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_4_25_b",
+   "to": "chess:act2autochess:chess_char_4_25_a",
+   "fromIdentity": "chess:char_4134_cetsyr",
+   "toIdentity": "chess:char_4134_cetsyr",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_4_26_b",
+   "to": "chess:act2autochess:chess_char_4_26_a",
+   "fromIdentity": "chess:char_171_bldsk",
+   "toIdentity": "chess:char_171_bldsk",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_5_01_b",
+   "to": "chess:act2autochess:chess_char_5_01_a",
+   "fromIdentity": "chess:char_1032_excu2",
+   "toIdentity": "chess:char_1032_excu2",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_5_02_b",
+   "to": "chess:act2autochess:chess_char_5_02_a",
+   "fromIdentity": "chess:char_4056_titi",
+   "toIdentity": "chess:char_4056_titi",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_5_03_b",
+   "to": "chess:act2autochess:chess_char_5_03_a",
+   "fromIdentity": "chess:char_1040_blaze2",
+   "toIdentity": "chess:char_1040_blaze2",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_5_04_b",
+   "to": "chess:act2autochess:chess_char_5_04_a",
+   "fromIdentity": "chess:char_171_bldsk",
+   "toIdentity": "chess:char_171_bldsk",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_5_05_b",
+   "to": "chess:act2autochess:chess_char_5_05_a",
+   "fromIdentity": "chess:char_4145_ulpia",
+   "toIdentity": "chess:char_4145_ulpia",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_5_06_b",
+   "to": "chess:act2autochess:chess_char_5_06_a",
+   "fromIdentity": "chess:char_4010_etlchi",
+   "toIdentity": "chess:char_4010_etlchi",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_5_07_b",
+   "to": "chess:act2autochess:chess_char_5_07_a",
+   "fromIdentity": "chess:char_350_surtr",
+   "toIdentity": "chess:char_350_surtr",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_5_08_b",
+   "to": "chess:act2autochess:chess_char_5_08_a",
+   "fromIdentity": "chess:char_4039_horn",
+   "toIdentity": "chess:char_4039_horn",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_5_09_b",
+   "to": "chess:act2autochess:chess_char_5_09_a",
+   "fromIdentity": "chess:char_4134_cetsyr",
+   "toIdentity": "chess:char_4134_cetsyr",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_5_10_b",
+   "to": "chess:act2autochess:chess_char_5_10_a",
+   "fromIdentity": "chess:char_358_lisa",
+   "toIdentity": "chess:char_358_lisa",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_5_11_b",
+   "to": "chess:act2autochess:chess_char_5_11_a",
+   "fromIdentity": "chess:char_202_demkni",
+   "toIdentity": "chess:char_202_demkni",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_5_12_b",
+   "to": "chess:act2autochess:chess_char_5_12_a",
+   "fromIdentity": "chess:char_2015_dusk",
+   "toIdentity": "chess:char_2015_dusk",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_5_13_b",
+   "to": "chess:act2autochess:chess_char_5_13_a",
+   "fromIdentity": "chess:char_1023_ghost2",
+   "toIdentity": "chess:char_1023_ghost2",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_5_14_b",
+   "to": "chess:act2autochess:chess_char_5_14_a",
+   "fromIdentity": "chess:char_1045_svash2",
+   "toIdentity": "chess:char_1045_svash2",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_5_15_b",
+   "to": "chess:act2autochess:chess_char_5_15_a",
+   "fromIdentity": "chess:char_1039_thorn2",
+   "toIdentity": "chess:char_1039_thorn2",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_5_16_b",
+   "to": "chess:act2autochess:chess_char_5_16_a",
+   "fromIdentity": "chess:char_128_plosis",
+   "toIdentity": "chess:char_128_plosis",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_5_17_b",
+   "to": "chess:act2autochess:chess_char_5_17_a",
+   "fromIdentity": "chess:char_264_f12yin",
+   "toIdentity": "chess:char_264_f12yin",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_5_18_b",
+   "to": "chess:act2autochess:chess_char_5_18_a",
+   "fromIdentity": "chess:char_1026_gvial2",
+   "toIdentity": "chess:char_1026_gvial2",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_5_19_b",
+   "to": "chess:act2autochess:chess_char_5_19_a",
+   "fromIdentity": "chess:char_4064_mlynar",
+   "toIdentity": "chess:char_4064_mlynar",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_5_20_b",
+   "to": "chess:act2autochess:chess_char_5_20_a",
+   "fromIdentity": "chess:char_291_aglina",
+   "toIdentity": "chess:char_291_aglina",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_5_21_b",
+   "to": "chess:act2autochess:chess_char_5_21_a",
+   "fromIdentity": "chess:char_341_sntlla",
+   "toIdentity": "chess:char_341_sntlla",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_5_22_b",
+   "to": "chess:act2autochess:chess_char_5_22_a",
+   "fromIdentity": "chess:char_4146_nymph",
+   "toIdentity": "chess:char_4146_nymph",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_5_23_b",
+   "to": "chess:act2autochess:chess_char_5_23_a",
+   "fromIdentity": "chess:char_4196_reckpr",
+   "toIdentity": "chess:char_4196_reckpr",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_6_01_b",
+   "to": "chess:act2autochess:chess_char_6_01_a",
+   "fromIdentity": "chess:char_4193_lemuen",
+   "toIdentity": "chess:char_4193_lemuen",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_6_02_b",
+   "to": "chess:act2autochess:chess_char_6_02_a",
+   "fromIdentity": "chess:char_1046_sbell2",
+   "toIdentity": "chess:char_1046_sbell2",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_6_03_b",
+   "to": "chess:act2autochess:chess_char_6_03_a",
+   "fromIdentity": "chess:char_2026_yu",
+   "toIdentity": "chess:char_2026_yu",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_6_04_b",
+   "to": "chess:act2autochess:chess_char_6_04_a",
+   "fromIdentity": "chess:char_1012_skadi2",
+   "toIdentity": "chess:char_1012_skadi2",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_6_05_b",
+   "to": "chess:act2autochess:chess_char_6_05_a",
+   "fromIdentity": "chess:char_472_pasngr",
+   "toIdentity": "chess:char_472_pasngr",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_6_06_b",
+   "to": "chess:act2autochess:chess_char_6_06_a",
+   "fromIdentity": "chess:char_4058_pepe",
+   "toIdentity": "chess:char_4058_pepe",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_6_07_b",
+   "to": "chess:act2autochess:chess_char_6_07_a",
+   "fromIdentity": "chess:char_1019_siege2",
+   "toIdentity": "chess:char_1019_siege2",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_6_08_b",
+   "to": "chess:act2autochess:chess_char_6_08_a",
+   "fromIdentity": "chess:char_1020_reed2",
+   "toIdentity": "chess:char_1020_reed2",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_6_09_b",
+   "to": "chess:act2autochess:chess_char_6_09_a",
+   "fromIdentity": "chess:char_245_cello",
+   "toIdentity": "chess:char_245_cello",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_6_10_b",
+   "to": "chess:act2autochess:chess_char_6_10_a",
+   "fromIdentity": "chess:char_4146_nymph",
+   "toIdentity": "chess:char_4146_nymph",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_6_11_b",
+   "to": "chess:act2autochess:chess_char_6_11_a",
+   "fromIdentity": "chess:char_249_mlyss",
+   "toIdentity": "chess:char_249_mlyss",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_6_12_b",
+   "to": "chess:act2autochess:chess_char_6_12_a",
+   "fromIdentity": "chess:char_391_rosmon",
+   "toIdentity": "chess:char_391_rosmon",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_6_13_b",
+   "to": "chess:act2autochess:chess_char_6_13_a",
+   "fromIdentity": "chess:char_1041_angel2",
+   "toIdentity": "chess:char_1041_angel2",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_6_14_b",
+   "to": "chess:act2autochess:chess_char_6_14_a",
+   "fromIdentity": "chess:char_4042_lumen",
+   "toIdentity": "chess:char_4042_lumen",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_6_15_b",
+   "to": "chess:act2autochess:chess_char_6_15_a",
+   "fromIdentity": "chess:char_4082_qiubai",
+   "toIdentity": "chess:char_4082_qiubai",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_6_16_b",
+   "to": "chess:act2autochess:chess_char_6_16_a",
+   "fromIdentity": "chess:char_1047_halo2",
+   "toIdentity": "chess:char_1047_halo2",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_6_17_b",
+   "to": "chess:act2autochess:chess_char_6_17_a",
+   "fromIdentity": "chess:char_1014_nearl2",
+   "toIdentity": "chess:char_1014_nearl2",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_6_18_b",
+   "to": "chess:act2autochess:chess_char_6_18_a",
+   "fromIdentity": "chess:char_1038_whitw2",
+   "toIdentity": "chess:char_1038_whitw2",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_6_19_b",
+   "to": "chess:act2autochess:chess_char_6_19_a",
+   "fromIdentity": "chess:char_4116_blkkgt",
+   "toIdentity": "chess:char_4116_blkkgt",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "chess",
+   "from": "chess:act2autochess:chess_char_6_20_b",
+   "to": "chess:act2autochess:chess_char_6_20_a",
+   "fromIdentity": "chess:char_1016_agoat2",
+   "toIdentity": "chess:char_1016_agoat2",
+   "copies": 3
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess-v1_1:chess_item_1_01_e_b",
+   "to": "items:act1autochess-v1_1:chess_item_1_01_e_a",
+   "fromIdentity": "items:维式重锤",
+   "toIdentity": "items:维式重锤",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess-v1_1:chess_item_1_02_e_b",
+   "to": "items:act1autochess-v1_1:chess_item_1_02_e_a",
+   "fromIdentity": "items:阿戈尔重刃",
+   "toIdentity": "items:阿戈尔重刃",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess-v1_1:chess_item_1_03_e_b",
+   "to": "items:act1autochess-v1_1:chess_item_1_03_e_a",
+   "fromIdentity": "items:坚守盾牌",
+   "toIdentity": "items:坚守盾牌",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess-v1_1:chess_item_1_04_e_b",
+   "to": "items:act1autochess-v1_1:chess_item_1_04_e_a",
+   "fromIdentity": "items:口袋法阵",
+   "toIdentity": "items:口袋法阵",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess-v1_1:chess_item_1_05_e_b",
+   "to": "items:act1autochess-v1_1:chess_item_1_05_e_a",
+   "fromIdentity": "items:不屈弹射器",
+   "toIdentity": "items:不屈弹射器",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess-v1_1:chess_item_2_01_e_b",
+   "to": "items:act1autochess-v1_1:chess_item_2_01_e_a",
+   "fromIdentity": "items:歌利亚头盔",
+   "toIdentity": "items:歌利亚头盔",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess-v1_1:chess_item_2_02_e_b",
+   "to": "items:act1autochess-v1_1:chess_item_2_02_e_a",
+   "fromIdentity": "items:炎国短刀",
+   "toIdentity": "items:炎国短刀",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess-v1_1:chess_item_2_03_e_b",
+   "to": "items:act1autochess-v1_1:chess_item_2_03_e_a",
+   "fromIdentity": "items:灼燃维式重锤",
+   "toIdentity": "items:灼燃维式重锤",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess-v1_1:chess_item_2_04_e_b",
+   "to": "items:act1autochess-v1_1:chess_item_2_04_e_a",
+   "fromIdentity": "items:坚定维式重锤",
+   "toIdentity": "items:坚定维式重锤",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess-v1_1:chess_item_2_05_e_b",
+   "to": "items:act1autochess-v1_1:chess_item_2_05_e_a",
+   "fromIdentity": "items:加速维式重锤",
+   "toIdentity": "items:加速维式重锤",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess-v1_1:chess_item_2_06_e_b",
+   "to": "items:act1autochess-v1_1:chess_item_2_06_e_a",
+   "fromIdentity": "items:战栗维式重锤",
+   "toIdentity": "items:战栗维式重锤",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess-v1_1:chess_item_2_07_e_b",
+   "to": "items:act1autochess-v1_1:chess_item_2_07_e_a",
+   "fromIdentity": "items:迅捷作战粮",
+   "toIdentity": "items:迅捷作战粮",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess-v1_1:chess_item_2_08_e_b",
+   "to": "items:act1autochess-v1_1:chess_item_2_08_e_a",
+   "fromIdentity": "items:有限加速器",
+   "toIdentity": "items:有限加速器",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess-v1_1:chess_item_2_09_e_b",
+   "to": "items:act1autochess-v1_1:chess_item_2_09_e_a",
+   "fromIdentity": "items:激光发射器",
+   "toIdentity": "items:激光发射器",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess-v1_1:chess_item_2_10_e_b",
+   "to": "items:act1autochess-v1_1:chess_item_2_10_e_a",
+   "fromIdentity": "items:蜂鸣器",
+   "toIdentity": "items:蜂鸣器",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess-v1_1:chess_item_3_01_e_b",
+   "to": "items:act1autochess-v1_1:chess_item_3_01_e_a",
+   "fromIdentity": "items:拉特兰桥夹",
+   "toIdentity": "items:拉特兰桥夹",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess-v1_1:chess_item_3_02_e_b",
+   "to": "items:act1autochess-v1_1:chess_item_3_02_e_a",
+   "fromIdentity": "items:精准狙击镜",
+   "toIdentity": "items:精准狙击镜",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess-v1_1:chess_item_3_03_e_b",
+   "to": "items:act1autochess-v1_1:chess_item_3_03_e_a",
+   "fromIdentity": "items:突袭手雷",
+   "toIdentity": "items:突袭手雷",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess-v1_1:chess_item_3_04_e_b",
+   "to": "items:act1autochess-v1_1:chess_item_3_04_e_a",
+   "fromIdentity": "items:萨尔贡浓茶",
+   "toIdentity": "items:萨尔贡浓茶",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess-v1_1:chess_item_3_05_e_b",
+   "to": "items:act1autochess-v1_1:chess_item_3_05_e_a",
+   "fromIdentity": "items:伪装服",
+   "toIdentity": "items:伪装服",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess-v1_1:chess_item_3_06_e_b",
+   "to": "items:act1autochess-v1_1:chess_item_3_06_e_a",
+   "fromIdentity": "items:防暴盾",
+   "toIdentity": "items:防暴盾",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess-v1_1:chess_item_4_01_e_b",
+   "to": "items:act1autochess-v1_1:chess_item_4_01_e_a",
+   "fromIdentity": "items:催泪瓦斯",
+   "toIdentity": "items:催泪瓦斯",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess-v1_1:chess_item_4_02_e_b",
+   "to": "items:act1autochess-v1_1:chess_item_4_02_e_a",
+   "fromIdentity": "items:谢拉格不融冰",
+   "toIdentity": "items:谢拉格不融冰",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess-v1_1:chess_item_4_03_e_b",
+   "to": "items:act1autochess-v1_1:chess_item_4_03_e_a",
+   "fromIdentity": "items:休眠子裔",
+   "toIdentity": "items:休眠子裔",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess-v1_1:chess_item_4_04_e_b",
+   "to": "items:act1autochess-v1_1:chess_item_4_04_e_a",
+   "fromIdentity": "items:幸运硬币",
+   "toIdentity": "items:幸运硬币",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess-v1_1:chess_item_4_05_e_b",
+   "to": "items:act1autochess-v1_1:chess_item_4_05_e_a",
+   "fromIdentity": "items:浓缩嗅盐",
+   "toIdentity": "items:浓缩嗅盐",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess-v1_1:chess_item_4_06_e_b",
+   "to": "items:act1autochess-v1_1:chess_item_4_06_e_a",
+   "fromIdentity": "items:护盾无人机",
+   "toIdentity": "items:护盾无人机",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess-v1_1:chess_item_4_07_e_b",
+   "to": "items:act1autochess-v1_1:chess_item_4_07_e_a",
+   "fromIdentity": "items:双模机械臂",
+   "toIdentity": "items:双模机械臂",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess-v1_1:chess_item_4_08_e_b",
+   "to": "items:act1autochess-v1_1:chess_item_4_08_e_a",
+   "fromIdentity": "items:M3茧甲",
+   "toIdentity": "items:M3茧甲",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess-v1_1:chess_item_5_01_e_b",
+   "to": "items:act1autochess-v1_1:chess_item_5_01_e_a",
+   "fromIdentity": "items:拟态物质",
+   "toIdentity": "items:拟态物质",
+   "copies": 100
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess-v1_1:chess_item_5_02_e_b",
+   "to": "items:act1autochess-v1_1:chess_item_5_02_e_a",
+   "fromIdentity": "items:博士投影",
+   "toIdentity": "items:博士投影",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess-v1_1:chess_item_5_03_e_b",
+   "to": "items:act1autochess-v1_1:chess_item_5_03_e_a",
+   "fromIdentity": "items:寻呼模块",
+   "toIdentity": "items:寻呼模块",
+   "copies": 100
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess-v1_1:chess_item_5_04_e_b",
+   "to": "items:act1autochess-v1_1:chess_item_5_04_e_a",
+   "fromIdentity": "items:信标",
+   "toIdentity": "items:信标",
+   "copies": 100
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess-v1_1:chess_item_6_01_e_b",
+   "to": "items:act1autochess-v1_1:chess_item_6_01_e_a",
+   "fromIdentity": "items:铳骑之威",
+   "toIdentity": "items:铳骑之威",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess-v1_1:chess_item_6_02_e_b",
+   "to": "items:act1autochess-v1_1:chess_item_6_02_e_a",
+   "fromIdentity": "items:天师古鼎",
+   "toIdentity": "items:天师古鼎",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess-v1_1:chess_item_6_03_e_b",
+   "to": "items:act1autochess-v1_1:chess_item_6_03_e_a",
+   "fromIdentity": "items:海沟实验体",
+   "toIdentity": "items:海沟实验体",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess-v1_1:chess_item_6_04_e_b",
+   "to": "items:act1autochess-v1_1:chess_item_6_04_e_a",
+   "fromIdentity": "items:蒸汽之心",
+   "toIdentity": "items:蒸汽之心",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess-v1_1:chess_item_6_05_e_b",
+   "to": "items:act1autochess-v1_1:chess_item_6_05_e_a",
+   "fromIdentity": "items:耶拉冈德之泪",
+   "toIdentity": "items:耶拉冈德之泪",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess-v1_1:chess_item_6_06_e_b",
+   "to": "items:act1autochess-v1_1:chess_item_6_06_e_a",
+   "fromIdentity": "items:黄沙罗盘",
+   "toIdentity": "items:黄沙罗盘",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess-v1_1:chess_item_6_07_e_b",
+   "to": "items:act1autochess-v1_1:chess_item_6_07_e_a",
+   "fromIdentity": "items:人事部文档",
+   "toIdentity": "items:人事部文档",
+   "copies": 100
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess-v1_1:chess_item_6_08_e_b",
+   "to": "items:act1autochess-v1_1:chess_item_6_08_e_a",
+   "fromIdentity": "items:突变细胞",
+   "toIdentity": "items:突变细胞",
+   "copies": 100
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess-v1_1:chess_item_6_09_e_b",
+   "to": "items:act1autochess-v1_1:chess_item_6_09_e_a",
+   "fromIdentity": "items:变形同构体",
+   "toIdentity": "items:变形同构体",
+   "copies": 100
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess-v1_1:chess_item_6_10_e_b",
+   "to": "items:act1autochess-v1_1:chess_item_6_10_e_a",
+   "fromIdentity": "items:商业包装方案",
+   "toIdentity": "items:商业包装方案",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess:chess_item_1_01_e_b",
+   "to": "items:act1autochess:chess_item_1_01_e_a",
+   "fromIdentity": "items:维式重锤",
+   "toIdentity": "items:维式重锤",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess:chess_item_1_02_e_b",
+   "to": "items:act1autochess:chess_item_1_02_e_a",
+   "fromIdentity": "items:阿戈尔重刃",
+   "toIdentity": "items:阿戈尔重刃",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess:chess_item_1_03_e_b",
+   "to": "items:act1autochess:chess_item_1_03_e_a",
+   "fromIdentity": "items:坚守盾牌",
+   "toIdentity": "items:坚守盾牌",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess:chess_item_1_04_e_b",
+   "to": "items:act1autochess:chess_item_1_04_e_a",
+   "fromIdentity": "items:口袋法阵",
+   "toIdentity": "items:口袋法阵",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess:chess_item_1_05_e_b",
+   "to": "items:act1autochess:chess_item_1_05_e_a",
+   "fromIdentity": "items:不屈弹射器",
+   "toIdentity": "items:不屈弹射器",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess:chess_item_2_01_e_b",
+   "to": "items:act1autochess:chess_item_2_01_e_a",
+   "fromIdentity": "items:歌利亚头盔",
+   "toIdentity": "items:歌利亚头盔",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess:chess_item_2_02_e_b",
+   "to": "items:act1autochess:chess_item_2_02_e_a",
+   "fromIdentity": "items:炎国短刀",
+   "toIdentity": "items:炎国短刀",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess:chess_item_2_03_e_b",
+   "to": "items:act1autochess:chess_item_2_03_e_a",
+   "fromIdentity": "items:灼燃维式重锤",
+   "toIdentity": "items:灼燃维式重锤",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess:chess_item_2_04_e_b",
+   "to": "items:act1autochess:chess_item_2_04_e_a",
+   "fromIdentity": "items:坚定维式重锤",
+   "toIdentity": "items:坚定维式重锤",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess:chess_item_2_05_e_b",
+   "to": "items:act1autochess:chess_item_2_05_e_a",
+   "fromIdentity": "items:加速维式重锤",
+   "toIdentity": "items:加速维式重锤",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess:chess_item_2_06_e_b",
+   "to": "items:act1autochess:chess_item_2_06_e_a",
+   "fromIdentity": "items:战栗维式重锤",
+   "toIdentity": "items:战栗维式重锤",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess:chess_item_2_07_e_b",
+   "to": "items:act1autochess:chess_item_2_07_e_a",
+   "fromIdentity": "items:迅捷作战粮",
+   "toIdentity": "items:迅捷作战粮",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess:chess_item_2_08_e_b",
+   "to": "items:act1autochess:chess_item_2_08_e_a",
+   "fromIdentity": "items:有限加速器",
+   "toIdentity": "items:有限加速器",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess:chess_item_2_09_e_b",
+   "to": "items:act1autochess:chess_item_2_09_e_a",
+   "fromIdentity": "items:激光发射器",
+   "toIdentity": "items:激光发射器",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess:chess_item_2_10_e_b",
+   "to": "items:act1autochess:chess_item_2_10_e_a",
+   "fromIdentity": "items:蜂鸣器",
+   "toIdentity": "items:蜂鸣器",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess:chess_item_3_01_e_b",
+   "to": "items:act1autochess:chess_item_3_01_e_a",
+   "fromIdentity": "items:拉特兰桥夹",
+   "toIdentity": "items:拉特兰桥夹",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess:chess_item_3_02_e_b",
+   "to": "items:act1autochess:chess_item_3_02_e_a",
+   "fromIdentity": "items:精准狙击镜",
+   "toIdentity": "items:精准狙击镜",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess:chess_item_3_03_e_b",
+   "to": "items:act1autochess:chess_item_3_03_e_a",
+   "fromIdentity": "items:突袭手雷",
+   "toIdentity": "items:突袭手雷",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess:chess_item_3_04_e_b",
+   "to": "items:act1autochess:chess_item_3_04_e_a",
+   "fromIdentity": "items:萨尔贡浓茶",
+   "toIdentity": "items:萨尔贡浓茶",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess:chess_item_3_05_e_b",
+   "to": "items:act1autochess:chess_item_3_05_e_a",
+   "fromIdentity": "items:伪装服",
+   "toIdentity": "items:伪装服",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess:chess_item_3_06_e_b",
+   "to": "items:act1autochess:chess_item_3_06_e_a",
+   "fromIdentity": "items:防暴盾",
+   "toIdentity": "items:防暴盾",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess:chess_item_4_01_e_b",
+   "to": "items:act1autochess:chess_item_4_01_e_a",
+   "fromIdentity": "items:催泪瓦斯",
+   "toIdentity": "items:催泪瓦斯",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess:chess_item_4_02_e_b",
+   "to": "items:act1autochess:chess_item_4_02_e_a",
+   "fromIdentity": "items:谢拉格不融冰",
+   "toIdentity": "items:谢拉格不融冰",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess:chess_item_4_03_e_b",
+   "to": "items:act1autochess:chess_item_4_03_e_a",
+   "fromIdentity": "items:休眠子裔",
+   "toIdentity": "items:休眠子裔",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess:chess_item_4_04_e_b",
+   "to": "items:act1autochess:chess_item_4_04_e_a",
+   "fromIdentity": "items:幸运硬币",
+   "toIdentity": "items:幸运硬币",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess:chess_item_4_05_e_b",
+   "to": "items:act1autochess:chess_item_4_05_e_a",
+   "fromIdentity": "items:浓缩嗅盐",
+   "toIdentity": "items:浓缩嗅盐",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess:chess_item_4_06_e_b",
+   "to": "items:act1autochess:chess_item_4_06_e_a",
+   "fromIdentity": "items:护盾无人机",
+   "toIdentity": "items:护盾无人机",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess:chess_item_4_07_e_b",
+   "to": "items:act1autochess:chess_item_4_07_e_a",
+   "fromIdentity": "items:双模机械臂",
+   "toIdentity": "items:双模机械臂",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess:chess_item_4_08_e_b",
+   "to": "items:act1autochess:chess_item_4_08_e_a",
+   "fromIdentity": "items:M3茧甲",
+   "toIdentity": "items:M3茧甲",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess:chess_item_5_01_e_b",
+   "to": "items:act1autochess:chess_item_5_01_e_a",
+   "fromIdentity": "items:拟态物质",
+   "toIdentity": "items:拟态物质",
+   "copies": 100
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess:chess_item_5_02_e_b",
+   "to": "items:act1autochess:chess_item_5_02_e_a",
+   "fromIdentity": "items:博士投影",
+   "toIdentity": "items:博士投影",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess:chess_item_5_03_e_b",
+   "to": "items:act1autochess:chess_item_5_03_e_a",
+   "fromIdentity": "items:寻呼模块",
+   "toIdentity": "items:寻呼模块",
+   "copies": 100
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess:chess_item_5_04_e_b",
+   "to": "items:act1autochess:chess_item_5_04_e_a",
+   "fromIdentity": "items:信标",
+   "toIdentity": "items:信标",
+   "copies": 100
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess:chess_item_6_01_e_b",
+   "to": "items:act1autochess:chess_item_6_01_e_a",
+   "fromIdentity": "items:铳骑之威",
+   "toIdentity": "items:铳骑之威",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess:chess_item_6_02_e_b",
+   "to": "items:act1autochess:chess_item_6_02_e_a",
+   "fromIdentity": "items:天师古鼎",
+   "toIdentity": "items:天师古鼎",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess:chess_item_6_03_e_b",
+   "to": "items:act1autochess:chess_item_6_03_e_a",
+   "fromIdentity": "items:海沟实验体",
+   "toIdentity": "items:海沟实验体",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess:chess_item_6_04_e_b",
+   "to": "items:act1autochess:chess_item_6_04_e_a",
+   "fromIdentity": "items:蒸汽之心",
+   "toIdentity": "items:蒸汽之心",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess:chess_item_6_05_e_b",
+   "to": "items:act1autochess:chess_item_6_05_e_a",
+   "fromIdentity": "items:耶拉冈德之泪",
+   "toIdentity": "items:耶拉冈德之泪",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess:chess_item_6_06_e_b",
+   "to": "items:act1autochess:chess_item_6_06_e_a",
+   "fromIdentity": "items:黄沙罗盘",
+   "toIdentity": "items:黄沙罗盘",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess:chess_item_6_07_e_b",
+   "to": "items:act1autochess:chess_item_6_07_e_a",
+   "fromIdentity": "items:人事部文档",
+   "toIdentity": "items:人事部文档",
+   "copies": 100
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess:chess_item_6_08_e_b",
+   "to": "items:act1autochess:chess_item_6_08_e_a",
+   "fromIdentity": "items:突变细胞",
+   "toIdentity": "items:突变细胞",
+   "copies": 100
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess:chess_item_6_09_e_b",
+   "to": "items:act1autochess:chess_item_6_09_e_a",
+   "fromIdentity": "items:变形同构体",
+   "toIdentity": "items:变形同构体",
+   "copies": 100
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act1autochess:chess_item_6_10_e_b",
+   "to": "items:act1autochess:chess_item_6_10_e_a",
+   "fromIdentity": "items:商业包装方案",
+   "toIdentity": "items:商业包装方案",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess-v2_1:chess_item_1_01_e_b",
+   "to": "items:act2autochess-v2_1:chess_item_1_01_e_a",
+   "fromIdentity": "items:维式重锤",
+   "toIdentity": "items:维式重锤",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess-v2_1:chess_item_1_02_e_b",
+   "to": "items:act2autochess-v2_1:chess_item_1_02_e_a",
+   "fromIdentity": "items:坚守盾牌",
+   "toIdentity": "items:坚守盾牌",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess-v2_1:chess_item_1_03_e_b",
+   "to": "items:act2autochess-v2_1:chess_item_1_03_e_a",
+   "fromIdentity": "items:盟约之币",
+   "toIdentity": "items:盟约之币",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess-v2_1:chess_item_1_04_e_b",
+   "to": "items:act2autochess-v2_1:chess_item_1_04_e_a",
+   "fromIdentity": "items:随身身份牌",
+   "toIdentity": "items:随身身份牌",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess-v2_1:chess_item_1_05_e_b",
+   "to": "items:act2autochess-v2_1:chess_item_1_05_e_a",
+   "fromIdentity": "items:源石溶剂",
+   "toIdentity": "items:源石溶剂",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess-v2_1:chess_item_2_01_e_b",
+   "to": "items:act2autochess-v2_1:chess_item_2_01_e_a",
+   "fromIdentity": "items:不屈弹射器",
+   "toIdentity": "items:不屈弹射器",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess-v2_1:chess_item_2_02_e_b",
+   "to": "items:act2autochess-v2_1:chess_item_2_02_e_a",
+   "fromIdentity": "items:紧急调度券",
+   "toIdentity": "items:紧急调度券",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess-v2_1:chess_item_2_03_e_b",
+   "to": "items:act2autochess-v2_1:chess_item_2_03_e_a",
+   "fromIdentity": "items:战栗维式重锤",
+   "toIdentity": "items:战栗维式重锤",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess-v2_1:chess_item_2_04_e_b",
+   "to": "items:act2autochess-v2_1:chess_item_2_04_e_a",
+   "fromIdentity": "items:萨尔贡浓茶",
+   "toIdentity": "items:萨尔贡浓茶",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess-v2_1:chess_item_2_05_e_b",
+   "to": "items:act2autochess-v2_1:chess_item_2_05_e_a",
+   "fromIdentity": "items:精打细算玩偶",
+   "toIdentity": "items:精打细算玩偶",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess-v2_1:chess_item_2_06_e_b",
+   "to": "items:act2autochess-v2_1:chess_item_2_06_e_a",
+   "fromIdentity": "items:简易通讯机",
+   "toIdentity": "items:简易通讯机",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess-v2_1:chess_item_2_07_e_b",
+   "to": "items:act2autochess-v2_1:chess_item_2_07_e_a",
+   "fromIdentity": "items:见钱眼开玩偶",
+   "toIdentity": "items:见钱眼开玩偶",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess-v2_1:chess_item_3_01_e_b",
+   "to": "items:act2autochess-v2_1:chess_item_3_01_e_a",
+   "fromIdentity": "items:叙拉古正装",
+   "toIdentity": "items:叙拉古正装",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess-v2_1:chess_item_3_02_e_b",
+   "to": "items:act2autochess-v2_1:chess_item_3_02_e_a",
+   "fromIdentity": "items:精准狙击镜",
+   "toIdentity": "items:精准狙击镜",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess-v2_1:chess_item_3_03_e_b",
+   "to": "items:act2autochess-v2_1:chess_item_3_03_e_a",
+   "fromIdentity": "items:激光发射器",
+   "toIdentity": "items:激光发射器",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess-v2_1:chess_item_3_04_e_b",
+   "to": "items:act2autochess-v2_1:chess_item_3_04_e_a",
+   "fromIdentity": "items:炎国短刀",
+   "toIdentity": "items:炎国短刀",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess-v2_1:chess_item_3_05_e_b",
+   "to": "items:act2autochess-v2_1:chess_item_3_05_e_a",
+   "fromIdentity": "items:迅捷作战粮",
+   "toIdentity": "items:迅捷作战粮",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess-v2_1:chess_item_3_06_e_b",
+   "to": "items:act2autochess-v2_1:chess_item_3_06_e_a",
+   "fromIdentity": "items:歌利亚头盔",
+   "toIdentity": "items:歌利亚头盔",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess-v2_1:chess_item_3_07_e_b",
+   "to": "items:act2autochess-v2_1:chess_item_3_07_e_a",
+   "fromIdentity": "items:阿戈尔重刃",
+   "toIdentity": "items:阿戈尔重刃",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess-v2_1:chess_item_3_08_e_b",
+   "to": "items:act2autochess-v2_1:chess_item_3_08_e_a",
+   "fromIdentity": "items:奥术法阵",
+   "toIdentity": "items:奥术法阵",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess-v2_1:chess_item_3_09_e_b",
+   "to": "items:act2autochess-v2_1:chess_item_3_09_e_a",
+   "fromIdentity": "items:坚固维式重锤",
+   "toIdentity": "items:坚固维式重锤",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess-v2_1:chess_item_3_10_e_b",
+   "to": "items:act2autochess-v2_1:chess_item_3_10_e_a",
+   "fromIdentity": "items:加速维式重锤",
+   "toIdentity": "items:加速维式重锤",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess-v2_1:chess_item_3_11_e_b",
+   "to": "items:act2autochess-v2_1:chess_item_3_11_e_a",
+   "fromIdentity": "items:突袭手雷",
+   "toIdentity": "items:突袭手雷",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess-v2_1:chess_item_3_12_e_b",
+   "to": "items:act2autochess-v2_1:chess_item_3_12_e_a",
+   "fromIdentity": "items:骑士储蓄罐",
+   "toIdentity": "items:骑士储蓄罐",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess-v2_1:chess_item_4_01_e_b",
+   "to": "items:act2autochess-v2_1:chess_item_4_01_e_a",
+   "fromIdentity": "items:寻呼模块",
+   "toIdentity": "items:寻呼模块",
+   "copies": 100
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess-v2_1:chess_item_4_02_e_b",
+   "to": "items:act2autochess-v2_1:chess_item_4_02_e_a",
+   "fromIdentity": "items:蜂鸣器",
+   "toIdentity": "items:蜂鸣器",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess-v2_1:chess_item_4_03_e_b",
+   "to": "items:act2autochess-v2_1:chess_item_4_03_e_a",
+   "fromIdentity": "items:有限加速器",
+   "toIdentity": "items:有限加速器",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess-v2_1:chess_item_4_04_e_b",
+   "to": "items:act2autochess-v2_1:chess_item_4_04_e_a",
+   "fromIdentity": "items:伪装服",
+   "toIdentity": "items:伪装服",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess-v2_1:chess_item_4_05_e_b",
+   "to": "items:act2autochess-v2_1:chess_item_4_05_e_a",
+   "fromIdentity": "items:防暴盾",
+   "toIdentity": "items:防暴盾",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess-v2_1:chess_item_4_06_e_b",
+   "to": "items:act2autochess-v2_1:chess_item_4_06_e_a",
+   "fromIdentity": "items:休眠子裔",
+   "toIdentity": "items:休眠子裔",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess-v2_1:chess_item_4_07_e_b",
+   "to": "items:act2autochess-v2_1:chess_item_4_07_e_a",
+   "fromIdentity": "items:卡西米尔竞技旗",
+   "toIdentity": "items:卡西米尔竞技旗",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess-v2_1:chess_item_4_08_e_b",
+   "to": "items:act2autochess-v2_1:chess_item_4_08_e_a",
+   "fromIdentity": "items:拉特兰桥夹",
+   "toIdentity": "items:拉特兰桥夹",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess-v2_1:chess_item_4_09_e_b",
+   "to": "items:act2autochess-v2_1:chess_item_4_09_e_a",
+   "fromIdentity": "items:灼燃维式重锤",
+   "toIdentity": "items:灼燃维式重锤",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess-v2_1:chess_item_4_10_e_b",
+   "to": "items:act2autochess-v2_1:chess_item_4_10_e_a",
+   "fromIdentity": "items:浓缩嗅盐",
+   "toIdentity": "items:浓缩嗅盐",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess-v2_1:chess_item_4_11_e_b",
+   "to": "items:act2autochess-v2_1:chess_item_4_11_e_a",
+   "fromIdentity": "items:护盾无人机",
+   "toIdentity": "items:护盾无人机",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess-v2_1:chess_item_4_12_e_b",
+   "to": "items:act2autochess-v2_1:chess_item_4_12_e_a",
+   "fromIdentity": "items:M3茧甲",
+   "toIdentity": "items:M3茧甲",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess-v2_1:chess_item_5_01_e_b",
+   "to": "items:act2autochess-v2_1:chess_item_5_01_e_a",
+   "fromIdentity": "items:催泪瓦斯",
+   "toIdentity": "items:催泪瓦斯",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess-v2_1:chess_item_5_02_e_b",
+   "to": "items:act2autochess-v2_1:chess_item_5_02_e_a",
+   "fromIdentity": "items:谢拉格不融冰",
+   "toIdentity": "items:谢拉格不融冰",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess-v2_1:chess_item_5_03_e_b",
+   "to": "items:act2autochess-v2_1:chess_item_5_03_e_a",
+   "fromIdentity": "items:双模机械臂",
+   "toIdentity": "items:双模机械臂",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess-v2_1:chess_item_5_04_e_b",
+   "to": "items:act2autochess-v2_1:chess_item_5_04_e_a",
+   "fromIdentity": "items:信标",
+   "toIdentity": "items:信标",
+   "copies": 100
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess-v2_1:chess_item_5_05_e_b",
+   "to": "items:act2autochess-v2_1:chess_item_5_05_e_a",
+   "fromIdentity": "items:拟态物质",
+   "toIdentity": "items:拟态物质",
+   "copies": 100
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess-v2_1:chess_item_5_06_e_b",
+   "to": "items:act2autochess-v2_1:chess_item_5_06_e_a",
+   "fromIdentity": "items:博士投影",
+   "toIdentity": "items:博士投影",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess-v2_1:chess_item_5_07_e_b",
+   "to": "items:act2autochess-v2_1:chess_item_5_07_e_a",
+   "fromIdentity": "items:商业包装方案",
+   "toIdentity": "items:商业包装方案",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess-v2_1:chess_item_5_08_e_b",
+   "to": "items:act2autochess-v2_1:chess_item_5_08_e_a",
+   "fromIdentity": "items:突变细胞",
+   "toIdentity": "items:突变细胞",
+   "copies": 100
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess-v2_1:chess_item_5_09_e_b",
+   "to": "items:act2autochess-v2_1:chess_item_5_09_e_a",
+   "fromIdentity": "items:天马之盔",
+   "toIdentity": "items:天马之盔",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess-v2_1:chess_item_6_01_e_b",
+   "to": "items:act2autochess-v2_1:chess_item_6_01_e_a",
+   "fromIdentity": "items:天马之枪",
+   "toIdentity": "items:天马之枪",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess-v2_1:chess_item_6_02_e_b",
+   "to": "items:act2autochess-v2_1:chess_item_6_02_e_a",
+   "fromIdentity": "items:铳骑之威",
+   "toIdentity": "items:铳骑之威",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess-v2_1:chess_item_6_03_e_b",
+   "to": "items:act2autochess-v2_1:chess_item_6_03_e_a",
+   "fromIdentity": "items:天师古鼎",
+   "toIdentity": "items:天师古鼎",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess-v2_1:chess_item_6_04_e_b",
+   "to": "items:act2autochess-v2_1:chess_item_6_04_e_a",
+   "fromIdentity": "items:海沟实验体",
+   "toIdentity": "items:海沟实验体",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess-v2_1:chess_item_6_05_e_b",
+   "to": "items:act2autochess-v2_1:chess_item_6_05_e_a",
+   "fromIdentity": "items:蒸汽之心",
+   "toIdentity": "items:蒸汽之心",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess-v2_1:chess_item_6_06_e_b",
+   "to": "items:act2autochess-v2_1:chess_item_6_06_e_a",
+   "fromIdentity": "items:耶拉冈德之泪",
+   "toIdentity": "items:耶拉冈德之泪",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess-v2_1:chess_item_6_07_e_b",
+   "to": "items:act2autochess-v2_1:chess_item_6_07_e_a",
+   "fromIdentity": "items:黄沙罗盘",
+   "toIdentity": "items:黄沙罗盘",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess-v2_1:chess_item_6_08_e_b",
+   "to": "items:act2autochess-v2_1:chess_item_6_08_e_a",
+   "fromIdentity": "items:人事部文档",
+   "toIdentity": "items:人事部文档",
+   "copies": 100
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess-v2_1:chess_item_6_09_e_b",
+   "to": "items:act2autochess-v2_1:chess_item_6_09_e_a",
+   "fromIdentity": "items:变形同构体",
+   "toIdentity": "items:变形同构体",
+   "copies": 100
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess-v2_1:chess_item_6_10_e_b",
+   "to": "items:act2autochess-v2_1:chess_item_6_10_e_a",
+   "fromIdentity": "items:骑士戒律",
+   "toIdentity": "items:骑士戒律",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess-v2_1:chess_item_6_11_e_b",
+   "to": "items:act2autochess-v2_1:chess_item_6_11_e_a",
+   "fromIdentity": "items:家族徽章",
+   "toIdentity": "items:家族徽章",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess:chess_item_1_01_e_b",
+   "to": "items:act2autochess:chess_item_1_01_e_a",
+   "fromIdentity": "items:维式重锤",
+   "toIdentity": "items:维式重锤",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess:chess_item_1_02_e_b",
+   "to": "items:act2autochess:chess_item_1_02_e_a",
+   "fromIdentity": "items:坚守盾牌",
+   "toIdentity": "items:坚守盾牌",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess:chess_item_1_03_e_b",
+   "to": "items:act2autochess:chess_item_1_03_e_a",
+   "fromIdentity": "items:盟约之币",
+   "toIdentity": "items:盟约之币",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess:chess_item_1_04_e_b",
+   "to": "items:act2autochess:chess_item_1_04_e_a",
+   "fromIdentity": "items:随身身份牌",
+   "toIdentity": "items:随身身份牌",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess:chess_item_1_05_e_b",
+   "to": "items:act2autochess:chess_item_1_05_e_a",
+   "fromIdentity": "items:源石溶剂",
+   "toIdentity": "items:源石溶剂",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess:chess_item_2_01_e_b",
+   "to": "items:act2autochess:chess_item_2_01_e_a",
+   "fromIdentity": "items:不屈弹射器",
+   "toIdentity": "items:不屈弹射器",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess:chess_item_2_02_e_b",
+   "to": "items:act2autochess:chess_item_2_02_e_a",
+   "fromIdentity": "items:紧急调度券",
+   "toIdentity": "items:紧急调度券",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess:chess_item_2_03_e_b",
+   "to": "items:act2autochess:chess_item_2_03_e_a",
+   "fromIdentity": "items:战栗维式重锤",
+   "toIdentity": "items:战栗维式重锤",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess:chess_item_2_04_e_b",
+   "to": "items:act2autochess:chess_item_2_04_e_a",
+   "fromIdentity": "items:萨尔贡浓茶",
+   "toIdentity": "items:萨尔贡浓茶",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess:chess_item_2_05_e_b",
+   "to": "items:act2autochess:chess_item_2_05_e_a",
+   "fromIdentity": "items:精打细算玩偶",
+   "toIdentity": "items:精打细算玩偶",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess:chess_item_2_06_e_b",
+   "to": "items:act2autochess:chess_item_2_06_e_a",
+   "fromIdentity": "items:简易通讯机",
+   "toIdentity": "items:简易通讯机",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess:chess_item_2_07_e_b",
+   "to": "items:act2autochess:chess_item_2_07_e_a",
+   "fromIdentity": "items:见钱眼开玩偶",
+   "toIdentity": "items:见钱眼开玩偶",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess:chess_item_3_01_e_b",
+   "to": "items:act2autochess:chess_item_3_01_e_a",
+   "fromIdentity": "items:叙拉古正装",
+   "toIdentity": "items:叙拉古正装",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess:chess_item_3_02_e_b",
+   "to": "items:act2autochess:chess_item_3_02_e_a",
+   "fromIdentity": "items:精准狙击镜",
+   "toIdentity": "items:精准狙击镜",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess:chess_item_3_03_e_b",
+   "to": "items:act2autochess:chess_item_3_03_e_a",
+   "fromIdentity": "items:激光发射器",
+   "toIdentity": "items:激光发射器",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess:chess_item_3_04_e_b",
+   "to": "items:act2autochess:chess_item_3_04_e_a",
+   "fromIdentity": "items:炎国短刀",
+   "toIdentity": "items:炎国短刀",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess:chess_item_3_05_e_b",
+   "to": "items:act2autochess:chess_item_3_05_e_a",
+   "fromIdentity": "items:迅捷作战粮",
+   "toIdentity": "items:迅捷作战粮",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess:chess_item_3_06_e_b",
+   "to": "items:act2autochess:chess_item_3_06_e_a",
+   "fromIdentity": "items:歌利亚头盔",
+   "toIdentity": "items:歌利亚头盔",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess:chess_item_3_07_e_b",
+   "to": "items:act2autochess:chess_item_3_07_e_a",
+   "fromIdentity": "items:阿戈尔重刃",
+   "toIdentity": "items:阿戈尔重刃",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess:chess_item_3_08_e_b",
+   "to": "items:act2autochess:chess_item_3_08_e_a",
+   "fromIdentity": "items:奥术法阵",
+   "toIdentity": "items:奥术法阵",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess:chess_item_3_09_e_b",
+   "to": "items:act2autochess:chess_item_3_09_e_a",
+   "fromIdentity": "items:坚固维式重锤",
+   "toIdentity": "items:坚固维式重锤",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess:chess_item_3_10_e_b",
+   "to": "items:act2autochess:chess_item_3_10_e_a",
+   "fromIdentity": "items:加速维式重锤",
+   "toIdentity": "items:加速维式重锤",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess:chess_item_3_11_e_b",
+   "to": "items:act2autochess:chess_item_3_11_e_a",
+   "fromIdentity": "items:突袭手雷",
+   "toIdentity": "items:突袭手雷",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess:chess_item_3_12_e_b",
+   "to": "items:act2autochess:chess_item_3_12_e_a",
+   "fromIdentity": "items:骑士储蓄罐",
+   "toIdentity": "items:骑士储蓄罐",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess:chess_item_4_01_e_b",
+   "to": "items:act2autochess:chess_item_4_01_e_a",
+   "fromIdentity": "items:寻呼模块",
+   "toIdentity": "items:寻呼模块",
+   "copies": 100
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess:chess_item_4_02_e_b",
+   "to": "items:act2autochess:chess_item_4_02_e_a",
+   "fromIdentity": "items:蜂鸣器",
+   "toIdentity": "items:蜂鸣器",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess:chess_item_4_03_e_b",
+   "to": "items:act2autochess:chess_item_4_03_e_a",
+   "fromIdentity": "items:有限加速器",
+   "toIdentity": "items:有限加速器",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess:chess_item_4_04_e_b",
+   "to": "items:act2autochess:chess_item_4_04_e_a",
+   "fromIdentity": "items:伪装服",
+   "toIdentity": "items:伪装服",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess:chess_item_4_05_e_b",
+   "to": "items:act2autochess:chess_item_4_05_e_a",
+   "fromIdentity": "items:防暴盾",
+   "toIdentity": "items:防暴盾",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess:chess_item_4_06_e_b",
+   "to": "items:act2autochess:chess_item_4_06_e_a",
+   "fromIdentity": "items:休眠子裔",
+   "toIdentity": "items:休眠子裔",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess:chess_item_4_07_e_b",
+   "to": "items:act2autochess:chess_item_4_07_e_a",
+   "fromIdentity": "items:卡西米尔竞技旗",
+   "toIdentity": "items:卡西米尔竞技旗",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess:chess_item_4_08_e_b",
+   "to": "items:act2autochess:chess_item_4_08_e_a",
+   "fromIdentity": "items:拉特兰桥夹",
+   "toIdentity": "items:拉特兰桥夹",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess:chess_item_4_09_e_b",
+   "to": "items:act2autochess:chess_item_4_09_e_a",
+   "fromIdentity": "items:灼燃维式重锤",
+   "toIdentity": "items:灼燃维式重锤",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess:chess_item_4_10_e_b",
+   "to": "items:act2autochess:chess_item_4_10_e_a",
+   "fromIdentity": "items:浓缩嗅盐",
+   "toIdentity": "items:浓缩嗅盐",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess:chess_item_4_11_e_b",
+   "to": "items:act2autochess:chess_item_4_11_e_a",
+   "fromIdentity": "items:护盾无人机",
+   "toIdentity": "items:护盾无人机",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess:chess_item_4_12_e_b",
+   "to": "items:act2autochess:chess_item_4_12_e_a",
+   "fromIdentity": "items:M3茧甲",
+   "toIdentity": "items:M3茧甲",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess:chess_item_5_01_e_b",
+   "to": "items:act2autochess:chess_item_5_01_e_a",
+   "fromIdentity": "items:催泪瓦斯",
+   "toIdentity": "items:催泪瓦斯",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess:chess_item_5_02_e_b",
+   "to": "items:act2autochess:chess_item_5_02_e_a",
+   "fromIdentity": "items:谢拉格不融冰",
+   "toIdentity": "items:谢拉格不融冰",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess:chess_item_5_03_e_b",
+   "to": "items:act2autochess:chess_item_5_03_e_a",
+   "fromIdentity": "items:双模机械臂",
+   "toIdentity": "items:双模机械臂",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess:chess_item_5_04_e_b",
+   "to": "items:act2autochess:chess_item_5_04_e_a",
+   "fromIdentity": "items:信标",
+   "toIdentity": "items:信标",
+   "copies": 100
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess:chess_item_5_05_e_b",
+   "to": "items:act2autochess:chess_item_5_05_e_a",
+   "fromIdentity": "items:拟态物质",
+   "toIdentity": "items:拟态物质",
+   "copies": 100
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess:chess_item_5_06_e_b",
+   "to": "items:act2autochess:chess_item_5_06_e_a",
+   "fromIdentity": "items:博士投影",
+   "toIdentity": "items:博士投影",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess:chess_item_5_07_e_b",
+   "to": "items:act2autochess:chess_item_5_07_e_a",
+   "fromIdentity": "items:商业包装方案",
+   "toIdentity": "items:商业包装方案",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess:chess_item_5_08_e_b",
+   "to": "items:act2autochess:chess_item_5_08_e_a",
+   "fromIdentity": "items:突变细胞",
+   "toIdentity": "items:突变细胞",
+   "copies": 100
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess:chess_item_5_09_e_b",
+   "to": "items:act2autochess:chess_item_5_09_e_a",
+   "fromIdentity": "items:天马之盔",
+   "toIdentity": "items:天马之盔",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess:chess_item_6_01_e_b",
+   "to": "items:act2autochess:chess_item_6_01_e_a",
+   "fromIdentity": "items:天马之枪",
+   "toIdentity": "items:天马之枪",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess:chess_item_6_02_e_b",
+   "to": "items:act2autochess:chess_item_6_02_e_a",
+   "fromIdentity": "items:铳骑之威",
+   "toIdentity": "items:铳骑之威",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess:chess_item_6_03_e_b",
+   "to": "items:act2autochess:chess_item_6_03_e_a",
+   "fromIdentity": "items:天师古鼎",
+   "toIdentity": "items:天师古鼎",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess:chess_item_6_04_e_b",
+   "to": "items:act2autochess:chess_item_6_04_e_a",
+   "fromIdentity": "items:海沟实验体",
+   "toIdentity": "items:海沟实验体",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess:chess_item_6_05_e_b",
+   "to": "items:act2autochess:chess_item_6_05_e_a",
+   "fromIdentity": "items:蒸汽之心",
+   "toIdentity": "items:蒸汽之心",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess:chess_item_6_06_e_b",
+   "to": "items:act2autochess:chess_item_6_06_e_a",
+   "fromIdentity": "items:耶拉冈德之泪",
+   "toIdentity": "items:耶拉冈德之泪",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess:chess_item_6_07_e_b",
+   "to": "items:act2autochess:chess_item_6_07_e_a",
+   "fromIdentity": "items:黄沙罗盘",
+   "toIdentity": "items:黄沙罗盘",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess:chess_item_6_08_e_b",
+   "to": "items:act2autochess:chess_item_6_08_e_a",
+   "fromIdentity": "items:人事部文档",
+   "toIdentity": "items:人事部文档",
+   "copies": 100
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess:chess_item_6_09_e_b",
+   "to": "items:act2autochess:chess_item_6_09_e_a",
+   "fromIdentity": "items:变形同构体",
+   "toIdentity": "items:变形同构体",
+   "copies": 100
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess:chess_item_6_10_e_b",
+   "to": "items:act2autochess:chess_item_6_10_e_a",
+   "fromIdentity": "items:骑士戒律",
+   "toIdentity": "items:骑士戒律",
+   "copies": 2
+  },
+  {
+   "kind": "golden",
+   "type": "items",
+   "from": "items:act2autochess:chess_item_6_11_e_b",
+   "to": "items:act2autochess:chess_item_6_11_e_a",
+   "fromIdentity": "items:家族徽章",
+   "toIdentity": "items:家族徽章",
+   "copies": 2
+  }
+ ]
+}

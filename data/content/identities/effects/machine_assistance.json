@@ -1,0 +1,56 @@
+{
+ "type": "effects",
+ "key": "机械援助",
+ "canonicalId": "machine_assistance",
+ "displayName": "机械援助",
+ "enName": "Machine Assistance",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "machine_assistance",
+   "mechanismHash": "859c025405789516f964078ef2c88973f51ec760107bae26565ca55010250164",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_43",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_43",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_43",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_43",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bands",
+  "key": "森蚺",
+  "canonicalId": "eunectes"
+ }
+}

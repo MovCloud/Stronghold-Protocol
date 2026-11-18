@@ -1,0 +1,22 @@
+{
+ "type": "effects",
+ "key": "九流之缘",
+ "canonicalId": "streetwise_ties",
+ "displayName": "九流之缘",
+ "enName": "Streetwise Ties",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "aceffect_band_56",
+   "home": "effects",
+   "name": "九流之缘"
+  },
+  "act2autochess": {
+   "officialId": "aceffect_band_56",
+   "home": "effects",
+   "name": "九流之缘"
+  }
+ }
+}

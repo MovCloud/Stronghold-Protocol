@@ -1,0 +1,35 @@
+{
+ "type": "bands",
+ "key": "贾维",
+ "canonicalId": "chiave",
+ "displayName": "贾维",
+ "enName": "Chiave",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "chiave",
+   "mechanismHash": "c8c44c7918b94539a51c7ab90b7cfbbbbd5f28aa3a2b60f92891e40fa5aa56f5",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_chiave",
+     "version": "act2autochess-v2_1",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_chiave",
+     "version": "act2autochess",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

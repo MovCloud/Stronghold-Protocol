@@ -1,0 +1,22 @@
+{
+ "type": "chess",
+ "key": "char_304_zebra",
+ "canonicalId": "heavyrain",
+ "displayName": "暴雨",
+ "enName": "Heavyrain",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_char_2_08_a",
+   "home": "chess",
+   "name": "暴雨"
+  },
+  "act1autochess": {
+   "officialId": "chess_char_2_08_a",
+   "home": "chess",
+   "name": "暴雨"
+  }
+ }
+}

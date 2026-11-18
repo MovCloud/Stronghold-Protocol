@@ -1,0 +1,54 @@
+{
+ "type": "effects",
+ "key": "幸运硬币",
+ "canonicalId": "lucky_coin",
+ "displayName": "幸运硬币",
+ "enName": "Lucky Coin",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "lucky_coin",
+   "mechanismHash": "e91971dd756478e3a843c91d7fdd7ca4d4622cd1d5b3517e6cfd9af19523c497",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "eff_acarm066",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acgarm066",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acarm066",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acgarm066",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "items",
+  "key": "幸运硬币",
+  "canonicalId": "lucky_coin"
+ }
+}

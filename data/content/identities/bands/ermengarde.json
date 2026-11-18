@@ -1,0 +1,51 @@
+{
+ "type": "bands",
+ "key": "埃芒加德",
+ "canonicalId": "ermengarde",
+ "displayName": "埃芒加德",
+ "enName": "Ermengarde",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "ermengarde",
+   "mechanismHash": "3ec3354adb64e53ac9f7a4f274686e27f099c8a4b47171f58b39f98dad7594b0",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_ermengard",
+     "version": "act1autochess-v1_1",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_ermengard",
+     "version": "act1autochess",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_ermengard",
+     "version": "act2autochess-v2_1",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_ermengard",
+     "version": "act2autochess",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "type": "bands",
+ "key": "娜仁图亚",
+ "canonicalId": "narantuya",
+ "displayName": "娜仁图亚",
+ "enName": "Narantuya",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "narantuya",
+   "mechanismHash": "6716cbb5481bd5a0084bc1693aaaba7490fcb74aee141cec47ce9a19094c75ed",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_narant",
+     "version": "act2autochess-v2_1",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_narant",
+     "version": "act2autochess",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

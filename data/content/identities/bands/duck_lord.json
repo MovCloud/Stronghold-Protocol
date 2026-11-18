@@ -1,0 +1,43 @@
+{
+ "type": "bands",
+ "key": "鸭爵",
+ "canonicalId": "duck_lord",
+ "displayName": "鸭爵",
+ "enName": "Duck Lord",
+ "pendingName": false,
+ "versions": [
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "duck_lord",
+   "mechanismHash": "f174b577a7a78cdb436ab00eb9010da2a35c7917b3d3426e902624c75872dc54",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_ducklord",
+     "version": "act1autochess",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_ducklord",
+     "version": "act2autochess-v2_1",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_ducklord",
+     "version": "act2autochess",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

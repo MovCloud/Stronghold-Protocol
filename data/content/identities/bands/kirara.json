@@ -1,0 +1,51 @@
+{
+ "type": "bands",
+ "key": "绮良",
+ "canonicalId": "kirara",
+ "displayName": "绮良",
+ "enName": "Kirara",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "kirara",
+   "mechanismHash": "40d08eb5b5ab33128a4f6876ba23f5e58e8a349e8d938ae97d3898f274cf1256",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_kirara",
+     "version": "act1autochess-v1_1",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_kirara",
+     "version": "act1autochess",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_kirara",
+     "version": "act2autochess-v2_1",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_kirara",
+     "version": "act2autochess",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

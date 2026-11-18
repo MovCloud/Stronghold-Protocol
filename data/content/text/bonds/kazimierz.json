@@ -1,0 +1,22 @@
+{
+ "type": "bonds",
+ "key": "卡西米尔",
+ "canonicalId": "kazimierz",
+ "displayName": "卡西米尔",
+ "enName": "Kazimierz",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "kazimierzShip",
+   "home": "bonds",
+   "name": "卡西米尔"
+  },
+  "act2autochess": {
+   "officialId": "kazimierzShip",
+   "home": "bonds",
+   "name": "卡西米尔"
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "征召",
+ "canonicalId": "draft",
+ "displayName": "征召",
+ "enName": "Draft",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "allybuff_select_14",
+   "home": "effects",
+   "name": "征召"
+  },
+  "act1autochess": {
+   "officialId": "allybuff_select_14",
+   "home": "effects",
+   "name": "征召"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "allybuff_select_14",
+   "home": "effects",
+   "name": "征召"
+  },
+  "act2autochess": {
+   "officialId": "allybuff_select_14",
+   "home": "effects",
+   "name": "征召"
+  }
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "type": "bands",
+ "key": "森蚺",
+ "canonicalId": "eunectes",
+ "displayName": "森蚺",
+ "enName": "Eunectes",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "eunectes",
+   "mechanismHash": "c083c635a2caf4689da329cee10a7439d2540b8734fde89436f5676a31f2eeae",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_zumama",
+     "version": "act1autochess-v1_1",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_zumama",
+     "version": "act1autochess",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

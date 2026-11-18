@@ -1,0 +1,32 @@
+{
+ "type": "tokens",
+ "key": "夜灯",
+ "canonicalId": "night_banisher",
+ "displayName": "夜灯",
+ "enName": "Night Banisher",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "token_10029_slent2_protrb",
+   "home": "tokens",
+   "name": "夜灯"
+  },
+  "act1autochess": {
+   "officialId": "token_10029_slent2_protrb",
+   "home": "tokens",
+   "name": "夜灯"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "token_10029_slent2_protrb",
+   "home": "backups.tokens",
+   "name": "夜灯"
+  },
+  "act2autochess": {
+   "officialId": "token_10029_slent2_protrb",
+   "home": "backups.tokens",
+   "name": "夜灯"
+  }
+ }
+}

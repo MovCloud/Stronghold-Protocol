@@ -1,0 +1,32 @@
+{
+ "type": "chess",
+ "key": "char_4026_vulpis",
+ "canonicalId": "vulpisfoglia",
+ "displayName": "忍冬",
+ "enName": "Vulpisfoglia",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_char_4_10_a",
+   "home": "chess",
+   "name": "忍冬"
+  },
+  "act1autochess": {
+   "officialId": "chess_char_4_10_a",
+   "home": "chess",
+   "name": "忍冬"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_3_18_a",
+   "home": "chess",
+   "name": "忍冬"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_3_18_a",
+   "home": "chess",
+   "name": "忍冬"
+  }
+ }
+}

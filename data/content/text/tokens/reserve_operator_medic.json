@@ -1,0 +1,22 @@
+{
+ "type": "tokens",
+ "key": "预备干员-医疗",
+ "canonicalId": "reserve_operator_medic",
+ "displayName": "预备干员-医疗",
+ "enName": "Reserve Operator - Medic",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "char_605_cmedic",
+   "home": "tokens",
+   "name": "预备干员-医疗"
+  },
+  "act2autochess": {
+   "officialId": "char_605_cmedic",
+   "home": "tokens",
+   "name": "预备干员-医疗"
+  }
+ }
+}

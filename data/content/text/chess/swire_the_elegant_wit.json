@@ -1,0 +1,32 @@
+{
+ "type": "chess",
+ "key": "char_1033_swire2",
+ "canonicalId": "swire_the_elegant_wit",
+ "displayName": "琳琅诗怀雅",
+ "enName": "Swire the Elegant Wit",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_char_3_04_a",
+   "home": "chess",
+   "name": "琳琅诗怀雅"
+  },
+  "act1autochess": {
+   "officialId": "chess_char_3_04_a",
+   "home": "chess",
+   "name": "琳琅诗怀雅"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_3_04_a",
+   "home": "chess",
+   "name": "琳琅诗怀雅"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_3_04_a",
+   "home": "chess",
+   "name": "琳琅诗怀雅"
+  }
+ }
+}

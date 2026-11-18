@@ -1,0 +1,32 @@
+{
+ "type": "chess",
+ "key": "char_616_pithst",
+ "canonicalId": "alliance_supportive_operator",
+ "displayName": "盟约·辅助干员",
+ "enName": "Alliance/Supportive Operator",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_char_1_15_a",
+   "home": "chess",
+   "name": "盟约·辅助干员"
+  },
+  "act1autochess": {
+   "officialId": "chess_char_1_15_a",
+   "home": "chess",
+   "name": "盟约·辅助干员"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_1_15_a",
+   "home": "chess",
+   "name": "盟约·辅助干员"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_1_15_a",
+   "home": "chess",
+   "name": "盟约·辅助干员"
+  }
+ }
+}

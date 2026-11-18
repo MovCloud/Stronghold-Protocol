@@ -1,0 +1,32 @@
+{
+ "type": "bands",
+ "key": "埃芒加德",
+ "canonicalId": "ermengarde",
+ "displayName": "埃芒加德",
+ "enName": "Ermengarde",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "band_ermengard",
+   "home": "bands",
+   "name": "埃芒加德"
+  },
+  "act1autochess": {
+   "officialId": "band_ermengard",
+   "home": "bands",
+   "name": "埃芒加德"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "band_ermengard",
+   "home": "bands",
+   "name": "埃芒加德"
+  },
+  "act2autochess": {
+   "officialId": "band_ermengard",
+   "home": "bands",
+   "name": "埃芒加德"
+  }
+ }
+}

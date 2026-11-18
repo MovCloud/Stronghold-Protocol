@@ -1,0 +1,51 @@
+{
+ "type": "bonds",
+ "key": "突袭",
+ "canonicalId": "raid",
+ "displayName": "突袭",
+ "enName": "Raid",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "raid",
+   "mechanismHash": "9da9edc8127617c355fd351d41b6fd534987a032462a26cae5bcddafb3106ee9",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "raidShip",
+     "version": "act1autochess-v1_1",
+     "home": "bonds",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "raidShip",
+     "version": "act1autochess",
+     "home": "bonds",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "raidShip",
+     "version": "act2autochess-v2_1",
+     "home": "bonds",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "raidShip",
+     "version": "act2autochess",
+     "home": "bonds",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

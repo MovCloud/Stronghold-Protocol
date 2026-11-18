@@ -1,0 +1,32 @@
+{
+ "type": "chess",
+ "key": "char_474_glady",
+ "canonicalId": "gladiia",
+ "displayName": "歌蕾蒂娅",
+ "enName": "Gladiia",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "chess_char_5_06_a",
+   "home": "chess",
+   "name": "歌蕾蒂娅"
+  },
+  "act1autochess": {
+   "officialId": "chess_char_5_06_a",
+   "home": "chess",
+   "name": "歌蕾蒂娅"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_4_12_a",
+   "home": "chess",
+   "name": "歌蕾蒂娅"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_4_12_a",
+   "home": "chess",
+   "name": "歌蕾蒂娅"
+  }
+ }
+}

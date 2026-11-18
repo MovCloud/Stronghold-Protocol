@@ -1,0 +1,22 @@
+{
+ "type": "chess",
+ "key": "char_344_beewax",
+ "canonicalId": "beeswax",
+ "displayName": "蜜蜡",
+ "enName": "Beeswax",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess-v2_1": {
+   "officialId": "chess_char_4_05_a",
+   "home": "chess",
+   "name": "蜜蜡"
+  },
+  "act2autochess": {
+   "officialId": "chess_char_4_05_a",
+   "home": "chess",
+   "name": "蜜蜡"
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "文火慢炖",
+ "canonicalId": "slow_simmer",
+ "displayName": "文火慢炖",
+ "enName": "Slow Simmer",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "aceffect_band_50",
+   "home": "effects",
+   "name": "文火慢炖"
+  },
+  "act1autochess": {
+   "officialId": "aceffect_band_50",
+   "home": "effects",
+   "name": "文火慢炖"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "aceffect_band_50",
+   "home": "effects",
+   "name": "文火慢炖"
+  },
+  "act2autochess": {
+   "officialId": "aceffect_band_50",
+   "home": "effects",
+   "name": "文火慢炖"
+  }
+ }
+}

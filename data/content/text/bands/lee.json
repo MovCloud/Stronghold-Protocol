@@ -1,0 +1,32 @@
+{
+ "type": "bands",
+ "key": "老鲤",
+ "canonicalId": "lee",
+ "displayName": "老鲤",
+ "enName": "Lee",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "band_lmlee",
+   "home": "bands",
+   "name": "老鲤"
+  },
+  "act1autochess": {
+   "officialId": "band_lmlee",
+   "home": "bands",
+   "name": "老鲤"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "band_lmlee",
+   "home": "bands",
+   "name": "老鲤"
+  },
+  "act2autochess": {
+   "officialId": "band_lmlee",
+   "home": "bands",
+   "name": "老鲤"
+  }
+ }
+}

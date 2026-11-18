@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "大鲍勃·悬赏",
+ "canonicalId": "big_bob_bounty",
+ "displayName": "大鲍勃·悬赏",
+ "enName": "Big Bob/Bounty",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "enemyeffect_b_13",
+   "home": "effects",
+   "name": "大鲍勃·悬赏"
+  },
+  "act1autochess": {
+   "officialId": "enemyeffect_b_13",
+   "home": "effects",
+   "name": "大鲍勃·悬赏"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "enemyeffect_b_13",
+   "home": "effects",
+   "name": "大鲍勃·悬赏"
+  },
+  "act2autochess": {
+   "officialId": "enemyeffect_b_13",
+   "home": "effects",
+   "name": "大鲍勃·悬赏"
+  }
+ }
+}

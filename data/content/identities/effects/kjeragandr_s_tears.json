@@ -1,0 +1,91 @@
+{
+ "type": "effects",
+ "key": "耶拉冈德之泪",
+ "canonicalId": "kjeragandr_s_tears",
+ "displayName": "耶拉冈德之泪",
+ "enName": "Kjeragandr's Tears",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "kjeragandr_s_tears",
+   "mechanismHash": "1bcf2577b2505d97230ec9794d0b33efa3692068bd86cea3fa56594e51605218",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "eff_acarm102",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acgarm102",
+     "version": "act1autochess-v1_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acarm102",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acgarm102",
+     "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  },
+  {
+   "suffix": "_v2",
+   "canonicalId": "kjeragandr_s_tears_v2",
+   "mechanismHash": "0aed52b2de3a1413873c24119a2c126994b25d8e718f45306d7da8e61fee84ea",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "eff_acarm102",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acgarm102",
+     "version": "act2autochess-v2_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acarm102",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acgarm102",
+     "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "items",
+  "key": "耶拉冈德之泪",
+  "canonicalId": "kjeragandr_s_tears"
+ }
+}

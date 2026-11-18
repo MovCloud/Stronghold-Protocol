@@ -1,0 +1,49 @@
+{
+ "type": "items",
+ "key": "紧急调度券",
+ "canonicalId": "emergency_dispatch_ticket",
+ "displayName": "紧急调度券",
+ "enName": "Emergency Dispatch Ticket",
+ "pendingName": false,
+ "versions": [
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "emergency_dispatch_ticket",
+   "mechanismHash": "dc1ffc5b43c55bacae2f589bf5511d81c7b954e821f4e9daa187fcb86957dabf",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_item_2_02_e_a",
+     "version": "act2autochess-v2_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_2_02_e_b",
+     "version": "act2autochess-v2_1",
+     "home": "items",
+     "base": "chess_item_2_02_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_2_02_e_a",
+     "version": "act2autochess",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_2_02_e_b",
+     "version": "act2autochess",
+     "home": "items",
+     "base": "chess_item_2_02_e_a"
+    }
+   ]
+  }
+ ]
+}

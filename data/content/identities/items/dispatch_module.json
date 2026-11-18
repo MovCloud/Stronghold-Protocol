@@ -1,0 +1,86 @@
+{
+ "type": "items",
+ "key": "寻呼模块",
+ "canonicalId": "dispatch_module",
+ "displayName": "寻呼模块",
+ "enName": "Dispatch Module",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "dispatch_module",
+   "mechanismHash": "c2280fa66c97564c996be863f5574ddd5c8c65f32eadcc72407eef9bd50fb6ed",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_item_5_03_e_a",
+     "version": "act1autochess-v1_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_5_03_e_b",
+     "version": "act1autochess-v1_1",
+     "home": "items",
+     "base": "chess_item_5_03_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_5_03_e_a",
+     "version": "act1autochess",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_5_03_e_b",
+     "version": "act1autochess",
+     "home": "items",
+     "base": "chess_item_5_03_e_a"
+    }
+   ]
+  },
+  {
+   "suffix": "_v2",
+   "canonicalId": "dispatch_module_v2",
+   "mechanismHash": "8b14cbaaa6409e1bfdb3980c023caacae2cffcde45c65a052c870bd25ebbd2f2",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_item_4_01_e_a",
+     "version": "act2autochess-v2_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_4_01_e_b",
+     "version": "act2autochess-v2_1",
+     "home": "items",
+     "base": "chess_item_4_01_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_4_01_e_a",
+     "version": "act2autochess",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_4_01_e_b",
+     "version": "act2autochess",
+     "home": "items",
+     "base": "chess_item_4_01_e_a"
+    }
+   ]
+  }
+ ]
+}

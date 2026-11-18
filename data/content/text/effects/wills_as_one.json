@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "众志合一",
+ "canonicalId": "wills_as_one",
+ "displayName": "众志合一",
+ "enName": "Wills As One",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "aceffect_band_22",
+   "home": "effects",
+   "name": "众志合一"
+  },
+  "act1autochess": {
+   "officialId": "aceffect_band_22",
+   "home": "effects",
+   "name": "众志合一"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "aceffect_band_22",
+   "home": "effects",
+   "name": "众志合一"
+  },
+  "act2autochess": {
+   "officialId": "aceffect_band_22",
+   "home": "effects",
+   "name": "众志合一"
+  }
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "type": "items",
+ "key": "拟态物质",
+ "canonicalId": "mimic_matter",
+ "displayName": "拟态物质",
+ "enName": "Mimic Matter",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "mimic_matter",
+   "mechanismHash": "9b27a69af7a4287a021033d3a48136fcdf8165804adeb9ddeeb587e984a80f0e",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_item_5_01_e_a",
+     "version": "act1autochess-v1_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_5_01_e_b",
+     "version": "act1autochess-v1_1",
+     "home": "items",
+     "base": "chess_item_5_01_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_5_01_e_a",
+     "version": "act1autochess",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_5_01_e_b",
+     "version": "act1autochess",
+     "home": "items",
+     "base": "chess_item_5_01_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_5_05_e_a",
+     "version": "act2autochess-v2_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_5_05_e_b",
+     "version": "act2autochess-v2_1",
+     "home": "items",
+     "base": "chess_item_5_05_e_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_item_5_05_e_a",
+     "version": "act2autochess",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_5_05_e_b",
+     "version": "act2autochess",
+     "home": "items",
+     "base": "chess_item_5_05_e_a"
+    }
+   ]
+  }
+ ]
+}
