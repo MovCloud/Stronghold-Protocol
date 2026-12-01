@@ -34,7 +34,7 @@
 
 ## 2. 落盘位置
 
-**不进 `data/`**（`data/*.json` 是生成物，禁止手改）。配置放仓库根的 `runtime/`，随部署卷持久化。
+**不进 `data/`**（`data/*.json` 是生成物，禁止手改）。配置放仓库根的 `runtime/`，随部署卷持久化。Docker 部署里 `runtime/` 与 `data/versions/wild/` 都要从宿主机挂进来并保持 uid 1000 可写 —— 镜像内只有 `/app/plugins` 与 `/app/.state` 是运行账号可写的，缺挂载时面板保存报 500（真实原因是 `EACCES`），启用狂野后启动会 `EACCES` 拒绝起服并进入重启循环。挂载与属主见 [DEPLOY.md](operations/DEPLOY.md) 的固定命令块。
 
 ### 2.1 `runtime/versions.json`
 

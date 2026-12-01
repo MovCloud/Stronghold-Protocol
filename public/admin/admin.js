@@ -3,7 +3,7 @@ import { versionById } from '../../shared/versions.js';
 
 const $ = selector => document.querySelector(selector);
 const state = { csrf: null, tab: 'players', offset: 0, snapshot: null, action: null, generation: 0, loading: false,
-  feedback: null, feedbackPages: [null], feedbackIndex: 0 };
+  feedback: null, feedbackPages: [null], feedbackIndex: 0, stream: null };
 const statusNames = { playing: '正在对局', disconnected: '离线留席', matching: '等待匹配', spectating: '观战中', waiting: '房间等待', lobby: '大厅' };
 const difficultyNames = { FUNNY: '标准模拟', NORMAL: '险境模拟', HARD: '绝境模拟', ABYSS: '终极模拟' };
 const phaseNames = { INFO_CHECK: '开局确认', BAND_DRAFT: '策略选择', PREP: '整备', COMBAT: '作战', UNITE: '联防', SETTLE: '结算', CHOICE: '机变', RESULT: '结束', LOBBY: '等待' };
@@ -70,7 +70,7 @@ async function api(path, body) {
   } finally { clearTimeout(timer); }
 }
 function showLogin(message = '') {
-  state.csrf = null; state.snapshot = null; state.generation++;
+  state.csrf = null; state.snapshot = null; state.generation++; closeStream();
   $('#console').hidden = true; $('#login-screen').hidden = false;
   $('#login-error').textContent = message;
   for (const d of document.querySelectorAll('dialog[open]')) d.close();
@@ -81,8 +81,25 @@ async function showConsole(session) {
   $('#login-form').elements.password.value = '';
   $('#login-screen').hidden = true; $('#console').hidden = false;
   mountPluginPanels();
+  connectStream();
   await refresh();
 }
+/**
+ * The stream only carries "something moved"; the snapshot is still fetched by api(). EventSource reconnects on its
+ * own, and the poll below stays as calibration — a dropped stream delays a refresh, it never loses one. The poll
+ * runs every 5s while the stream is down and every 15s while it is up, so the stream is what normally fires.
+ */
+function connectStream() {
+  closeStream();
+  const source = new EventSource('/admin/api/events');
+  let debounce = null;
+  source.addEventListener('changed', () => {
+    clearTimeout(debounce);
+    debounce = setTimeout(() => refresh(), 300);
+  });
+  state.stream = source;
+}
+function closeStream() { if (state.stream) { state.stream.close(); state.stream = null; } }
 /** Plugin hook (DESIGN §32 spirit): index.html may fill window.SP_ADMIN_PANELS with { id, title, mount(body, ctx) }
  * before admin.js loads; each entry becomes a sidebar tab with its own panel section. */
 function mountPluginPanels() {
@@ -816,42 +833,76 @@ function actionButton(label, action, target, danger = false) {
   const button = elem('button', label, danger ? 'danger' : 'subtle'); button.type = 'button';
   button.addEventListener('click', () => openAction(action, target)); return button;
 }
-function renderPlayers(data) {
-  const body = $('#players-body'); body.replaceChildren();
-  if (!data.players.length) empty(body, 6, '当前筛选下没有玩家。可切换为“所有玩家”查看大厅和房间。');
-  for (const p of data.players) {
-    const row = elem('tr'), stateCell = elem('div');
-    stateCell.append(elem('span', statusNames[p.status] || p.status, 'pill ' + p.status));
-    if (p.alive === false && p.playing) stateCell.append(elem('span', '已淘汰', 'subtext'));
-    if (p.autoplay) stateCell.append(elem('span', 'AI 托管', 'subtext'));
-    const room = elem('div'); room.append(elem('span', p.roomCode || p.matchId || '—', 'mono'), elem('span', p.isHost ? '房主' : p.spectator ? '观战席位' : p.mode === 'solo' ? '独立模拟' : p.mode ? '同盟模拟' : '未加入房间', 'subtext'));
-    const progress = elem('div'); progress.append(elem('span', difficultyNames[p.difficulty] || '—'), elem('span', p.phase ? `${phaseNames[p.phase] || p.phase}${p.round != null ? ` · 第 ${p.round} 回合` : ''}${p.lp != null ? ` · LP ${p.lp}` : ''}` : '—', 'subtext'));
-    const addr = elem('div'); addr.append(elem('span', p.ip || '—', 'mono'), elem('span', p.connected ? '连接有效' : `断线 ${date(p.disconnectedAt)}`, 'subtext'));
-    const actions = cell(actionButton('踢出', 'kick', p), actionButton('封禁', 'ban', p, true)); actions.className = 'action-cell';
-    row.append(cell(nameBlock(p)), cell(stateCell), cell(room), cell(progress), cell(addr), actions); body.append(row);
+/**
+ * Keyed row reuse: a refresh only rewrites the cells that actually changed. Full replaceChildren() on every tick is
+ * what made the panel flicker — the DOM was rebuilt even when nothing moved. Rows are keyed by the item's own id, so
+ * the listeners on their buttons survive; only cells whose content differs are rewritten. Action cells are never
+ * rebuilt (their listeners live inside them), only the disabled flag is synced.
+ */
+function renderRows(body, items, keyOf, buildRow, columns, emptyMessage) {
+  if (!items.length) { empty(body, columns, emptyMessage); return; }
+  for (const node of [...body.children]) if (!node.dataset.key) node.remove(); // the "no rows" placeholder
+  const existing = new Map();
+  for (const node of body.children) existing.set(node.dataset.key, node);
+  const order = [];
+  for (const item of items) {
+    const key = keyOf(item);
+    const row = existing.get(key);
+    if (!row) { const fresh = buildRow(item); fresh.dataset.key = key; order.push(fresh); continue; }
+    existing.delete(key);
+    const fresh = buildRow(item);
+    for (let i = 0; i < fresh.children.length; i++) {
+      const next = fresh.children[i], prev = row.children[i];
+      if (!prev) { row.append(next); continue; }
+      if (next.classList.contains('action-cell')) {
+        const before = [...prev.querySelectorAll('button')], after = [...next.querySelectorAll('button')];
+        for (let j = 0; j < after.length; j++) if (before[j]) before[j].disabled = after[j].disabled;
+        continue;
+      }
+      if (next.innerHTML !== prev.innerHTML) prev.innerHTML = next.innerHTML;
+    }
+    order.push(row);
   }
+  for (const row of existing.values()) row.remove();
+  const current = [...body.children];
+  if (current.length !== order.length || current.some((row, i) => row !== order[i])) for (const row of order) body.append(row);
+}
+function buildPlayerRow(p) {
+  const row = elem('tr'), stateCell = elem('div');
+  stateCell.append(elem('span', statusNames[p.status] || p.status, 'pill ' + p.status));
+  if (p.alive === false && p.playing) stateCell.append(elem('span', '已淘汰', 'subtext'));
+  if (p.autoplay) stateCell.append(elem('span', 'AI 托管', 'subtext'));
+  const room = elem('div'); room.append(elem('span', p.roomCode || p.matchId || '—', 'mono'), elem('span', p.isHost ? '房主' : p.spectator ? '观战席位' : p.mode === 'solo' ? '独立模拟' : p.mode ? '同盟模拟' : '未加入房间', 'subtext'));
+  const progress = elem('div'); progress.append(elem('span', difficultyNames[p.difficulty] || '—'), elem('span', p.phase ? `${phaseNames[p.phase] || p.phase}${p.round != null ? ` · 第 ${p.round} 回合` : ''}${p.lp != null ? ` · LP ${p.lp}` : ''}` : '—', 'subtext'));
+  const addr = elem('div'); addr.append(elem('span', p.ip || '—', 'mono'), elem('span', p.connected ? '连接有效' : `断线 ${date(p.disconnectedAt)}`, 'subtext'));
+  const actions = cell(actionButton('踢出', 'kick', p), actionButton('封禁', 'ban', p, true)); actions.className = 'action-cell';
+  row.append(cell(nameBlock(p)), cell(stateCell), cell(room), cell(progress), cell(addr), actions);
+  return row;
+}
+function renderPlayers(data) {
+  renderRows($('#players-body'), data.players, p => p.playerId, buildPlayerRow, 6, '当前筛选下没有玩家。可切换为“所有玩家”查看大厅和房间。');
   $('#player-count').textContent = `${data.filteredCount} 人`;
   $('#previous-page').disabled = state.offset === 0;
   $('#next-page').disabled = state.offset + 200 >= data.filteredCount;
   $('#page-range').textContent = data.filteredCount ? `${state.offset + 1}–${Math.min(state.offset + 200, data.filteredCount)} / ${data.filteredCount}` : '0 / 0';
 }
+function buildBanRow(ban) {
+  const row = elem('tr'), reason = elem('div'); reason.append(elem('span', ban.reason), elem('span', ban.scopes.map(s => scopeNames[s] || s).join(' / '), 'subtext'));
+  row.append(cell(nameBlock(ban)), cell(reason), cell(elem('span', date(ban.createdAt))), cell(elem('span', ban.expired ? '已到期' : ban.expiresAt ? date(ban.expiresAt) : '永久')), cell(actionButton('解除', 'unban', ban)));
+  return row;
+}
 function renderBans(data) {
-  const body = $('#bans-body'); body.replaceChildren();
   const active = data.bans.filter(b => !b.expired);
   $('#ban-count').textContent = active.length;
-  if (!data.bans.length) empty(body, 5, '暂无封禁记录。');
-  for (const ban of [...data.bans].reverse()) {
-    const row = elem('tr'), reason = elem('div'); reason.append(elem('span', ban.reason), elem('span', ban.scopes.map(s => scopeNames[s] || s).join(' / '), 'subtext'));
-    row.append(cell(nameBlock(ban)), cell(reason), cell(elem('span', date(ban.createdAt))), cell(elem('span', ban.expired ? '已到期' : ban.expiresAt ? date(ban.expiresAt) : '永久')), cell(actionButton('解除', 'unban', ban)));
-    body.append(row);
-  }
+  renderRows($('#bans-body'), [...data.bans].reverse(), b => b.id, buildBanRow, 5, '暂无封禁记录。');
+}
+function buildAuditRow(item) {
+  const row = elem('tr');
+  row.append(cell(elem('span', date(item.at))), cell(elem('span', actionLabel(item))), cell(elem('span', item.name || item.playerId || '服务器')), cell(elem('span', item.reason || item.text || item.announcementId || '—')), cell(elem('span', item.actor)));
+  return row;
 }
 function renderAudit(data) {
-  const body = $('#audit-body'); body.replaceChildren();
-  if (!data.audit.length) empty(body, 5, '暂无管理操作记录。');
-  for (const item of data.audit) {
-    const row = elem('tr'); row.append(cell(elem('span', date(item.at))), cell(elem('span', actionLabel(item))), cell(elem('span', item.name || item.playerId || '服务器')), cell(elem('span', item.reason || item.text || item.announcementId || '—')), cell(elem('span', item.actor))); body.append(row);
-  }
+  renderRows($('#audit-body'), data.audit, item => item.id || `${item.at}|${item.action}|${item.playerId || ''}`, buildAuditRow, 5, '暂无管理操作记录。');
 }
 /** Scroll and popup are two independent channels, each with its own winner (highest level, earliest start among
  *  equals). A popup row is never blocked by a scroll row, so the pill has to name the rival inside the same
@@ -859,31 +910,30 @@ function renderAudit(data) {
  *  like they were waiting for an announcement that does not exist. */
 /** Room lifecycle, not player state: one row per room so the operator can see who opened it, which code to quote,
  *  how far the simulation has run, and jump straight into the spectator seat when a player reports a problem. */
+function buildMatchRow(m) {
+  const status = m.disposed ? 'disposed' : m.inMatch ? 'match' : m.queued ? 'matching' : 'waiting';
+  const row = elem('tr');
+  const code = elem('span', m.roomCode, 'mono');
+  const type = elem('span', modeNames[m.mode] || m.mode || '—');
+  const host = elem('div'); host.append(elem('span', m.hostName || m.hostId || '—'), elem('span', m.source === 'matchmaker' ? '匹配创建' : '玩家创建', 'subtext'));
+  const progress = elem('div'); progress.append(elem('span', difficultyNames[m.difficulty] || '—'), elem('span', m.phase ? `${phaseNames[m.phase] || m.phase}${m.round != null ? ` · 第 ${m.round} 回合` : ''}` : '尚未开局', 'subtext'));
+  const seats = elem('div'); seats.append(elem('span', `${m.humans} 真人 / ${m.capacity} 席位`), elem('span', `${m.bots} AI · ${m.spectators} 观战${m.queued ? ' · 排队中' : ''}`, 'subtext'));
+  const actions = cell(); actions.className = 'action-cell';
+  if (m.disposed) actions.append(elem('span', '—', 'muted'));
+  else {
+    const link = elem('a', '进入观战 ↗', 'subtle');
+    link.href = '/?room=' + encodeURIComponent(m.roomCode); link.target = '_blank'; link.rel = 'noopener';
+    actions.append(link);
+  }
+  row.append(cell(code), cell(type), cell(host), cell(elem('span', roomStatusNames[status], 'pill ' + status)), cell(progress), cell(seats), cell(elem('span', date(m.createdAt))), actions);
+  return row;
+}
 function renderMatches(data) {
-  const body = $('#matches-body'); body.replaceChildren();
   const matches = data.matches || [];
   const total = data.matchTotal ?? matches.length;
   $('#match-count').textContent = total;
   $('#match-total').textContent = total > matches.length ? `· 显示前 ${matches.length} / ${total}` : '';
-  if (!matches.length) empty(body, 8, '当前没有房间。玩家创建同盟或进入匹配后，房间会出现在这里。');
-  for (const m of matches) {
-    const status = m.disposed ? 'disposed' : m.inMatch ? 'match' : m.queued ? 'matching' : 'waiting';
-    const row = elem('tr');
-    const code = elem('span', m.roomCode, 'mono');
-    const type = elem('span', modeNames[m.mode] || m.mode || '—');
-    const host = elem('div'); host.append(elem('span', m.hostName || m.hostId || '—'), elem('span', m.source === 'matchmaker' ? '匹配创建' : '玩家创建', 'subtext'));
-    const progress = elem('div'); progress.append(elem('span', difficultyNames[m.difficulty] || '—'), elem('span', m.phase ? `${phaseNames[m.phase] || m.phase}${m.round != null ? ` · 第 ${m.round} 回合` : ''}` : '尚未开局', 'subtext'));
-    const seats = elem('div'); seats.append(elem('span', `${m.humans} 真人 / ${m.capacity} 席位`), elem('span', `${m.bots} AI · ${m.spectators} 观战${m.queued ? ' · 排队中' : ''}`, 'subtext'));
-    const actions = cell(); actions.className = 'action-cell';
-    if (m.disposed) actions.append(elem('span', '—', 'muted'));
-    else {
-      const link = elem('a', '进入观战 ↗', 'subtle');
-      link.href = '/?room=' + encodeURIComponent(m.roomCode); link.target = '_blank'; link.rel = 'noopener';
-      actions.append(link);
-    }
-    row.append(cell(code), cell(type), cell(host), cell(elem('span', roomStatusNames[status], 'pill ' + status)), cell(progress), cell(seats), cell(elem('span', date(m.createdAt))), actions);
-    body.append(row);
-  }
+  renderRows($('#matches-body'), matches, m => m.roomCode, buildMatchRow, 8, '当前没有房间。玩家创建同盟或进入匹配后，房间会出现在这里。');
 }
 async function renderAnnouncements() {
   const generation = state.generation;
@@ -999,16 +1049,24 @@ function openAction(kind, target) {
   $('#action-dialog').showModal();
 }
 async function submit(form, work) {
-  const button = form.querySelector('button[type="submit"]'); button.disabled = true;
+  // 登录表单没有可提交的控件（见下），所以这里可能取不到按钮；其余表单都有 type="submit"，行为不变。
+  const button = form.querySelector('button[type="submit"]');
   const error = form.querySelector('.form-error');
   if (error) error.textContent = '';
+  if (button) button.disabled = true;
   try { await work(); } catch (e) { if (e.status === 401 && state.csrf) showLogin('管理会话已过期，请重新登录'); else { if (error) error.textContent = e.message; else notice(e.message, true); } }
-  finally { button.disabled = false; }
+  finally { if (button) button.disabled = false; }
 }
-$('#login-form').addEventListener('submit', event => {
-  event.preventDefault(); const form = event.currentTarget;
-  submit(form, async () => { const body = Object.fromEntries(new FormData(form)); const session = await api('login', body); $('#login-error').textContent = ''; await showConsole(session); });
-});
+/**
+ * 登录只走脚本：按钮是 type="button"，表单里没有可提交的控件，两个字段也不会触发隐式提交，
+ * 所以浏览器没有原生提交可走——凭据不可能再被拼进地址栏。回车仍可用，但要显式绑定。
+ */
+async function doLogin() {
+  const form = $('#login-form');
+  await submit(form, async () => { const body = Object.fromEntries(new FormData(form)); const session = await api('login', body); $('#login-error').textContent = ''; await showConsole(session); });
+}
+$('#login-button').addEventListener('click', () => doLogin());
+for (const field of $('#login-form').querySelectorAll('input[name]')) field.addEventListener('keydown', event => { if (event.key === 'Enter') { event.preventDefault(); doLogin(); } });
 $('#action-form').addEventListener('submit', event => {
   event.preventDefault(); const form = event.currentTarget;
   submit(form, async () => {
@@ -1136,6 +1194,16 @@ $('#restart-button').addEventListener('click', async () => {
     button.disabled = false;
   }
 });
-setInterval(() => { if (!document.hidden) refresh(); }, 5000);
+let calibrationTicks = 0;
+setInterval(() => {
+  if (document.hidden) return;
+  const live = state.stream && state.stream.readyState === 1;
+  if (live && ++calibrationTicks < 3) return;
+  calibrationTicks = 0;
+  refresh();
+}, 5000);
 document.addEventListener('visibilitychange', () => { if (!document.hidden) refresh(); });
+// 登录已经没有原生提交路径（见 doLogin），这里只处理遗留：历史或书签里那条旧的带凭据 URL 打开时，
+// 把 query 从地址栏清掉。历史里已经记录的那条仍在——应用清不掉，只能用户自己删。
+if (location.search) history.replaceState(null, '', location.pathname);
 api('session').then(showConsole).catch(e => showLogin(e.status === 401 ? '' : e.message));

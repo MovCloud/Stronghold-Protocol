@@ -23,6 +23,9 @@ const derive = promisify(scrypt);
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SESSION_MS = 8 * 60 * 60 * 1000;
 const FILE_MAX_BYTES = 2 * 1024 * 1024;
+const STREAM_MAX = 8;
+const STREAM_HEARTBEAT_MS = 30000;
+const STREAM_POLL_MS = 2000;
 const hash = value => createHash('sha256').update(String(value)).digest('hex');
 const id = () => randomBytes(16).toString('hex');
 const fail = (status, message) => Object.assign(new Error(message), { status });
@@ -38,7 +41,7 @@ const BUILT_IN_ADMIN_ROUTES = new Set(['/admin/api/login', '/admin/api/session',
   '/admin/api/announcement', '/admin/api/announcement/stop', '/admin/api/announcement/delete', '/admin/api/maintenance',
   '/admin/api/restart', '/admin/api/packs', '/admin/api/password', '/admin/api/logout', '/admin/api/kick', '/admin/api/ban',
   '/admin/api/unban', '/admin/api/content/versions', '/admin/api/content/wild', '/admin/api/content/skins',
-  '/admin/api/content/identity']);
+  '/admin/api/content/identity', '/admin/api/events']);
 const same = (a, b) => typeof a === 'string' && typeof b === 'string' && Buffer.byteLength(a) === Buffer.byteLength(b)
   && timingSafeEqual(Buffer.from(a), Buffer.from(b));
 const cleanText = (value, max, label) => {
@@ -170,6 +173,9 @@ export class PlayerAdmin {
     this.authBusy = 0;
     this.writes = Promise.resolve();
     this.closed = false;
+    this.streams = new Map();
+    this.streamSignature = null;
+    this.streamTimer = null;
   }
 
   async start() {
@@ -331,10 +337,55 @@ export class PlayerAdmin {
     this.writes = result.catch(() => {});
     return result;
   }
+  /**
+   * SSE for the admin console — the same shape as the portal agent's browser realtime layer
+   * (docs/design/portal-agent-wss.md §浏览器实时): the server pushes one line when something the panel shows moves,
+   * the client re-fetches the snapshot. Two sources: its own writes (commit) and player activity, which the lobby
+   * and net modules never announce to the admin, so a cheap signature comparison on a short timer is the only way to
+   * notice it without touching them. The client keeps its poll as calibration, so nothing here has to be reliable —
+   * a dropped stream only delays a refresh.
+   */
+  signature(data) {
+    return `${data.stats.onlineBrowsers}:${data.stats.connectedPlayers}:${data.stats.playingPlayers}:${data.stats.disconnectedPlayers}:${data.matchTotal}`
+      + '|' + data.players.map(p => `${p.playerId}${p.status}${p.roomCode || ''}${p.phase || ''}${p.round ?? ''}${p.lp ?? ''}`).join(',');
+  }
+  notify(event, data) {
+    if (!this.streams.size) return;
+    const frame = `event: ${event}\ndata: ${JSON.stringify(data)}\n\n`;
+    for (const stream of [...this.streams.values()]) {
+      try { stream.res.write(frame); } catch { this.streams.delete(stream.res); }
+    }
+  }
+  openStream(req, res, session) {
+    if (this.streams.size >= STREAM_MAX) throw fail(429, '管理页推送连接已达上限');
+    res.writeHead(200, { 'Content-Type': 'text/event-stream; charset=utf-8', 'Cache-Control': 'no-store', 'X-Accel-Buffering': 'no', Connection: 'keep-alive' });
+    const stream = { res, session, heartbeat: null };
+    this.streams.set(res, stream);
+    res.write(`event: open\ndata: ${JSON.stringify({ username: session.username })}\n\n`);
+    stream.heartbeat = setInterval(() => { try { res.write(': ping\n\n'); } catch { this.streams.delete(res); } }, STREAM_HEARTBEAT_MS);
+    stream.heartbeat.unref?.();
+    const cleanup = () => {
+      clearInterval(stream.heartbeat); this.streams.delete(res);
+      if (!this.streams.size && this.streamTimer) { clearInterval(this.streamTimer); this.streamTimer = null; this.streamSignature = null; }
+    };
+    res.on('close', cleanup);
+    res.on('error', cleanup);
+    if (!this.streamTimer) {
+      this.streamTimer = setInterval(() => {
+        if (!this.streams.size) { clearInterval(this.streamTimer); this.streamTimer = null; return; }
+        const signature = this.signature(playerSnapshot(this));
+        if (signature === this.streamSignature) return;
+        this.streamSignature = signature;
+        this.notify('changed', { reason: 'activity' });
+      }, STREAM_POLL_MS);
+      this.streamTimer.unref?.();
+    }
+  }
   async commit(state, event) {
     const next = { ...state, audit: [{ id: id(), at: this.now(), actor: this.config.username, ...event }, ...state.audit].slice(0, 1000) };
     await atomicJson(this.stateFile, next);
     this.state = next; this.reindex();
+    this.notify('changed', { reason: 'admin' });
   }
   kickSession(session, reason) {
     const conn = session.ws && this.network.conns.get(session.ws);
@@ -631,6 +682,7 @@ export class PlayerAdmin {
     if (!session) throw fail(401, '请先登录管理页');
     const query = new URL(req.url, this.config.publicOrigin).searchParams;
     if (['GET', 'HEAD'].includes(req.method)) {
+      if (pathname === '/admin/api/events') { this.openStream(req, res, session); return; }
       if (pathname === '/admin/api/session') this.json(req, res, 200, { username: session.username, csrf: session.csrf });
       else if (pathname === '/admin/api/snapshot') {
         const data = playerSnapshot(this);
@@ -705,6 +757,9 @@ export class PlayerAdmin {
     this.closed = true;
     this.sessions.clear();
     if (this.network.moderation === this) this.network.moderation = null;
+    for (const stream of this.streams.values()) { clearInterval(stream.heartbeat); try { stream.res.end(); } catch {} }
+    this.streams.clear();
+    if (this.streamTimer) { clearInterval(this.streamTimer); this.streamTimer = null; }
     await this.writes;
   }
 }

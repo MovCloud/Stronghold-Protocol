@@ -4,7 +4,7 @@
 
 ## 0. 本仓库（派生说明）
 
-本仓库（GitHub：`MovCloud/Stronghold-Protocol`）是 [sganggs/Stronghold-Protocol](https://github.com/sganggs/Stronghold-Protocol) **v0.3.3** 的衍生作品，以 0.3.3 为基线向下分支维护，并在上游基础上合并了若干下游分支（来源与并入状态见 [FORK.md](FORK.md)）。它同样是**非官方、非商业**的同人作品，**沿用上游的 GPL-3.0-or-later 代码许可证**，并完整保留本文件、`LICENSE` 与 `THIRD-PARTY-NOTICES.md` 的全部条款与限制。上游作者与贡献者的著作权与署名一并保留；上游关于游戏素材「不适用 GPL、仅限非商业」的限制对本衍生版同样全部适用。
+本仓库是 [sganggs/Stronghold-Protocol](https://github.com/sganggs/Stronghold-Protocol) **v0.3.3** 的衍生作品，以 0.3.3 为基线向下分支维护，并在上游基础上合并了若干下游分支（来源与并入状态见 [FORK.md](FORK.md)）。它同样是**非官方、非商业**的同人作品，**沿用上游的 GPL-3.0-or-later 代码许可证**，并完整保留本文件、`LICENSE` 与 `THIRD-PARTY-NOTICES.md` 的全部条款与限制。上游作者与贡献者的著作权与署名一并保留；上游关于游戏素材「不适用 GPL、仅限非商业」的限制对本衍生版同样全部适用。
 
 ## 1. 代码许可证：GPL-3.0-or-later
 

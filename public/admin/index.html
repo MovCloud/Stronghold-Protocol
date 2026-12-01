@@ -10,10 +10,10 @@
     <div class="login-card">
       <div class="brand-mark" aria-hidden="true">SP</div><p class="eyebrow">STRONGHOLD · SERVER CONTROL</p>
       <h1>玩家管理</h1><p class="muted">登录后查看实时对局与玩家，管理连接和服务器公告。</p>
-      <form id="login-form">
+      <form id="login-form" method="post">
         <label>管理账号<input name="username" autocomplete="username" required maxlength="32" value="admin"></label>
         <label>管理密码<input name="password" type="password" autocomplete="current-password" required maxlength="128"></label>
-        <p id="login-error" class="form-error" role="alert"></p><button class="primary" type="submit">登录控制台 <span aria-hidden="true">↗</span></button>
+        <p id="login-error" class="form-error" role="alert"></p><button class="primary" type="button" id="login-button">登录控制台 <span aria-hidden="true">↗</span></button>
       </form>
       <a class="back-link" href="/">返回游戏 ↗</a>
     </div>
