@@ -62,11 +62,11 @@
 .uthumb--enemy .uthumb__art { background: linear-gradient(160deg, #3a1c18, #140d0c); border-color: rgba(255, 90, 74, .45); }
 
 .uthumb__glyph { font-weight: 900; font-size: calc(var(--ut) * .44); color: var(--text-md); }
-
-.uthumb__tier { position: absolute; left: -.03rem; top: -.03rem; transform: scale(.82); transform-origin: top left; }
-
-.uthumb--xs .uthumb__tier, .uthumb--sm .uthumb__tier { transform: scale(.66); }
-
+/* The tier mark readable at every thumbnail size — at least 16 / 15 / 12 px (md / sm / xs), never scaled down: it was
+   .22rem × .66 ≈ 10 px (the owner, 2026-11-14 「看不清该干员所处等级的标识」, §37.201; themed icons: ui-theme.css). */
+.uthumb .uthumb__tier { position: absolute; left: -.04rem; top: -.04rem; --tier-h: max(.26rem, 16px); filter: drop-shadow(0 0 1px rgba(0, 0, 0, .85)); }
+.uthumb--sm .uthumb__tier { --tier-h: max(.24rem, 15px); }
+.uthumb--xs .uthumb__tier { --tier-h: max(.18rem, 12px); left: -.03rem; top: -.03rem; }
 .uthumb.is-golden .uthumb__art { border-color: var(--gold); box-shadow: inset 0 0 calc(var(--ut) * .18) rgba(255, 198, 0, .45); }
 
 .uthumb.is-golden::after { content: ''; position: absolute; inset: -2px; border: 1px solid rgba(255, 198, 0, .7); pointer-events: none; clip-path: inherit; }
@@ -79,13 +79,6 @@
    ui/bondStrip.js) */
 
 .uthumb__si { position: absolute; right: 0; bottom: 0; font-size: max(calc(var(--ut) * .2), 8px); line-height: 1.2; padding: 0 .03rem; background: var(--ice); color: var(--ice-900); font-weight: 700; opacity: .9; pointer-events: none; }
-
-.bglyph { display: inline-grid; place-items: center; width: .24rem; height: .24rem; flex: none; }
-
-.bglyph img { width: 100%; height: 100%; object-fit: contain; filter: brightness(0) invert(.86) sepia(.4) hue-rotate(110deg) saturate(2.5); }
-
-.bglyph__txt { font-weight: 900; font-size: calc(.15 * var(--t)); color: var(--mint-400); }
-
 .bandicon { --bi: .6rem; display: inline-grid; place-items: center; width: var(--bi); height: var(--bi); flex: none; overflow: hidden; background: #111513; }
 
 .bandicon img { width: 100%; height: 100%; object-fit: cover; }
@@ -106,7 +99,10 @@
 
 .dpanel {
   --bk-c: var(--mint-500);
-  position: absolute; left: 2.3rem; top: 2.1rem; bottom: 1.02rem; width: 4.9rem; max-height: 8.4rem; z-index: 9;
+  /* --dp-b: the bottom inset of the slot (the right slot above an open shop, the phone's left slot above the corner
+     buttons: devices.css); the landscape-phone rule below sizes the scaled card from it */
+  --dp-b: 1.02rem;
+  position: absolute; left: 2.3rem; top: 2.1rem; bottom: var(--dp-b); width: 4.9rem; max-height: 8.4rem; z-index: 9;
   display: flex; flex-direction: column;
   background: rgba(11, 15, 13, .97); border: 1px solid var(--line-2); box-shadow: 0 .14rem .4rem rgba(0, 0, 0, .65);
   animation: panel-in var(--t-slow) var(--ease-out);
@@ -118,15 +114,37 @@
 
 /* docked right (the selected unit's underframe is on the left: gameLogic panelSide / panelSlots — keep the insets in
    sync with PANEL_RIGHT_GAP / PANEL_RIGHT_BOTTOM(_SHOP)); above the shop bar while it is open */
-
-.dpanel--right { left: auto; right: .9rem; bottom: 1.02rem; animation-name: panel-in-r; }
-
-.dpanel--right.is-shop { bottom: 3.78rem; }
-
-@keyframes panel-in-r {
-  from { opacity: 0; transform: translateX(.3rem); }
+.dpanel--right { left: auto; right: .9rem; --dp-b: 1.02rem; animation-name: panel-in-r; }
+.dpanel--right.is-shop { --dp-b: 3.78rem; }
+@keyframes panel-in-r { from { opacity: 0; transform: translateX(.3rem); } }
+/* The detail card on a landscape phone (the owner, 2026-11-29: proportions off across the match UI): at the phone's 40 px
+   root the px floors below made the stats twice the size of the text around them, in two columns (a ≤ 430 px rule), with
+   the skill and the talent pushed out of view. Here the card keeps the desktop composition — the design's rem sizes,
+   four stat columns — drawn 1.3× from its docking corner (a transform: taps map); its layout height is the slot's
+   height divided by the factor, so the drawn card ends on the slot's bottom (--dp-b) as before, and the content scrolls
+   in .dpanel__scroll. The drawn width is 4.9rem × 1.3 — gameLogic/panel.js panelSlots widens the slots the same way
+   (PHONE_PANEL_K), so the card still moves aside for the selected unit. */
+@keyframes panel-in-phone { from { opacity: 0; transform: translateX(-.3rem) scale(1.3); } }
+@keyframes panel-in-r-phone { from { opacity: 0; transform: translateX(.3rem) scale(1.3); } }
+@media (max-height: 600px) and (pointer: coarse), (max-height: 600px) and (any-pointer: coarse) {
+  .dpanel {
+    transform: scale(1.3); transform-origin: 0 0;
+    bottom: auto; height: calc((100% - 2.1rem - var(--dp-b)) / 1.3); max-height: calc(8.4rem / 1.3);
+    animation-name: panel-in-phone;
+  }
+  .dpanel--right { transform-origin: 100% 0; animation-name: panel-in-r-phone; }
+  .dpanel .dstats { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .dpanel .dhead__name { font-size: calc(.32 * var(--t)); }
+  .dpanel .dstat__k { font-size: calc(.13 * var(--t)); }
+  .dpanel .dstat__v { font-size: calc(.17 * var(--t)); }
+  .dpanel .dsec__title { font-size: calc(.18 * var(--t)); }
+  .dpanel .dtext { font-size: calc(.15 * var(--t)); }
+  .dpanel .sw-sec__head { height: .62rem; }
+  .dpanel .sw-sec__name { font-size: calc(.25 * var(--t)); }
+  /* the bond popup opened next to the card clears the wider drawn card (gameLogic/panel.js bondPopupPlace `k`) */
+  .bpop.bpop--beside { left: calc(7.32rem + 4.9rem * .3); }
+  .bpop.bpop--besideR { right: calc(5.92rem + 4.9rem * .3); }
 }
-
 .dpanel__close { position: absolute; right: .08rem; top: .08rem; z-index: 2; width: .38rem; height: .38rem; display: grid; place-items: center; background: rgba(0, 0, 0, .5); border: 1px solid var(--line-2); color: var(--text-lo); }
 
 .dpanel__close:hover { color: #fff; border-color: var(--line-3); }
@@ -162,9 +180,7 @@
 .dhead__info { display: flex; flex-direction: column; gap: .05rem; min-width: 0; padding-top: .02rem; flex: 1; }
 
 .dhead__chips { display: flex; align-items: center; gap: .08rem; flex-wrap: wrap; }
-
-.dhead__name { font-size: calc(.32 * var(--t)); font-weight: 900; letter-spacing: .04em; line-height: 1.2; }
-
+.dhead__name { font-size: max(calc(.32 * var(--t)), 16px); font-weight: 900; letter-spacing: .04em; line-height: 1.2; }
 .dhead__en { font-family: var(--font-display); font-size: calc(.12 * var(--t)); letter-spacing: .2em; color: var(--text-dim); text-transform: uppercase; }
 
 /* 0.2.0 补位: the replaced operator under a stand-in's name (「银灰的替补」, ui/detailPanel.js ChessDetail) */
@@ -224,15 +240,13 @@
 .dstats { flex: none; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); }
 
 .dstats-wrap > .dstats { flex: 1; }
-
-.dstat { display: flex; flex-direction: column; justify-content: center; gap: .01rem; min-width: 0; padding: .04rem .07rem; background: #0f1311; }
-
-.dstat__k { font-size: calc(.12 * var(--t)); color: var(--text-lo); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-
-.dstat__row { display: flex; align-items: baseline; min-width: 0; white-space: nowrap; }
-
-.dstat__v { font-size: calc(.17 * var(--t)); line-height: 1.15; color: #fff; }
-
+/* A label wraps instead of 「生命…」 when the column is narrow (1280×720 and below); a value never runs into the next cell. */
+.dstat { display: flex; flex-direction: column; justify-content: center; gap: .01rem; min-width: 0; padding: .04rem .05rem; background: #0f1311; }
+.dstat__k { font-size: max(calc(.13 * var(--t)), 12px); line-height: 1.12; letter-spacing: -.02em; color: var(--text-lo); overflow-wrap: anywhere; }
+.dstat__row { display: flex; align-items: baseline; min-width: 0; white-space: nowrap; overflow: hidden; }
+/* A short landscape phone: four columns are ~33px, so 「1,274」 ran into 「1,133」. Two columns there. */
+@media (max-height: 430px) { .dstats { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.dstat__v { font-size: max(calc(.17 * var(--t)), 13px); line-height: 1.15; color: #fff; }
 .dstat small { font-size: calc(.11 * var(--t)); color: var(--text-dim); margin-left: .04rem; }
 
 /* live stats (user playtest #4 item 7): buffed values green, debuffed red (the official card), the difference beside
@@ -270,11 +284,8 @@
 .rgrid-all { font-size: calc(.16 * var(--t)); font-weight: 700; color: var(--amber); padding: .02rem .06rem; border: 1px solid var(--amber); background: rgba(246, 163, 41, .25); }
 
 .dsec { display: flex; flex-direction: column; gap: .08rem; }
-
-.dsec__title { display: flex; align-items: baseline; gap: .1rem; font-size: calc(.17 * var(--t)); font-weight: 700; color: var(--mint-400); padding-bottom: .04rem; border-bottom: 1px solid var(--line); }
-
-.dtext { font-size: calc(.15 * var(--t)); line-height: 1.65; color: var(--text-md); }
-
+.dsec__title { display: flex; align-items: baseline; gap: .1rem; font-size: max(calc(.18 * var(--t)), 13px); font-weight: 700; color: var(--mint-400); padding-bottom: .04rem; border-bottom: 1px solid var(--line); }
+.dtext { font-size: max(calc(.15 * var(--t)), 12px); line-height: 1.65; color: var(--text-md); }
 .dskill { display: flex; gap: .12rem; align-items: center; }
 
 .dskill__icon { width: .62rem; height: .62rem; flex: none; object-fit: cover; border: 1px solid var(--line-3); background: #0a0d0c; }
@@ -328,57 +339,6 @@
 .dgarrison__icon { width: .18rem; height: .18rem; object-fit: contain; }
 
 .dgarrison__text { font-size: calc(.15 * var(--t)); line-height: 1.55; color: var(--text-hi); }
-
-.dbonds { display: flex; flex-wrap: wrap; gap: .08rem; }
-
-.dbond { display: inline-flex; align-items: center; gap: .05rem; padding: .03rem .1rem .03rem .05rem; font-size: calc(.15 * var(--t)); background: rgba(78, 216, 175, .08); border: 1px solid var(--mint-800); color: var(--mint-400); }
-
-/* the unit's bonds in the header's right column, right under name / class (user playtest #2 item 9): icon, name,
-   count / next threshold, tier pips — visible as soon as the card opens */
-
-.dbonds--top { gap: .05rem; margin-top: .06rem; }
-
-.dhead__info .dbonds--top .dbond { font-size: calc(.14 * var(--t)); padding: .02rem .07rem .02rem .03rem; }
-
-.dhead__info .dbond__icon { width: .24rem; height: .24rem; }
-
-.dbonds--top .dbond { gap: .06rem; padding: .03rem .08rem .03rem .04rem; font: inherit; font-size: calc(.15 * var(--t)); color: var(--text-md);
-  background: rgba(255, 255, 255, .03); border: 1px solid var(--line-2); cursor: default; }
-
-.dbonds--top button.dbond { cursor: pointer; }
-
-.dbonds--top button.dbond:hover { border-color: var(--mint-500); color: #fff; }
-
-.dbonds--top .dbond.is-active { color: var(--mint-400); background: rgba(78, 216, 175, .1); border-color: var(--mint-700); }
-
-.dbonds--top .dbond.is-core .dbond__name { font-weight: 700; }
-
-.dbond__icon { width: .26rem; height: .26rem; }
-
-.dbond:not(.is-active) .dbond__icon img { filter: brightness(0) invert(.6); }
-
-.dbond__count { font-size: calc(.15 * var(--t)); color: #fff; }
-
-.dbond__count small { font-size: calc(.11 * var(--t)); color: var(--text-dim); }
-
-.dbond__count.is-max { color: var(--gold-2); }
-
-.dbond__tiers { display: inline-flex; gap: 2px; margin-left: .02rem; }
-
-.dbond__tiers i { width: .05rem; height: .12rem; background: rgba(255, 255, 255, .16); transform: skewX(-18deg); }
-
-.dbond__tiers i.on { background: var(--mint-400); box-shadow: 0 0 .04rem rgba(78, 216, 175, .8); }
-
-/* a bond the mode never activates (标准: 10 of 23 — gameLogic modeOffBonds) */
-
-.dbonds--top .dbond.is-off { border-style: dashed; border-color: rgba(255, 255, 255, .16); background: transparent; color: var(--text-dim); }
-
-.dbond.is-off .dbond__name { text-decoration: line-through; text-decoration-color: rgba(255, 84, 84, .6); }
-
-.dbond.is-off .dbond__icon img { filter: grayscale(1) brightness(.5); }
-
-.dbond__off { font-size: calc(.12 * var(--t)); color: var(--text-dim); white-space: nowrap; }
-
 .dtag-loadout { display: inline-block; margin-left: .08rem; vertical-align: .02rem; font-size: calc(.11 * var(--t)); font-weight: 700; letter-spacing: .06em;
   padding: 0 .06rem; line-height: 1.6; background: var(--mint-500); color: #062019; }
 
@@ -405,7 +365,8 @@
 .ditem__text b { font-size: calc(.15 * var(--t)); }
 
 .ditem__desc { font-size: calc(.13 * var(--t)); line-height: 1.55; color: var(--text-lo); }
-
+.ditem__progress { display: flex; gap: .08rem; align-items: baseline; margin: .04rem 0 0; font-size: calc(.13 * var(--t)); color: var(--text-lo); }
+.ditem__progress strong { color: var(--mint-500); font-family: var(--font-num); font-variant-numeric: tabular-nums; white-space: nowrap; }
 .dempty { font-size: calc(.14 * var(--t)); }
 
 .dhint { display: flex; align-items: flex-start; gap: .06rem; font-size: calc(.14 * var(--t)); color: var(--text-lo); line-height: 1.6; }
@@ -614,13 +575,9 @@ button.bpop__harmony:hover { border-style: solid; color: #fff; }
   display: flex; flex-direction: column; background: rgba(11, 15, 13, .97); border: 1px solid var(--line-2); box-shadow: 0 .14rem .4rem rgba(0, 0, 0, .65);
   animation: drawer-in var(--t-slow) var(--ease-out);
 }
-
-@keyframes drawer-in {
-  from { opacity: 0; transform: translate(-50%, -.2rem); }
-}
-
-.edrawer__top { display: flex; align-items: flex-end; justify-content: space-between; padding: .08rem .12rem 0 .16rem; border-bottom: 1px solid var(--line); }
-
+@keyframes drawer-in { from { opacity: 0; transform: translate(-50%, -.2rem); } }
+.edrawer__top { display: flex; align-items: flex-end; justify-content: space-between; padding: .08rem .12rem 0 .16rem; border-bottom: 1px solid var(--line);
+  background: linear-gradient(90deg, rgba(122, 126, 128, .5), rgba(92, 96, 98, .42) 60%, rgba(80, 84, 86, .36)); }
 .edrawer__top .tabs { border-bottom: 0; }
 
 .edrawer__close { width: .34rem; height: .34rem; margin-bottom: .06rem; display: grid; place-items: center; background: none; border: 1px solid var(--line-2); color: var(--text-lo); }
@@ -628,13 +585,41 @@ button.bpop__harmony:hover { border-style: solid; color: #fff; }
 .edrawer__close .icon { width: .18rem; height: .18rem; }
 
 .edrawer__body { overflow: auto; padding: .14rem .18rem .18rem; display: flex; flex-direction: column; gap: .12rem; }
-
-.edrawer__sum { display: flex; align-items: center; justify-content: space-between; gap: .12rem; flex-wrap: wrap; font-size: calc(.15 * var(--t)); color: var(--text-md); }
-
+/* 本局信息 / 敌方情报 on a landscape phone (the owner, 2026-11-29: its text, the banned-member counts and the banned
+   operators' tier marks were out of proportion). At the phone's 40 px root the px floors below (readable text, the tier
+   marks' 15–16 px) made those parts up to twice their neighbours — a tier mark covered most of its .54rem portrait — and
+   the room left for the shop cut the drawer to ~236 px. Here the drawer keeps the desktop composition: inside it every
+   size is the design's rem value again, and the whole drawer is drawn 1.4× (a transform, so taps and scrolling map),
+   its layout box divided by the same factor so the drawn box ends .15rem above the screen's bottom. */
+@keyframes drawer-in-phone { from { opacity: 0; transform: translate(-50%, -.2rem) scale(1.4); } }
+@media (max-height: 600px) and (pointer: coarse), (max-height: 600px) and (any-pointer: coarse) {
+  .edrawer {
+    transform: translateX(-50%) scale(1.4); transform-origin: 50% 0;
+    max-height: calc((100% - 1.23rem) / 1.4); width: min(7.4rem, calc((100% - .4rem) / 1.4));
+    animation-name: drawer-in-phone;
+  }
+  .edrawer .uthumb .uthumb__tier { --tier-h: .26rem; }
+  .edrawer .uthumb--sm .uthumb__tier { --tier-h: .24rem; }
+  .edrawer .uthumb--xs .uthumb__tier { --tier-h: .18rem; }
+  html[data-sp-slot~="chess_level_icon_1"] .edrawer .uthumb .uthumb__tier { --tier-h: .3rem; }
+  html[data-sp-slot~="chess_level_icon_1"] .edrawer .uthumb--xs .uthumb__tier { --tier-h: .22rem; }
+  html[data-sp-theme="ac_s_closur"][data-sp-slot~="chess_level_icon_1"] .edrawer .uthumb .uthumb__tier { --tier-h: .42rem; }
+  html[data-sp-theme="ac_s_closur"][data-sp-slot~="chess_level_icon_1"] .edrawer .uthumb--xs .uthumb__tier { --tier-h: .3rem; }
+  html[data-sp-theme="ac_n_iron"][data-sp-slot~="chess_level_icon_1"] .edrawer .uthumb .uthumb__tier { --tier-h: .2rem; }
+  .edrawer .iband__desc { font-size: calc(.15 * var(--t)); }
+  .edrawer .ihead { font-size: calc(.18 * var(--t)); }
+  .edrawer .ihead small { font-size: calc(.14 * var(--t)); }
+  .edrawer .ibond { min-height: .32rem; font-size: calc(.16 * var(--t)); }
+  .edrawer .ibond__ban { font-size: calc(.12 * var(--t)); }
+  .edrawer .ibond--disc { width: 1.05rem; min-height: .44rem; }
+  .edrawer .ibond--disc .bglyph { width: .62rem; height: .62rem; }
+  .edrawer .sw-sec__name { font-size: calc(.25 * var(--t)); }
+  .edrawer .edrawer__sum { font-size: calc(.16 * var(--t)); }
+  .edrawer .erow__name { font-size: calc(.18 * var(--t)); }
+}
+.edrawer__sum { display: flex; align-items: center; justify-content: space-between; gap: .12rem; flex-wrap: wrap; font-size: max(calc(.16 * var(--t)), 12px); color: var(--text-md); }
 .edrawer__sum b { font-size: calc(.19 * var(--t)); }
-
-.edrawer__empty { display: flex; align-items: center; gap: .08rem; justify-content: center; padding: .3rem; color: var(--text-dim); font-size: calc(.16 * var(--t)); }
-
+.edrawer__empty { display: flex; align-items: center; gap: .08rem; justify-content: center; padding: .3rem; color: var(--text-dim); font-size: max(calc(.16 * var(--t)), 12px); }
 .edrawer__empty .icon { width: .24rem; height: .24rem; }
 
 .fchips { display: flex; gap: .06rem; flex-wrap: wrap; }
@@ -654,9 +639,7 @@ button.bpop__harmony:hover { border-style: solid; color: #fff; }
 .erow--bounty { border-color: rgba(255, 198, 0, .45); }
 
 .erow__text { display: flex; flex-direction: column; gap: .03rem; min-width: 0; flex: 1; }
-
-.erow__name { font-size: calc(.16 * var(--t)); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-
+.erow__name { font-size: max(calc(.18 * var(--t)), 14px); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .erow__tags { display: flex; gap: .04rem; flex-wrap: wrap; }
 
 .erow__count { font-size: calc(.26 * var(--t)); color: #fff; }
@@ -690,31 +673,43 @@ button.bpop__harmony:hover { border-style: solid; color: #fff; }
 .iband b { font-size: calc(.19 * var(--t)); }
 
 .iband b small { font-size: calc(.14 * var(--t)); font-weight: 400; margin-left: .06rem; }
-
-.iband__desc { font-size: calc(.14 * var(--t)); line-height: 1.6; color: var(--text-md); }
-
+.iband__desc { font-size: max(calc(.15 * var(--t)), 12px); line-height: 1.6; color: var(--text-md); }
 .istage { display: flex; align-items: center; gap: .06rem; font-size: calc(.15 * var(--t)); color: var(--text-lo); }
 
 .istage .icon { width: .18rem; height: .18rem; color: var(--mint-500); }
 
 .istage b { color: var(--text-hi); }
-
-.ihead { font-size: calc(.16 * var(--t)); color: var(--mint-400); display: flex; gap: .08rem; align-items: baseline; }
-
-.ihead small { color: var(--text-lo); font-size: calc(.14 * var(--t)); }
-
+.ihead { font-size: max(calc(.18 * var(--t)), 13px); color: var(--mint-400); display: flex; gap: .08rem; align-items: baseline; flex-wrap: wrap; }
+.ihead small { color: var(--text-lo); font-size: max(calc(.14 * var(--t)), 12px); }
 .ibonds { display: flex; flex-wrap: wrap; gap: .06rem; }
-
-.ibond { display: inline-flex; align-items: center; gap: .05rem; padding: .03rem .08rem .03rem .04rem; font-size: calc(.14 * var(--t)); border: 1px solid var(--line-2); color: var(--text-md); }
-
+.ibond { display: inline-flex; align-items: center; gap: .05rem; min-height: max(.32rem, 28px); padding: .03rem .08rem .03rem .04rem; font-size: max(calc(.16 * var(--t)), 12px); border: 1px solid var(--line-2); background: transparent; color: var(--text-md); text-align: left; }
+.ibond:hover, .ibond:focus-visible { border-color: var(--mint-400); background: rgba(23, 249, 183, .06); }
 .ibond.is-off { color: var(--text-dim); background: rgba(255, 255, 255, .02); text-decoration: line-through; text-decoration-color: rgba(255, 84, 84, .6); }
 
 .ibond.is-off .bglyph img { filter: grayscale(1) brightness(.5); }
-
-.ibond__ban { display: inline-flex; align-items: center; gap: .02rem; font-size: calc(.12 * var(--t)); padding: 0 .05rem; background: var(--red); color: #fff; text-decoration: none; }
-
+.ibond__ban { display: inline-flex; align-items: center; gap: .02rem; font-size: max(calc(.12 * var(--t)), 11px); padding: 0 .05rem; background: var(--red); color: #fff; text-decoration: none; }
 .ibond__ban .icon { width: .12rem; height: .12rem; }
-
+/* [ASSUMED] 规程 本局信息 draws the same chips as the briefing discs (lit first, grey when off, a red ring when
+   some members are banned). The name span and .ibond__ban stay so the match-info checks still read them. */
+.ibonds--disc { gap: .12rem .1rem; }
+.ibond--disc {
+  position: relative; flex-direction: column; justify-content: flex-start; align-items: center;
+  width: max(1.05rem, calc(52px * var(--sp-ui, 1)), 32px); min-height: max(.44rem, calc(44px * var(--sp-ui, 1)), 32px); padding: .02rem .04rem 0; border: 0; background: none;
+  text-align: center; gap: .04rem;
+}
+.ibond--disc .bglyph {
+  width: max(.62rem, calc(36px * var(--sp-ui, 1)), 32px); height: max(.62rem, calc(36px * var(--sp-ui, 1)), 32px); border-radius: 50%;
+  background: radial-gradient(circle, #f6faf9 0 42%, #d3dddb 64%, #9fb1ae 100%);
+  box-shadow: 0 0 .12rem rgba(220, 240, 236, .35);
+}
+.ibond--disc .bglyph img { filter: brightness(0); opacity: .82; }
+.ibond--disc > span:not([class]) { max-width: 100%; line-height: 1.2; white-space: normal; overflow-wrap: anywhere; text-align: center; }
+.ibond--disc:hover, .ibond--disc:focus-visible { background: none; border-color: transparent; }
+.ibond--disc:hover .bglyph, .ibond--disc:focus-visible .bglyph { box-shadow: 0 0 0 2px var(--mint-400); }
+.ibond--disc.is-off { text-decoration: none; background: none; color: var(--text-dim); }
+.ibond--disc.is-off .bglyph { background: #3a403e; box-shadow: none; }
+.ibond--disc.is-off .bglyph img { filter: grayscale(1) brightness(.55); opacity: .7; }
+.ibond--disc .ibond__ban { position: absolute; top: 0; right: 0; }
 .ibanned { display: flex; flex-wrap: wrap; gap: .06rem; }
 
 .ibanned__one { padding: 0; background: none; border: 0; }
@@ -734,15 +729,12 @@ button.bpop__harmony:hover { border-style: solid; color: #fff; }
    — the HUD is below the overlay): they wrap upwards within the 2.8rem column, as a phone's always do (devices.css) */
 
 @media (min-width: 768px) {
-  .gm.has-sp .gm__corner { flex-wrap: wrap-reverse; align-content: flex-start; max-width: calc(2.8rem - .24rem - .1rem); }
-}
-
+  .gm.has-sp .gm__corner { flex-wrap: wrap-reverse; align-content: flex-start; max-width: calc(2.8rem - .24rem - .1rem); }}
 .gm.has-sp .gm__bonds, .gm.has-sp .gm__effects { opacity: 0; pointer-events: none; transition: opacity var(--t-med); }
 
 .spov__veil { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(8, 10, 10, .58) 0, rgba(8, 10, 10, .8) .5rem, rgba(8, 10, 10, .82)); -webkit-backdrop-filter: blur(2px); backdrop-filter: blur(2px); border-left: 1px solid var(--line); }
 
 .spov__inner { position: absolute; left: .3rem; right: .5rem; top: 1.14rem; bottom: .5rem; display: flex; flex-direction: column; gap: .16rem; animation: screen-in var(--t-slow) var(--ease-out); }
-
 /* the shared draft takes the whole screen like the official 悬赏决策 (the event's video 9:59 and its screenshot): the top
    bar steps aside, the header sits at the top and the grid keeps clear of the right-hand HUD */
 
@@ -750,6 +742,21 @@ button.bpop__harmony:hover { border-style: solid; color: #fff; }
 
 .gm.has-spdraft .spov__inner { top: .3rem; }
 
+/* 收起 at the overlay's right edge (official 机密商店) and the collapsed draft's 展开 button in its place */
+/* its width is set from its parts (2 × .12rem padding, the border, 「收起」 at .15 × --t ≈ .3 × --t) so the grid can keep clear of
+   it (spov__grid--collapse): it covered the third column's edge, more with a larger 文字大小 (the owner's 悬赏决策, 2026-11-15) */
+.spov__collapse { position: absolute; right: -.42rem; top: 50%; transform: translateY(-50%); z-index: 2; display: flex; flex-direction: column; align-items: center;
+  box-sizing: border-box; width: calc(.32 * var(--t) + .24rem + 2px);
+  gap: .05rem; padding: .14rem .12rem; border: 1px solid rgba(255, 255, 255, .35); border-radius: .03rem; font: inherit; font-size: calc(.15 * var(--t));
+  font-weight: 700; color: var(--text-hi, #fff); background: rgba(20, 24, 24, .88); cursor: var(--sp-cursor-pointer, pointer); }
+.spov__collapse .icon { width: calc(.26 * var(--t)); height: calc(.26 * var(--t)); }
+.spov__collapse:hover { border-color: var(--mint-400); }
+.spov-pill { position: absolute; right: .12rem; top: 50%; transform: translateY(-50%); z-index: 20; display: flex; flex-direction: column; align-items: center;
+  gap: .05rem; max-width: 1rem; padding: .14rem .12rem; border: 1px solid rgba(255, 255, 255, .35); border-radius: .03rem; font: inherit;
+  font-size: calc(.15 * var(--t)); color: var(--text-hi, #fff); background: rgba(20, 24, 24, .9); cursor: var(--sp-cursor-pointer, pointer); }
+.spov-pill .icon { width: calc(.26 * var(--t)); height: calc(.26 * var(--t)); }
+.spov-pill__name { font-size: calc(.12 * var(--t)); color: var(--text-md); text-align: center; }
+.spov-pill.is-turn { border-color: var(--mint-400); box-shadow: 0 0 .12rem rgba(23, 249, 183, .45); }
 .spov__head { display: flex; align-items: center; justify-content: space-between; gap: .3rem; }
 
 /* 「悬赏决策 |」 then the description over the timing line, beside the bar; a faint bracket behind the title */
@@ -810,9 +817,7 @@ button.bpop__harmony:hover { border-style: solid; color: #fff; }
      and ran under 「Your turn to decide」) */
   :root[data-text="lg"] .spov__bar, :root[data-text="xl"] .spov__bar { display: none; }
   :root[data-text="lg"] .spov__name, :root[data-text="xl"] .spov__name { grid-row: 1; }
-  :root[data-text="lg"] .spov__desc, :root[data-text="xl"] .spov__desc { grid-row: 2; grid-column: 1 / -1; align-self: start; }
-}
-
+  :root[data-text="lg"] .spov__desc, :root[data-text="xl"] .spov__desc { grid-row: 2; grid-column: 1 / -1; align-self: start; }}
 .spov__turntxt { display: flex; align-items: center; gap: .08rem; font-size: calc(.24 * var(--t)); font-weight: 700; color: var(--text-md); }
 
 .spov__turntxt .icon { width: .26rem; height: .26rem; }
@@ -951,6 +956,13 @@ button.bpop__harmony:hover { border-style: solid; color: #fff; }
 
 .spov--expanded .spcard__confirm small { font-size: max(.12rem, 12px); }
 
+/* the part of 收起 that is not in the .42rem it hangs out, plus a gap */
+.spov__grid.spov__grid--collapse { margin-right: max(0px, calc(.32 * var(--t) + .24rem + 2px - .42rem + .06rem)); }
+/* the shared draft (the official 悬赏决策, the event's video 9:59): the grid keeps clear of the right-hand HUD; the top bar
+   stays (the round, the funds and the timer stay readable while the others pick) */
+@media (min-height: 432px) {
+  .gm.has-spdraft .spov__inner { right: 1.5rem; bottom: .62rem; }
+  .gm.has-spdraft .spov__grid { gap: .46rem .6rem; padding: .14rem .1rem 0 .06rem; }}
 .spov__grid--3 { grid-template-columns: repeat(3, minmax(0, 4.3rem)); grid-template-rows: minmax(0, 4.6rem); justify-content: center; align-content: start; gap: .36rem; margin-top: .3rem; }
 
 .spov__grid--many { grid-template-rows: none; grid-auto-rows: minmax(2.8rem, auto); align-content: start; overflow: auto; overscroll-behavior: contain; padding: .06rem; }
@@ -988,13 +1000,9 @@ button.bpop__harmony:hover { border-style: solid; color: #fff; }
 }
 
 .spcard__glow { display: none; }
-
-.spcard.is-pickable { cursor: pointer; }
-
+.spcard.is-pickable { cursor: var(--sp-cursor-pointer, pointer); }
 .spcard.is-pickable:hover { transform: translateY(-.06rem); border-color: #fff; box-shadow: var(--sp-back), 0 .1rem .3rem rgba(0, 0, 0, .5), 0 0 .2rem rgba(255, 255, 255, .12); }
-
-.spcard:disabled { cursor: default; }
-
+.spcard:disabled { cursor: var(--sp-cursor-default, default); }
 /* a taken card turns flat grey, its text still legible (the event's video 10:01) */
 
 .spcard.is-taken { background: rgba(178, 182, 180, .58); border-color: rgba(232, 235, 234, .62); }
@@ -1124,17 +1132,7 @@ button.bpop__harmony:hover { border-style: solid; color: #fff; }
   .spov__grid--3 .spcard__icon { width: 1rem; height: 1rem; }
   .spcard__name { font-size: .23rem; }
   .spcard__desc { font-size: .19rem; }
-  .spov__grid--3 .spcard__desc { -webkit-line-clamp: 10; }
-  .spov__grid--expanded { grid-template-columns: repeat(3, minmax(0, 1fr)); grid-auto-rows: minmax(2.85rem, 1fr); }
-  .spov__grid--expanded .spcard__icon { width: .55rem; height: .55rem; }
-  .spov__grid--expanded .spcard__name { font-size: .19rem; }
-  .spov__grid--expanded .spcard__desc { font-size: .16rem; }
-}
-
-@media (max-width: 700px) {
-  .spov__grid--expanded { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-}
-
+  .spov__grid--3 .spcard__desc { -webkit-line-clamp: 10; }}
 /* 「轮到你选」 (ui/turnPopup.js): the official effectChoose/* sprites around the middle of the screen, in design px of the
    1920×1080 footage (--px, fitted to the viewport; offsets from the centre). Pops in, holds, fades: 1.2 s. */
 
@@ -1196,16 +1194,13 @@ button.bpop__harmony:hover { border-style: solid; color: #fff; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .sptp { display: none; }
-}
-
+  .sptp { display: none; }}
 /* The narrowest of them (640×360): with Noto Sans SC — the page's web font and Android's CJK font — the longest text
    (海沟实验体) wraps to 8 lines in a 162 px card, one more than the clamp; a slightly tighter line height gives the 8th
    line room (QA, playtest #6). */
 
 @media (max-height: 431.98px) and (max-width: 699.98px) {
-  .spcard__desc { line-height: 1.3; -webkit-line-clamp: 8; }
-}
+  .spcard__desc { line-height: 1.3; -webkit-line-clamp: 8; }}
 
 /* Grid image boxes: definite 100% tracks so `height: 100%` images resolve against the box (an auto track would
    let non-square art overflow its frame). */
@@ -1262,7 +1257,7 @@ button.bpop__harmony:hover { border-style: solid; color: #fff; }
 .fwheel__cancel {
   position: absolute; left: 25%; top: 25%; transform: translate(-92%, -118%); pointer-events: auto;
   display: inline-flex; align-items: center; gap: .05rem; padding: .03rem .1rem .03rem .05rem; white-space: nowrap;
-  background: var(--red); border: 0; color: #fff; font-size: .15rem; font-weight: 700; letter-spacing: .06em; cursor: pointer;
+  background: var(--red); border: 0; color: #fff; font-size: .15rem; font-weight: 700; letter-spacing: .06em; cursor: var(--sp-cursor-pointer, pointer);
   clip-path: polygon(0 0, 100% 0, 100% 70%, calc(100% - .08rem) 100%, 0 100%); box-shadow: 0 .03rem .1rem rgba(0, 0, 0, .5);
 }
 
@@ -1317,13 +1312,10 @@ button.bpop__harmony:hover { border-style: solid; color: #fff; }
 .tempnote__title .num { color: #ff8a78; font-size: .17rem; }
 
 .tempnote__rule { font-size: .12rem; line-height: 1.45; color: rgba(255, 220, 214, .88); }
-
-@media (prefers-reduced-motion: reduce) {
-  .tempnote__frame polygon, .tempnote__label { animation: none; }
-}
-
+@media (prefers-reduced-motion: reduce) { .tempnote__frame polygon, .tempnote__label { animation: none; }}
 .sp-reduced-motion .tempnote__frame polygon, .sp-reduced-motion .tempnote__label { animation: none; }
-
+.tempnote--equipment .tempnote__label { border-color: #a7cabd; color: #dceee8; background: rgba(18, 33, 30, .92); }
+.tempnote--equipment .tempnote__rule { color: #dceee8; }
 /* 0.2.0 补位: 「替补：X」 under the player's own prep pieces of a chess they do not own (screens/game/standInTags.js) */
 
 .sitags { position: fixed; inset: 0; z-index: 2; pointer-events: none; }
@@ -1340,9 +1332,8 @@ button.bpop__harmony:hover { border-style: solid; color: #fff; }
 /* ---- underframe: the selection diamond of a tapped own piece (ui/underframe.js): 撤退 / 出售 +N / 销毁 ----
    It sits above every HUD panel (detail card z 9, bond popup, drawer, shop bar): only its buttons take pointer events,
    so they are never covered (user playtest #2 item 8); overlays that must win (机变, modals, the drag ghost) are higher. */
-
-.gm__hud > .uframe { position: absolute; transform: translate(-50%, -50%); pointer-events: none; z-index: 12; }
-
+/* tileScreen returns viewport coordinates, including screen-fit offsets (#889). */
+.gm__hud > .uframe { position: fixed; transform: translate(-50%, -50%); pointer-events: none; z-index: 12; }
 .uframe__dia { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; animation: uframe-in 180ms var(--ease-out); }
 
 @keyframes uframe-in {
@@ -1355,12 +1346,10 @@ button.bpop__harmony:hover { border-style: solid; color: #fff; }
 
 .uframe__btn {
   position: absolute; pointer-events: auto; display: flex; flex-direction: column; align-items: center; gap: .02rem;
-  padding: 0; background: none; border: 0; color: #fff; cursor: pointer; filter: drop-shadow(0 .03rem .06rem rgba(0, 0, 0, .8));
+  padding: 0; background: none; border: 0; color: #fff; cursor: var(--sp-cursor-pointer, pointer); filter: drop-shadow(0 .03rem .06rem rgba(0, 0, 0, .8));
   animation: uframe-in 200ms var(--ease-out);
 }
-
-.uframe__btn:disabled { opacity: .5; cursor: default; }
-
+.uframe__btn:disabled { opacity: .5; cursor: var(--sp-cursor-default, default); }
 .uframe__btn--retreat { left: 25%; top: 25%; transform: translate(-80%, -90%); }
 
 .uframe__btn--sell, .uframe__btn--destroy { left: 75%; top: 25%; transform: translate(-20%, -90%); }
@@ -1489,7 +1478,7 @@ button.bpop__harmony:hover { border-style: solid; color: #fff; }
 
 .eqr__opt {
   position: relative; display: flex; flex-direction: column; align-items: center; gap: .08rem; min-height: 2.5rem; padding: .18rem .16rem .5rem;
-  text-align: center; color: inherit; cursor: pointer; overflow: hidden;
+  text-align: center; color: inherit; cursor: var(--sp-cursor-pointer, pointer); overflow: hidden;
   background: var(--eqr-opt, none) center / 100% 100% no-repeat, linear-gradient(180deg, rgba(255, 255, 255, .07), rgba(255, 255, 255, .02));
   border: 2px solid rgba(255, 255, 255, .16);
   transition: border-color var(--t-fast), transform var(--t-fast), box-shadow var(--t-fast);
@@ -2034,3 +2023,31 @@ button.bpop__harmony:hover { border-style: solid; color: #fff; }
    inline, while the reference made it a line of its own inside .spov__name (the mainline's 机变 panels put no .micro
    there, hence the scoped rule). .spov__timer, the other gap, is covered by the .evov rule above. */
 .confov .spov__name .micro, .evov .spov__name .micro, .rospov .spov__name .micro { display: block; margin-bottom: .06rem; }
+.offerov .spcard__icon { width: .6rem; height: .6rem; }
+
+.square-op-thumb__tier {
+  position: absolute; left: -.04rem; bottom: -.04rem; width: 30%; height: auto;
+  object-fit: contain; pointer-events: none;
+}
+
+.square-op-thumb {
+  position: relative; display: inline-block; flex: none;
+  width: .54rem; max-width: 100%; aspect-ratio: 1;
+}
+.square-op-thumb__art {
+  position: absolute; inset: 0; display: grid; place-items: center; overflow: hidden;
+  background: #111513; border: 1px solid var(--square-op-tier-color, var(--line-2));
+}
+.square-op-thumb__art img { width: 100%; height: 100%; object-fit: cover; }
+.square-op-thumb__glyph { font-size: calc(.24 * var(--t)); font-weight: 900; color: var(--text-lo); }
+.square-op-thumb.is-dim .square-op-thumb__art img { filter: grayscale(.85) brightness(.55); }
+.square-op-thumb.is-golden .square-op-thumb__art { border-color: var(--gold); }
+.square-op-thumb__standin {
+  position: absolute; right: 0; bottom: 0; padding: 0 .03rem;
+  font-size: calc(.1 * var(--t)); line-height: 1.2; color: var(--ice-900); background: var(--ice);
+}
+
+.square-op-thumb__tier--text {
+  display: grid; place-items: center; color: var(--square-op-tier-color); background: #101713;
+  font-size: calc(.12 * var(--t)); font-weight: 900; line-height: 1.2; text-shadow: 0 1px 2px #000;
+}

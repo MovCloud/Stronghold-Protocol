@@ -7,7 +7,7 @@ import { PHASE } from '../../../shared/constants.js';
 import { REVIVAL_WINDOW_SECONDS } from './common.js';
 import { uniteSurvivors } from '../unite.js';
 import { buildResult } from '../results.js';
-import { FLOW_TICKER_PRIORITY, DELAYS } from './common.js';
+import { FLOW_TICKER_PRIORITY, DELAYS, applyTempLayers, commitBattleLayerGains } from './common.js';
 import { msg } from '../../../shared/i18n.js';
 import { onSettle, resetRoundCounters } from '../botEmotes.js';
 import { creditedKillsOf } from '../../sim/spec.js';
@@ -40,7 +40,7 @@ export class MatchSettle {
     const survivors = relay ? relay.rounds.at(-1).survivors : uniteRan ? uniteSurvivors(plan, uniteResult) : null;
     // The 联防's outcome as data for the SETTLE view (m.public.uniteResult, views.js; GitHub #235, PR #112 by @Convey123):
     // each client pops the official result box from it (ui/gameLogic/phases.js uniteResultBox) — `through` = the leakers'
-    // enemies that still got through (uncapped; only decides whether 「全员无伤！」 is true), `losses` = every alive
+    // enemies that still got through (uncapped; only decides whether 「完美作战！」 is true), `losses` = every alive
     // player's own LP charge of this round, the same `loss` deducted below, so the box and the LP bar never disagree. A
     // leaker's own battle leaks are not its charge in a 联防 round, which is why the client cannot work the number out
     // itself. No ticker line: the official reports the outcome in the one dialog. null when no 联防 resolved.
@@ -66,6 +66,10 @@ export class MatchSettle {
       ps.stats.dmgDealt += Number(r.damageDealt) || 0;
       ps.stats.healing += Number(r.healingDone) || 0;
       if (r.perfect !== false && counted === 0) ps.stats.perfectRounds++;
+      // 完美连胜 (§37.148): a round that cost no LP (the official 完美作战: AUTOCHESS_REST_NO_HP_LOSS) adds to the streak.
+      // A leaker whose counted leaks a teammate's 联防 stopped (loss 0) still ends it: its own battle let enemies through
+      // (the owner, 2026-11-14 「自己漏了但是队友成功联防漏怪的人的完美连胜也该中断」, §37.201)
+      ps.stats.perfectStreak = loss > 0 || counted > 0 ? 0 : (ps.stats.perfectStreak || 0) + 1;
       // bounty coins (own battle + unite kills) are credited to the next prep
       let coins = Math.max(0, Math.trunc(Number(r.coins) || 0));
       // 赏金 → 存款: a kill bounty the SYSTEM placed (同盟狩猎's 投放/事件目标) never becomes gold; it goes to 坎诺特's
@@ -90,6 +94,8 @@ export class MatchSettle {
       // repeated results or a cap reached during combat must not award layers or milestone rewards again.
       this._applyBattleLayerGains(ps, r.layerGains);
       this._charDamageTickers(ps, r);
+      // Preserve the own-battle pool through SETTLE. Conversion runs when the next prep actually opens.
+      applyTempLayers(this.gd, ps, r);
       this.dispatch(ps, 'onBattleResult', { result: r, lpLoss: loss, perfect: counted === 0 && r.perfect !== false, unite: combinedUnite || null });
       ps.recompute();
     }

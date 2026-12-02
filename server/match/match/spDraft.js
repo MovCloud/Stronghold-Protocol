@@ -330,8 +330,8 @@ export class MatchSpDraft {
       if (!avail.length) return;
       // The strategy API is upstream's; the card list it is handed stays the fork's per-group view (s is the seat's
       // own group).
-      const fallback = () => this._applyCard(ps, this.bot.pickCard(this, ps, pool, avail));
-      if (this.bot.decide?.(this, ps, { kind: 'card',
+      const fallback = () => this._applyCard(ps, this.botFor(ps).pickCard(this, ps, pool, avail));
+      if (this.botFor(ps).decide?.(this, ps, { kind: 'card',
         valid: () => this.phase === PHASE.SP_DRAFT && token === this._turnToken,
         complete: () => this.sp?.picks[ps.playerId] != null, fallback })) return;
       fallback();
@@ -458,7 +458,7 @@ export class MatchSpDraft {
     if (!pending) return undefined;
     const indices = pending.cards.map((c, i) => i);
     const idx = mode === 'bot'
-      ? this.bot.pickCard(this, ps, pending.cards.map((c) => bountyCard(this.gd, c)), indices)
+      ? this.botFor(ps).pickCard(this, ps, pending.cards.map((c) => bountyCard(this.gd, c)), indices)
       : this.rngMeta.pick(indices);
     return this.pickPersonalChoice(ps, idx, pending.id);
   }
@@ -537,6 +537,8 @@ export class MatchSpDraft {
     const rng = this.rngMeta;
     const free = (id) => {
       if (typeof id !== 'string' || !this.gd.chess(id)) return false;
+      const rec = typeof chessOf === 'function' ? chessOf(id) : this.gd.chess(id);
+      if (this.chessExcluded(rec)) return false;
       const base = this.gd.baseIdOf(id);
       const copies = typeof ps?.poolOf === 'function' ? ps.poolOf(base) : stock;
       return !copies.has(base) || copies.left(base) > 0;

@@ -421,7 +421,7 @@ export function ConfrontOverlay({ pub, busy = false, onTarget, onConfirm }) {
                 <span class="confrow__idx num">${i + 1}</span>
                 <span class="confrow__icon"><${Img} src=${enemyIconUrl(m, rec.key)} fallback=${html`<${GIcon} name="target" />`} /></span>
                 <span class="confrow__name">${enemyName(gd, rec.key, rec.name)}</span>
-                <span class="confrow__gate2">${t(p.gate === 'upper' ? '上路' : '下路')}</span>
+                <span class="confrow__gate2">${p.gate === 'upper' ? t('上路') : t('下路')}</span>
                 <span class="confrow__order">
                   <button type="button" disabled=${submitted} onPointerDown=${(e) => e.stopPropagation()} onClick=${() => remove(i)} aria-label=${t('移除')}><${Icon} name="close" /></button>
                 </span>

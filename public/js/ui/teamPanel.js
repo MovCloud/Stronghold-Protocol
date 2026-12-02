@@ -6,6 +6,8 @@
 // tower, status glyph (… acting / ✓ ready / ⌛ deciding / ⚔ combat / door left / ✕ dead), AI badge, "you" marker, the
 // field being watched (eye badge), the 预选盟约 glyph (ui/bondPlan.js) and emote bubbles. In a boss round the viewer's pair
 // is framed in green from the round's start (gameLogic teamFrameIds; community report of 2026-10-06, item 51).
+// A tap on a teammate's avatar also opens 「同盟盟约速查」 beside the roster (a second tap on the same avatar closes it;
+// there is no toggle of its own — the owner, 2026-11-29, as in the official client).
 // Observing (client-side combat, `observe` prop — the official flow): tapping a teammate's avatar expands a mint
 // "前往查看" button under the row (when that teammate can be observed now; otherwise the reason is toasted through
 // onWatch); while observing, the own row shows a "返回战场" button. Without `observe` (server-run combat) a click
@@ -40,14 +42,18 @@
 // 行高，另外两列分掉窗口剩余宽度，三格同尺寸。把三列放在**同一行网格**里，正是上游评审报告的那个 bug（PR #922）
 // 的修法 —— 策略列单独成网格时，某行展开「前往查看」会把这个座位的策略方块顶得和盟约错位。每格各自横向滚动，
 // 选中的策略是按钮，点它在方块旁打开卡片。
+// 完美连胜 / 领袖伤害 (DESIGN §37.148, every version; ui/avatarBadges.js): the streak badge on the avatar's top-right corner
+// (the own row's "you" marker moves to the bottom-left corner while it shows), the leader-damage scan over the avatar
+// during a leader fight; `badges` = { pack, still } (the theme's avatar prefabs, else ac_n_initial's; null pack: CSS).
 
 import { useEffect, useReducer, useRef, useState } from '../../vendor/hooks.module.js';
 import { PHASE } from '../../../shared/constants.js';
 import { html, Icon, Tooltip, Fragment, BondDisc } from './components.js';
 import { PlayerAvatar, Sprite, LpTower, GIcon, LocalSprite, UnitThumb, BandIcon, RichText } from './gameComponents.js';
 import { EmoteBubble } from './emotes.js';
-import { STATUS_META, sortedPlayers, teamFrameIds, activeBubbles, sortBonds, nextThreshold } from './gameLogic.js';
+import { STATUS_META, sortedPlayers, teamFrameIds, activeBubbles, sortBonds, nextThreshold, stripBondList } from './gameLogic.js';
 import { MissTag, uniteRemaining } from './hud.js';
+import { WinStreakBadge, BossDamageBadge, avatarBadgeTips } from './avatarBadges.js';
 import { localAsset, data } from '../data.js';
 import { ReviveAction, RevivalNotice } from './revival.js';
 import { KickAction, KickVoteNotice } from './kickVote.js';
@@ -144,7 +150,6 @@ export function rowLpTip(lp, cap = 10) {
     : t('目标生命值 {lp}，结算时扣除 {pending} 点', { lp: lp.lp, pending: lp.pending });
 }
 
-
 /**
  * The roster's layout and fold state for `count` seats (the match screen asks, since it also places the danmaku): the
  * density follows the screen, and a change of density refolds (a list starts folded, the classic column open).
@@ -179,12 +184,64 @@ function useEmoteBubbles(ttl, on) {
 }
 
 /**
+ * The fused (二合一) item ids of the loaded content: every `canFuse` record's `fuseResult` (server GameData.fusedItemIds).
+ * An on-screen field's units carry their item ids, so the flyout derives the same `eq` flags the server sends in
+ * boardOps / m.peek (0 normal, 1 fused). Cached per item table. Exported for the UI tests.
+ * @param {any} [items] the items table (data.get('items'))
+ * @returns {Set<string>}
+ */
+let fusedCache = { table: undefined, set: new Set() };
+export function fusedItemIds(items = data.get('items')) {
+  if (fusedCache.table !== items) {
+    const set = new Set();
+    for (const it of Object.values(items || {})) if (it && it.canFuse === true && typeof it.fuseResult === 'string') set.add(it.fuseResult);
+    fusedCache = { table: items, set };
+  }
+  return fusedCache.set;
+}
+
+/**
+ * A seat's bonds as its flyout row shows them: sorted like the top strip, without the mode-off bonds (`off`, the
+ * strip's grey 本局禁用 discs — a mode can disable half the core bonds, which would double a row this narrow) and,
+ * like the strip (BondStrip), without the zero-count mapped rows: a strategy that replaces a bond's effect adds that
+ * bond with count 0 so the popup can resolve it, also for a seat with no member of it — not a disc.
+ * Exported for the bond popup's ‹ › (bondPopupNav) and the UI tests.
+ */
+export function flyBondList(bonds, lookup = (id) => data.lookup('bonds', id)) {
+  return stripBondList(bonds, lookup).filter((b) => !b.off);
+}
+
+/**
+ * The bond popup's ‹ › list: the bonds of the place it was opened from, and whose they are. A disc of the top strip
+ * (`from: 'strip'`) walks the strip's discs (stripBondList: no zero-count mapped row, §37.348); a disc of this flyout (`from: 'fly'`) walks that seat's row only — the
+ * strip's list names another player's bonds, so ‹ › used to jump to the viewer's own strip (PR #922 review). Every
+ * other popup (a card's chip, 本局信息) has no arrows.
+ * @param {{ id?: string, ownerId?: string|null, from?: string }|null} open the open popup (game.js bondOpen)
+ * @param {{ stripBonds?: any[]|null, stripOwnerId?: string|null, players?: any[]|null, seatBonds?: Record<string, any[]>|null,
+ *   lookup?: (id:string)=>any }} [o] — `seatBonds`: the flyout's rows (game.js flyBonds), so ‹ › walk the discs as drawn
+ * @returns {{ ids: string[], ownerId: string|null }}
+ */
+export function bondPopupNav(open, { stripBonds = null, stripOwnerId = null, players = null, seatBonds = null, lookup = (id) => data.lookup('bonds', id) } = {}) {
+  if (open?.from === 'strip') return { ids: stripBondList(stripBonds, lookup).map((b) => b.bondId), ownerId: stripOwnerId ?? null };
+  if (open?.from === 'fly') {
+    const seat = (Array.isArray(players) ? players : []).find((p) => p?.playerId === open.ownerId);
+    // an eliminated seat draws no row (m.public sends it no bonds; your own m.private ones go on): no arrows either
+    const bonds = seat && seat.alive !== false && Array.isArray(seatBonds?.[open.ownerId]) ? seatBonds[open.ownerId] : seat?.bonds;
+    return { ids: flyBondList(bonds, lookup).map((b) => b.bondId), ownerId: open.ownerId ?? null };
+  }
+  return { ids: [], ownerId: null };
+}
+
+/**
  * Avatar clicks: server-run combat watches at once (not again for a field already on screen or the other click of a
  * double-click); client combat toggles 「前往查看」 under the row (`openPid`), the own row goes back to the own battle; in
  * PHASE.PREP a double-click opens the teammate's field.
  */
 function useAvatarClicks({ pub, watching, onWatch, observe, halves }) {
   const [openPid, setOpenPid] = useState(null);
+  const [bondsOpen, setBondsOpen] = useState(false);
+  const [rowH, setRowH] = useState({});
+  const aside = useRef(null);
   // the playerId whose avatar just called onWatch, so the other click of a double-click does not open the view again
   const askedAt = useRef(/** @type {{ id: string|null, at: number }} */ ({ id: null, at: 0 }));
   const phaseKey = `${pub?.phase}:${pub?.round}:${uniteRelayKey(pub) || ''}`;
@@ -215,6 +272,7 @@ function useAvatarClicks({ pub, watching, onWatch, observe, halves }) {
     if (!prepDblClickWatches({ phase: pub?.phase, self, observe, watching, player: p, askedRecently: askedRecently(p) })) return;
     e.preventDefault();
     setOpenPid(null);
+    setBondsOpen(false);
     noteAsked(p);
     onWatch(p);
   };
@@ -234,7 +292,7 @@ function RowStatus({ status, meta, offline }) {
 }
 
 /** One seat. `bubble`: its emote beside the row (classic roster), else null. */
-export function TeamRow({ p, pub, myId, watching, onWatch, observe, halves, clicks, selfLive, cap, uniteLocal, team, frameArt, list, bubble, spMark = null }) {
+export function TeamRow({ p, pub, myId, watching, onWatch, observe, halves, clicks, selfLive, cap, uniteLocal, team, frameArt, list, bubble, spMark = null, badges = null }) {
   const self = p.playerId === myId;
   const status = p.pendingDeath ? 'rescue' : p.alive === false ? 'dead' : p.status;
   const meta = p.pendingDeath ? { ...STATUS_META.deciding, text: t('等待救援') } : STATUS_META[status] || STATUS_META.acting;
@@ -251,14 +309,19 @@ export function TeamRow({ p, pub, myId, watching, onWatch, observe, halves, clic
     : observe ? (self ? (observe.observing ? t('返回战场') : t('你自己')) : t('查看 {name} 的战场', { name: p.name })) : (self ? t('查看自己的阵地') : t('查看 {name} 的阵地', { name: p.name }));
   const lp = rowLp(p, pub, self ? selfLive : null, { uniteLocal, cap });
   const inTeam = team.has(p.playerId);
+  const streakLevel = p.alive === false ? 0 : Math.trunc(Number(p.winStreakLevel) || 0);
+  const damageLevel = p.alive === false ? 0 : Math.trunc(Number(p.bossDamageLevel) || 0);
+  const badgeTip = [inTeam && !self ? `${title} · ${t('与你在同一战场')}` : title, ...avatarBadgeTips(p)].join('\n');
   const { click, dblClick } = clicks;
   return html`<div data-seat=${p.seat} data-pid=${p.playerId} class=${cx('team__row', self && 'is-self', inTeam && 'is-team', watched && 'is-watched', p.alive === false && !p.pendingDeath && 'is-dead', p.pendingDeath && 'is-pending', open && 'is-open', offline && 'is-offline')}>
-    <button type="button" class="team__btn" onClick=${() => click(p, self)} onDblClick=${(e) => dblClick(e, p, self)} title=${inTeam && !self ? `${title} · ${t('与你在同一战场')}` : title} aria-label=${title} aria-expanded=${observe && !self && !half ? String(open) : undefined}>
+    <button type="button" class="team__btn" onClick=${() => click(p, self)} onDblClick=${(e) => dblClick(e, p, self)} title=${badgeTip} aria-label=${title} aria-expanded=${observe && !self && !half ? String(open) : undefined}>
       <${PlayerAvatar} player=${p} self=${self} prefer="avatar">${p.shopLevel && !p.pendingDeath && !spMark ? html`<span class="pavatar__level" title=${t('调度中心等级')}><${Sprite} k=${`shopLevelSprite/shop_level_icon_${p.shopLevel}`} fallback=${html`<b class="num">${p.shopLevel}</b>`} /></span>` : null}</${PlayerAvatar}>
+      ${damageLevel > 0 ? html`<${BossDamageBadge} pack=${badges?.pack || null} level=${damageLevel} still=${!!badges?.still} />` : null}
       ${inTeam ? html`<span class=${cx('team__frame', !frameArt && 'team__frame--plain')} style=${frameArt ? `--frame:url("${frameArt}")` : undefined} aria-hidden="true"></span>` : null}
       <span class="team__seat num">P${(p.seat ?? 0) + 1}</span>
       ${p.isBot ? html`<span class="team__ai">AI</span>` : null}
-      ${self ? html`<span class="team__you"><${Icon} name="user" /></span>` : null}
+      ${self ? html`<span class=${cx('team__you', streakLevel > 0 && 'is-low')}><${Icon} name="user" /></span>` : null}
+      ${streakLevel > 0 ? html`<${WinStreakBadge} pack=${badges?.pack || null} level=${streakLevel} streak=${p.winStreak} still=${!!badges?.still} />` : null}
       ${spMark === 'done' ? html`<span class="team__spmark is-done" title=${t('已完成选择')}><${Icon} name="check" /></span>`
         : spMark === 'turn' ? html`<span class="team__spmark is-turn" title=${t('正在决策…')}><i></i><i></i><i></i></span>` : null}
     </button>
@@ -538,7 +601,7 @@ function cell(cls, body) {
  *   rowsRef?: any, onBandPick?: ((bandId: string, owner: string, el: any) => void) | null,
  *   onBandClose?: (() => void) | null }} props
  */
-export function BondsFlyout({ players, myId, open, onToggle, onBond = null, flyOps = null, onOp = null,
+export function BondsFlyout({ players, myId, open, onToggle, onBond = null, flyOps = null, seatBonds = null, onOp = null,
   rowH = null, layersDisabled = false, pools = null, bandPop = null, rowsRef = null, onBandPick = null, onBandClose = null }) {
   const row = (p) => {
     // 已经最终判死的座位不是浮窗能操作的状态：棋子清空、复制体回到共享卡池（server/match/player/round.js eliminate），
@@ -550,7 +613,7 @@ export function BondsFlyout({ players, myId, open, onToggle, onBond = null, flyO
       style=${rowH?.[p.playerId] ? `--fly-row-h:${rowH[p.playerId]}px` : undefined}>
       <!-- a hidden 2v2 opponent has no bonds to show: keep the cell (the grid columns must stay aligned) but print
            nothing, rather than 「尚未激活盟约」 which reads as if the opponent had none to share. -->
-      ${cell('team__fly-bonds', p.hidden ? null : html`<${FlyBonds} bonds=${p.bonds} ownerId=${p.playerId}
+      ${cell('team__fly-bonds', p.hidden ? null : html`<${FlyBonds} bonds=${seatBonds?.[p.playerId] ?? p.bonds} ownerId=${p.playerId}
         layersDisabled=${layersDisabled} onBond=${onBond && !dead ? (id) => onBond(id, p.playerId) : null} />`)}
       <${FlyOps} ops=${flyOps?.[p.playerId] || null} onOp=${onOp && !dead ? (u) => onOp(u, p) : null} />
       <${FlyBand} bandId=${p.bandId}
@@ -596,7 +659,7 @@ function PoolHead({ pool }) {
  *   online: 连接状态 —— 重连（false → true）同样收起浮窗（旧订阅已随断线结束）
  */
 export function TeamPanel({ pub, myId, watching, onWatch, roster, emoteTtl = 3000, observe = null, halves = null, self: selfLive = null, cap = 10, uniteLocal = null, spMarks = null, onBond = null,
-  flyOps = null, onOp = null, layersDisabled = false, onFlyToggle = null, phaseKey = null, online = null }) {
+  flyOps = null, seatBonds = null, onOp = null, layersDisabled = false, onFlyToggle = null, phaseKey = null, online = null, badges = null }) {
   const players = sortedPlayers(pub);
   const { density, open: rosterOpen, setOpen: setRosterOpen, phone } = roster;
   const list = density === 'list';
@@ -862,7 +925,7 @@ export function TeamPanel({ pub, myId, watching, onWatch, roster, emoteTtl = 300
   const columns = measured && !bondsOpen ? layout.columns : 1;
   const style = list ? `--team-columns:${columns};--team-rows:${Math.ceil(players.length / columns)}` : undefined;
   const row = (p) => html`<${TeamRow} key=${p.playerId} p=${p} pub=${pub} myId=${myId} watching=${watching} onWatch=${onWatch} observe=${observe} halves=${halves} clicks=${clicks} spMark=${spMarks?.get(p.playerId) || null}
-    selfLive=${selfLive} cap=${cap} uniteLocal=${uniteLocal} team=${team} frameArt=${frameArt} list=${list} bubble=${bubbles?.get(p.playerId) || null} />`;
+    selfLive=${selfLive} cap=${cap} uniteLocal=${uniteLocal} team=${team} frameArt=${frameArt} list=${list} bubble=${bubbles?.get(p.playerId) || null} badges=${badges} />`;
   return html`<aside ref=${panelRef} class=${cx('team', `team--${density}`, list && columns > 1 && 'team--wide', pools && 'team--pools', !rosterOpen && 'is-folded', rosterOpen && 'is-open')} style=${style} aria-label=${t('同盟成员')}>
     <div ref=${headerRef} class="team__header">
       <button type="button" class="team__toggle" aria-expanded=${String(rosterOpen)} aria-controls="team-roster" onClick=${() => setRosterOpen(on => !on)}>
@@ -875,9 +938,10 @@ export function TeamPanel({ pub, myId, watching, onWatch, roster, emoteTtl = 300
         ? pools.map((pool) => html`<section key=${pool.id ?? 'rest'} class=${cx('team__pool', pool.mine && 'is-mine')}><${PoolHead} pool=${pool} />${pool.players.map(row)}</section>`)
         : players.map(row)}</div>
     </div>
-    ${rosterOpen && players.length > 1 ? html`<${BondsFlyout} players=${players} myId=${myId} open=${bondsOpen} pools=${pools}
+    ${rosterOpen && players.length > 1 ? html`<${BondsFlyout} players=${players} myId=${myId} open=${bondsOpen} pools=${pools} seatBonds=${seatBonds}
       rowH=${rowH} layersDisabled=${layersDisabled} flyOps=${flyOps} onOp=${onOp}
       bandPop=${bandPop} rowsRef=${flyRowsRef} onBandPick=${openBandPop} onBandClose=${() => setBandPop(null)}
       onToggle=${() => setBondsOpen(on => !on)} onBond=${onBond} />` : null}
+
   </aside>`;
 }

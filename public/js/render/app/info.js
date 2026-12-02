@@ -54,6 +54,10 @@ export function renderInfo(u) {
     // unit (resolveDetail `unitItems` → the read-only 装备 section and the 变形同构体 pairing chips); the owner's own
     // unit takes its items from the piece instead, so only other players' boards ever read this field
     items: Array.isArray(u.items) ? u.items.filter((x) => typeof x === 'string' && x.length > 0) : undefined,
+    itemProgress: Array.isArray(u.itemProgress) ? u.itemProgress.map(p => ({ ...p })) : undefined,
+    progress: u.progress ? { ...u.progress } : undefined,
+    garrisonTags: u.garrisonTags && typeof u.garrisonTags === 'object' ? structuredClone(u.garrisonTags) : undefined,
+    showTag: Array.isArray(u.showTag) ? [...u.showTag] : undefined,
     // 0.2.0 补位: the replaced operator's charId of a chess fighting as its stand-in (UnitInfo.standInFor; spine / avatar /
     // name are already the stand-in's) — the detail card and the view's data lookups (attack interval, splash FX) follow it
     standInFor: typeof u.standInFor === 'string' && u.standInFor ? u.standInFor : undefined,
@@ -65,5 +69,11 @@ export function renderInfo(u) {
     diy: u.diy && typeof u.diy === 'object' && typeof u.diy.charId === 'string'
       ? { charId: u.diy.charId, skillIndex: Number.isInteger(u.diy.skillIndex) ? u.diy.skillIndex : null, uniEquipId: typeof u.diy.uniEquipId === 'string' ? u.diy.uniEquipId : null }
       : undefined,
+    // 干员皮肤 (docs/SKINS.md): the owning player's chosen skinId, sent with the snapshot (UnitInfo.skin) — the view asks
+    // assets.js for that appearance's Spine / avatar and falls back to the operator's own model when the manifest has no
+    // such skin. render/app.js clears it for another player's unit while 设置「显示其他玩家的皮肤」 is off.
+    skin: typeof u.skin === 'string' && u.skin ? u.skin : null,
+    // 召唤物皮肤 (docs/SKINS.md): the owner operator's charId; display only.
+    ownerCharId: typeof u.ownerCharId === 'string' && u.ownerCharId ? u.ownerCharId : undefined,
   };
 }

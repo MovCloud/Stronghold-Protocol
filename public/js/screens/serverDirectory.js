@@ -65,13 +65,15 @@ function ServerStat({ value, label, micro, icon, tone = 'mint' }) {
 
 function DirectoryRoom({ room, online, busy, onEnter }) {
   const solo = room.mode === 'solo';
-  const phaseName = t(PHASE_NAMES[room.phase] || '模拟进行中');
+  const phaseKey = PHASE_NAMES[room.phase];
+  const phaseName = phaseKey ? t(phaseKey) : t('模拟进行中');
+  const hostName = room.hostName || t('博士');
   const action = room.inMatch ? 'spectate' : 'join';
   const available = room.inMatch ? room.canSpectate : room.canJoin;
   return html`<article class=${`server-room${room.inMatch ? ' is-running' : ''}`} aria-label=${t('同盟编号 {number}', { number: room.number })}>
     <div class="server-room__identity">
       <span class="server-room__emblem"><${Icon} name=${solo ? 'user' : 'users'} /></span>
-      <div class="server-room__name"><strong>${t(solo ? '{name}的独立模拟' : '{name}的同盟', { name: room.hostName || t('博士') })}</strong>
+      <div class="server-room__name"><strong>${solo ? t('{name}的独立模拟', { name: hostName }) : t('{name}的同盟', { name: hostName })}</strong>
         <span class="server-room__key"><${Icon} name="users" /><span class="num">${room.number}</span></span>
       </div>
     </div>

@@ -6,8 +6,9 @@
 // <input webkitdirectory>) or a zip (a picker, or dropped), cancel, the counts, 清除已导入的素材 after a confirm, the
 // persist note, and why import is unavailable if browser local storage is missing. Closing it cancels a
 // running import; what was stored stays, and the download queue skips it (assetDownload.js).
+// Local import panel in resource management. Unmounting cancels imports; stored bytes remain.
 import { useEffect, useRef, useState } from '../../vendor/hooks.module.js';
-import { html, Button, Modal, ProgressBar, confirmDialog } from './components.js';
+import { html, Button, ProgressBar, confirmDialog } from './components.js';
 import { assetImport } from '../assetPack.js';
 import { askPersistStorage, clearImportedAssets, countImportedFiles, importSupport, storageEstimate } from '../assetCache.js';
 import { t } from '../../../shared/i18n.js';
@@ -64,9 +65,8 @@ async function walkHandle(dir, prefix, out) {
   }
 }
 
-/** 导入素材包: the button, its hint line and the import dialog. */
-export function AssetImportButton() {
-  const [open, setOpen] = useState(false);
+/** Resource manager local-import panel; mounting only reads local storage metadata. */
+export function AssetImportPanel() {
   const [imported, setImported] = useState(() => assetImport.get());
   const [storeInfo, setStoreInfo] = useState(null);
   const [persistNote, setPersistNote] = useState(null);
@@ -84,7 +84,7 @@ export function AssetImportButton() {
   // ends, never per stored file: listing a cache of 30,000 entries ten times a second made a whole-pack import quadratic.
   const importBusy = ['reading', 'importing'].includes(imported.phase);
   useEffect(() => {
-    if (!open || importBusy || !importSupport().ok) return undefined;
+    if (importBusy || !importSupport().ok) return undefined;
     let stop = false;
     (async () => {
       const count = await countImportedFiles();
@@ -92,20 +92,16 @@ export function AssetImportButton() {
       if (!stop) setStoreInfo({ count, usage: est?.usage ?? null });
     })().catch(() => {});
     return () => { stop = true; };
-  }, [open, imported.phase]);
+  }, [imported.phase]);
   useEffect(() => {
-    if (!open || imported.accepted <= 0 || !['complete', 'partial'].includes(imported.phase)) return undefined;
+    if (imported.accepted <= 0 || !['complete', 'partial'].includes(imported.phase)) return undefined;
     let stop = false;
     (async () => {
       const kept = await askPersistStorage();
       if (!stop) setPersistNote(kept);
     })().catch(() => {});
     return () => { stop = true; };
-  }, [open, imported.phase, imported.accepted]);
-  const close = () => {
-    assetImport.cancel();
-    setOpen(false);
-  };
+  }, [imported.phase, imported.accepted]);
   const support = importSupport();
   const importText = importStatus(imported);
   const showImportCounts = ['complete', 'partial', 'empty', 'cancelled', 'error'].includes(imported.phase)
@@ -187,12 +183,7 @@ export function AssetImportButton() {
     setPersistNote(null);
   };
 
-  return html`<div class="title-assets__item">
-    <${Button} variant="secondary" block=${true} size="sm" data-testid="asset-import" aria-describedby="title-asset-import-hint"
-      onClick=${() => setOpen(true)}>${support.ok ? t('导入素材包') : t('导入素材包（暂不可用）')}<//>
-    <small id="title-asset-import-hint">${support.ok ? t('读取自己的素材包，美术不占服务器流量。') : t('浏览器本地存储不可用，无法导入素材。')}</small>
-    <${Modal} open=${open} onClose=${close} title=${t('导入素材包')} class="asset-import-dialog" actions=${html`
-      <${Button} onClick=${close}>${t('关闭')}<//>`}>
+  return html`<section class="asset-import-dialog">
       <p class="t-lo">${t('从素材包 zip、完整包 zip 或自己的 public/assets 文件夹导入。只收下和服务器清单哈希一致的文件，不上传任何内容。')}</p>
       <p class="t-lo">${t('导入只从服务器读取素材清单，美术文件不走网络；没有导入的素材仍在用到时从服务器加载。')}</p>
       ${support.ok ? html`
@@ -221,6 +212,5 @@ export function AssetImportButton() {
       }) : t('已导入 {count} 个素材文件。', { count: storeInfo.count })}</p>` : null}
       ${persistNote === true ? html`<p class="t-lo">${t('已请求浏览器尽量保留这些素材。')}</p>` : null}
       ${persistNote === false ? html`<p class="t-lo">${t('浏览器可能在存储空间不足时清掉导入的素材。')}</p>` : null}
-    <//>
-  </div>`;
+  </section>`;
 }

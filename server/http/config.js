@@ -10,6 +10,8 @@
 //     SP_MAX_CONNECTIONS) rejects everything, a per-network cap of 0 (the _PER_ADDR ones) is unlimited; a value that is
 //     not a non-negative integer is ignored with a warning when the server starts, and an explicit startServer() option
 //     still wins over the environment;
+//   * SP_MAX_SPECTATORS overrides how many spectator seats a co-op room has (1–8, default MAX_SPECTATORS = 2). Unlike
+//     the global caps, 0 does not turn spectating off: 0, a negative, junk, or a value above 8 warns once and keeps 2;
 //   * SP_VERSIONS ('all' or a comma list of shared/versions.js ids), SP_VERSION_DEFAULT and SP_MAX_VERSION_HOSTS (or the
 //     `versions: { enabled, default, maxHosts }` option, which wins) → the official versions this server offers
 //     (DESIGN §35.23, versionsFrom): every registry id unless one of them narrows the list (SP_VERSIONS=act2autochess
@@ -22,9 +24,9 @@
 
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { ROOM_CODE_LEN } from '../../shared/constants.js';
+import { ROOM_CODE_LEN, SPECTATOR_SEATS_CAP, acceptedSpectatorSeats } from '../../shared/constants.js';
 
-import { DEFAULT_VERSION, VERSIONS, officialVersions, versionById } from '../../shared/versions.js';
+import { DEFAULT_VERSION, LOBBY_DEFAULT_VERSION, VERSIONS, officialVersions, versionById } from '../../shared/versions.js';
 
 /** Repository root. */
 export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
@@ -106,7 +108,7 @@ export const noopLog = { info() {}, warn() {}, error() {}, debug() {} };
 const NET_OPTION_KEYS = ['reconnectWindowMs', 'heartbeatMs', 'helloTimeoutMs', 'ratePerSec', 'rateBurst', 'maxConnections', 'abuseDropsPerSec',
   'maxConnectionsPerAddr', 'heavyPerSec', 'heavyBurst', 'trustProxy', 'allowAsyncHandlers'];
 const LOBBY_OPTION_KEYS = ['lobbyGraceMs', 'maxRooms', 'maxRoomsPerAddr', 'maxMatchesPerAddr', 'maxBots', 'maxBotsPerAddr', 'resyncMinGapMs', 'soloReconnectWindowMs', 'matchmaking', 'snapshotHz',
-  'afkRemoveRounds', 'versionVoteMs', 'versionRetryMs', 'versus'];
+  'afkRemoveRounds', 'versionVoteMs', 'versionRetryMs', 'versus', 'maxSpectators'];
 
 /**
  * Bind address used when neither the `host` option nor `HOST` says otherwise: one dual-stack socket, so the server
@@ -262,6 +264,9 @@ export function lobbyOptionsFrom(opts, log = null) {
     if (opts[k] != null || (k === 'soloReconnectWindowMs' && opts[k] === null)) lobbyOptions[k] = opts[k];
   }
   applyEnvLimits(lobbyOptions, LOBBY_LIMIT_ENV, log);
+  // parseEnvLimit accepts any non-negative integer up to 1_000_000, including 0. Spectator seats are 1–8, and 0 must
+  // not turn spectating off, so an out-of-range value warns once more and is dropped (the lobby then keeps 2).
+  clampMaxSpectators(lobbyOptions, log);
   // Per instance only: startServer({ roomCode }) or the --room-code argument parsed by server/index.js. No environment
   // variable is read here, so a stop / restart without the argument is random again.
   const roomCode = parseRoomCode(opts.roomCode);
@@ -272,7 +277,15 @@ export function lobbyOptionsFrom(opts, log = null) {
 /** Socket caps that SP_MAX_CONNECTIONS / SP_MAX_CONNECTIONS_PER_ADDR may override (net.js). */
 const NET_LIMIT_ENV = [['maxConnections', 'SP_MAX_CONNECTIONS'], ['maxConnectionsPerAddr', 'SP_MAX_CONNECTIONS_PER_ADDR']];
 /** Room / match caps that SP_MAX_ROOMS / SP_MAX_ROOMS_PER_ADDR / SP_MAX_MATCHES_PER_ADDR may override (lobby.js). */
-const LOBBY_LIMIT_ENV = [['maxRooms', 'SP_MAX_ROOMS'], ['maxRoomsPerAddr', 'SP_MAX_ROOMS_PER_ADDR'], ['maxMatchesPerAddr', 'SP_MAX_MATCHES_PER_ADDR']];
+const LOBBY_LIMIT_ENV = [['maxRooms', 'SP_MAX_ROOMS'], ['maxRoomsPerAddr', 'SP_MAX_ROOMS_PER_ADDR'], ['maxMatchesPerAddr', 'SP_MAX_MATCHES_PER_ADDR'], ['maxSpectators', 'SP_MAX_SPECTATORS']];
+
+/** Drops a spectator cap outside 1…SPECTATOR_SEATS_CAP. Junk that parseEnvLimit already refused never reaches here. */
+function clampMaxSpectators(lobbyOptions, log) {
+  if (!Object.hasOwn(lobbyOptions, 'maxSpectators')) return;
+  if (acceptedSpectatorSeats(lobbyOptions.maxSpectators) != null) return;
+  log?.warn?.(`[http] SP_MAX_SPECTATORS=${lobbyOptions.maxSpectators} ignored: a whole number from 1 to ${SPECTATOR_SEATS_CAP} is required, keeping the default`);
+  delete lobbyOptions.maxSpectators;
+}
 
 /**
  * One limit out of the environment: an empty or absent value keeps `fallback`; an unusable one warns and keeps it too,
@@ -304,8 +317,8 @@ function applyEnvLimits(target, table, log) {
 /**
  * The official versions this server offers (DESIGN §35.23): the `versions` option, else SP_VERSIONS ('all' or a comma
  * list of registry ids), SP_VERSION_DEFAULT and SP_MAX_VERSION_HOSTS. Nothing set enables every registry id (the lobby
- * switch on; the default version stays act2autochess). SP_VERSIONS or `versions.enabled` narrows that list —
- * SP_VERSIONS=act2autochess is 第二期下半 alone, the switch off. An unknown id is warned about and dropped; nothing left
+ * switch on; the lobby preselects shared/versions.js LOBBY_DEFAULT_VERSION, 规程·序列Ⅰ, else act2autochess). SP_VERSIONS
+ * or `versions.enabled` narrows that list — SP_VERSIONS=act2autochess is 第二期下半 alone, the switch off. An unknown id is warned about and dropped; nothing left
  * keeps act2autochess alone; a default that is not enabled is warned about and replaced by the first enabled id in
  * registry order. `enabled` comes out in registry order. `maxHosts` caps the version match hosts (server/match/host,
  * kind 'version' — forked on the first match of a version, never at boot): by default one per enabled non-default
@@ -341,7 +354,8 @@ export function versionsFrom(opts, log = null) {
   const enabled = VERSIONS.map((v) => v.id).filter((id) => ids.includes(id));
   const envDefault = String(process.env.SP_VERSION_DEFAULT ?? '').trim();
   const want = o.default != null ? String(o.default).trim() : (envDefault || null);
-  let def = want ?? (enabled.includes(DEFAULT_VERSION) ? DEFAULT_VERSION : enabled[0]);
+  // unset: the lobby preselects the running season (LOBBY_DEFAULT_VERSION) when enabled, else 第二期下半, else the first
+  let def = want ?? [LOBBY_DEFAULT_VERSION, DEFAULT_VERSION].find((id) => enabled.includes(id)) ?? enabled[0];
   if (!enabled.includes(def)) {
     log?.warn?.(`[versions] default version "${def}" is not enabled, using ${enabled[0]}`);
     def = enabled[0];

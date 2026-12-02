@@ -193,8 +193,8 @@ export function PreloadCard({ class: cls }) {
           <${ProgressBar} value=${done} max=${Math.max(1, total)} size="sm" tone=${paused ? 'amber' : 'mint'} />
           <span class="num">${formatBytes(done)} / ${formatBytes(total)}</span>
         </div>
-        <button type="button" class="title-preload__gear fsbtn tapx" title=${t(paused ? TX.resumeShort : '暂停')}
-          aria-label=${t(paused ? TX.resumeShort : '暂停')} onClick=${() => (paused ? startPreload() : pausePreload())}>
+        <button type="button" class="title-preload__gear fsbtn tapx" title=${paused ? t(TX.resumeShort) : t('暂停')}
+          aria-label=${paused ? t(TX.resumeShort) : t('暂停')} onClick=${() => (paused ? startPreload() : pausePreload())}>
           <${Icon} name=${paused ? 'play' : 'pause'} /></button>
         ${gear}
       </div>`;

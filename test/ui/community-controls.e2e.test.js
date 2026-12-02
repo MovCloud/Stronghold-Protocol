@@ -1,7 +1,10 @@
+import { seedReleaseRead } from '../helpers/releaseNotes.js';
+import { seedLoadoutView } from '../helpers/loadoutView.js';
 import { test, describe, before, after } from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync, mkdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
+import { DEFAULT_VERSION } from '../../shared/versions.js';
 
 /** `.pathname` yields `/F:/…` on Windows, which the screenshot writer then opens as `F:\F:\…`. */
 const shot = (name) => fileURLToPath(new URL(`../e2e/out/${name}`, import.meta.url));
@@ -16,7 +19,8 @@ describe('community UI: lobby header and shared DIY details', { skip: !enabled }
     // identity.recoverable, `/js/ui/choiceOverlay.js` to render into #app), which only reach the app when the
     // page is served from source. Serving public/build/ here would hand the page the bundle's own copy of those
     // modules, so the stubs would land on a second instance and every wait below would time out.
-    srv = await startServer({ port: 0, host: '127.0.0.1', quiet: true, clientBuild: false });
+    // written on 盟约 (第二期下半): a stock server's lobby starts on 规程 since 2026-11-09
+    srv = await startServer({ port: 0, host: '127.0.0.1', quiet: true, clientBuild: false, versions: { default: DEFAULT_VERSION } });
     const P = (await import('puppeteer-core')).default;
     browser = await P.launch({ executablePath: CHROME, headless: true, args: ['--no-sandbox'] });
     mkdirSync(new URL('../e2e/out/', import.meta.url), { recursive: true });
@@ -58,7 +62,9 @@ describe('community UI: lobby header and shared DIY details', { skip: !enabled }
       localStorage.setItem('sp.pref.settings', JSON.stringify({ textSize: 'xl' }));
       localStorage.setItem('sp.pref.lang', JSON.stringify(l));
     }, lang);
-    await page.goto(`http://127.0.0.1:${srv.port}/`, { waitUntil: 'load' });
+    await seedReleaseRead(page);
+    await seedLoadoutView(page); // written on the list view (the card view is the default since 2026-11-30)
+    await page.goto(`http://127.0.0.1:${srv.port}/`, { waitUntil: 'networkidle0' });
     await page.waitForSelector('.lobby-screen');
     // an unread announcement opens over the lobby on arrival (screens/lobby.js), once the session is online and the
     // notices are loaded: wait for both, then read it first, as a player would

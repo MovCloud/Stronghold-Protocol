@@ -172,7 +172,7 @@ function OutfitIo({ io, setIo, ready }) {
       setTimeout(() => URL.revokeObjectURL(url), 1000);
     } catch { /* copy stays available */ }
   };
-  return html`<${Modal} open=${true} onClose=${() => setIo(null)} title=${t(exp ? '导出时装' : '导入时装')} micro="OUTFITS"
+  return html`<${Modal} open=${true} onClose=${() => setIo(null)} title=${exp ? t('导出时装') : t('导入时装')} micro="OUTFITS"
     actions=${exp
       ? html`<${Button} variant="ghost" onClick=${() => setIo(null)}>${t('关闭')}<//>
           <${Button} variant="secondary" icon="copy" data-testid="outfit-io-copy" onClick=${copy}>${t('复制')}<//>

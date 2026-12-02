@@ -8,28 +8,32 @@
 // (gameLogic disabledBondSets over config.modes[modeId].inactiveBondIds — the drawn set D "部分盟约所含干员阵容不完整",
 // still activatable through other bonds' operators or items, including the mode's static chess-pool bans, e.g.
 // 标准模拟's 10), every bond in the briefing order (bondOrder, then identifier) split into 核心 / 附加, the banned
-// operators (m.public bannedChess, known chess only) sorted by tier, the banned-member count per bond (gameLogic
-// bannedPerBond) and — from the viewer's own m.private — its slotted 自选 pieces left out of the shop because all their
-// bonds are off (gameLogic diyBannedPieces; 0.2.0). The blocks are hookless (unit-tested by calling them): the 核心盟约 /
-// 附加盟约 rows of bond discs —
-// greyed with the ✕, the red banned-member badge, the briefingBondTip tooltip — the legend and the 本局禁用干员 grid.
+// operators (m.public bannedChess, known chess only) sorted by tier, the banned-member count per GREYED bond (gameLogic
+// bannedPerBond; a lit bond shows nobody banned, §37.396) and — from the viewer's own m.private — its slotted 自选 pieces
+// left out of the shop because all their bonds are off (gameLogic diyBannedPieces; 0.2.0). The blocks are hookless
+// (unit-tested by calling them): the 核心盟约 / 附加盟约 rows of bond discs —
+// greyed with the ✕ or the 阵容不完整 corner, the briefingBondTip tooltip — the legend and the 本局禁用干员 grid.
 // MatchInfoDialog shows the same blocks and the caller's enemy information read-only in a components.js Modal
 // (关闭, a tap outside or Esc close it) with a status line (the draft's turn and countdown stays in view).
 // Styles: css/screens/briefing.css (.brief-*), css/screens/draft.css (.minfo-dlg).
 
-import { html, Button, Icon, MicroLabel, BondDisc, Tooltip, Modal } from './components.js';
+import { useRef } from '../../vendor/hooks.module.js';
+import { html, Button, Icon, MicroLabel, BondDisc, Tooltip, Modal, useModalFocus } from './components.js';
+import { BondPopup } from './bondStrip.js';
 import { UnitThumb } from './gameComponents.js';
 import { bannedPerBond, disabledBondSets, briefingBondTip, diyBannedPieces } from './gameLogic.js';
 import { bondIconUrl } from './assetUrls.js';
 import { BondCallMark, bondCallTip } from './bondCall.js';
-import { data } from '../data.js';
-import { t, dn } from '../../../shared/i18n.js';
+import { data, localAsset } from '../data.js';
+import { BOND_GROUP_HINT, REGULATION_BOND_LEGEND, REGULATION_LEGEND_CHIP } from './gameLogic/bonds.js';
+import { t, dn, N_ } from '../../../shared/i18n.js';
 
 const cx = (...p) => p.flat().filter(Boolean).join(' ');
 
 /**
  * @typedef {{ sets: { drawn: Set<string>, off: Set<string> }, stateOf: (bondId: string) => 'off'|'drawn'|null,
  *   bonds: any[], core: any[], addon: any[], banned: string[], perBond: Map<string, number>,
+ *   regulation: boolean, choice: { groups: string[][], picked: number|null }|null,
  *   diyBanned: Array<{ slotId: string, charId: string, name: string }> }} MatchInfoModel
  */
 
@@ -41,8 +45,9 @@ const cx = (...p) => p.flat().filter(Boolean).join(' ');
  *   viewer's m.private (its 自选 pieces out of the shop, diyBanned) with diyData (`{ chess, backups }`: data.get('chess') /
  *   data.get('backups')) to name them
  * @returns {MatchInfoModel}
- *   stateOf: 'drawn' = random or static chess-pool ban (阵容不完整), null = normal; 'off' retained for legacy callers.
- *   banned: the banned chess ids the data knows, by tier (ties keep the server's order); perBond: bondId → banned members
+ *   stateOf: 'off' = the mode never activates the bond (本局禁用), 'drawn' = in the drawn set D (阵容不完整), null = normal;
+ *   banned: the banned chess ids the data knows, by tier (ties keep the server's order); perBond: greyed bondId → its
+ *   banned members (a lit bond is not in it: no ring, count or list anywhere, §37.396)
  */
 export function matchInfoModel(pub, { bonds = [], chess = () => null, mode = null, priv = null, diyData = null } = {}) {
   const sets = disabledBondSets(pub, mode?.inactiveBondIds);
@@ -52,9 +57,22 @@ export function matchInfoModel(pub, { bonds = [], chess = () => null, mode = nul
   const tierOf = (id) => chess(id)?.tier ?? 0;
   const banned = (Array.isArray(pub?.bannedChess) ? pub.bannedChess : []).filter((id) => typeof id === 'string' && !!chess(id))
     .sort((a, b) => tierOf(a) - tierOf(b));
+  const regulation = pub?.bondDraw === 'regulation';
+  // 规程's official briefing lists only the bonds the mode loads (标准 / 极速 / 规程等级1–4 show 8 core and 10 add-on discs:
+  // the mode's fixed inactive list is left out) and puts the lit discs before the greyed ones, each in the usual order
+  // (BV11NW869ELq parts 3 / 5 / 10, BV12ZWP6pE7m, BV13LWM6BEvY); 盟约 shows every bond in its order, the fixed ones greyed
+  const shown = regulation ? list.filter((b) => stateOf(b.bondId) !== 'off') : list;
+  const litFirst = (arr) => (regulation ? [...arr.filter((b) => !stateOf(b.bondId)), ...arr.filter((b) => stateOf(b.bondId))] : arr);
+  // Banned members are counted for greyed bonds only. 规程 bans an operator through its cores alone (§37.211: every core
+  // grey, whatever its add-ons — 初雪 with 协防干员 lit, recording BV1hmWL6fEmQ 0:13 / 1:20), so a lit add-on often has
+  // banned members; the official briefing still never marks a lit bond (the owner, 2026-11-30: 「没灰的一定不会有人被ban」 /
+  // 「联合模拟里还会出现亮着的盟约里有人被ban掉的情况」 — the red ring, 「N 名干员无法出现」 and the list on lit 迅捷 / 坚守 / 协防干员 …).
+  // Covenant's joint rule never bans a member of a lit bond, so this changes nothing there.
+  const greyed = list.filter((b) => stateOf(b.bondId));
   return {
-    sets, stateOf, bonds: list, core: list.filter((b) => b.isCore), addon: list.filter((b) => !b.isCore),
-    banned, perBond: bannedPerBond(list, banned),
+    regulation, choice: pub?.bondChoice ?? null,
+    sets, stateOf, bonds: list, core: litFirst(shown.filter((b) => b.isCore)), addon: litFirst(shown.filter((b) => !b.isCore)),
+    banned, perBond: bannedPerBond(greyed, banned),
     diyBanned: priv && diyData ? diyBannedPieces(priv, chess, diyData) : [],
   };
 }
@@ -67,7 +85,7 @@ export function DiyBannedLine({ model, class: cls = 'brief-banned__diy' }) {
   const list = model?.diyBanned || [];
   if (!list.length) return null;
   return html`<p class=${cls} data-testid="diy-banned"><span class="diybanned__tag">${t('自选')}</span>
-    ${t('{names}的盟约本局全部禁用，不会出现在你的商店', { names: list.map((x) => dn(x.name)) })}</p>`;
+    ${t(model.regulation ? N_('{names}因本局盟约随机结果无法出现在你的商店') : N_('{names}的盟约本局全部禁用，不会出现在你的商店'), { names: list.map((x) => dn(x.name)) })}</p>`;
 }
 
 /**
@@ -94,32 +112,69 @@ function BondBannedAside(bond, model, banned) {
 }
 
 /**
- * One row of bond discs (核心盟约 / 附加盟约): a greyed disc (✕) for a bond in the drawn set D or one the mode never
- * activates, the red badge with its banned members, a red ring on an enabled bond that lost members; the tooltip says
- * which (briefingBondTip). The briefing's 核心盟约 call (ui/bondCall.js): `calls` (bondId → callers) adds the P1–P4 / conflict
- * marker and its tip line, `onCall` makes every bond the mode activates a button, `hint` sits beside the title. A bond
- * with banned members lists them in a second box beside the tooltip (BondBannedAside).
- * @param {{ title: string, micro: string, bonds: any[], model: MatchInfoModel, calls?: Map<string, any[]>|null,
- *   onCall?: ((bondId: string) => void)|null, myId?: string|null, hint?: any }} props
+ * 规程 header: the section title, the legend chip, and a decorative icon pair.
+ * [ASSUMED] the pair does nothing (the recordings show it; no control is named). The chip's title is the longer
+ * regulation legend, so that sentence stays reachable when the chip ellipsizes.
+ * @param {{ title: string }} props
  */
-export function MatchBondRow({ title, micro, bonds, model, calls = null, onCall = null, myId = null, hint = null }) {
+export function RegulationHead({ title }) {
+  return html`<h3 class="brief-h reg-h">
+    <span class="reg-h__title">${title}</span>
+    <span class="reg-chip" title=${t(REGULATION_BOND_LEGEND)}>
+      <span class="brief-legend__off" aria-hidden="true"></span>
+      <span class="reg-chip__txt">${t(REGULATION_LEGEND_CHIP)}</span>
+    </span>
+    <span class="reg-htools" aria-hidden="true"><i></i><i></i></span>
+  </h3>`;
+}
+
+/**
+ * The official 阵容不完整 corner of a bond the draw greyed (ui/outer img_bond_banned: a dark fold with two figures, on
+ * the disc's top-right corner — recording BV13LWM6BEvY 0:12, no number on it); without the local art a CSS fold with a
+ * person glyph (§37.200).
+ */
+export function BondLackTag() {
+  const url = localAsset('ui/outer', 'img_bond_banned');
+  return url
+    ? html`<span class="bond__tag" style=${`--tag:url("${url}")`} aria-hidden="true"></span>`
+    : html`<span class="bond__tag is-plain" aria-hidden="true"><${Icon} name="user" /></span>`;
+}
+
+/**
+ * One row of bond discs (核心盟约 / 附加盟约): a greyed disc for a bond in the drawn set D (the official 阵容不完整
+ * corner, BondLackTag) or one the mode never activates (✕); its tooltip says which and how many members cannot appear
+ * (briefingBondTip), and its banned members are listed in a second box beside it (BondBannedAside). A lit disc has the
+ * plain name and no box (perBond holds greyed bonds only; until §37.396 a red ring, the count and the list marked a lit
+ * 规程 add-on whose members were banned through their cores). The disc carries no count since §37.200 (the official has none; the
+ * count badge sat on the ✕). An enabled disc wears the version's lit ring (components.js bondFrame): 规程 the unbroken
+ * 1_1, a 盟约 period N_N by the bond's first threshold, like an active disc in the match [ASSUMED for the 盟约 briefing:
+ * no recording checked shows it; §37.342].
+ * The briefing's 核心盟约 call (ui/bondCall.js): `calls` (bondId → callers) adds the P1–P4 / conflict marker and its tip
+ * line, `onCall` makes every bond the mode activates a button, `hint` sits beside the title.
+ * `head`: null keeps this h3; false omits it (a 规程 group panel titles itself once); a vnode replaces the h3.
+ * @param {{ title: string, micro: string, bonds: any[], model: MatchInfoModel, onBond?: (id:string)=>void,
+ *   calls?: Map<string, any[]>|null, onCall?: ((bondId: string) => void)|null, myId?: string|null, hint?: any,
+ *   head?: any }} props
+ */
+export function MatchBondRow({ title, micro, bonds, model, onBond, calls = null, onCall = null, myId = null, hint = null, head = null }) {
   const m = data.get('assets');
   const banned = new Set(model.banned);
+  const heading = head === false ? null : head != null ? head : html`<h3 class=${cx('brief-h', hint && 'brief-h--hint')}><span>${title}</span><${MicroLabel}>${micro}</${MicroLabel}>
+    ${hint ? html`<span class="brief-call__hint"><${Icon} name="info" />${hint}</span>` : null}</h3>`;
   return html`<div class=${cx('brief-bonds', hint && 'brief-bonds--call')}>
-    <h3 class=${cx('brief-h', hint && 'brief-h--hint')}><span>${title}</span><${MicroLabel}>${micro}</${MicroLabel}>
-      ${hint ? html`<span class="brief-call__hint"><${Icon} name="info" />${hint}</span>` : null}</h3>
     <div class="brief-bonds__row">
       ${bonds.map((b) => {
         const state = model.stateOf(b.bondId);
         const off = !!state;
         const bannedN = model.perBond.get(b.bondId) || 0;
         const callers = calls?.get(b.bondId) || [];
-        const tip = [briefingBondTip(b.name, state, bannedN), bondCallTip(callers)].filter(Boolean).join('\n');
-        const call = onCall && state !== 'off' ? () => onCall(b.bondId) : undefined;
+        const tip = [briefingBondTip(b.name, state, bannedN, model.regulation && b.isCore), bondCallTip(callers)].filter(Boolean).join('\n');
+        const call = onCall && state !== 'off' ? () => onCall(b.bondId) : onBond ? () => onBond(b.bondId) : undefined;
         return html`<${Tooltip} key=${b.bondId} text=${tip} aside=${bannedN > 0 ? BondBannedAside(b, model, banned) : null}>
           <div class=${cx('brief-bond', off && 'is-off', state === 'drawn' && 'is-incomplete', !off && bannedN > 0 && 'is-partial')} data-bond=${b.bondId}>
-            <${BondDisc} name=${b.name} icon=${bondIconUrl(m, b.bondId)} active=${!off} disabled=${off} tier=${off ? 0 : (b.thresholds?.length || 1)}
-              maxTier=${Math.max(1, b.thresholds?.length || 1)} size="md" onClick=${call} />
+            <${BondDisc} name=${b.name} icon=${bondIconUrl(m, b.bondId)} active=${!off} disabled=${off} minCount=${b.thresholds?.[0] ?? 0}
+              size="md" onClick=${call}
+              cross=${state === 'off'} tag=${state === 'drawn' ? html`<${BondLackTag} />` : null} />
             <${BondCallMark} callers=${callers} myId=${myId} />
             ${bannedN > 0 ? html`<span class="brief-bond__ban num"><${Icon} name="user" />${bannedN}</span>` : null}
           </div>
@@ -130,11 +185,88 @@ export function MatchBondRow({ title, micro, bonds, model, calls = null, onCall 
 }
 
 /**
- * The legend under the bond rows ("或本模式禁用" only when the mode switches bonds off).
+ * A regulation core this match has greyed: the mode never activates it, or the draw left it out (the group that
+ * lost, or multi's grey half). Its operators appear only through another lit bond (§37.200). False before a solo pick
+ * greys either group, and false for an add-on or for covenant data (`bondDraw` is the season rule, not a bond id).
+ * @param {MatchInfoModel|null|undefined} model
+ * @param {string|null|undefined} bondId
+ */
+export function regulationCoreAbsent(model, bondId) {
+  if (!model?.regulation || typeof bondId !== 'string') return false;
+  const bond = model.bonds.find((b) => b && b.bondId === bondId);
+  return !!bond?.isCore && !!model.stateOf(bondId);
+}
+
+/**
+ * 规程 solo while INFO_CHECK runs: both groups in one panel under a single 核心盟约 header, side by side when the column
+ * is wide enough. The active group is lit — the official teal box with its bar and ACTIVATED — and the other greyed (its
+ * bonds are out of this match); a tap anywhere on the other group activates it instead, as often as the player likes
+ * until 准备就绪, while 本局禁用干员 below follows each switch (the owner's recording of 2026-11-30, 0:04 – 0:36; the
+ * server opens the briefing on group 1). The active group's discs open their bond cards; the other group's belong to
+ * its switch (a button over the whole group).
+ * @param {{ model: MatchInfoModel, onPick: Function, onBond?: Function, disabled?: boolean, busy?: boolean }} o
+ */
+function regulationGroupPanels({ model, onPick, onBond, disabled, busy }) {
+  const { groups, picked } = model.choice;
+  const grouped = new Set(groups.flat());
+  const rest = model.core.filter((b) => !grouped.has(b.bondId));
+  return html`<div class="brief-bond-groups reg-panels" data-testid="bond-groups">
+    <${RegulationHead} title=${t('核心盟约')} />
+    <p class="brief-bond-groups__hint">${t(BOND_GROUP_HINT)}</p>
+    ${groups.map((ids, idx) => {
+      const on = picked === idx;
+      return html`<div class=${cx('brief-bond-group', 'reg-group', on && 'is-on')} key=${idx} data-testid=${`bond-group-${idx}`} data-on=${on ? '1' : '0'}>
+        <${MatchBondRow} head=${false} title="" micro="CORE BONDS"
+          bonds=${ids.map((id) => model.core.find((b) => b.bondId === id)).filter(Boolean)} model=${model} onBond=${on ? onBond : null} />
+        ${on ? html`<span class="reg-group__done" aria-hidden="true"><i class="reg-group__tick"></i>ACTIVATED</span>` : null}
+        <button type="button" class="reg-group__pick" data-testid=${`bond-group-pick-${idx}`} aria-pressed=${on ? 'true' : 'false'}
+          disabled=${on || disabled || busy} onClick=${() => onPick(idx)}
+          aria-label=${on ? t(N_('第 {n} 组'), { n: idx + 1 }) : t(N_('激活第 {n} 组'), { n: idx + 1 })}></button>
+      </div>`;
+    })}
+    ${rest.length ? html`<${MatchBondRow} head=${false} title=${t('核心盟约')} micro="CORE BONDS" bonds=${rest} model=${model} onBond=${onBond} />` : null}
+  </div>`;
+}
+
+/**
+ * Solo regulation's two core groups; otherwise (a settled choice outside the briefing, or no choice) the ordinary core
+ * row. `choosing`: the INFO_CHECK briefing, where the groups stay switchable after the (server's default) pick.
+ * `onBond` opens the card from every disc. `panels` is the 规程 briefing only: one header, the groups side by side.
+ */
+export function MatchBondGroups({ model, onPick, onBond, disabled = false, busy = false, panels = false, choosing = false }) {
+  const open = !!model.choice && (model.choice.picked === null || choosing);
+  if (!open) {
+    if (panels) {
+      return html`<${MatchBondRow} title=${t('核心盟约')} micro="CORE BONDS" bonds=${model.core} model=${model} onBond=${onBond}
+        head=${html`<${RegulationHead} title=${t('核心盟约')} />`} />`;
+    }
+    return html`<${MatchBondRow} title=${t('核心盟约')} micro="CORE BONDS" bonds=${model.core} model=${model} onBond=${onBond} />`;
+  }
+  if (panels) return regulationGroupPanels({ model, onPick, onBond, disabled, busy });
+  const grouped = new Set(model.choice.groups.flat());
+  const rest = model.core.filter(b => !grouped.has(b.bondId));
+  return html`<div class="brief-bond-groups" data-testid="bond-groups">
+    <p class="brief-bond-groups__hint">${t(BOND_GROUP_HINT)}</p>
+    ${model.choice.groups.map((ids, idx) => {
+      const on = model.choice.picked === idx;
+      return html`<div class="brief-bond-group" key=${idx}>
+        <${MatchBondRow} title=${t(N_('第 {n} 组'), { n: idx + 1 })} micro="CORE BONDS"
+          bonds=${ids.map(id => model.core.find(b => b.bondId === id)).filter(Boolean)} model=${model} onBond=${onBond} />
+        <${Button} variant="primary" active=${on} disabled=${on || disabled || busy} loading=${busy && !on} data-testid=${`bond-group-${idx}`}
+          onClick=${() => onPick(idx)}>${t(N_('激活第 {n} 组'), { n: idx + 1 })}<//>
+      </div>`;
+    })}
+    ${rest.length ? html`<${MatchBondRow} title=${t('核心盟约')} micro="CORE BONDS" bonds=${rest} model=${model} onBond=${onBond} />` : null}
+  </div>`;
+}
+
+/**
+ * The legend under the bond rows ("或本模式禁用" only when the mode switches bonds off; the count of a bond's members
+ * that cannot appear is in its tooltip since §37.200).
  * @param {{ model: MatchInfoModel }} props
  */
 export function MatchLegend({ model }) {
-  return html`<p class="brief-legend"><span class="brief-legend__off"></span>${t('灰色：部分盟约所含干员阵容不完整（仍可通过其他盟约的干员或装备激活）')}${model.sets.off.size ? t('，或本模式禁用') : ''} · <span class="brief-legend__ban"><${Icon} name="user" /></span>${t('该盟约中无法出现的干员数')}</p>`;
+  return html`<p class="brief-legend"><span class="brief-legend__off"></span>${t(model.regulation ? REGULATION_BOND_LEGEND : N_('灰色：部分盟约所含干员阵容不完整（仍可通过其他盟约的干员或装备激活）'))}${model.sets.off.size ? t('，或本模式禁用') : ''}</p>`;
 }
 
 /**
@@ -153,13 +285,84 @@ export function BannedOperators({ model }) {
 }
 
 /**
+/**
+ * One operator of the 规程 本局禁用干员 list as the official briefing draws it (recording BV1hmWL6fEmQ 0:13): the grey
+ * portrait with the red 禁用 corner on its top-right third (ui/outer img_chess_banned: a dark red fold with a struck-out
+ * figure) and the tier mark on its bottom-left; without the local art a CSS fold with a ✕.
+ * @param {{ id: string }} props
+ */
+export function BannedThumb({ id }) {
+  const url = localAsset('ui/outer', 'img_chess_banned');
+  const badge = url
+    ? html`<span class="uthumb__ban" style=${`--ban:url("${url}")`} aria-hidden="true"></span>`
+    : html`<span class="uthumb__ban is-plain" aria-hidden="true">✕</span>`;
+  return html`<${UnitThumb} kind="chess" ownerId=${null} id=${id} size="sm" dim=${true} class="uthumb--banned" badge=${badge} />`;
+}
+
+/**
+ * 规程 本局禁用干员: each GREYED bond that lost members, then those operators (tier order of `model.banned`). Only a greyed
+ * bond (drawn or mode-off) gets a group, core rows first: the official briefing never lists a banned operator under a lit
+ * bond (recording BV1hmWL6fEmQ 0:13–0:40; the owner, 2026-11-30: 「灰掉的盟约可能不是全ban，但是没灰的一定不会有人被ban」)
+ * — an operator banned through its greyed cores (core-priority, §37.211) is not shown under its lit add-on. An operator of
+ * two greyed bonds is listed under each (the recording repeats them). Ids under no greyed bond stay, with no invented header.
+ * Each operator is a BannedThumb and a bond of the drawn set keeps the official 阵容不完整 corner here as in its row
+ * (recording BV1hmWL6fEmQ 0:13; until round 83 small dim avatars with no mark under a ✕ disc — GitHub report
+ * 「没有显示ban了哪些」). The flat BannedOperators grid is unchanged (the draft dialog and every other version).
+ * @param {{ model: MatchInfoModel, onBond?: (id:string)=>void }} props
+ */
+export function BannedByBond({ model, onBond }) {
+  const banned = model?.banned || [];
+  const order = new Map(banned.map((id, i) => [id, i]));
+  const claimed = new Set();
+  const groups = [];
+  for (const bond of [...(model?.core || []), ...(model?.addon || [])]) {
+    if (!model.stateOf?.(bond.bondId)) continue; // a lit bond lists nobody
+    const members = (Array.isArray(bond.visibleMembers) ? bond.visibleMembers : [])
+      .filter((id) => order.has(id))
+      .sort((a, b) => order.get(a) - order.get(b));
+    if (!members.length) continue;
+    for (const id of members) claimed.add(id);
+    groups.push({ bond, members });
+  }
+  const rest = banned.filter((id) => !claimed.has(id));
+  const m = data.get('assets');
+  return html`<div class="brief-banned reg-banned">
+    <${RegulationHead} title=${t('本局禁用干员')} />
+    ${banned.length ? html`<div class="reg-banned__groups">
+      ${groups.map(({ bond, members }) => {
+        const state = model.stateOf(bond.bondId);
+        const off = !!state;
+        const bannedN = model.perBond.get(bond.bondId) || 0;
+        return html`<div class="reg-banned__group" key=${bond.bondId} data-bond=${bond.bondId}>
+          <${Tooltip} text=${briefingBondTip(bond.name, state, bannedN, model.regulation && bond.isCore)}>
+            <div class="reg-banned__disc">
+              <${BondDisc} name=${bond.name} icon=${bondIconUrl(m, bond.bondId)} active=${!off} disabled=${off} minCount=${bond.thresholds?.[0] ?? 0}
+                size="md" onClick=${onBond ? () => onBond(bond.bondId) : undefined}
+                cross=${state === 'off'} tag=${state === 'drawn' ? html`<${BondLackTag} />` : null} />
+            </div>
+          <//>
+          <div class="reg-banned__ops">
+            ${members.map((id) => html`<${BannedThumb} key=${bond.bondId + ':' + id} id=${id} />`)}
+          </div>
+        </div>`;
+      })}
+      ${rest.length ? html`<div class="reg-banned__rest" data-testid="banned-rest">
+        ${rest.map((id) => html`<${BannedThumb} key=${id} id=${id} />`)}
+      </div>` : null}
+    </div>` : html`<p class="t-dim">${t('本局没有禁用干员')}</p>`}
+    <${DiyBannedLine} model=${model} />
+  </div>`;
+}
+
+/**
  * The briefing's bonds and banned operators: 核心盟约, 附加盟约, the legend, 本局禁用干员. `call` (the briefing only): the
  * 核心盟约 call of ui/bondCall.js — `{ calls, onCall?, myId?, hint? }` for the core row (read-only without onCall).
- * @param {{ model: MatchInfoModel, call?: { calls: Map<string, any[]>, onCall?: Function|null, myId?: string|null, hint?: any }|null }} props
+ * @param {{ model: MatchInfoModel, onBond?: (id:string)=>void,
+ *   call?: { calls: Map<string, any[]>, onCall?: Function|null, myId?: string|null, hint?: any }|null }} props
  */
-export function MatchInfo({ model, call = null }) {
-  return html`<${MatchBondRow} title=${t('核心盟约')} micro="CORE BONDS" bonds=${model.core} model=${model} ...${call || {}} />
-    <${MatchBondRow} title=${t('附加盟约')} micro="ADD-ON BONDS" bonds=${model.addon} model=${model} />
+export function MatchInfo({ model, call = null, onBond }) {
+  return html`<${MatchBondRow} title=${t('核心盟约')} micro="CORE BONDS" bonds=${model.core} model=${model} onBond=${onBond} ...${call || {}} />
+    <${MatchBondRow} title=${t('附加盟约')} micro="ADD-ON BONDS" bonds=${model.addon} model=${model} onBond=${onBond} />
     <${MatchLegend} model=${model} />
     <${BannedOperators} model=${model} />`;
 }
@@ -167,15 +370,32 @@ export function MatchInfo({ model, call = null }) {
 /**
  * The read-only match-info dialog (the strategy draft's 本局信息): MatchInfo in a Modal that 关闭, a tap outside or Esc
  * closes. `enemies` is the shared briefing enemy block; `status` (e.g. the draft's turn and countdown) sits left of 关闭.
- * @param {{ open: boolean, onClose: Function, model: MatchInfoModel|null, enemies?: any, status?: any }} props
+ * @param {{ open: boolean, onClose: Function, model: MatchInfoModel|null, enemies?: any, status?: any, onBond?: (id:string)=>void }} props
  */
-export function MatchInfoDialog({ open, onClose, model, enemies = null, status = null }) {
-  return html`<${Modal} open=${open && !!model} onClose=${onClose} title=${t('本局信息')} micro="MATCH INFO // BONDS & BANNED OPERATORS" class="minfo-dlg" utility=${true}
+export function MatchInfoDialog({ open, onClose, model, enemies = null, status = null, onBond }) {
+  return html`<${Modal} open=${open && !!model} onClose=${onClose} title=${t('本局信息')} micro="MATCH INFO" class="minfo-dlg"
     actions=${html`${status ? html`<div class="minfo-dlg__status" data-testid="match-info-status">${status}</div>` : null}
       <${Button} variant="secondary" icon="close" data-autofocus data-testid="match-info-close" onClick=${onClose}>${t('关闭')}<//>`}>
     ${open && model ? html`<div class=${cx('minfo-dlg__content', enemies && 'has-enemies')}>
       ${enemies ? html`<section class="minfo-dlg__enemies">${enemies}</section>` : null}
-      <section class="minfo-dlg__bonds"><${MatchInfo} model=${model} /></section>
+      <section class="minfo-dlg__bonds"><${MatchInfo} model=${model} onBond=${onBond} /></section>
     </div>` : null}
   <//>`;
+}
+
+/** The existing bond card above match information, with nested Escape/focus handling (#915).
+ * Preparation callers omit onMember: the member grid stays informational until the battle detail panel is available.
+ * @param {{ bondId: string|null, onClose: Function, entry?: any, priv?: any, banned?: string[], off?: boolean,
+ *   owner?: string|null, ownerId?: string|null, morphMode?: string, onMember?: (id:string, items?:string[]|null, standInFor?:string|null, diy?:any)=>void }} props
+ */
+export function MatchBondDialog({ bondId, onClose, ...props }) {
+  const box = useRef(null);
+  useModalFocus(!!bondId, onClose, box);
+  if (!bondId) return null;
+  return html`<div class="modal match-bond-modal" role="presentation"
+    onMouseDown=${e => { if (e.target === e.currentTarget) onClose(); }}>
+    <div ref=${box} class="match-bond-dialog" tabindex="-1">
+      <${BondPopup} bondId=${bondId} onClose=${onClose} modal=${true} ...${props} />
+    </div>
+  </div>`;
 }

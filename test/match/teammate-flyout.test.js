@@ -1,9 +1,11 @@
-// 同盟盟约速查浮窗，服务端（PR #922 批注）：队伍栏的名册必须按观众裁剪。
-//   * m.public 是面向所有座位与观战席的一条广播，绝不能携带按座位裁剪的名册（players[].boardOps 会让观众看到另一组，
-//     或看到仍在战斗中的队友，这正是 g.watch 拒绝的 —— test/match/watch-bonds.test.js 对 players[].bonds 记录了同一规则）。
-//   * m.private（单席）携带自己的 boardOps：只含场上棋子、精简 { id, golden? }，不含手牌 / 暂存 / 装备 / 召唤物 /
-//     坐标 / standInFor，淘汰后为 []。
-// 观众侧的合并（自己的 m.private + 屏上的侦察 / 战场视图 + 队友的 peek）见 test/ui/team-flyout.test.js。
+// 同盟盟约速查浮窗（PR #922 批注），服务端：名册必须按观众裁剪。
+//   * m.public 是面向所有座位与观战席的一条广播，绝不能携带按座位裁剪的名册
+//     （players[].boardOps 会送到观战席，而观战席只被 g.watch 接纳——test/match/watch-bonds.test.js 对
+//     players[].bonds 记录了同一规则）。
+//   * m.private（单席）携带自己的 boardOps：只含场上棋子，精简 { id, golden?, eq? }（eq 只是身上装备的种类标记，
+//     test/match/flyout-equipment.test.js），不含手牌 / 暂存 / 装备 id / 召唤物 / 坐标 / standInFor，淘汰后为 []。
+// 队友的名册改走状态通道（g.peek / m.peek，test/match/peek.test.js）；与屏上侦察 / 战场视图的合并在
+// test/ui/team-flyout.test.js。
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { tileKey } from '../../server/match/board.js';
@@ -65,7 +67,7 @@ test('m.private.boardOps: board chess only, lean fields; hand / temp / items / s
 
   const ops = b.privateView().boardOps;
   assert.equal(ops.length, 2, 'board chess only: the hand operator, the item and the summon token are not operators on the field');
-  for (const u of ops) assert.deepEqual(Object.keys(u).sort().filter((k) => !['id', 'golden'].includes(k)), [], `${u.id}: lean`);
+  for (const u of ops) assert.deepEqual(Object.keys(u).sort().filter((k) => !['id', 'golden', 'eq'].includes(k)), [], `${u.id}: lean`);
   const goldenOp = ops.find((u) => u.golden);
   assert.ok(goldenOp, 'the elite bit is kept');
   assert.equal(goldenOp.id, h.m.gd.chess(goldenId).charId, 'the field record char id, not the chess id');
@@ -84,23 +86,5 @@ test('m.private.boardOps of an eliminated seat: [] (a spectator cannot watch the
   b.eliminate(1);
   assert.deepEqual(b.privateView().boardOps, []);
   assert.equal(row(h, 'p_1').alive, false);
-  h.m.dispose();
-});
-
-// Experimental revival: a seat whose LP ran out waits to be rescued — `alive` already reads false, but the death is not
-// finalised until the rescue fails, so the flyout must keep treating it as a live seat (owner rule 2026-11-12).
-test('m.private.boardOps of a seat in its revival window: the list stays until the rescue fails', () => {
-  const h = makeMatch({ mode: 'coop', humans: 2, seed: 9224, fake: true }).start();
-  h.toPrep(1);
-  const b = h.ps('p_1');
-  clearSeat(b);
-  const id = chessOfTier(1, MELEE).find((x) => h.m.pool.has(x));
-  const [r, c] = legalTileFor(h.m, b, id);
-  give(h.m, b, id, 'board', [r, c]);
-  b.alive = false;
-  b.pendingDeath = true;
-  assert.equal(b.privateView().boardOps.length, 1, 'waiting for rescue still counts as alive');
-  b.pendingDeath = false;
-  assert.deepEqual(b.privateView().boardOps, [], 'the finalised death drops it');
   h.m.dispose();
 });

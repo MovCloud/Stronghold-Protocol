@@ -10,9 +10,11 @@
 // sends a stored choice back to Chinese. The shipped Japanese, Korean and Traditional Chinese packs (the owner's decisions of
 // 2026-10-07) switch to their official game texts and their own UI strings (what a pack lacks shows its fallback: English
 // for ja / ko, the Simplified Chinese for zh-TW); a pack marked `machineTranslated` says so in 设置 (none in Chinese).
-// With more than four languages the menu is a list (ui/lang.js SEGMENTED_MAX): the helpers read and pick either form.
+// With more than five languages the menu is a listbox (ui/lang.js SEGMENTED_MAX): the helpers read and pick either form.
+// The shown value is the applied language. A pack that has not arrived yet does not move the buttons or the listbox.
 // No console / page / request errors. docs/I18N.md.
 
+import { seedReleaseRead } from '../helpers/releaseNotes.js';
 import { test, describe, before, after } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -43,7 +45,7 @@ describe('language switch in the lobby', { skip: !ENABLED && 'set SP_E2E=1 (Chro
   // the lobby (no title screen since 2026-10-15): the labels of its ⚙ and 个人名片 buttons, in the language on screen
   const settingsLabel = (page) => page.$eval('.lobby-settings', (el) => el.getAttribute('aria-label'));
   const renameLabel = (page) => page.$eval('[data-testid="profile-open"]', (el) => el.getAttribute('aria-label'));
-  /** The menu's languages, [code, label] — its buttons, or the options of its list. */
+  /** The menu's languages, [code, label] — its buttons, or the listbox's options (not the combobox button). */
   const openLanguageSettings = async (page) => {
     if (!await page.$('.modal [data-testid="lang-toggle"]')) {
       await page.waitForSelector('.lobby-screen .lobby-settings');
@@ -58,14 +60,22 @@ describe('language switch in the lobby', { skip: !ENABLED && 'set SP_E2E=1 (Chro
   };
   const menu = async (page) => {
     await openLanguageSettings(page);
-    return page.$$eval('[data-testid="lang-toggle"] button, [data-testid="lang-toggle"] option',
-      (els) => els.map((e) => [e.dataset.lang ?? e.value, e.textContent.trim()]));
+    return page.$$eval('.modal [data-testid="lang-toggle"] button[data-lang], .modal [data-testid="lang-toggle"] [role="option"]',
+      (els) => els.map((e) => [e.dataset.lang ?? e.dataset.value, e.textContent.trim()]));
   };
-  /** Pick a language: its button, or its option in the list. */
+  /** Pick a language: its radio button, a native select if one is still there, or the listbox option. */
   const pick = async (page, code) => {
     await openLanguageSettings(page);
-    if (await page.$('[data-testid="lang-toggle"] select')) await page.select('[data-testid="lang-toggle"] select', code);
-    else await page.click(`[data-testid="lang-toggle"] button[data-lang="${code}"]`);
+    if (await page.$('.modal [data-testid="lang-toggle"] select')) {
+      await page.select('.modal [data-testid="lang-toggle"] select', code);
+      return;
+    }
+    const radio = await page.$(`.modal [data-testid="lang-toggle"] button[data-lang="${code}"]`);
+    if (radio) { await radio.click(); return; }
+    await page.click('.modal [data-testid="lang-toggle"] [role="combobox"]');
+    const opt = `.modal [data-testid="lang-toggle"] [role="option"][data-lang="${code}"]`;
+    await page.waitForSelector(opt, { visible: true });
+    await page.click(opt);
   };
   const SHIPPED = [['zh', '中文'], ['en', 'English'], ['ja', '日本語'], ['ko', '한국어'], ['zh-TW', '繁體中文']];
   const pack = (code) => JSON.parse(fs.readFileSync(path.join(ROOT, `public/i18n/${code}.json`), 'utf8'));
@@ -95,7 +105,8 @@ describe('language switch in the lobby', { skip: !ENABLED && 'set SP_E2E=1 (Chro
     page.on('console', (m) => { if (m.type() === 'error') problems.push(`console: ${m.text()}`); });
     page.on('pageerror', (e) => problems.push(`pageerror: ${e.message}`));
     page.on('response', (r) => { if (r.status() >= 400 && !/fonts\.(googleapis|gstatic)/.test(r.url())) problems.push(`http ${r.status()}: ${r.url()}`); });
-    await page.goto(`${base}/`, { waitUntil: 'load' });
+    await seedReleaseRead(page);
+    await page.goto(`${base}/`, { waitUntil: 'networkidle0' });
     await openLanguageSettings(page);
     assert.equal(await settingsLabel(page), '设置');
     assert.equal(await renameLabel(page), '个人名片');
@@ -111,12 +122,13 @@ describe('language switch in the lobby', { skip: !ENABLED && 'set SP_E2E=1 (Chro
     await page.waitForFunction(() => globalThis.__SP__?.data?.locale() === 'en', { timeout: 8000 });
     assert.equal(await page.evaluate(() => globalThis.__SP__.data.get('config').modes.mode_multi_abyss.name), 'Ultimate Simulation');
 
-    await page.reload({ waitUntil: 'load' });
+    await page.reload({ waitUntil: 'networkidle0' });
     await page.waitForSelector('.lobby-screen .lobby-settings');
     assert.equal(await settingsLabel(page), 'Settings', 'the choice survives a reload');
     assert.equal(await page.evaluate(() => document.title), 'Stronghold Protocol: Alliance · Web Simulation');
 
-    await page.goto(`${base}/?lang=zh`, { waitUntil: 'load' });
+    await seedReleaseRead(page);
+    await page.goto(`${base}/?lang=zh`, { waitUntil: 'networkidle0' });
     await page.waitForSelector('.lobby-screen .lobby-settings');
     await sleep(200);
     assert.equal(await settingsLabel(page), '设置');
@@ -138,9 +150,10 @@ describe('language switch in the lobby', { skip: !ENABLED && 'set SP_E2E=1 (Chro
       fs.writeFileSync(path.join(PACK_DIR, 'pack.json'), JSON.stringify({ type: 'lang', lang: 'qab', name: 'Qabisch', files: { ui: 'ui.json' } }));
       fs.writeFileSync(path.join(PACK_DIR, 'ui.json'), JSON.stringify({ 设置: 'Qab-Einstellung' }));
       await sleep(1100); // the server's registry looks at the folders again after a second
-      await page.goto(`${base}/?lang=zh`, { waitUntil: 'load' });
+      await seedReleaseRead(page);
+      await page.goto(`${base}/?lang=zh`, { waitUntil: 'networkidle0' });
       await openLanguageSettings(page);
-      await page.waitForFunction(() => [...document.querySelectorAll('.modal [data-testid="lang-toggle"] :is(button, option)')].some((e) => (e.dataset.lang ?? e.value) === 'qaa'), { timeout: 8000 });
+      await page.waitForFunction(() => [...document.querySelectorAll('.modal [data-testid="lang-toggle"] :is(button[data-lang], [role="option"])')].some((e) => (e.dataset.lang ?? e.dataset.value) === 'qaa'), { timeout: 8000 });
       assert.deepEqual(await menu(page), [...SHIPPED.slice(0, 4), ['qaa', 'Testisch'], ['qab', 'Qabisch'], SHIPPED[4]]);
 
       await pick(page, 'qaa');
@@ -160,7 +173,7 @@ describe('language switch in the lobby', { skip: !ENABLED && 'set SP_E2E=1 (Chro
       await page.waitForFunction(() => document.querySelector('.lobby-settings')?.getAttribute('aria-label') === 'Einstellungen', { timeout: 8000 });
       removePacks();
       await sleep(1100);
-      await page.reload({ waitUntil: 'load' });
+      await page.reload({ waitUntil: 'networkidle0' });
       await page.waitForSelector('.lobby-screen .lobby-settings');
       assert.equal(await settingsLabel(page), '设置', 'the stored pack is gone: Chinese');
       assert.deepEqual(await menu(page), SHIPPED);
@@ -177,7 +190,8 @@ describe('language switch in the lobby', { skip: !ENABLED && 'set SP_E2E=1 (Chro
     page.on('console', (m) => { if (m.type() === 'error') problems.push(`console: ${m.text()}`); });
     page.on('pageerror', (e) => problems.push(`pageerror: ${e.message}`));
     page.on('response', (r) => { if (r.status() >= 400 && !/fonts\.(googleapis|gstatic)/.test(r.url())) problems.push(`http ${r.status()}: ${r.url()}`); });
-    await page.goto(`${base}/?lang=zh`, { waitUntil: 'load' });
+    await seedReleaseRead(page);
+    await page.goto(`${base}/?lang=zh`, { waitUntil: 'networkidle0' });
     await openLanguageSettings(page);
     assert.equal(await settingsNote(page), null, 'Chinese: no machine-translation note');
     for (const code of ['ja', 'ko', 'zh-TW']) {
@@ -225,7 +239,10 @@ describe('language switch in the lobby', { skip: !ENABLED && 'set SP_E2E=1 (Chro
     script: document.documentElement.dataset.script,
     title: document.title,
     settings: document.querySelector('.lobby-settings').getAttribute('aria-label'),
-    selected: document.querySelector('[data-testid="lang-toggle"] select').value,
+    selected: document.querySelector('[data-testid="lang-toggle"] select')?.value
+      ?? document.querySelector('[data-testid="lang-toggle"] [role="combobox"]')?.dataset.value
+      ?? document.querySelector('[data-testid="lang-toggle"] [aria-checked="true"]')?.dataset.lang
+      ?? '',
     saved: JSON.parse(localStorage.getItem('sp.pref.lang')),
   }));
   const expectedLanguage = {
@@ -237,7 +254,8 @@ describe('language switch in the lobby', { skip: !ENABLED && 'set SP_E2E=1 (Chro
   test('a late English pack cannot overwrite a newer Traditional Chinese selection; its cache remains reusable', async (t) => {
     const page = await browser.newPage();
     t.after(() => page.close());
-    await page.goto(`${base}/?lang=zh`, { waitUntil: 'load' });
+    await seedReleaseRead(page);
+    await page.goto(`${base}/?lang=zh`, { waitUntil: 'networkidle0' });
     await page.waitForSelector('.lobby-screen .lobby-settings');
     await holdPacks(page, ['en']);
     await pick(page, 'en');
@@ -255,13 +273,14 @@ describe('language switch in the lobby', { skip: !ENABLED && 'set SP_E2E=1 (Chro
   test('selecting the displayed default language cancels a pending pack', async (t) => {
     const page = await browser.newPage();
     t.after(() => page.close());
-    await page.goto(`${base}/?lang=zh`, { waitUntil: 'load' });
+    await seedReleaseRead(page);
+    await page.goto(`${base}/?lang=zh`, { waitUntil: 'networkidle0' });
     await page.waitForSelector('.lobby-screen .lobby-settings');
     await holdPacks(page, ['en']);
     await pick(page, 'en');
     await waitForPack(page, 'en');
-    assert.equal(await page.$eval('[data-testid="lang-toggle"] select', (el) => el.value), 'en', 'the native menu can still change back to Chinese');
-    assert.equal(await page.$eval('[data-testid="lang-toggle"] select', (el) => el.disabled), false);
+    assert.equal(await page.$eval('[data-testid="lang-toggle"] [aria-checked="true"], [data-testid="lang-toggle"] [role="combobox"]', (el) => el.dataset.lang || el.dataset.value), 'zh', 'the menu keeps the applied language until the pack arrives');
+    assert.equal(await page.$eval('[data-testid="lang-toggle"] button', (el) => el.disabled), false, 'the menu can still switch back to Chinese');
     await pick(page, 'zh');
     await releasePack(page, 'en');
     assert.deepEqual(await languageState(page), expectedLanguage.zh);
@@ -270,7 +289,8 @@ describe('language switch in the lobby', { skip: !ENABLED && 'set SP_E2E=1 (Chro
   test('repeated selections reuse a pending pack and still supersede an intervening selection', async (t) => {
     const page = await browser.newPage();
     t.after(() => page.close());
-    await page.goto(`${base}/?lang=zh`, { waitUntil: 'load' });
+    await seedReleaseRead(page);
+    await page.goto(`${base}/?lang=zh`, { waitUntil: 'networkidle0' });
     await page.waitForSelector('.lobby-screen .lobby-settings');
     await holdPacks(page, ['en', 'zh-TW']);
     await pick(page, 'en');
@@ -289,7 +309,8 @@ describe('language switch in the lobby', { skip: !ENABLED && 'set SP_E2E=1 (Chro
   test('a failed latest selection keeps the last successful UI and menu; an older pack stays stale', async (t) => {
     const page = await browser.newPage();
     t.after(() => page.close());
-    await page.goto(`${base}/?lang=zh`, { waitUntil: 'load' });
+    await seedReleaseRead(page);
+    await page.goto(`${base}/?lang=zh`, { waitUntil: 'networkidle0' });
     await page.waitForSelector('.lobby-screen .lobby-settings');
     await holdPacks(page, ['en', 'zh-TW']);
     await pick(page, 'en');
@@ -306,7 +327,8 @@ describe('language switch in the lobby', { skip: !ENABLED && 'set SP_E2E=1 (Chro
   test('a stale failure leaves a newer pending dropdown selection intact', async (t) => {
     const page = await browser.newPage();
     t.after(() => page.close());
-    await page.goto(`${base}/?lang=zh`, { waitUntil: 'load' });
+    await seedReleaseRead(page);
+    await page.goto(`${base}/?lang=zh`, { waitUntil: 'networkidle0' });
     await page.waitForSelector('.lobby-screen .lobby-settings');
     await holdPacks(page, ['en', 'zh-TW']);
     await pick(page, 'en');
@@ -314,7 +336,7 @@ describe('language switch in the lobby', { skip: !ENABLED && 'set SP_E2E=1 (Chro
     await pick(page, 'zh-TW');
     await waitForPack(page, 'zh-TW');
     await releasePack(page, 'en', false);
-    assert.deepEqual(await languageState(page), { ...expectedLanguage.zh, saved: 'zh-TW', selected: 'zh-TW' });
+    assert.deepEqual(await languageState(page), { ...expectedLanguage.zh, saved: 'zh-TW', selected: 'zh' }, 'the menu shows the applied language; the pending pick stays saved');
     await releasePack(page, 'zh-TW');
     assert.deepEqual(await languageState(page), expectedLanguage['zh-TW']);
   });

@@ -1,5 +1,5 @@
 // server/match/match/watch.js — Match methods: watching (research 09 §3.1 / §6.3) — spectator seats (community report
-// #26: stand-ins shown fields like an eliminated player), g.watch in both combat modes (the boss-group rule, prep
+// #26: stand-ins shown fields like an eliminated player), g.watch in both combat modes (cross-group boss viewing, prep
 // scouting of a teammate's board), who is shown which field (the default watch, the boss fields, the resend on a
 // reconnect, the spectator's spec without the funds), a field's m.field + b.snap (server-run mode) and the prep-scout
 // pushes (GitHub #87). Eliminated humans and spectator seats follow a player through every phase reset (community
@@ -57,13 +57,9 @@ export class MatchWatch {
     if (this.clientCombat && this.fields.length && this.fields.some((x) => x.cc)) return this._watchClient(ps, fieldId, playerId);
     const f = this.fields.find((x) => x.fieldId === fieldId);
     if (f) {
-      // 最终攻势 / 隐秘核心: "两名参与者会处于同一个战场，但无法查看另一组队友的战场情况" — a fighting player sees its own
-      // boss field only (co-op keeps this), UNLESS the 2V2 opponent has been revealed (R14+, `Match#opponentRevealed`;
-      // spectator seats have no own field and always watch anything). Eliminated / departed players spectate freely.
-      const own = this.fieldOf(ps);
-      const revealed = this.isVersus && this.opponentRevealed;
-      if ((f.kind === 'boss' || f.kind === 'hidden') && own && own !== f.fieldId
-        && !this.isSpectator(ps) && !revealed) return fail(ERR.BAD_TARGET, 'other group hidden');
+      // 0.4.0 §37.268 (PR #971): the server allows watching any field, the other 最终攻势 / 隐秘核心 group included; the
+      // client's own 「作战中查看队友」 setting (watchDuringBattle, default off) gates a live watch locally, so the server
+      // never has to refuse one (observe.js). Spectator seats, eliminated and departed players watch anything.
       this.watchers.set(ps.playerId, fieldId);
       this._watchPrefSet(ps, f, playerId);
       // 返回战场 to a field this browser runs locally: it re-shows its own replica (localReplica.js)
@@ -73,8 +69,8 @@ export class MatchWatch {
     }
     if (fieldId.startsWith('n:')) {
       // prep scouting, only while no battle field is up: during 各自行动 / 联防 / 最终攻势 / 隐秘核心 an 'n:<pid>' id
-      // must name a live field (else the boss-group rule above could be bypassed, and the viewer would stop receiving
-      // its own field's snapshots). The scout stays in `watchers` so a later board change pushes prepFieldMeta again
+      // must name an existing field, so the viewer cannot switch to a prep board and lose the battle stream.
+      // The scout stays in `watchers` so a later board change pushes prepFieldMeta again
       // (GitHub #87); combat start clears the map and reassigns live fields, spectators included.
       if (this.fields.length) return fail(ERR.BAD_TARGET, 'no such field');
       const target = this.players.get(fieldId.slice(2));
@@ -147,21 +143,12 @@ export class MatchWatch {
 
   /**
    * g.watch under client-side combat: the watcher gets the field's spec (b.start, display only) and runs a local
-   * replica fast-forwarded to the field's clock. No watching while the own normal battle runs; the other pair's boss
-   * field is shown to a fighting player only once the 2V2 opponent is revealed (R14+); eliminated players (and
-   * spectator seats, which have no own field) may watch anything.
+   * replica fast-forwarded to the field's clock. Any field may be watched (§37.268): the client's own
+   * 「作战中查看队友」 setting decides whether it offers a live field while the own battle still runs.
    */
   _watchClient(ps, fieldId, playerId = null) {
     const f = this.fields.find((x) => x.fieldId === fieldId) || null;
     if (!f) return fail(ERR.BAD_TARGET, 'no such field');
-    const own = this.fields.find((x) => x.players.includes(ps.playerId)) || null;
-    if (ps.alive) {
-      // the other pair's boss field opens with the 2V2 reveal (R14+): see watch(); co-op keeps it closed
-      const revealed = this.isVersus && this.opponentRevealed;
-      if ((f.kind === 'boss' || f.kind === 'hidden') && own && own !== f
-        && !this.isSpectator(ps) && !revealed) return fail(ERR.BAD_TARGET, 'other group hidden');
-      if (f.kind === 'normal' && own && own !== f && own.live) return fail(ERR.WRONG_PHASE, 'own battle running');
-    }
     this.watchers.set(ps.playerId, f.fieldId);
     this._watchPrefSet(ps, f, playerId);
     this.sendTo(ps.playerId, this._startMsg(f, ps.playerId, { watch: !f.players.includes(ps.playerId) }));

@@ -55,34 +55,28 @@
 .ewheel__btn.has-sprite:hover:not(:disabled), .ewheel__btn.has-sprite.is-on { color: #fff; filter: brightness(1.18); border: 0; }
 
 .ewheel__btn.has-sprite:disabled { opacity: 1; color: rgba(242, 242, 242, .45); }
-
-.ewheel__btn.is-cooling { cursor: default; }
-
+.ewheel__btn.is-cooling { cursor: var(--sp-cursor-default, default); }
 .ewheel__label { white-space: nowrap; }
 
 /* ---- panel: one page per theme ----------------------------------------------------------------------------- */
 
 /* emoji_bkg is 313×231 with a soft shadow margin; its opaque plate spans x 15–297, y 13–212. The cells, the pager
-   and the CSS fallback plate all use that geometry. */
+   and the CSS fallback plate all use that geometry. The open panel stacks above the team panel's 同盟盟约速查 strip
+   (.team__fly, z-index 6 in the same HUD layer): on a 640×360 phone the strip runs down over the panel's top row and
+   took the taps on its middle emote. The fork's .ewheel__dialog wrapper (emotes.js) keeps the panel off the button. */
+.ewheel__dialog { position: absolute; left: -.15rem; bottom: calc(100% + .02rem); z-index: 7; }
 
-/* The dialog opens above the button, as upstream places it (the fork's v1 game.css rule did the same). emotes.css
-   neutralised that rule with left:auto / bottom:auto, which left the panel in flow UNDER the button — and clipped off
-   screen at the corner (user report 2026-11-05). The button stays where it is; only the panel moves. */
-.ewheel__dialog { position: absolute; left: -.15rem; bottom: calc(100% + .02rem); z-index: 5; }
-
-.ewheel__panel { position: relative; left: auto; bottom: auto; animation: none; width: 3.13rem; height: 2.31rem; padding: 0; box-sizing: border-box; background: none; border: 0; border-radius: 0; box-shadow: none; touch-action: pan-y; user-select: none; -webkit-user-select: none; z-index: 5; transform-origin: .45rem 100%; }
-
-.ewheel__panel::before {
-  /* CSS look-alike of the emoji_bkg plate */
-  content: '';
-  position: absolute;
-  left: .15rem;
-  top: .13rem;
-  width: 2.82rem;
-  height: 1.99rem;
-  border-radius: .06rem;
-  background: rgba(19, 19, 19, .92);
-  box-shadow: 0 .04rem .16rem rgba(0, 0, 0, .5), inset 0 0 0 1px rgba(255, 255, 255, .07);
+.ewheel__panel {
+  position: relative; left: auto; bottom: auto; z-index: 5;
+  width: 3.13rem; height: 2.31rem; padding: 0; box-sizing: border-box;
+  background: none; border: 0; border-radius: 0; box-shadow: none;
+  transform-origin: .45rem 100%;
+  animation: emo-panel-in 160ms var(--ease-out);
+  touch-action: pan-y; user-select: none; -webkit-user-select: none;
+}
+.ewheel__panel::before { /* CSS look-alike of the emoji_bkg plate */
+  content: ''; position: absolute; left: .15rem; top: .13rem; width: 2.82rem; height: 1.99rem; border-radius: .06rem;
+  background: rgba(19, 19, 19, .92); box-shadow: 0 .04rem .16rem rgba(0, 0, 0, .5), inset 0 0 0 1px rgba(255, 255, 255, .07);
 }
 
 .ewheel__panel.has-sprite { background: var(--ewheel-bg) center / 100% 100% no-repeat; }
@@ -123,8 +117,7 @@
 .ewheel__item:active:not(:disabled) { transform: scale(.9); }
 
 .ewheel__item:focus-visible { outline: 2px solid var(--mint-500); outline-offset: 1px; }
-
-.ewheel__item:disabled { opacity: .45; cursor: default; }
+.ewheel__item:disabled { opacity: .45; cursor: var(--sp-cursor-default, default); }
 
 /* pager: ‹ dots › in the strip under the cells */
 
@@ -152,24 +145,23 @@
   position: absolute; left: .15rem; width: 2.82rem; top: 1.84rem; height: .26rem;
   display: flex; align-items: center; justify-content: center; gap: .20rem; z-index: 1;
 }
-
 .ewheel__count {
   font-family: var(--font-num); font-size: max(.14rem, 11px); line-height: 1; letter-spacing: .04em;
   color: rgba(255, 255, 255, .72); text-align: center; white-space: nowrap;
 }
 
 .ewheel__nav {
-  position: relative; width: .40rem; height: .22rem; display: grid; place-items: center; padding: 0;
+  position: absolute; width: .40rem; height: .22rem; display: grid; place-items: center; padding: 0;
   background: rgba(255, 255, 255, .1); border: 1px solid rgba(255, 255, 255, .28); border-radius: .05rem;
   color: rgba(255, 255, 255, .72);
   transition: color var(--t-fast), background-color var(--t-fast), border-color var(--t-fast), opacity var(--t-fast);
 }
 
-.ewheel__nav .icon { width: .20rem; height: .20rem; }
-
+.ewheel__nav .icon { width: .18rem; height: .18rem; }
+.ewheel__nav.is-prev { left: .7rem; }
+.ewheel__nav.is-next { right: .7rem; }
 .ewheel__nav:hover:not(:disabled) { color: #fff; background: rgba(255, 255, 255, .2); border-color: rgba(255, 255, 255, .5); }
-
-.ewheel__nav:disabled { opacity: .18; cursor: default; }
+.ewheel__nav:disabled { opacity: .18; cursor: var(--sp-cursor-default, default); }
 
 /* Optional chat composer sits above the emote pager in the same popup. */
 

@@ -97,7 +97,9 @@ test('#2 screenshots → data: every card read is one act2autochess (下半) eff
   assert.equal(CARD.get('enemyeffect_12_4').enemyKey, 'enemy_1148_dssbr');
   const p = new URL('../../.cache/gamedata/excel/activity_table.json', import.meta.url);
   if (!existsSync(p)) { t.diagnostic('no .cache/gamedata: the season cross-check is skipped'); return; }
-  const act = JSON.parse(readFileSync(p, 'utf8')).activity.AUTOCHESS_SEASON;
+  const season = JSON.parse(readFileSync(p, 'utf8')).activity;
+  const act = season.AUTOCHESS_SEASON ?? season.AUTOCHESS;
+  if (!act?.act2autochess) { t.diagnostic('the official table no longer carries 第二期下半 (the mirror moves on): the season cross-check is skipped'); return; }
   for (const id of seen) {
     const bb = act.act2autochess.effectBuffInfoDataDict[id][0].blackboard.find((x) => x.key === 'enemy_id').valueStr;
     assert.equal(CARD.get(id).enemyKey, bb, `${id}: the card's enemy is the effect's enemy_id`);
@@ -272,7 +274,10 @@ test('#2 R11 (22 matches: 悬赏决策 14, 机密商店 4, 战术决策 4, 道�
   // 8..15 after artifact_paid_4 / 5 and right before the 绝境 / 终极-only hardbuff_select (read by blocks, R11 = 8..15)
   const p = new URL('../../.cache/gamedata/excel/activity_table.json', import.meta.url);
   if (existsSync(p)) {
-    const keys = Object.keys(JSON.parse(readFileSync(p, 'utf8')).activity.AUTOCHESS_SEASON.act2autochess.effectChoiceInfoDict);
+    const at0 = JSON.parse(readFileSync(p, 'utf8')).activity;
+    const season = at0.AUTOCHESS_SEASON ?? at0.AUTOCHESS;
+    if (!season?.act2autochess) return; // the official table no longer carries 第二期下半: skip the block-order check
+    const keys = Object.keys(season.act2autochess.effectChoiceInfoDict);
     const at = (k) => keys.indexOf(k);
     assert.equal(at('bounty_hunter_1'), at('bossInitial_6') + 1, 'bounty_hunter_1..7 right after the R9 events');
     for (let i = 2; i <= 7; i++) assert.equal(at(`bounty_hunter_${i}`), at('bounty_hunter_1') + i - 1);

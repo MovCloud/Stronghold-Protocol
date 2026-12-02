@@ -99,14 +99,16 @@ export const NET_DEFAULTS = Object.freeze({
 /**
  * Intents that also draw from the per-connection heavy bucket: g.watch (its reply is a large state resend, m.field),
  * room.loadout (a ≤ 160-entry map and ≤ 256 operator settings validated against the game data; the client debounces its
- * edits), room.ownership (a ≤ 160-id list), room.diy (≤ 8 自选 picks), room.skins (whitelisted display choices), room.spectate
+ * edits), room.ownership (a ≤ 160-id list, the same way), room.diy (≤ 12 自选 picks checked against the data, the same
+ * way), room.skins (whitelisted display choices), room.spectate
  * (taking a spectator seat in a running match resends its state like a watcher's g.watch — server/lobby.js spectate) and
  * room.setPlugins (a new visual set: every member downloads its art manifest — server/plugins/visualSet.js).
  * room.skins (docs/SKINS.md) is a small `{ [charId]: skinId }` map, sent on every edit of the appearance.
  * state.resync requests a full recovery frame (shared/stateDelta.js); it also uses the lobby's per-session resync
  * coalescing, so the bucket is what stops a client with a blocked channel from asking every frame.
  */
-export const HEAVY_TYPES = new Set(['g.watch', 'room.loadout', 'room.ownership', 'room.diy', 'room.skins', 'queue.join', 'room.spectate', 'room.setPlugins', 'state.resync']);
+export const HEAVY_TYPES = new Set(['g.watch', 'room.loadout', 'room.ownership', 'room.diy', 'room.skins', 'queue.join', 'room.spectate', 'room.setPlugins',
+  'plugins.preview', 'room.card', 'room.rerollSetup', 'room.proposeVersion', 'state.resync']);
 
 /** Close codes (see header). */
 export const CLOSE = Object.freeze({ REPLACED: 4001, HELLO_TIMEOUT: 4002, POLICY: 1008, SHUTDOWN: 1001 });
@@ -1109,18 +1111,34 @@ export class Network {
     }
     if (res && typeof res.then === 'function') {
       // an answer that has to wait — the cluster coordinator's remote starts, and (DESIGN §32.6) a room whose match runs
-      // in a match host, which answers once the host has (server/lobby.js keeps each such room's messages in order):
-      // sent when it settles; a rejection is INTERNAL
-      if (!this.opts.allowAsyncHandlers) {
-        Promise.resolve(res).catch(() => {});
-        respond({ error: ERR.INTERNAL });
-        return;
-      }
+      // in a match host worker, which answers once the worker has (server/lobby.js keeps each such room's messages in
+      // order): sent when it settles; a rejection is INTERNAL. A vanilla room never answers this way, so its replies go
+      // out exactly as before
       conn.pendingHandlers++;
-      Promise.resolve(res).then(respond, (e) => { this.log.error(`[net] handler failed on ${msg.t}`, e); respond({ error: ERR.INTERNAL }); })
-        .catch(() => {}).finally(() => { conn.pendingHandlers--; });
-    } else respond(res);
-    this.metrics.end(messagePhase(msg.t), t0); // the synchronous part only
+      Promise.resolve(res).then((r) => this.answer(conn, msg, rid, r), (e) => {
+        this.log.error(`[net] handler failed on ${msg.t}`, e);
+        this.answer(conn, msg, rid, { error: ERR.INTERNAL });
+      }).catch(() => {}).finally(() => { conn.pendingHandlers--; });
+      this.metrics.end(messagePhase(msg.t), t0); // the synchronous part only
+      return;
+    }
+    this.answer(conn, msg, rid, res);
+    this.metrics.end(messagePhase(msg.t), t0);
+  }
+
+  /**
+   * The direct reply to a handled message: `error` (with the ERR code) or `ok` when the request carried a rid. Never
+   * throws (a socket closed meanwhile simply gets nothing).
+   * @param {Connection} conn @param {any} msg @param {unknown} rid @param {any} res the handler's result
+   */
+  answer(conn, msg, rid, res) {
+    if (res && res.error) {
+      // fire-and-forget battle progress (no rid) that reached no running match — the match just ended, the room went
+      // back to the lobby — is stale, not a client mistake: never answered (DESIGN §14; a rid-less error frame would
+      // surface as an error toast in the browser)
+      if (msg.t === 'b.progress' && !validRid(rid)) return;
+      this.reply(conn, errorMsg(isErrCode(res.error) ? res.error : ERR.INTERNAL, rid, res.detail));
+    } else if (validRid(rid)) this.reply(conn, res && typeof res === 'object' && res.reply && typeof res.reply === 'object' ? { ...res.reply, t: 'ok', rid } : { t: 'ok', rid });
   }
 
   /** @param {Connection} conn @param {any} msg @param {number} now */
@@ -1218,6 +1236,7 @@ export class Network {
     // Emergency resume (SiderLock port): the client learns the freeze state (and retry window) directly.
     if (this.emergency.active || this.emergency.since != null) welcome.emergency = { ...this.emergency };
     if (session.owner) welcome.owner = true; // the settings screen's confirmation that the key worked
+    if (session.aiTakeoverFrom) { welcome.takeoverFrom = session.aiTakeoverFrom; session.aiTakeoverFrom = null; }
     if (extra && typeof extra === 'object') for (const [key, value] of Object.entries(extra)) {
       if (!Object.hasOwn(welcome, key) && key !== '__proto__') welcome[key] = value;
     }

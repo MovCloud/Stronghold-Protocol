@@ -61,7 +61,7 @@
 // gameplay change; anything that changes a fight changes the snapshot hashes too).
 
 import { toolVersion } from './versions/runtime.mjs';
-import { DEFAULT_VERSION, versionById, versionSlug } from '../shared/versions.js';
+import { DEFAULT_VERSION, officialModeId, versionById, versionSlug } from '../shared/versions.js';
 import { readFileSync, writeFileSync, mkdirSync, writeSync } from 'node:fs';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { dirname, join } from 'node:path';
@@ -106,7 +106,13 @@ const data = {
 };
 const ds = new DataSource(data, null); // what Match and browsers use (no research fallback)
 const gdCache = new Map();
-const availableMode = (modeId) => data.config.modes[modeId] ? modeId : modeId.replace('_abyss', '_hard');
+// a mode the version lacks: its official mode of that type and difficulty (规程's solo ladder: 险境 → 规程等级5,
+// shared/versions.js officialModeId), else 终极 → 绝境 (第一期 / 第二期上半 have no 终极)
+const availableMode = (modeId) => {
+  if (data.config.modes[modeId]) return modeId;
+  const m = /^mode_(single|multi)_([a-z]+)$/.exec(modeId);
+  return (m && officialModeId(data.config, m[1] === 'single' ? 'solo' : 'coop', m[2].toUpperCase())) || modeId.replace('_abyss', '_hard');
+};
 const gdFor = (modeId) => { modeId = availableMode(modeId); let g = gdCache.get(modeId); if (!g) { g = new GameData(data, modeId); gdCache.set(modeId, g); } return g; };
 const byId = (a, b) => (a < b ? -1 : a > b ? 1 : 0);
 
@@ -617,7 +623,8 @@ export function fieldScenarios() {
       scenarios.push({
         id: `${hidden ? 'hidden' : 'boss'}-${bossId}-${solo ? 'solo' : 'pair'}`, family: 'fields', kind: hidden ? 'hidden' : 'boss', modeId, round, stageId, seed,
         rect: { ...GEO.BOSS_RECT }, timeLimit: Infinity, routes: wave.routes, waveId: wave.templateId, enemyOverrides: wave.overrides,
-        flags: { layerGainsEnabled: false, ...gd.dp, enemyScale: gd.enemyScale(round) }, bossId, boss: { poolHp: pool, poolMax: pool }, fieldId: 'b1', cap: 200,
+        // IN_BATTLE layers as the match runs these fields: config.finalAssault.layerGainsEnabled (规程 on, 盟约 off)
+        flags: { layerGainsEnabled: data.config.finalAssault?.layerGainsEnabled === true, ...gd.dp, enemyScale: gd.enemyScale(round) }, bossId, boss: { poolHp: pool, poolMax: pool }, fieldId: 'b1', cap: 200,
         players, spawns: wave.spawns.map((s) => ({ ...s })),
         about: `${data.bosses[bossId].name} ${solo ? 'solo' : 'pair'} pool ${pool}: ${players.map((p) => placeName(p.units).join(' ')).join(' | ')}`,
       });
@@ -749,11 +756,9 @@ export function matchScenarios() {
   // The unboosted original above continues to pin the natural strategy outcome.
   out.push({ id: 'coop2-NORMAL-4-coverage-standins', mode: 'coop', difficulty: 'NORMAL', bots: 1, seed: 4,
     human: { notOwned: [...MATCH_NOT_OWNED, 'chess_char_3_05_a'], shopLevel: 5 } });
-  // The DIY companion keeps the upstream seed 5: under the merged AI the fork's seed 3 never buys a 自选 piece,
-  // so the shop → deployment → battle path is no longer exercised there.
-  // Merged AI (2026-11-02): seed 5 stopped buying one too (its shop still rolls the slots, nothing is bought), so the
-  // companion moves to seed 19 — there the seat draws five 自选 rolls, buys 推进之王 and fields it from round 9.
-  out.push({ id: 'coop2-NORMAL-19-coverage-diy', mode: 'coop', difficulty: 'NORMAL', bots: 1, seed: 19, human: { diy: MATCH_DIY, shopLevel: 5 } });
+  // The DIY companion keeps upstream's seed 5: after the 0.4.1 merge it rolls the 自选 slots and fields 推进之王 from
+  // round 6 (the fork's seed 3 and the intermediate seed 19 no longer field the operator kit under the merged AI).
+  out.push({ id: 'coop2-NORMAL-5-coverage-diy', mode: 'coop', difficulty: 'NORMAL', bots: 1, seed: 5, human: { diy: MATCH_DIY, shopLevel: 5 } });
   // A player without any NORMAL operators fields stand-ins once its shop can offer higher-tier chess;
   // at low shop levels Ioleta can build a PRESET-only board instead.
   out.push({ id: 'coop2-NORMAL-1-unowned-roster', mode: 'coop', difficulty: 'NORMAL', bots: 1, seed: 1,

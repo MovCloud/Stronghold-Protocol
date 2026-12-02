@@ -1,37 +1,36 @@
-// server/match/match/peek.js —— MatchPeek：同盟盟约速查的 peek 通道（本 fork 功能，owner request 2026-11-12）。
+// server/match/match/peek.js — Match 方法：同盟盟约速查浮窗的取值通道（peek）。
 //
-// 队伍栏的浮窗（public/js/ui/teamPanel.js BondsFlyout）在队友的战场不在屏上时拿不到他的干员名单：m.public 是面向
-// 所有座位与观战席的一条广播，绝不能携带名册（PR #922 批注），而 g.watch 只跟随一张战场。于是浮窗改向服务端要快照：
+// 队伍面板的浮窗（public/js/ui/teamPanel.js BondsFlyout）在队友的战场不在屏上时拿不到对方的干员：
+// m.public 是一条广播、永不携带名册（PR #922 批注），而 g.watch 一次只跟随一张战场。因此浮窗改为直接请求名册：
 //
-//   C→S  g.peek { open: true|false }   观众展开 / 收起浮窗（展开带去抖，见下）
-//   S→C  m.peek { seq, ops: { [pid]: [{ id, golden? }] } }   展开时的快照：该观众的每一位队友
-//        m.peek { seq, seat: pid, ops: [...] }               浮窗展开期间，某位队友的名单发生变化
+//   C→S  g.peek { open: true|false }   玩家展开 / 收起浮窗
+//   S→C  m.peek { seq, ops: { [pid]: [{ id, golden? }] } }   展开时的快照：除自己外的所有座位
+//        m.peek { seq, seat: pid, ops: [...] }                浮窗打开期间某一座位的名单发生变化
 //
-// 隐私（owner 的规则）：服务端自己按 teamIdOf 过滤 —— 同盟（coop）下发整队，2V2（'versus'）只发观众自己的队伍
-// （两队各自成局），观战席根本到不了这里（MatchPlatform._handleSeatIntent 只放行 g.watch）。这里的内容不进
-// m.public、不落盘；载荷与 m.private boardOps（MatchViews._boardOps）完全同形：只含场上棋子，精简 { id, golden? }，
-// 不含手牌 / 暂存 / 装备 / 召唤物 / 坐标。
+// 这是状态通道，与战场通道（g.watch → m.field / b.start / b.snap）分离：只传名册，不传战况，也不写
+// MatchWatch.watchers。原版浮窗在任何时刻都能看到所有队友的干员，所以 `_peekVisible` 常开——除自己外的每个座位，
+// 准备期、自己的战斗进行中、boss 轮跨组皆然（名册在这些窗口内是静态的，且准备期侦察本就看得到）。已淘汰的座位给
+// `[]`（其 `_boardOps`）。观战席永远到不了本模块（MatchPlatform._handleSeatIntent 只放行 g.watch）。这里的内容不进
+// m.public，也不落盘。载荷与 m.private 的 boardOps 完全同形（MatchViews._boardOps）：只含场上棋子，精简为
+// `{ id, golden?, eq? }`（eq 只是身上装备的种类标记 0 普通 / 1 二合一进阶，官方头像上方的白条 / 黄条），不含手牌 /
+// 暂存 / 装备 id / 召唤物 / 坐标。
 //
-// 这是状态通道：一条只读的名册流，与战场通道（g.watch → m.field / b.snap / b.start 以及 watchers 表）彼此独立。
-// 它不携带任何战况、从不写 MatchWatch.watchers、不改动 g.watch 的任何规则；它自己的策略只有下面的队伍归属。
-// 正因如此，它能在观众自己的战斗进行中照常应答：名册在战斗窗口内是静态的，准备期也已经通过 g.watch 的侦察
-// 一席一席地看过。它唯一不能跨越的是队伍边界。
-//
-// 订阅：open: true 按当前回合与阶段订阅并回一份快照；open: false、离场与断线都会解除。回合或阶段变化时订阅
-// 也会自行失效 —— 浮窗只是对打开它的那个准备 / 战斗窗口瞥一眼，客户端在同一道边界上收起它
-// （screens/game.js phaseKey → teamPanel.js）。服务端这一半是冗余保障：卡死的页面、丢失的 close 也可能仍然在线。
-// 同一座位在 PEEK_OPEN_DEBOUNCE_MS 内重复 open 只刷新订阅（重渲染，不是新的一次瞥一眼）。名单变化每次 flush
-// （MatchMessaging.flush → _flushPeek）比对一次各座位的排序签名：在棋盘上挪动棋子不改变签名，因此不推送。
+// 订阅生命周期：`open: true` 订阅“当前回合 + 当前阶段”并回一次快照；`open: false`、离场、断线都会解除，回合 /
+// 阶段变化也会在下一帧 flush 时解除（_flushPeek）——浮窗只是打开时那个准备 / 战斗窗口的一瞥，客户端在同一边界
+// 主动收起（ui/teamPanel.js：阶段 key 与重连边沿）。服务端这半是冗余保险：客户端可能卡在打开状态（页面冻结、
+// close 丢失）却仍然连着。每个订阅按座位记录“已发签名”，只有名单变化才推，座位退出可见集合时补一帧 `[]`。布局
+// 变化每次 flush 只比一次（MatchMessaging.flush → _flushPeek），比较的是排序后的干员签名：挪动棋子不改变签名，
+// 因此不推送。
 
 import { OK } from './common.js';
 
-/** 同一座位在该窗口内再次 open 视为重新渲染：只刷新订阅，不再重发快照。 */
+/** 同一座位在该窗口内再次 open 视为重新渲染：只刷新订阅，不重发快照。 */
 const PEEK_OPEN_DEBOUNCE_MS = 1000;
 
 export class MatchPeek {
   /**
-   * g.peek { open }（同盟盟约速查浮窗）。open: true：按当前回合 / 阶段订阅，并把该观众队友的快照单播给他；
-   * open: false：解除订阅。观战席到不了这里。阶段或回合变化会在下一次 flush 时结束订阅（_flushPeek）。
+   * g.peek { open }（同盟盟约速查浮窗）。`open: true`：订阅当前回合 / 阶段，并单播一份可见座位的名册快照；
+   * `open: false`：解除订阅。观战席到不了这里。回合或阶段变化会在下一帧 flush 时结束订阅（_flushPeek）。
    * @param {PlayerState} ps @param {boolean} open
    */
   peek(ps, open) {
@@ -40,53 +39,69 @@ export class MatchPeek {
     if (!open) {
       this._peekSubs.delete(ps.playerId);
       this._peekOpenAt?.delete(ps.playerId);
-      // 已经没人听了：签名表也一并清掉，免得下次展开的快照后面跟着一份陈旧的差分。
-      if (this._peekSubs.size === 0) this._peekSig?.clear();
       return OK;
     }
-    this._peekSubs.set(ps.playerId, { round: this.round, phase: this.phase });
+    const prev = this._peekSubs.get(ps.playerId);
+    const same = prev && prev.round === this.round && prev.phase === this.phase;
+    const sub = { round: this.round, phase: this.phase, known: same ? prev.known : new Map() };
+    this._peekSubs.set(ps.playerId, sub);
     if (!this._peekOpenAt) this._peekOpenAt = new Map();
     const last = this._peekOpenAt.get(ps.playerId) || 0;
     this._peekOpenAt.set(ps.playerId, now);
-    // 重新渲染式的再次询问：第一份应答仍然新鲜。订阅已在上面刷新。
-    if (now - last < PEEK_OPEN_DEBOUNCE_MS) return OK;
-    this._sendPeek(ps.playerId, { ops: this._peekSnapshot(ps) });
+    // 重新渲染会再 open 一次：同一回合、同一阶段的第一个应答仍然有效，订阅已在上面刷新，此时才去抖。
+    // 回合 / 阶段变了就不是重新渲染而是新窗口：known 已重置为空，这里回一份整表快照。去抖若吞掉它，浮窗并不会
+    // 空着——每个座位意图之后都会 flush（_handleSeatIntent → flush → _flushPeek），known 里缺的座位各补一帧单座位
+    // 增量——但那是每座位一帧而不是一份快照；新窗口的应答应当就是快照（test/match/peek.test.js 断言它不带 seat）。
+    if (same && now - last < PEEK_OPEN_DEBOUNCE_MS) return OK;
+    this._sendPeek(ps.playerId, { ops: this._peekSnapshot(ps, sub) });
     return OK;
   }
 
-  /** 该观众的每一位队友（永远不含自己、不含另一队）的精简干员名单。 */
-  _peekSnapshot(viewer) {
+  /** 除自己外的每个座位的精简名单，并写入订阅的 known 集合。 */
+  _peekSnapshot(viewer, sub) {
     const ops = {};
-    for (const ps of this.alliesOf(viewer)) {
-      if (!ps || ps.playerId === viewer.playerId) continue;
-      ops[ps.playerId] = this._peekOps(ps);
+    for (const ps of this.order) {
+      if (!this._peekVisible(viewer, ps)) continue;
+      const list = this._peekOps(ps);
+      ops[ps.playerId] = list;
+      sub.known.set(ps.playerId, this._peekSigOf(list));
     }
     return ops;
   }
 
-  /** 该座位给浮窗用的干员名单：_boardOps（只含场上棋子、场上记录的 char id 与精英位），排序固定，
-   *  所以同一批棋子换了格子仍是同一份名单。 */
+  /**
+   * 状态通道的策略：该观众能否看到这个座位的名册？原版浮窗在任何时刻都显示所有队友的干员，所以答案是
+   * “除自己外的每个座位”——准备期、自己的战斗进行中、boss 轮跨组都一样（名册在这些窗口内是静态的，
+   * 且准备期侦察本就看得到）。自己的座位永不入表，它走 m.private 的 boardOps。
+   */
+  _peekVisible(viewer, ps) {
+    return !!ps && ps.playerId !== viewer.playerId;
+  }
+
+  /** 该座位的浮窗名单：取 `_boardOps`（只含场上棋子，字段记录的 char id + 精英位 + 装备种类标记 `eq`），
+   *  并保持稳定顺序，使“同一个棋子挪到别的格子”仍是同一份名单。 */
   _peekOps(ps) {
-    const list = this._boardOps(ps).map((u) => (u.golden ? { id: u.id, golden: 1 } : { id: u.id }));
-    list.sort((a, b) => (a.id < b.id ? -1 : a.id > b.id ? 1 : (a.golden ? 1 : 0) - (b.golden ? 1 : 0)));
+    const list = this._boardOps(ps).map((u) => ({
+      id: u.id, ...(u.golden ? { golden: 1 } : {}), ...(Array.isArray(u.eq) && u.eq.length ? { eq: u.eq.slice() } : {}),
+    }));
+    const eqKey = (u) => (u.eq ? u.eq.join('') : '');
+    list.sort((a, b) => (a.id < b.id ? -1 : a.id > b.id ? 1
+      : ((a.golden ? 1 : 0) - (b.golden ? 1 : 0)) || (eqKey(a) < eqKey(b) ? -1 : eqKey(a) > eqKey(b) ? 1 : 0)));
     return list;
   }
 
-  /** 一份名单的签名：排序后的干员 id 与精英位（站位不参与）。 */
-  _peekSigOf(list) { return list.map((u) => (u.golden ? `${u.id}*` : u.id)).join(','); }
+  /** 一个座位布局的身份：排序后的干员 id、精英位与装备标记（位置不参与；装上 / 卸下装备算变化）。 */
+  _peekSigOf(list) { return list.map((u) => `${u.id}${u.golden ? '*' : ''}${u.eq ? `:${u.eq.join('')}` : ''}`).join(','); }
 
-  /** 解除一个座位的订阅（离场、断线）：不再向他推送。签名表刻意保留 —— 离场 / 淘汰会清空该座位的棋盘，
-   *  其他观众的浮窗仍要收到那份 `[]`，不能把最后一帧名册留在屏上。 */
+  /** 解除某座位的订阅（离场、断线）：不再向它推送，并遗忘它的 known 集合。 */
   _peekForget(playerId) {
     this._peekSubs?.delete(playerId);
     this._peekOpenAt?.delete(playerId);
-    if (this._peekSubs && this._peekSubs.size === 0) this._peekSig?.clear();
   }
 
   /**
-   * 每次 flush 的名单差分（MatchMessaging.flush）：凡是自上次 flush 以来签名发生变化的座位，把新名单单播给
-   * 此刻正展开着浮窗的每一位队友。首次见到的座位（新的对局状态、重连回来的座位）没有可比对的旧值 ——
-   * 它的内容由快照携带。在更早的回合或阶段打开的订阅会在这里被丢掉（浮窗的窗口已经结束）。
+   * 一次 flush 的布局差分（MatchMessaging.flush）：对每个订阅者，把它可见且签名变化的座位单播出去；
+   * 已不可见的座位补一帧 `[]` 后从 known 删除。上一回合 / 阶段打开的订阅在此丢弃（浮窗的窗口已结束）。
    */
   _flushPeek() {
     const subs = this._peekSubs;
@@ -94,35 +109,41 @@ export class MatchPeek {
     const stale = [];
     for (const [pid, sub] of subs) if (sub.round !== this.round || sub.phase !== this.phase) stale.push(pid);
     for (const pid of stale) { subs.delete(pid); this._peekOpenAt?.delete(pid); }
-    if (subs.size === 0) { this._peekSig?.clear(); return; }
+    if (subs.size === 0) return;
 
-    const sig = new Map();
-    const ops = new Map();
-    for (const ps of this.order) {
-      const list = this._peekOps(ps);
-      ops.set(ps.playerId, list);
-      sig.set(ps.playerId, this._peekSigOf(list));
-    }
-    const prev = this._peekSig || (this._peekSig = new Map());
-    const changed = [];
-    for (const ps of this.order) {
-      const s = sig.get(ps.playerId);
-      if (prev.has(ps.playerId) && prev.get(ps.playerId) !== s) changed.push(ps);
-      prev.set(ps.playerId, s);
-    }
-    if (changed.length === 0) return;
-    for (const pid of subs.keys()) {
+    const lists = new Map();
+    const sigs = new Map();
+    const listOf = (ps) => {
+      if (!lists.has(ps.playerId)) {
+        const list = this._peekOps(ps);
+        lists.set(ps.playerId, list);
+        sigs.set(ps.playerId, this._peekSigOf(list));
+      }
+      return lists.get(ps.playerId);
+    };
+    for (const [pid, sub] of subs) {
       const viewer = this.players.get(pid);
       if (!viewer || viewer.left || !viewer.connected) continue;
-      const team = this.teamIdOf(viewer);
-      for (const ps of changed) {
-        if (ps.playerId === pid || this.teamIdOf(ps) !== team) continue;
-        this._sendPeek(pid, { seat: ps.playerId, ops: ops.get(ps.playerId) });
+      const seen = sub.known;
+      const live = new Set();
+      for (const ps of this.order) {
+        if (!this._peekVisible(viewer, ps)) continue;
+        live.add(ps.playerId);
+        const list = listOf(ps);
+        const sig = sigs.get(ps.playerId);
+        if (seen.get(ps.playerId) === sig) continue;
+        seen.set(ps.playerId, sig);
+        this._sendPeek(pid, { seat: ps.playerId, ops: list });
+      }
+      for (const known of [...seen.keys()]) {
+        if (live.has(known)) continue;
+        seen.delete(known);
+        this._sendPeek(pid, { seat: known, ops: [] });
       }
     }
   }
 
-  /** 一帧单播 m.peek；seq 是对局的递增计数（新帧的 seq 总是更大）。 */
+  /** 单播一帧 m.peek；`seq` 是整局递增的计数器（新帧的序号一定更大）。 */
   _sendPeek(playerId, body) {
     this._peekSeq = (this._peekSeq || 0) + 1;
     this.sendTo(playerId, { t: 'm.peek', seq: this._peekSeq, ...body });

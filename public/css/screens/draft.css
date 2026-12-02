@@ -63,12 +63,9 @@
 
 .dorder__card { position: relative; height: 100%; display: flex; align-items: center; gap: .16rem; min-width: 0; padding: 0 .16rem 0 .2rem; overflow: hidden;
   background: linear-gradient(90deg, #1d2223, #262b2c); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .08); }
-
-/* the 名片干员 half-body (1:2) in a box about 1.6 rows wide at the card's right end, so the row shows the face (the full
-   card width scaled it up until only the hair and forehead were left) */
-
-.dorder__art { position: absolute; top: 0; right: 0; bottom: 0; width: 2rem; max-width: 72%; background-size: cover; background-position: 50% 12%; opacity: .7; pointer-events: none; -webkit-mask: linear-gradient(90deg, transparent, #000 40%); mask: linear-gradient(90deg, transparent, #000 40%); inset: 0 0 0 28%; height: 100%; object-fit: cover; object-position: 50% 16%; }
-
+/* [ASSUMED] Shared portrait framing: 40% keeps the face of the shipped vertical portraits in this short row (#886). */
+.dorder__art { position: absolute; inset: 0 0 0 28%; width: 72%; height: 100%; object-fit: cover; object-position: 50% 40%; opacity: .62; pointer-events: none;
+  -webkit-mask: linear-gradient(90deg, transparent, #000 45%); mask: linear-gradient(90deg, transparent, #000 45%); }
 .dorder__face { position: relative; flex: none; }
 
 .dorder .pavatar { --pa: .9rem; box-shadow: 0 0 0 .03rem #e6e9e9; border: 0; }
@@ -101,9 +98,7 @@
 .dorder__box.is-cur { background: linear-gradient(180deg, #f2f4f4, #cdd1d1); color: #15191a; box-shadow: 0 0 0 .03rem #fff, 0 .04rem .14rem rgba(0, 0, 0, .55); }
 
 .dorder__box.is-cur .icon { width: .46rem; height: .46rem; }
-
-.dorder__box.is-band { cursor: pointer; overflow: hidden; background: radial-gradient(circle at 50% 40%, #1f4a40, #0c1513 75%); box-shadow: inset 0 0 0 1px rgba(120, 240, 205, .25); }
-
+.dorder__box.is-band { cursor: var(--sp-cursor-pointer, pointer); overflow: hidden; background: radial-gradient(circle at 50% 40%, #1f4a40, #0c1513 75%); box-shadow: inset 0 0 0 1px rgba(120, 240, 205, .25); }
 .dorder__box.is-band .bandicon { --bi: 100%; width: 100%; height: 100%; background: transparent; }
 
 .dorder__box.is-band:hover { box-shadow: inset 0 0 0 2px var(--mint-400); }
@@ -162,7 +157,18 @@
   padding: .24rem .3rem .4rem; background: linear-gradient(180deg, rgba(18, 22, 22, .6), rgba(10, 12, 12, .3)); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .06);
   scrollbar-width: thin; scrollbar-color: rgba(255, 255, 255, .3) transparent;
 }
-
+/* 规程's section headers (泛用型策略 / 盟约型策略, bandType): the icon in a small box, then the caption in brackets across
+   the four columns, as the official draft */
+.draft-grid__sec { grid-column: 1 / -1; display: flex; align-items: center; gap: .1rem; margin-top: .08rem; padding: .03rem .04rem;
+  font-size: calc(.17 * var(--t)); font-weight: 700; color: rgba(225, 240, 236, .92);
+  background: linear-gradient(90deg, rgba(255, 255, 255, .07), transparent 75%); }
+.draft-grid__sec .icon { box-sizing: content-box; width: calc(.15 * var(--t)); height: calc(.15 * var(--t)); padding: .04rem;
+  color: rgba(225, 240, 236, .92); background: rgba(255, 255, 255, .12); border-radius: .03rem; }
+.draft-grid__sec span { position: relative; padding: 0 .1rem; }
+.draft-grid__sec span::before, .draft-grid__sec span::after { content: ''; position: absolute; top: -.02rem; bottom: -.02rem; width: .05rem;
+  border: .02rem solid rgba(225, 240, 236, .7); }
+.draft-grid__sec span::before { left: 0; border-right: 0; }
+.draft-grid__sec span::after { right: 0; border-left: 0; }
 .dband, .dorder__box, .draft-skip, .stephead__info { border: 0; font: inherit; }
 
 .dband {
@@ -439,9 +445,7 @@
   background: rgba(70, 75, 77, .75); color: #eceeee; font-size: calc(.22 * var(--t)); font-weight: 700; transition: background var(--t-fast); }
 
 .draft-skip:not(:disabled):hover { background: rgba(98, 104, 106, .85); }
-
-.draft-skip:disabled { cursor: default; color: rgba(236, 238, 238, .45); background: rgba(50, 54, 56, .55); }
-
+.draft-skip:disabled { cursor: var(--sp-cursor-default, default); color: rgba(236, 238, 238, .45); background: rgba(50, 54, 56, .55); }
 .draft-skip .icon { width: .28rem; height: .28rem; fill: currentColor; }
 
 .draft-skip[aria-busy="true"] { opacity: .6; }
@@ -624,19 +628,15 @@
 .minfo-dlg .brief-bond .bond { --disc: max(.66rem, 32px); }
 
 .minfo-dlg .brief-bond .bond__name { font-size: max(.16rem, 10px); }
-
 .minfo-dlg .brief-bond__ban { font-size: max(.12rem, 9px); padding: 0 max(.05rem, calc(2px * var(--sp-ui, 1))); }
 
 .minfo-dlg .brief-bond__ban .icon { width: max(.12rem, 9px); height: max(.12rem, 9px); }
-
 .minfo-dlg .brief-legend { margin-top: 0; font-size: max(.14rem, 10px); }
 
 .minfo-dlg .brief-legend__off { width: max(.16rem, 9px); height: max(.16rem, 9px); }
-
 .minfo-dlg .brief-legend__ban { width: max(.2rem, 12px); height: max(.18rem, 11px); }
 
 .minfo-dlg .brief-legend__ban .icon { width: max(.12rem, 8px); height: max(.12rem, 8px); }
-
 .minfo-dlg .brief-banned__n { font-size: max(.22rem, 13px); }
 
 .minfo-dlg .brief-banned__grid { grid-template-columns: repeat(auto-fill, minmax(max(.6rem, 32px, calc(34px * var(--sp-ui, 1))), 1fr)); gap: max(.08rem, calc(3px * var(--sp-ui, 1))); }

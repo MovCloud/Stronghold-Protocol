@@ -46,7 +46,7 @@
 
 import { Battle } from '../../server/sim/Battle.js';
 import { DataSource, getDefaultSource, spawnsFromTemplate } from '../../server/sim/simdata.js';
-import { TICK } from '../../server/sim/constants.js';
+import { TICK, ROWS, COLS } from '../../server/sim/constants.js';
 import { standInRecord, composeUnitRecord, unitForm } from '../../shared/standIn.js';
 import { isRemMobile } from '../../server/sim/remMobile.js';
 
@@ -182,7 +182,7 @@ export function standInRec(chessId, sel = {}, data = getDefaultSource()) {
 
 function buildData(defs) {
   if (!defs) return getDefaultSource();
-  return new DataSource({ chess: defs.chess ?? {}, enemies: defs.enemies ?? {}, tokens: defs.tokens ?? {}, stages: defs.stages ?? {}, waves: defs.waves ?? {} }, getDefaultSource());
+  return new DataSource({ chess: defs.chess ?? {}, enemies: defs.enemies ?? {}, tokens: defs.tokens ?? {}, stages: defs.stages ?? {}, waves: defs.waves ?? {}, ...(defs.effects ? { effects: defs.effects } : {}) }, getDefaultSource());
 }
 
 /**
@@ -340,7 +340,10 @@ export function checkInvariants(b) {
     if (u.alive) {
       if (u.hp < 0 || u.hp > s.maxHp + 1e-6) bad(`hp ${u.hp} / ${s.maxHp}`, u);
       if (u.deployed && !u.hidden) {
-        if (u.x < R.c0 - 0.5 - 1e-6 || u.x > R.c1 + 0.5 + 1e-6 || u.y < R.r0 - 0.5 - 1e-6 || u.y > R.r1 + 0.5 + 1e-6) bad(`pos ${u.x},${u.y} outside rect`, u);
+        const fixed = u.kind === 'device' && u.side === 'enemy' && u.mem.fixedDeviceTile;
+        if (fixed) {
+          if (u.y !== fixed[0] || u.x !== fixed[1] || u.x < 0 || u.x >= COLS || u.y < 0 || u.y >= ROWS) bad('fixed device left its authored tile', u);
+        } else if (u.x < R.c0 - 0.5 - 1e-6 || u.x > R.c1 + 0.5 + 1e-6 || u.y < R.r0 - 0.5 - 1e-6 || u.y > R.r1 + 0.5 + 1e-6) bad(`pos ${u.x},${u.y} outside rect`, u);
       }
       if (u.skill && !u.skill.noSkill) {
         const sk = u.skill;
@@ -349,12 +352,18 @@ export function checkInvariants(b) {
         if (sk.active && sk.kind === 'duration' && !Number.isFinite(sk.timeLeft)) bad(`skill timeLeft ${sk.timeLeft}`, u);
         if (sk.active && sk.kind === 'ammo' && !Number.isFinite(sk.ammoLeft)) bad(`skill ammoLeft ${sk.ammoLeft}`, u);
       }
-      // occupancy map consistency: a living deployed ally is what its tile says it is
-      const anchor = u.remTransitAnchor ?? [u.tileR,u.tileC];
-      if (u.remTransitAnchor && (!u.remType || !b.remTransit?.has(u) || !b.grid.groundPassable(u.tileR,u.tileC))) bad('invalid Rem transit reservation',u);
-      if (isRemMobile(u) && u.deployed) {
-        if (!b.remTroops?.has(u) || u.remTransitAnchor || b._occ.includes(u)) bad('invalid non-occupying Rem reinforcement', u);
-      } else if (u.side === 'ally' && u.deployed && b._occ[anchor[0] * 21 + anchor[1]] !== u) bad(`occupancy map out of sync at ${anchor}`, u);
+      // occupancy map consistency: a living deployed ally is what its tile says it is. Continuous Rem reinforcements do
+      // not occupy a tile, and Leithania pursuers deliberately share coordinates without claiming the slot.
+      if (u.side === 'ally' && u.deployed) {
+        const anchor = u.remTransitAnchor ?? [u.tileR, u.tileC];
+        if (u.remTransitAnchor && (!u.remType || !b.remTransit?.has(u) || !b.grid.groundPassable(u.tileR, u.tileC))) bad('invalid Rem transit reservation', u);
+        if (isRemMobile(u)) {
+          if (!b.remTroops?.has(u) || u.remTransitAnchor || b._occ.includes(u)) bad('invalid non-occupying Rem reinforcement', u);
+        } else if (u.mem?.lethaniaPursuit) {
+          if (b._occ.includes(u)) bad('mobile pursuer occupies a deployment slot', u);
+          if (Math.round(u.x) !== u.tileC || Math.round(u.y) !== u.tileR) bad('mobile pursuer tile does not match its position', u);
+        } else if (b._occ[anchor[0] * 21 + anchor[1]] !== u) bad(`occupancy map out of sync at ${anchor}`, u);
+      }
     } else if (u.removeReason === 'killed' && u.hp !== 0 && !u.bossPool) bad(`killed with hp ${u.hp}`, u);
     else if (u.hp < 0) bad(`negative hp ${u.hp}`, u);
     if (u.side === 'enemy' && u.blockedBy && !u.blockedBy.blocking.includes(u)) bad('block link broken', u);

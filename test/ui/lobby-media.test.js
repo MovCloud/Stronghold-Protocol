@@ -349,6 +349,7 @@ test('lobby.css: the own backdrop and its dialog follow 文字大小, no !import
   assert.ok(!/font-size:[^;]*!important/.test(block));
   assert.ok(!/:has\(/.test(block));
   assert.match(block, /\.hub-bg__own::after[^}]*var\(--own-dim/);
-  // the fork's hub has its own reduced-motion block, so the coverage is not in the file's last one
-  assert.ok([...css.matchAll(/prefers-reduced-motion: reduce\) \{[\s\S]*?\}/g)].some((m) => /hub-bg__own/.test(m[0])), 'the own backdrop stops animating under 减少动态效果');
+  // (in one of the reduced-motion blocks: §37.397's hologram added its own after this one)
+  const still = css.split('prefers-reduced-motion').slice(1).map((part) => part.slice(0, part.indexOf('\n}')));
+  assert.ok(still.some((b) => /\.hub-bg__own/.test(b)), 'the own backdrop stops under reduced motion');
 });

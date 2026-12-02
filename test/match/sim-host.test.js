@@ -11,7 +11,7 @@ import { forkSandbox } from '../../server/match/host/childHost.js';
 import { createBattleRunner } from '../../public/js/battle/runner.js';
 import { createStore, initialState } from '../../public/js/store.js';
 import { validateC2S } from '../../shared/protocol.js';
-import { fixtureSet, fixtureSpec, scriptSet as makeScriptSet, operatorScript } from '../helpers/simHostFixture.js';
+import { fixtureSet, fixtureSpec, scriptSet as makeScriptSet, operatorScript, WORKER_LOAD_MS } from '../helpers/simHostFixture.js';
 
 export function nodePort(child = false) {
   const worker = child ? forkSandbox(fileURLToPath(new URL('../helpers/simChildNode.mjs', import.meta.url)))
@@ -21,7 +21,7 @@ export function nodePort(child = false) {
   if (child) worker.stderr.on('data', d => process.stderr.write(d));
   return port;
 }
-const remote = options => new WorkerSimHost({ workerFactory: () => nodePort(), ...options });
+const remote = options => new WorkerSimHost({ workerFactory: () => nodePort(), loadTimeoutMs: WORKER_LOAD_MS, ...options });
 const local = () => new InPageSimHost({ loadSim: content => loadBrowserSim({ ...content, base: new URL('../../server/sim/', import.meta.url).href }) });
 
 test('cold load has its own budget; install keeps the short watchdog; stop settles pending calls', async () => {
@@ -256,7 +256,7 @@ test('data set: Worker and in-page snapshots/events/results match every batch; b
 });
 
 test('script operator: permission child and Worker have byte-identical ev/results', async t => {
-  const a = new WorkerSimHost({ workerFactory: () => nodePort(true) }), b = remote(), native = remote();
+  const a = new WorkerSimHost({ workerFactory: () => nodePort(true), loadTimeoutMs: WORKER_LOAD_MS }), b = remote(), native = remote();
   t.after(() => { a.stop(); b.stop(); native.stop(); });
   const set = makeScriptSet(operatorScript), spec = fixtureSpec();
   const nativeSet = makeScriptSet(operatorScript,'trusted');
@@ -488,7 +488,7 @@ test('true infinite setup in an idle warmup is killed by the unchanged install w
   t.after(() => clearInterval(pulse));
   const at = performance.now(), slot = pool.prepare('sandbox:infinite', { cs: set.cs, content: set });
   assert.equal(slot.host.timeoutMs, 2000);
-  assert.equal(slot.host.loadTimeoutMs, 15000);
+  assert.equal(slot.host.loadTimeoutMs, WORKER_LOAD_MS);
   await assert.rejects(slot.ready, error => error.code === 'PLUGIN_WORKER_TIMEOUT'
     && /install exceeded 2000 ms/.test(error.message));
   clearInterval(pulse);
@@ -567,4 +567,51 @@ test('Worker warmup retries only a failed slot on request and ignores late error
   assert.equal(pool.take(key, {}), null);
   pool.clear();
   assert.equal(hosts[1].stopCalls, 0);
+});
+
+test('Worker packets carry the same temporary layer display data as the in-page host', async () => {
+  const { createSimWorker } = await import('../../public/js/battle/simWorkerRuntime.js');
+  let temporary = 100;
+  const loadSim = async content => {
+    const sim = await loadBrowserSim({ ...content, base: new URL('../../server/sim/', import.meta.url).href });
+    return { ...sim, spec: { ...sim.spec, createBattleFromSpec(...args) {
+      const b = sim.spec.createBattleFromSpec(...args);
+      b.addTempLayers('p1', 'display_probe', temporary);
+      return b;
+    } } };
+  };
+  const set = fixtureSet();
+  const spec = fixtureSpec();
+  spec.players[0].bonds = { display_probe: { layers: 10, count: 2, active: true, tier: 1 } };
+  const page = new InPageSimHost({ loadSim });
+  await page.load(set.cs, set);
+  page.start(spec);
+  const dispatch = createSimWorker({ loadSim });
+  await dispatch('load', [set]);
+  const packet = structuredClone(await dispatch('start', [spec]));
+  const worker = new WorkerSimHost({ workerFactory: () => ({ postMessage() {}, terminate() {} }) });
+  try {
+    worker.accept(packet);
+    assert.equal(worker.battle._pp, undefined);
+    assert.deepEqual(worker.tempLayersSnapshot(), page.tempLayersSnapshot());
+    assert.equal(worker.tempLayersSnapshot().p1.display_probe, 100);
+    const shown = worker.tempLayersSnapshot();
+    shown.p1.display_probe = 0;
+    assert.equal(worker.tempLayersSnapshot().p1.display_probe, 100, 'callers cannot mutate Worker display state');
+    assert.equal(worker.battle.getPlayer('p1').bonds.display_probe.layers, 10);
+    await dispatch('step', [1, {}]);
+    const inherited = fixtureSpec();
+    inherited.kind = 'unite';
+    inherited.players[0].tempLayers = { display_probe: 20 };
+    page.start(inherited);
+    worker.accept(structuredClone(await dispatch('start', [inherited])));
+    assert.deepEqual(worker.tempLayersSnapshot(), page.tempLayersSnapshot());
+    assert.equal(worker.tempLayersSnapshot().p1.display_probe, 20, 'Worker restores unite input and rejects startup gains');
+    temporary = 0;
+    const next = structuredClone(await dispatch('start', [fixtureSpec()]));
+    worker.accept(next);
+    assert.deepEqual(worker.tempLayersSnapshot(), {}, 'next battle starts without the previous temporary gain');
+    worker.stop();
+    assert.deepEqual(worker.tempLayersSnapshot(), {}, 'stopped hosts expose no stale temporary display');
+  } finally { worker.stop(); page.stop(); }
 });

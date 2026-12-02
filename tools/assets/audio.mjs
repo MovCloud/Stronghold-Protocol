@@ -761,7 +761,9 @@ export const VOICE_PREP_SLOTS = Object.freeze(['gacha', 'squad', 'squadFirst']);
 
 /**
  * Index charword_table.json into per-character voice slots, in voiceIndex order (one slot may have several lines).
- * By default only the base word key (`wordKey === charId`) is used. An outfit's own voice set has its own word key
+ * By default only the base word key (`wordKey === charId`) is used, plus Amiya's other forms (a word key that is itself an
+ * operator id with an entry of its own in `voiceLangDict`: `char_1037_amiya3`, `char_1001_amiya2`; their lines are filed
+ * under `charId: char_002_amiya`, their files under their own folder). An outfit's own voice set has its own word key
  * (`char_4064_mlynar_epoque#28`): the dump does have those folders (`voice_cn/char_4064_mlynar_epoque%2328/`, verified
  * 2026-10-11 — the '#' must be URL-encoded), and `wordKeys` (fork, docs/OUTFITS.md: data/outfits.json `voice`) indexes
  * them under the word key instead of the charId.
@@ -783,9 +785,13 @@ export function indexVoice(charword, lang = 'CN', only = null, wordKeys = []) {
   for (const e of Object.values(words)) {
     if (!e || typeof e !== 'object') continue;
     const slot = VOICE_SLOTS[e.placeType], vid = e.voiceId;
-    const charId = extra.has(e.wordKey) ? e.wordKey : e.charId;
-    if (!charId || !slot || (keep && !keep.has(slot)) || typeof vid !== 'string' || !vid.startsWith(`${lang}_`)) continue;
-    if (e.wordKey !== charId) continue;
+    if (!slot || (keep && !keep.has(slot)) || typeof vid !== 'string' || !vid.startsWith(`${lang}_`)) continue;
+    const outfit = typeof e.wordKey === 'string' && extra.has(e.wordKey);
+    const ownForm = e.wordKey !== e.charId && typeof e.wordKey === 'string' && /^char_\d+_[a-z0-9]+$/.test(e.wordKey)
+      && !!charword.voiceLangDict?.[e.wordKey];
+    if (e.wordKey !== e.charId && !ownForm && !outfit) continue;
+    const charId = outfit ? e.wordKey : ownForm ? e.wordKey : e.charId;
+    if (!charId) continue;
     if (typeof e.voiceAsset !== 'string' || !e.voiceAsset) continue;
     if (!seen.has(charId)) seen.set(charId, new Map());
     const slots = seen.get(charId);
