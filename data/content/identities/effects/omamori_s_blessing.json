@@ -7,7 +7,8 @@
  "pendingName": false,
  "versions": [
   "act2autochess-v2_1",
-  "act2autochess"
+  "act2autochess",
+  "act3autochess-v3_1"
  ],
  "implementations": [
   {
@@ -26,6 +27,20 @@
      "kind": "tier",
      "officialId": "aceffect_band_51",
      "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  },
+  {
+   "suffix": "_v2",
+   "canonicalId": "omamori_s_blessing_v2",
+   "mechanismHash": "e159b8888932c0ebad6f7d1539e01ff89307d76f056a95e10289c2a987b8a0ca",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_97",
+     "version": "act3autochess-v3_1",
      "home": "effects",
      "base": null
     }

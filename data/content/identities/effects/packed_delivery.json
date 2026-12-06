@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "打包速递",
+ "canonicalId": "packed_delivery",
+ "displayName": "打包速递",
+ "enName": "Packed Delivery",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "packed_delivery",
+   "mechanismHash": "1c675df9148a97b5a71b86ef602acdb2631d130a2ef22ec1e0523c6d57c83e39",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_75",
+     "version": "act3autochess-v3_1",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bands",
+  "key": "拜松",
+  "canonicalId": "bison"
+ }
+}

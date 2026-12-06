@@ -1,0 +1,17 @@
+{
+ "type": "chess",
+ "key": "char_4133_logos",
+ "canonicalId": "logos",
+ "displayName": "逻各斯",
+ "enName": "Logos",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "chess_char_6_08_a",
+   "home": "chess",
+   "name": "逻各斯"
+  }
+ }
+}

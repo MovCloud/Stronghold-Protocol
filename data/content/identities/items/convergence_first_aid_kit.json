@@ -1,0 +1,34 @@
+{
+ "type": "items",
+ "key": "聚合急救箱",
+ "canonicalId": "convergence_first_aid_kit",
+ "displayName": "聚合急救箱",
+ "enName": "Convergence First Aid Kit",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "convergence_first_aid_kit",
+   "mechanismHash": "be21858dc20d89baf1be9b9c1c47b54e6b82062bd9fa73ddf41e10a1cd28864d",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_item_2_09_e_a",
+     "version": "act3autochess-v3_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_2_09_e_b",
+     "version": "act3autochess-v3_1",
+     "home": "items",
+     "base": "chess_item_2_09_e_a"
+    }
+   ]
+  }
+ ]
+}

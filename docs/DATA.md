@@ -871,13 +871,18 @@ server setting: data, rooms and logs without a version mean 第二期下半 (`ac
 | `act2autochess@V2_1` | 盟约·下半 V2_1 (2026-03-14 16:00 → 03-27 16:00) | 第二期上半 | `data/versions/act2autochess-v2_1/` |
 | `act1autochess` | 盟约·上半 final, V1_2 (2025-11-25 16:00 → 12-12) | 第一期下半 | `data/versions/act1autochess/` |
 | `act1autochess@V1_1` | 盟约·上半 V1_1 with the 11-18 hotfix (2025-11-14 16:00 → 11-25 16:00) | 第一期上半 | `data/versions/act1autochess-v1_1/` |
+| `act3autochess@V3_1` | 规程·序列Ⅰ (2026-11-08 16:00 →), the lobby default (`LOBBY_DEFAULT_VERSION`) | 规程·序列Ⅰ | `data/versions/act3autochess-v3_1/` |
+| `wild` | 狂野模式: the union of the official versions (synthetic, off by default; opened from 娱乐模式) | 狂野模式 | `data/versions/wild/` (synthesized, not built from a pin) |
 
 An id is the official activity id (activity_table `AUTOCHESS_SEASON`), plus `@<versionInfoDict id>` for a sub-version
 (`autoChessData.versionInfoDict`: V1_1 from 2025-11-14 16:00, V1_2 from 2025-11-25 16:00, V2_1 from 2026-03-14 16:00,
-V2_2 from 2026-03-27 16:00); the id without one is the season's final sub-version. Anything that becomes a path or
-a file name uses `versionSlug(entry)` — the last segment of `dir` (lowercase, no `@`), or the id for the default.
+V2_2 from 2026-03-27 16:00, V3_1 from 2026-11-08 16:00); the id without one is the season's final sub-version. Anything
+that becomes a path or a file name uses `versionSlug(entry)` — the last segment of `dir` (lowercase, no `@`), or the id
+for the default.
 `versionOfData(data)` reads `config.version.id`, else the default. The 2024 卫戍协议 (`act1vautochess`) is not a version
-(the maintainer's decision of 2026-10-22).
+(the maintainer's decision of 2026-10-22). `PERIOD_ORDER` is the time order shared by the wild merge's recency and the
+名片 roster; the registry itself is not in that order (the default is first). The lobby's preselected version is
+`LOBBY_DEFAULT_VERSION`, never `DEFAULT_VERSION` (D040).
 
 Two deliberate differences from the round-50 design draft (local notes, not in the repository): there is no `data/versions/index.json` (the registry is the
 index; M1 reads `shared/versions.js`), and a version's directory is named by its slug, not its id (`@` is not safe in

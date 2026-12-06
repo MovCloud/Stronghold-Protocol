@@ -20,13 +20,13 @@ const inEveryPack = (k) => {
   }
 };
 
-test('the merchant button sits above the 金币 card and uses the official 坎诺特 avatar', () => {
+test('the merchant button sits above the 目前资金 card and uses the official 坎诺特 avatar', () => {
   const shop = src('public/js/ui/shopBar.js');
   const merchant = src('public/js/ui/merchant.js');
   // rendered inside the funds card, BEFORE the coin hex (visually above) — and only when the server sends the panel
   assert.match(shop, /\$\{merchant \? html`<\$\{Merchant\} merchant=\$\{merchant\} editable=\$\{editable\} onWithdraw=\$\{onWithdraw\} vertical=\$\{true\} versus=\$\{versus\} \/>` : null\}/);
   assert.ok(shop.indexOf('<${Merchant}') < shop.indexOf('class="funds__hex"'), 'the merchant is above the coin hex');
-  assert.match(shop, /<span class="funds__label">\$\{t\('金币'\)\}<\/span>/, 'the funds card is labelled 金币');
+  assert.match(shop, /<span class="funds__label">\$\{t\('目前资金'\)\}<\/span>/, 'the funds card is labelled 目前资金 (upstream 0.4.1)');
   // the avatar is the strategy 坎诺特 (data/bands.json band_cannot -> icon_cannot) and reuses the band icon URL
   assert.match(merchant, /bandIconUrl\(gd\.m, 'band_cannot'\)/);
   assert.match(merchant, /data-testid="merchant-btn"/);

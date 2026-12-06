@@ -1,0 +1,17 @@
+{
+ "type": "bands",
+ "key": "裁度",
+ "canonicalId": "figurino",
+ "displayName": "裁度",
+ "enName": "Figurino",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "band_siracusa",
+   "home": "bands",
+   "name": "裁度"
+  }
+ }
+}

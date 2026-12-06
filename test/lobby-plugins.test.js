@@ -594,22 +594,22 @@ describe('room content sets (P1c: gameplay plugins)', () => {
     await host.waitFor('room.state', (s) => s.content?.vanilla === false);
     await ok(host, { t: 'room.card', charId: OP });
     await ok(guest, { t: 'room.card', charId: V21_ONLY });
-    await guest.waitFor('room.state', (s) => seatOf(s, host.id)?.card === OP && seatOf(s, guest.id)?.card === V21_ONLY);
+    await guest.waitFor('room.state', (s) => seatOf(s, host.id)?.card?.charId === OP && seatOf(s, guest.id)?.card?.charId === V21_ONLY);
     // the set goes: the plugin operator's card leaves the seat, the official one stays
     guest.clearInbox();
     await ok(host, { t: 'room.setPlugins', plugins: [] });
     const plain = await guest.waitFor('room.state', (s) => s.content?.vanilla === true);
     assert.ok(!('card' in seatOf(plain, host.id)), 'the plugin operator\'s card is gone from room.state');
-    assert.equal(seatOf(plain, guest.id).card, V21_ONLY);
-    assert.equal(srv.registry.byId(host.id).card, OP, 'the session keeps it (the page sends the card it can show)');
+    assert.equal(seatOf(plain, guest.id).card?.charId, V21_ONLY);
+    assert.equal(srv.registry.byId(host.id).card?.charId, OP, 'the session keeps it (the page sends the card it can show)');
     // the set comes back: the official card still stays (the plugin one is the page's to send again)
     guest.clearInbox();
     await ok(host, { t: 'room.setPlugins', plugins: [{ id: 'data-demo' }] });
     const modded = await guest.waitFor('room.state', (s) => s.content?.vanilla === false);
-    assert.equal(seatOf(modded, guest.id).card, V21_ONLY);
+    assert.equal(seatOf(modded, guest.id).card?.charId, V21_ONLY);
     assert.ok(!('card' in seatOf(modded, host.id)));
     await ok(host, { t: 'room.card', charId: OP });
-    await guest.waitFor('room.state', (s) => seatOf(s, host.id)?.card === OP);
+    await guest.waitFor('room.state', (s) => seatOf(s, host.id)?.card?.charId === OP);
     await ok(host, { t: 'room.leave' });
     await ok(guest, { t: 'room.leave' });
   });

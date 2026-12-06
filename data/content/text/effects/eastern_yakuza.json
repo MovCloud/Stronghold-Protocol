@@ -1,0 +1,17 @@
+{
+ "type": "effects",
+ "key": "东之极道",
+ "canonicalId": "eastern_yakuza",
+ "displayName": "东之极道",
+ "enName": "Eastern Yakuza",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "aceffect_band_105",
+   "home": "effects",
+   "name": "东之极道"
+  }
+ }
+}

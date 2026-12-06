@@ -7,7 +7,7 @@
 
 /** Whether the page is turned. @returns {boolean} */
 export function isTurned() {
-  return globalThis.document?.documentElement?.dataset.rotate === '1';
+  return globalThis.document?.documentElement?.dataset?.rotate === '1';
 }
 
 /** The turned .app-root's screen box (the layout origin), or null while the page is upright. */

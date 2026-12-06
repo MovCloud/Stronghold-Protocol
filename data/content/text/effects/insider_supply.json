@@ -1,0 +1,17 @@
+{
+ "type": "effects",
+ "key": "内部货源",
+ "canonicalId": "insider_supply",
+ "displayName": "内部货源",
+ "enName": "Insider Supply",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "aceffect_band_73",
+   "home": "effects",
+   "name": "内部货源"
+  }
+ }
+}

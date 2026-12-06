@@ -1,0 +1,17 @@
+{
+ "type": "effects",
+ "key": "电流维式重锤",
+ "canonicalId": "electric_victorian_hammer",
+ "displayName": "电流维式重锤",
+ "enName": "Electric Victorian Hammer",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "eff_acarm140",
+   "home": "effects",
+   "name": "电流维式重锤"
+  }
+ }
+}

@@ -8,7 +8,8 @@
  "versions": [
   "act1autochess",
   "act2autochess-v2_1",
-  "act2autochess"
+  "act2autochess",
+  "act3autochess-v3_1"
  ],
  "implementations": [
   {
@@ -34,6 +35,20 @@
      "kind": "tier",
      "officialId": "band_chen",
      "version": "act2autochess",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  },
+  {
+   "suffix": "_v2",
+   "canonicalId": "ch_en_v2",
+   "mechanismHash": "bd59e0d03593ca0f7baa1c7a3ed0a4f58219bbc64cacd5e7da5a48e30d701932",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_weakness",
+     "version": "act3autochess-v3_1",
      "home": "bands",
      "base": null
     }

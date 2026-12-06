@@ -1,0 +1,37 @@
+{
+ "type": "tokens",
+ "key": "白铁™多功能平台",
+ "canonicalId": "stainless_multifunctional_platform",
+ "displayName": "白铁™多功能平台",
+ "enName": "Stainless™ Multifunctional Platform",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "token_10027_ironmn_pile1",
+   "home": "backups.tokens",
+   "name": "白铁™多功能平台"
+  },
+  "act1autochess": {
+   "officialId": "token_10027_ironmn_pile1",
+   "home": "backups.tokens",
+   "name": "白铁™多功能平台"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "token_10027_ironmn_pile1",
+   "home": "backups.tokens",
+   "name": "白铁™多功能平台"
+  },
+  "act2autochess": {
+   "officialId": "token_10027_ironmn_pile1",
+   "home": "backups.tokens",
+   "name": "白铁™多功能平台"
+  },
+  "act3autochess-v3_1": {
+   "officialId": "token_10027_ironmn_pile1",
+   "home": "tokens",
+   "name": "白铁™多功能平台"
+  }
+ }
+}

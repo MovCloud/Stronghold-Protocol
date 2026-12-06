@@ -1,0 +1,34 @@
+{
+ "type": "chess",
+ "key": "char_4133_logos",
+ "canonicalId": "logos",
+ "displayName": "逻各斯",
+ "enName": "Logos",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "logos",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_char_6_08_a",
+     "version": "act3autochess-v3_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_6_08_b",
+     "version": "act3autochess-v3_1",
+     "home": "chess",
+     "base": "chess_char_6_08_a"
+    }
+   ]
+  }
+ ]
+}

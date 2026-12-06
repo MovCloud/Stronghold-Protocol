@@ -1,0 +1,46 @@
+{
+ "type": "effects",
+ "key": "献身护卫",
+ "canonicalId": "devoted_guard",
+ "displayName": "献身护卫",
+ "enName": "Devoted Guard",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "devoted_guard",
+   "mechanismHash": "1b4391316ac31663d446bfcb57419b490b9c691b60e34510e9882fb22b7ec6c3",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_93",
+     "version": "act3autochess-v3_1",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  },
+  {
+   "suffix": "_v2",
+   "canonicalId": "devoted_guard_v2",
+   "mechanismHash": "77dbe493f145dd46d2e5e49fcdc7bc0c3281d74f537c2a9e9b207d512e4cb19f",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_94",
+     "version": "act3autochess-v3_1",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bands",
+  "key": "信仰搅拌机",
+  "canonicalId": "sankta_miksaparato"
+ }
+}

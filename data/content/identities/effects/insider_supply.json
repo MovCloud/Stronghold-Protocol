@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "内部货源",
+ "canonicalId": "insider_supply",
+ "displayName": "内部货源",
+ "enName": "Insider Supply",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "insider_supply",
+   "mechanismHash": "013f008351cba58200d1a726aa322c2e55c3a99ed54dde24f91de03cd1eb571e",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_73",
+     "version": "act3autochess-v3_1",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bands",
+  "key": "天空盒",
+  "canonicalId": "skybox"
+ }
+}

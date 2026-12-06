@@ -301,8 +301,11 @@ export function mergeWild(doc, dataOf, { ids = officialIds(), log = console } = 
   }
   for (const file of NEWEST_FILES) merged[file] = structuredClone(sources[order[0]][file] ?? {});
   // The merged set is a version of its own (§5): the rule table comes from the newest source, then carries the wild
-  // stamp. Wild has no rules of its own, so `rules` stays empty.
-  merged.config.version = { id: WILD_ID, family: 'covenant', rules: {} };
+  // stamp. Wild has no rules of its own, so the newest source's family and rules are inherited as they are — once the
+  // sources include 规程·序列Ⅰ, wild plays its rules (装备区、规程禁选口径、layer 收益), which a hardcoded covenant stamp
+  // would have silently dropped (audit 2026-12-02).
+  const stamp = sources[order[0]]?.config?.version ?? {};
+  merged.config.version = { id: WILD_ID, family: stamp.family ?? 'covenant', rules: structuredClone(stamp.rules ?? {}) };
   for (const file of SECTION_FILES) {
     merged[file] ??= {};
     for (const [key, value] of Object.entries(sources[order[0]][file] ?? {})) {

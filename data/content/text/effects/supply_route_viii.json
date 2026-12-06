@@ -1,0 +1,17 @@
+{
+ "type": "effects",
+ "key": "补给线VIII",
+ "canonicalId": "supply_route_viii",
+ "displayName": "补给线VIII",
+ "enName": "Supply Route VIII",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "aceffect_enemy_2_5",
+   "home": "effects",
+   "name": "补给线VIII"
+  }
+ }
+}

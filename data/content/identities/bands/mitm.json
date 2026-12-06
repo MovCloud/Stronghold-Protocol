@@ -1,0 +1,27 @@
+{
+ "type": "bands",
+ "key": "渡桥",
+ "canonicalId": "mitm",
+ "displayName": "渡桥",
+ "enName": "Mitm",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "mitm",
+   "mechanismHash": "7d407706cf025bee11bd06cc4eba3f6ec01634fd65ffdd2302bbb1a9ab36c1ac",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_high",
+     "version": "act3autochess-v3_1",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

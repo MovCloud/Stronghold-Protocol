@@ -3,7 +3,7 @@
  "key": "补给",
  "canonicalId": "resupply",
  "displayName": "补给",
- "enName": "Resupply",
+ "enName": "Supply",
  "nameSource": "i18n",
  "pendingName": false,
  "drift": null,
@@ -24,6 +24,11 @@
    "name": "补给"
   },
   "act2autochess": {
+   "officialId": "allybuff_select_4",
+   "home": "effects",
+   "name": "补给"
+  },
+  "act3autochess-v3_1": {
    "officialId": "allybuff_select_4",
    "home": "effects",
    "name": "补给"

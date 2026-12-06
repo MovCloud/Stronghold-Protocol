@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "伊比利亚",
+ "canonicalId": "iberia",
+ "displayName": "伊比利亚",
+ "enName": "Iberia",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "iberia",
+   "mechanismHash": "fd767630d48f3129061dd70fe630b91b3a34a7ff532122e27037ceae511c056d",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_iberia",
+     "version": "act3autochess-v3_1",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bonds",
+  "key": "伊比利亚",
+  "canonicalId": "iberia"
+ }
+}

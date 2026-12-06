@@ -1,0 +1,17 @@
+{
+ "type": "bands",
+ "key": "坚雷",
+ "canonicalId": "dur_nar",
+ "displayName": "坚雷",
+ "enName": "Dur-nar",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "band_limit",
+   "home": "bands",
+   "name": "坚雷"
+  }
+ }
+}

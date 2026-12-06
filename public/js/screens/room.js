@@ -184,7 +184,9 @@ export function spectatorStripCompact(count) {
  */
 export function spectateSwitchReason(room, facts, myId) {
   if (room?.inMatch) return t('模拟已开始');
-  if ((facts?.spectators?.length || 0) >= spectatorSeatLimit(room?.maxSpectators)) return t('观战席已满');
+  // 0 seats = no cap (this fork keeps MAX_SPECTATORS at 0: any number of spectators), as server/lobby.js checks it
+  const cap = spectatorSeatLimit(room?.maxSpectators);
+  if (cap > 0 && (facts?.spectators?.length || 0) >= cap) return t('观战席已满');
   if (!facts?.humans?.some((s) => s.playerId !== myId && s.connected)) return t('至少保留一名参赛博士');
   return '';
 }

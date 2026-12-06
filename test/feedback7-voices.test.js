@@ -62,25 +62,29 @@ test('plan: audio.voiceJp is the JP dub (ArknightsAssets2 voice/) of the very sl
   assert.ok(plan({ voiceSlots: null }).audio.voiceJp.char_263_skadi.gacha);
 });
 
-test('data/assets.json: voiceJp gives every voiced operator the JP twin of each Chinese line (250 operators, 3498 files); stand-ins, 盟约·辅助干员 and summons have neither', () => {
+test('data/assets.json: voiceJp gives every voiced operator the JP twin of each Chinese line (251 operators, 3512 files); stand-ins, 盟约·辅助干员 and summons have neither', () => {
   const m = readJson('data/assets.json');
   const cn = m.audio.voice;
   const jp = m.audio.voiceJp;
   assert.ok(jp && typeof jp === 'object', 'the manifest carries the JP tree');
-  assert.deepEqual(Object.keys(jp), Object.keys(cn), 'the same operators');
+  // 丰川祥子 is JP-only (her own dub): she has no Chinese tree, so the JP tree carries her alone
+  assert.deepEqual(Object.keys(jp).filter((id) => !Object.hasOwn(cn, id)), ['char_4182_oblvns'], 'JP-only operators');
+  assert.deepEqual(Object.keys(cn).filter((id) => !Object.hasOwn(jp, id)), [], 'every Chinese line has its JP twin');
   assert.equal(m.stats.voiceJpChars, Object.keys(jp).length);
   assert.equal(m.stats.voiceChars, Object.keys(cn).length);
   // 192 / 2688 until the online regeneration of 2026-11-03 added the 19 第一期 operators' lines (DESIGN §37.93)
   // 规程 adds 34 voiced operators; 拜松, like 锡兰, has no 作战中 4 line in the source. 245 / 3428 until round 94: 冻河,
   // 奥尔佳, 国度 and 塔露拉 (CN 2.7.91; the planner's cached charword table predated them) and 医疗阿米娅 (her lines are filed
   // under char_002_amiya with her own word key, tools/assets/audio.mjs indexVoice)
-  assert.equal(Object.keys(jp).length, 250);
+  // 丰川祥子 (char_4182_oblvns, the fork's collab operator) adds one operator and its 14 JP lines
+  assert.equal(Object.keys(jp).length, 251);
   // the JP tree is the Chinese one with the folder swapped: same slots, same lines in the same order, same file names
-  assert.deepEqual(JSON.parse(JSON.stringify(cn).replaceAll('/assets/audio/voice/cn/', '/assets/audio/voice/jp/')), jp);
+  const twin = Object.fromEntries(Object.entries(jp).filter(([id]) => Object.hasOwn(cn, id)));
+  assert.deepEqual(JSON.parse(JSON.stringify(cn).replaceAll('/assets/audio/voice/cn/', '/assets/audio/voice/jp/')), twin);
   const lines = [];
   const walk = (x) => { if (typeof x === 'string') lines.push(x); else if (Array.isArray(x)) x.forEach(walk); else if (x && typeof x === 'object') Object.values(x).forEach(walk); };
   walk(jp);
-  assert.equal(lines.length, 3498);
+  assert.equal(lines.length, 3512);
   for (const u of lines) assert.match(u, /^\/assets\/audio\/voice\/jp\/char_[^/]+\/cn_\d+\.mp3$/);
   // no voice: the 17 stand-ins of data/backups.json (预备干员 / 原型干员), the mode's 盟约·辅助干员, every summon
   const backups = readJson('data/backups.json');
@@ -111,7 +115,7 @@ test('settings 语音语言: 中文 by default, 日本語 / English / 한국어 
   const langUi = fs.readFileSync(path.join(ROOT, 'public/js/ui/languageSettings.js'), 'utf8');
   assert.match(langUi, /onClick=\$\{\(\) => setVoiceLanguage\(option\.code\)\}/);
   assert.match(langUi, /const VOICE_OPTIONS = \[/, 'each dub named in its own language');
-  assert.match(ui, /updateSettings\(\{ voiceNative: v \}\)/);
+  assert.match(ui, /updateSettings\(\{ voiceNative: .+? \}\)/);
   assert.match(ui, /audio\.setVoiceLang\(s\.voiceLang, s\.voiceOverrides\)/);
   for (const code of ['en', 'ja', 'ko', 'zh-TW']) {
     const pack = readJson(`public/i18n/${code}.json`);

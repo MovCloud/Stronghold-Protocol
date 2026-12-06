@@ -1,0 +1,39 @@
+{
+ "type": "effects",
+ "key": "可靠怀表",
+ "canonicalId": "reliable_pocket_watch",
+ "displayName": "可靠怀表",
+ "enName": "Reliable Pocket Watch",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "reliable_pocket_watch",
+   "mechanismHash": "c13e256786a12925dcf5cf16188290c5829e78e2e1592f7a856295f719e1242d",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "eff_acarm137",
+     "version": "act3autochess-v3_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acgarm137",
+     "version": "act3autochess-v3_1",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "items",
+  "key": "可靠怀表",
+  "canonicalId": "reliable_pocket_watch"
+ }
+}

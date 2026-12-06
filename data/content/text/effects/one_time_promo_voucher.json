@@ -1,0 +1,17 @@
+{
+ "type": "effects",
+ "key": "一次性促销券",
+ "canonicalId": "one_time_promo_voucher",
+ "displayName": "一次性促销券",
+ "enName": "One-Time Promo Voucher",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "eff_acarm130",
+   "home": "effects",
+   "name": "一次性促销券"
+  }
+ }
+}

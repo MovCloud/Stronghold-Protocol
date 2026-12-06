@@ -7,7 +7,8 @@
  "pendingName": false,
  "versions": [
   "act2autochess-v2_1",
-  "act2autochess"
+  "act2autochess",
+  "act3autochess-v3_1"
  ],
  "implementations": [
   {
@@ -26,6 +27,20 @@
      "kind": "tier",
      "officialId": "band_narant",
      "version": "act2autochess",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  },
+  {
+   "suffix": "_v2",
+   "canonicalId": "narantuya_v2",
+   "mechanismHash": "80bd43bd75a62c7f2fb7f3daeb937046912e84b7540a8d4fdd197e3827ff2726",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_sargon",
+     "version": "act3autochess-v3_1",
      "home": "bands",
      "base": null
     }

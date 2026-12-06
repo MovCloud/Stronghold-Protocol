@@ -179,7 +179,10 @@ function seasonManifest() {
 
 describe('per-season BGM', () => {
   const seasonal = seasonManifest();
-  const versions = [{ id: 'act2autochess' }, { id: 'act1autochess' }, { id: 'act1autochess@V1_1' }, { id: 'act3autochess@V3_1' }];
+  // this server (welcome.versions) marks 规程 as the lobby's default — server/http/config.js preselects
+  // LOBBY_DEFAULT_VERSION unless the owner sets SP_VERSION_DEFAULT; the fork shows the lobby straight away (no title
+  // screen, ui/nickname.js), so a first start reads the lobby's version
+  const versions = [{ id: 'act2autochess' }, { id: 'act1autochess' }, { id: 'act1autochess@V1_1' }, { id: 'act3autochess@V3_1', default: true }];
 
   test('resolveBgm prefers the season, then the old chain; an old manifest has no seasons', () => {
     assert.equal(resolveBgm(seasonal, 'lobby', 'act1autochess').loop, '/act1/lobby.mp3');

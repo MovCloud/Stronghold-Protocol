@@ -1,0 +1,27 @@
+{
+ "type": "bands",
+ "key": "歌蕾蒂娅",
+ "canonicalId": "gladiia",
+ "displayName": "歌蕾蒂娅",
+ "enName": "Gladiia",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "gladiia",
+   "mechanismHash": "d042b711dca524f8bdc76456968c1d1d1bbffab6cc3633b6b30c796cf6f13506",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_egir",
+     "version": "act3autochess-v3_1",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

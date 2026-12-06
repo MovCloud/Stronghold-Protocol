@@ -42,7 +42,9 @@ test('game screen owns one live multiplayer cue; the choice overlay retains its 
   assert.match(g, /startedTurnCueRef\.current === turnCue\.key/);
   assert.match(g, /turnVisual\.renderer === 'theme'/);
   assert.match(choice, /t\('当前轮到你决策'\)/, 'the persistent draft header keeps its existing copy');
-  assert.doesNotMatch(choice, /RegYourTurn|audio\.sfx\(['"]yourTurn|turnPop|turnMine/);
+  // `turnPopupDue` is this fork's own 回合弹窗 (ui/turnPopup.js, FORK.md): the overlay only asks whether the popup is due.
+  // Upstream had nothing here — what must stay is that the overlay itself emits no cue.
+  assert.doesNotMatch(choice, /RegYourTurn|audio\.sfx\(['"]yourTurn|turnMine/);
   assert.match(banners, /SELF_CHOOSE_BANNER_TIP'\)\) return t\('轮到你选'\)/);
   assert.match(banners, /label=\$\{t\('轮到你选'\)\} testid="your-turn-banner"/);
 });

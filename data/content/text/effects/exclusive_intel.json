@@ -1,0 +1,17 @@
+{
+ "type": "effects",
+ "key": "专享情报",
+ "canonicalId": "exclusive_intel",
+ "displayName": "专享情报",
+ "enName": "Exclusive Intel",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "aceffect_band_106",
+   "home": "effects",
+   "name": "专享情报"
+  }
+ }
+}

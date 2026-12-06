@@ -9,7 +9,8 @@
   "act1autochess-v1_1",
   "act1autochess",
   "act2autochess-v2_1",
-  "act2autochess"
+  "act2autochess",
+  "act3autochess-v3_1"
  ],
  "implementations": [
   {
@@ -56,6 +57,20 @@
      "kind": "tier",
      "officialId": "visiShip",
      "version": "act2autochess",
+     "home": "bonds",
+     "base": null
+    }
+   ]
+  },
+  {
+   "suffix": "_v4",
+   "canonicalId": "foresight_v4",
+   "mechanismHash": "2d36128484058edba4268b61f8bee1fc0dc2ddc13cc55765fb916b07bbc771a7",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "visiShip",
+     "version": "act3autochess-v3_1",
      "home": "bonds",
      "base": null
     }

@@ -1,0 +1,17 @@
+{
+ "type": "items",
+ "key": "动能轰击弩",
+ "canonicalId": "kinetic_bombardment_crossbow",
+ "displayName": "动能轰击弩",
+ "enName": "Kinetic Bombardment Crossbow",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "chess_item_6_08_e_a",
+   "home": "items",
+   "name": "动能轰击弩"
+  }
+ }
+}

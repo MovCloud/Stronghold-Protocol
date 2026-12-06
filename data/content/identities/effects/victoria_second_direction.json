@@ -1,0 +1,28 @@
+{
+ "type": "effects",
+ "key": "维多利亚-第二方向",
+ "canonicalId": "victoria_second_direction",
+ "displayName": "维多利亚-第二方向",
+ "enName": "Victoria - Second Direction",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "victoria_second_direction",
+   "mechanismHash": "337a9b2999ffac1778a23c6117c1a10fade366c20d15104cd0190e8cf58d0a84",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_victoria_2",
+     "version": "act3autochess-v3_1",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": null
+}

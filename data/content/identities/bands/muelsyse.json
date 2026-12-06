@@ -6,7 +6,8 @@
  "enName": "Muelsyse",
  "pendingName": false,
  "versions": [
-  "act2autochess"
+  "act2autochess",
+  "act3autochess-v3_1"
  ],
  "implementations": [
   {
@@ -18,6 +19,20 @@
      "kind": "tier",
      "officialId": "band_mlyss",
      "version": "act2autochess",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  },
+  {
+   "suffix": "_v2",
+   "canonicalId": "muelsyse_v2",
+   "mechanismHash": "3cf5f28095ca159f907d57c079383ea8cee1445c7ff38768065dae3e50729274",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_upgrade",
+     "version": "act3autochess-v3_1",
      "home": "bands",
      "base": null
     }

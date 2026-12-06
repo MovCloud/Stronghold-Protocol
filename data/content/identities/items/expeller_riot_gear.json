@@ -1,0 +1,27 @@
+{
+ "type": "items",
+ "key": "驱逐者防暴装备",
+ "canonicalId": "expeller_riot_gear",
+ "displayName": "驱逐者防暴装备",
+ "enName": "Expeller Riot Gear",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "expeller_riot_gear",
+   "mechanismHash": "21eae521caae96115ea1ee325585a5c8e3065b3acda4149ad18ae5605c556d8c",
+   "variants": [
+    {
+     "kind": "golden",
+     "officialId": "chess_item_6_05_e_a",
+     "version": "act3autochess-v3_1",
+     "home": "items",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

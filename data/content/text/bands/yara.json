@@ -1,0 +1,17 @@
+{
+ "type": "bands",
+ "key": "雅拉",
+ "canonicalId": "yara",
+ "displayName": "雅拉",
+ "enName": "Yara",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "band_support",
+   "home": "bands",
+   "name": "雅拉"
+  }
+ }
+}

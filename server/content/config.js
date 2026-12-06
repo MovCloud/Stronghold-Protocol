@@ -52,8 +52,9 @@ export function officialIds(registered = VERSIONS) { return officialVersions(reg
  * passed in. */
 function officialOnly(ids) { return ids.filter((id) => !versionById(id)?.synthetic); }
 
-/** No file = the default (§2): every official version, in registry order (newest first). The wild version is off
- * until the panel turns it on, so it is not in this list. */
+/** No file = the default (§2): every official version, in registry order — the reference season first, which is not the
+ * time order (shared/versions.js PERIOD_ORDER); recency is resolved by catalog.js recencyOrder, never off this list.
+ * The wild version is off until the panel turns it on, so it is not in this list. */
 export function defaultVersions(ids = officialIds()) {
   return { schemaVersion: SCHEMA_VERSION, revision: 0, lastFingerprint: null, enabled: officialOnly(ids) };
 }
@@ -207,7 +208,8 @@ export function applyWildPatch(doc, patch) {
 
 /**
  * The 版本管理 card (§2): `enabled` is the whole set the panel sends, not a delta. Order is kept as sent — the panel
- * sends registry order — and the generator reads the first entry as the newest.
+ * sends registry order — and the generator resolves recency from the period order (catalog.js recencyOrder), not from
+ * the first entry of this list.
  * @param {{ doc: object|null, raw: string|undefined }} current
  * @param {{ enabled?: string[], expectedRevision?: number }} body
  * @param {{ ids: readonly string[] }} ctx

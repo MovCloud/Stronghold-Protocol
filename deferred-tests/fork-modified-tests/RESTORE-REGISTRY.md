@@ -119,4 +119,8 @@
 - `test/ui/skin-picker.test.js`
 - `test/version.test.js`
 
+口径判定（2026-12-05，owner 拍板）：`disabledBondSets` 保持 fork 口径 —— 模式的 `inactiveBondIds` 只作干员池 ban、不禁止盟约激活（`docs/from-forks/xinhai-ai/docs/META.md` L970、`gameLogic/bonds.js` `modeOffBonds()` 返回空集），`drawn` 含静态名单、`off` 恒为空。`test/ui/match-info.test.js` 与 `test/ui/uiFixes.test.js` 都保留 fork 断言；`match-info.test.js` L143 的图例用例是残留的上游断言（要求 `，或本模式禁用`），已按 fork 口径改写。
+
+已恢复但未保留 fork 副本的早期批次：
+
 已恢复但未保留 fork 副本的早期批次：`test/content/items.test.js`、`test/content/kits_alt_t1..t6.test.js`、`test/content/kits_layout.test.js`、`test/content/kits_t4.test.js`、`test/content/kits_t5.test.js`、`test/match/followups.test.js`、`test/diag.test.js`，以及按 restore-candidates 恢复的 `fieldHost-lifecycle`、`local-extract-operators`、`package-player`、`ci`、`echo-counter-023`、`golden-diy`、`ai-picks-last`、`fetch-assets-shrink`、`golden-standins`、`local-extract-fx`、`local-extract`、`scene-assets`、`sim/feedback5-counters-any-damage`、`version`（其中 fieldHost-lifecycle 因产品新增 `outfitModelOf` 接口保留了最小适配）。

@@ -27,6 +27,11 @@
    "officialId": "chess_item_3_07_e_a",
    "home": "items",
    "name": "阿戈尔重刃"
+  },
+  "act3autochess-v3_1": {
+   "officialId": "chess_item_3_06_e_a",
+   "home": "items",
+   "name": "阿戈尔重刃"
   }
  }
 }

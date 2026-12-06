@@ -1,0 +1,34 @@
+{
+ "type": "chess",
+ "key": "char_1042_phatm2",
+ "canonicalId": "tragodia",
+ "displayName": "酒神",
+ "enName": "Tragodia",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "tragodia",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_char_6_07_a",
+     "version": "act3autochess-v3_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_6_07_b",
+     "version": "act3autochess-v3_1",
+     "home": "chess",
+     "base": "chess_char_6_07_a"
+    }
+   ]
+  }
+ ]
+}

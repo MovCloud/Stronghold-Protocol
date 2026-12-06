@@ -1,0 +1,34 @@
+{
+ "type": "items",
+ "key": "灵巧涡轮手套",
+ "canonicalId": "agile_turbine_gloves",
+ "displayName": "灵巧涡轮手套",
+ "enName": "Agile Turbine Gloves",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "agile_turbine_gloves",
+   "mechanismHash": "4a774f27b3a3ffac56017702bdc512f5153a883ae0842602efe65d16643429d8",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_item_2_10_e_a",
+     "version": "act3autochess-v3_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_2_10_e_b",
+     "version": "act3autochess-v3_1",
+     "home": "items",
+     "base": "chess_item_2_10_e_a"
+    }
+   ]
+  }
+ ]
+}

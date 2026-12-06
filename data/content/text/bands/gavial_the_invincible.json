@@ -1,0 +1,17 @@
+{
+ "type": "bands",
+ "key": "百炼嘉维尔",
+ "canonicalId": "gavial_the_invincible",
+ "displayName": "百炼嘉维尔",
+ "enName": "Gavial the Invincible",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "band_survive",
+   "home": "bands",
+   "name": "百炼嘉维尔"
+  }
+ }
+}

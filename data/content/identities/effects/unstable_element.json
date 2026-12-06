@@ -9,7 +9,8 @@
   "act1autochess-v1_1",
   "act1autochess",
   "act2autochess-v2_1",
-  "act2autochess"
+  "act2autochess",
+  "act3autochess-v3_1"
  ],
  "implementations": [
   {
@@ -42,6 +43,34 @@
      "kind": "tier",
      "officialId": "aceffect_band_41",
      "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  },
+  {
+   "suffix": "_v2",
+   "canonicalId": "unstable_element_v2",
+   "mechanismHash": "0d5ce4252a33fce81cba6ace5a857ce5a1c7c2cef1b18adaa069f1d21f2c4dd0",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_112",
+     "version": "act3autochess-v3_1",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  },
+  {
+   "suffix": "_v3",
+   "canonicalId": "unstable_element_v3",
+   "mechanismHash": "1b4391316ac31663d446bfcb57419b490b9c691b60e34510e9882fb22b7ec6c3",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_111",
+     "version": "act3autochess-v3_1",
      "home": "effects",
      "base": null
     }

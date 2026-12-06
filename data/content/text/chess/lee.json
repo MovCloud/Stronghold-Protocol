@@ -1,0 +1,17 @@
+{
+ "type": "chess",
+ "key": "char_322_lmlee",
+ "canonicalId": "lee",
+ "displayName": "老鲤",
+ "enName": "Lee",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "chess_char_5_19_a",
+   "home": "chess",
+   "name": "老鲤"
+  }
+ }
+}

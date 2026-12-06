@@ -1,0 +1,17 @@
+{
+ "type": "bands",
+ "key": "复奏",
+ "canonicalId": "ripresa",
+ "displayName": "复奏",
+ "enName": "Ripresa",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "band_bonus",
+   "home": "bands",
+   "name": "复奏"
+  }
+ }
+}

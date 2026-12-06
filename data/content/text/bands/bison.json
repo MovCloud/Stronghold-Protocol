@@ -1,0 +1,17 @@
+{
+ "type": "bands",
+ "key": "拜松",
+ "canonicalId": "bison",
+ "displayName": "拜松",
+ "enName": "Bison",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "band_closeout",
+   "home": "bands",
+   "name": "拜松"
+  }
+ }
+}

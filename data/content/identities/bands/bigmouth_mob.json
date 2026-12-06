@@ -1,0 +1,27 @@
+{
+ "type": "bands",
+ "key": "大嘴莫布",
+ "canonicalId": "bigmouth_mob",
+ "displayName": "大嘴莫布",
+ "enName": "Bigmouth Mob",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "bigmouth_mob",
+   "mechanismHash": "f516968ff1850ceacc09fe9fee8e1d38eea18ad10d33f7bd46f3982aa49121d7",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_evolve",
+     "version": "act3autochess-v3_1",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

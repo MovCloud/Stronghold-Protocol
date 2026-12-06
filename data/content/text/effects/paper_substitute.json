@@ -1,0 +1,17 @@
+{
+ "type": "effects",
+ "key": "纸片替身",
+ "canonicalId": "paper_substitute",
+ "displayName": "纸片替身",
+ "enName": "Paper Substitute",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "aceffect_band_92",
+   "home": "effects",
+   "name": "纸片替身"
+  }
+ }
+}

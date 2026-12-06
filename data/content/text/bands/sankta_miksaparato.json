@@ -1,0 +1,17 @@
+{
+ "type": "bands",
+ "key": "信仰搅拌机",
+ "canonicalId": "sankta_miksaparato",
+ "displayName": "信仰搅拌机",
+ "enName": "Sankta Miksaparato",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "band_protect",
+   "home": "bands",
+   "name": "信仰搅拌机"
+  }
+ }
+}

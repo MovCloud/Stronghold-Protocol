@@ -1,0 +1,17 @@
+{
+ "type": "effects",
+ "key": "精巧设计",
+ "canonicalId": "ingenious_design",
+ "displayName": "精巧设计",
+ "enName": "Ingenious Design",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "aceffect_band_78",
+   "home": "effects",
+   "name": "精巧设计"
+  }
+ }
+}

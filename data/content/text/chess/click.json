@@ -1,0 +1,17 @@
+{
+ "type": "chess",
+ "key": "char_328_cammou",
+ "canonicalId": "click",
+ "displayName": "卡达",
+ "enName": "Click",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "chess_char_1_09_a",
+   "home": "chess",
+   "name": "卡达"
+  }
+ }
+}

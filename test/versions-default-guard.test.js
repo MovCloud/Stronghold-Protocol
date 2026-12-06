@@ -14,6 +14,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -52,9 +53,12 @@ async function withUnsetVersions(fn) {
   }
 }
 
-/** A fresh co-op/NORMAL room's room.state and the host's welcome, on the default data, with nothing narrowing the versions. */
+/** A fresh co-op/NORMAL room's room.state and the host's welcome, on the default data, with nothing narrowing the versions.
+ *  The runtime documents come from an empty directory: this machine's runtime/versions.json is a setting, and the guard is
+ *  about the default — what a server with nothing set serves. */
 async function freshRoom() {
-  const srv = await withUnsetVersions(() => startServer({ port: 0, host: '127.0.0.1', quiet: true }));
+  const runtimeDir = fs.mkdtempSync(path.join(os.tmpdir(), 'stronghold-guard-'));
+  const srv = await withUnsetVersions(() => startServer({ port: 0, host: '127.0.0.1', quiet: true, runtimeDir }));
   const c = await TestClient.connect(`ws://127.0.0.1:${srv.port}/ws`);
   try {
     const welcome = await c.hello('Guard');
@@ -65,6 +69,7 @@ async function freshRoom() {
   } finally {
     await c.terminate().catch(() => {});
     await srv.close();
+    fs.rmSync(runtimeDir, { recursive: true, force: true });
   }
 }
 

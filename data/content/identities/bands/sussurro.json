@@ -1,0 +1,27 @@
+{
+ "type": "bands",
+ "key": "苏苏洛",
+ "canonicalId": "sussurro",
+ "displayName": "苏苏洛",
+ "enName": "Sussurro",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "sussurro",
+   "mechanismHash": "fc2aa7a16a093875729b12520d787b0f02687890678912a1a22ec7e1f2468d80",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_prepfin",
+     "version": "act3autochess-v3_1",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

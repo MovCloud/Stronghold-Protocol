@@ -1,0 +1,17 @@
+{
+ "type": "chess",
+ "key": "char_4098_vvana",
+ "canonicalId": "viviana",
+ "displayName": "薇薇安娜",
+ "enName": "Viviana",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "chess_char_5_11_a",
+   "home": "chess",
+   "name": "薇薇安娜"
+  }
+ }
+}

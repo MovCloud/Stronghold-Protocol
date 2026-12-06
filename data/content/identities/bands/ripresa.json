@@ -1,0 +1,27 @@
+{
+ "type": "bands",
+ "key": "复奏",
+ "canonicalId": "ripresa",
+ "displayName": "复奏",
+ "enName": "Ripresa",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "ripresa",
+   "mechanismHash": "740e398a85152f8679531e9b4212f8d329e10cde944dff6403d1f47288c87528",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_bonus",
+     "version": "act3autochess-v3_1",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

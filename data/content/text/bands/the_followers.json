@@ -1,0 +1,17 @@
+{
+ "type": "bands",
+ "key": "“追随者们”",
+ "canonicalId": "the_followers",
+ "displayName": "“追随者们”",
+ "enName": "'The Followers'",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "band_random",
+   "home": "bands",
+   "name": "“追随者们”"
+  }
+ }
+}

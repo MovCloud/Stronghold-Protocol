@@ -1,0 +1,17 @@
+{
+ "type": "chess",
+ "key": "char_1042_phatm2",
+ "canonicalId": "tragodia",
+ "displayName": "酒神",
+ "enName": "Tragodia",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "chess_char_6_07_a",
+   "home": "chess",
+   "name": "酒神"
+  }
+ }
+}

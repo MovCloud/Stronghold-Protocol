@@ -1,0 +1,17 @@
+{
+ "type": "effects",
+ "key": "全场聚焦",
+ "canonicalId": "full_spotlight",
+ "displayName": "全场聚焦",
+ "enName": "Full Spotlight",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "aceffect_band_102",
+   "home": "effects",
+   "name": "全场聚焦"
+  }
+ }
+}

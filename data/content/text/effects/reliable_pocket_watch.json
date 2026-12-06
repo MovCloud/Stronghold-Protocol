@@ -1,0 +1,17 @@
+{
+ "type": "effects",
+ "key": "可靠怀表",
+ "canonicalId": "reliable_pocket_watch",
+ "displayName": "可靠怀表",
+ "enName": "Reliable Pocket Watch",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "eff_acarm137",
+   "home": "effects",
+   "name": "可靠怀表"
+  }
+ }
+}

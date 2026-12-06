@@ -27,6 +27,11 @@
    "officialId": "token_10056_angel2_target",
    "home": "tokens",
    "name": "投递坐标"
+  },
+  "act3autochess-v3_1": {
+   "officialId": "token_10056_angel2_target",
+   "home": "backups.tokens",
+   "name": "投递坐标"
   }
  }
 }

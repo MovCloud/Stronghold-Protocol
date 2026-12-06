@@ -1,0 +1,17 @@
+{
+ "type": "effects",
+ "key": "攻坚装备XXXVIII",
+ "canonicalId": "breaching_gear_xxxviii",
+ "displayName": "攻坚装备XXXVIII",
+ "enName": "Breaching Gear XXXVIII",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "aceffect_enemy_17",
+   "home": "effects",
+   "name": "攻坚装备XXXVIII"
+  }
+ }
+}

@@ -9,7 +9,8 @@
   "act1autochess-v1_1",
   "act1autochess",
   "act2autochess-v2_1",
-  "act2autochess"
+  "act2autochess",
+  "act3autochess-v3_1"
  ],
  "implementations": [
   {
@@ -49,6 +50,20 @@
      "kind": "tier",
      "officialId": "band_bldsk",
      "version": "act2autochess",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  },
+  {
+   "suffix": "_v3",
+   "canonicalId": "warfarin_v3",
+   "mechanismHash": "be980ea5034138e2bd5119a03ab512b261f1e273045d1e9c89e294dd54f4caa9",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_takecare",
+     "version": "act3autochess-v3_1",
      "home": "bands",
      "base": null
     }

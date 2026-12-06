@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "沙洲梦魇",
+ "canonicalId": "sandbar_nightmare",
+ "displayName": "沙洲梦魇",
+ "enName": "Sandbar Nightmare",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "sandbar_nightmare",
+   "mechanismHash": "ef6cbd9f94c50cba31f19ddfb4ed839060601a9c8fe3b609818e9673652d80b5",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_69",
+     "version": "act3autochess-v3_1",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bands",
+  "key": "娜仁图亚",
+  "canonicalId": "narantuya"
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "type": "effects",
+ "key": "攻坚装备LV",
+ "canonicalId": "breaching_gear_lv",
+ "displayName": "攻坚装备LV",
+ "enName": "Breaching Gear LV",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "aceffect_enemy_34",
+   "home": "effects",
+   "name": "攻坚装备LV"
+  }
+ }
+}

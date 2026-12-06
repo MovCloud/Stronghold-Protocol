@@ -807,7 +807,9 @@ describe('keyboard & settings', () => {
   test('sanitizeSettings', () => {
     assert.deepEqual(sanitizeSettings(null), { ...DEFAULT_SETTINGS });
     assert.deepEqual(sanitizeSettings({ bgm: 3, sfx: -1, voice: 2, muted: 'yes', damageNumbers: false, quality: 'ultra' }),
-      { bgm: 1, sfx: 0, voice: 1, voiceLang: 'cn', voiceNative: false, voiceOverrides: {}, muted: false, damageNumbers: false, officialDamageNumbers: false, ammoEnergyCount: false, fullscreenWakeLock: false, bondTimers: false, combatMetrics: false, watchDuringBattle: false, prepDeployFold: true, quality: 'high', officialFx: 'auto', otherSkins: true, textSize: 'sm', uiTheme: '', themeMotion: true, arknightsCursor: false, shopSkillIcon: false, shopMarkStandIn: true, shopMarkProgress: true, shopFoldRewardHint: false, classicUi: false, keys: { ...DEFAULT_SETTINGS.keys } },
+      { bgm: 1, sfx: 0, voice: 1, voiceLang: 'cn', voiceNative: false, voiceOverrides: {}, muted: false, damageNumbers: false, officialDamageNumbers: false, ammoEnergyCount: false, fullscreenWakeLock: false, bondTimers: false, combatMetrics: false, watchDuringBattle: false, prepDeployFold: true, quality: 'high', officialFx: 'auto', otherSkins: true, textSize: 'sm', uiTheme: '', themeMotion: true, arknightsCursor: false, shopSkillIcon: false, shopMarkStandIn: true, shopMarkProgress: true, shopFoldRewardHint: false, classicUi: false, keys: { ...DEFAULT_SETTINGS.keys },
+        // this fork's own settings (the union rule): 音乐分场景 (bgmPrep / bgmCombat), 棋盘视角 (boardView) and 屏幕方向 (orientation)
+        bgmPrep: 'official', bgmCombat: 'official', boardView: '3d', orientation: 'portrait' },
       'a saved profile without `keys` (before 0.2.0) gets the default key map (test/ui/feedback5-hotkeys.test.js)');
     // 经典界面 (§37.398): off by default (the official look); only `true` brings the earlier remake screens back
     assert.equal(DEFAULT_SETTINGS.classicUi, false);

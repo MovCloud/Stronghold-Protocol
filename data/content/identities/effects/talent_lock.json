@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "人才锁定",
+ "canonicalId": "talent_lock",
+ "displayName": "人才锁定",
+ "enName": "Talent Lock",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "talent_lock",
+   "mechanismHash": "a45a43608268fc9c39f6fab33033f1a9ad8163691da7ee9c436529d2d2db6e9b",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_74",
+     "version": "act3autochess-v3_1",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bands",
+  "key": "雅拉",
+  "canonicalId": "yara"
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "type": "items",
+ "key": "伊比利亚骨刺刀",
+ "canonicalId": "iberian_bone_spur_knife",
+ "displayName": "伊比利亚骨刺刀",
+ "enName": "Iberian Bone-Spur Knife",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "chess_item_3_14_e_a",
+   "home": "items",
+   "name": "伊比利亚骨刺刀"
+  }
+ }
+}

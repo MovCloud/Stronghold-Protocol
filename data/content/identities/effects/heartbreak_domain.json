@@ -1,0 +1,67 @@
+{
+ "type": "effects",
+ "key": "溃心领域",
+ "canonicalId": "heartbreak_domain",
+ "displayName": "溃心领域",
+ "enName": "Heartbreak Domain",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "heartbreak_domain",
+   "mechanismHash": "0577c3560c2e93e195d1ea529ca3fc26cb9d62251bd148a02146c9545cc511b6",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_107",
+     "version": "act3autochess-v3_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_108",
+     "version": "act3autochess-v3_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_109",
+     "version": "act3autochess-v3_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_110",
+     "version": "act3autochess-v3_1",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  },
+  {
+   "suffix": "_v2",
+   "canonicalId": "heartbreak_domain_v2",
+   "mechanismHash": "dad5235dde0094d45a90ec6b0468463a63ce04ef2b5226d0cf649c48301486ff",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "eff_band19",
+     "version": "act3autochess-v3_1",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bands",
+  "key": "妮芙",
+  "canonicalId": "nymph"
+ }
+}

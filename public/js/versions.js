@@ -67,14 +67,16 @@ export function serverDefaultVersion(s) {
 }
 
 /**
- * The lobby's version: the preference when welcome lists it, else the server's default, else 第二期下半.
+ * The lobby's version: the preference when welcome lists it, else the server's default, else the default version.
+ * [FORK] a synthetic version (wild) is never the lobby's remembered version — its rooms come from the 娱乐模式 card
+ * (screens/arcade.js), so an old 'wild' preference falls back to the default.
  * @param {any} s the app store's state
  */
 export function lobbyVersion(s) {
   const list = Array.isArray(s?.versions) ? s.versions : null;
   if (!list) return DEFAULT_VERSION;
   const pref = s.lobbyVersion;
-  if (typeof pref === 'string' && list.some((e) => e.id === pref)) return pref;
+  if (typeof pref === 'string' && !versionById(pref)?.synthetic && list.some((e) => e.id === pref)) return pref;
   return serverDefaultVersion(s);
 }
 

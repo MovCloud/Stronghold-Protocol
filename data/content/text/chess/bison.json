@@ -1,0 +1,17 @@
+{
+ "type": "chess",
+ "key": "char_325_bison",
+ "canonicalId": "bison",
+ "displayName": "拜松",
+ "enName": "Bison",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "chess_char_1_14_a",
+   "home": "chess",
+   "name": "拜松"
+  }
+ }
+}

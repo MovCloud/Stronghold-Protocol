@@ -1,0 +1,28 @@
+{
+ "type": "effects",
+ "key": "伊比利亚驰援",
+ "canonicalId": "iberian_support",
+ "displayName": "伊比利亚驰援",
+ "enName": "Iberian Support",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "iberian_support",
+   "mechanismHash": "a402dad3c9903b38f9f7a28b9a992cc6ab9b58ac69bb0384f80360f393939791",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "allybuff_select_7_9",
+     "version": "act3autochess-v3_1",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": null
+}

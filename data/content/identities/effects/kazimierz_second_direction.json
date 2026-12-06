@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "卡西米尔-第二方向",
+ "canonicalId": "kazimierz_second_direction",
+ "displayName": "卡西米尔-第二方向",
+ "enName": "Kazimierz - Second Direction",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "kazimierz_second_direction",
+   "mechanismHash": "2e803bf0b412727ff363358532d33d768ece9202fcf8d60a64ba19bc5ec3de1a",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_kazimierz_2",
+     "version": "act3autochess-v3_1",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bonds",
+  "key": "卡西米尔",
+  "canonicalId": "kazimierz"
+ }
+}

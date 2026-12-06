@@ -1,0 +1,37 @@
+{
+ "type": "tokens",
+ "key": "本能的召唤",
+ "canonicalId": "blood_s_whisper",
+ "displayName": "本能的召唤",
+ "enName": "Blood's Whisper",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "token_10054_phatm2_encdool",
+   "home": "backups.tokens",
+   "name": "本能的召唤"
+  },
+  "act1autochess": {
+   "officialId": "token_10054_phatm2_encdool",
+   "home": "backups.tokens",
+   "name": "本能的召唤"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "token_10054_phatm2_encdool",
+   "home": "backups.tokens",
+   "name": "本能的召唤"
+  },
+  "act2autochess": {
+   "officialId": "token_10054_phatm2_encdool",
+   "home": "backups.tokens",
+   "name": "本能的召唤"
+  },
+  "act3autochess-v3_1": {
+   "officialId": "token_10054_phatm2_encdool",
+   "home": "tokens",
+   "name": "本能的召唤"
+  }
+ }
+}

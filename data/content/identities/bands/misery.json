@@ -1,0 +1,27 @@
+{
+ "type": "bands",
+ "key": "Misery",
+ "canonicalId": "misery",
+ "displayName": "Misery",
+ "enName": "Misery",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "misery",
+   "mechanismHash": "8296904fa5b13782996df8a6ed4bd69e1b4b15f1a854d837eddf2d7fe6c2ad4e",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_breakaway",
+     "version": "act3autochess-v3_1",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

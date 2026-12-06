@@ -1,0 +1,27 @@
+{
+ "type": "bands",
+ "key": "布丁",
+ "canonicalId": "pudding",
+ "displayName": "布丁",
+ "enName": "Pudding",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "pudding",
+   "mechanismHash": "8a720001119af8ff201ab2fc996cf393d55e352b5f6bf8ea6771785b7d40261e",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_pudd",
+     "version": "act3autochess-v3_1",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

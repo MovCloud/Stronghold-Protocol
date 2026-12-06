@@ -9,7 +9,8 @@
   "act1autochess-v1_1",
   "act1autochess",
   "act2autochess-v2_1",
-  "act2autochess"
+  "act2autochess",
+  "act3autochess-v3_1"
  ],
  "implementations": [
   {
@@ -49,6 +50,34 @@
      "kind": "tier",
      "officialId": "aceffect_band_21",
      "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  },
+  {
+   "suffix": "_v3",
+   "canonicalId": "intensive_monitoring_v3",
+   "mechanismHash": "092ff743110c4782d9dc38e099a9152da4a4c9a47060fa28841a679d8432b871",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_31",
+     "version": "act3autochess-v3_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_32",
+     "version": "act3autochess-v3_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_33",
+     "version": "act3autochess-v3_1",
      "home": "effects",
      "base": null
     }

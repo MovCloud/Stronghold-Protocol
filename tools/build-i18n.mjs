@@ -24,8 +24,9 @@
 //   Names (the `names` dictionary): built from the walked pairs; a display name the walk has no pair for falls back
 //   first to the target tables by official record id (data/versions/* — the zh cache is master and no longer ships the
 //   盟约 seasons, while the target client still has act1autochess / act2autochess), then to
-//   tools/i18n/names-<lang>.json, lowest priority. Neither ever overrides a name the official walk produced
-//   (tools/prts-audit.mjs keeps that file in step with PRTS).
+//   tools/i18n/names-<lang>.json, then to the committed language pack of a newer official season (a season the target
+//   client's tables no longer cover — its names, offline, lowest priority). None of these ever overrides a name the
+//   official walk produced (tools/prts-audit.mjs keeps that file in step with PRTS).
 //   The record-level names also fill the overlay's `names` map (server messages name operators and items in Chinese);
 //   the cross-period 名片 roster data/card-roster.json adds its operators' names to it at the lowest priority, no file
 //   overlay of its own (#877, DESIGN §37.325).
@@ -64,6 +65,7 @@ import { basename, dirname, join, resolve, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { buildRecordOverlay, applyFileOverlay, OVERLAY_VERSION } from '../shared/i18nData.js';
 import { CARD_ROSTER, parseCardRoster } from '../shared/cardRoster.js';
+import { VERSIONS, officialVersions, versionSlug } from '../shared/versions.js';
 import defaultProfile from './versions/act2autochess.mjs';
 import { pinnedShaOf } from './versions/profiles.mjs';
 
@@ -890,7 +892,28 @@ async function main() {
     overlay.names[zhName] = name;
     supplemented++;
   }
-  if (namesByIdApplied.length || supplemented) overlay.names = Object.fromEntries(Object.entries(overlay.names).sort());
+  // fork (DECISIONS D040/D043): a display name that only exists in a newer official season has no Chinese source to
+  // pair with, and the target client's tables stop before that season, so namesById cannot resolve it either. Those
+  // names come from that season's committed language pack, at the lowest priority — never overriding a name the walk
+  // produced. Offline and deterministic: the packs are committed, and a pack built from this dictionary yields the same
+  // names back, so the merge is a fixed point.
+  let fromPacks = 0;
+  const versionsDir = join(opts.data, 'versions');
+  if (existsSync(versionsDir)) {
+    const officialSlugs = new Set(officialVersions(VERSIONS).map((v) => versionSlug(v)));
+    for (const version of (await readdir(versionsDir)).sort()) {
+      if (!officialSlugs.has(version)) continue; // a synthetic version is a product of these packs, not a source
+      const packFile = join(versionsDir, version, 'i18n', `${opts.lang}.json`);
+      if (!existsSync(packFile)) continue;
+      const pack = JSON.parse(await readFile(packFile, 'utf8'));
+      for (const [zhName, name] of Object.entries(pack?.names ?? {})) {
+        if (overlay.names[zhName]) continue;
+        overlay.names[zhName] = name;
+        fromPacks++;
+      }
+    }
+  }
+  if (namesByIdApplied.length || supplemented || fromPacks) overlay.names = Object.fromEntries(Object.entries(overlay.names).sort());
 
   // self-check: applying the overlay keeps every record's shape (strings replace strings only)
   let applied = 0;
@@ -900,7 +923,7 @@ async function main() {
     if (r.stale) throw new Error(`overlay of ${file} does not apply cleanly (${r.stale} stale leaves)`);
   }
   const text = `${JSON.stringify(overlay)}\n`;
-  const rep = { ...report, source: overlay.meta.source, enDataVersion: version, applied, namesById: namesByIdApplied.sort(), namesSupplement: supplemented, bytes: Buffer.byteLength(text) };
+  const rep = { ...report, source: overlay.meta.source, enDataVersion: version, applied, namesById: namesByIdApplied.sort(), namesSupplement: supplemented, namesFromPacks: fromPacks, bytes: Buffer.byteLength(text) };
   await mkdir(dirname(opts.report), { recursive: true });
   await writeFile(opts.report, `${JSON.stringify(rep, null, 1)}\n`);
   if (client) log(`  season in the ${opts.lang} build: ${seasonEn}${version ? ` · ${version.replace(/\s+/g, ' ')}` : ''}`);

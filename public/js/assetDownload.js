@@ -286,7 +286,9 @@ export function createAssetDownload({ fetch: doFetch = (...args) => globalThis.f
         listed = null; urls = null; complete.clear();
         state = { phase: 'idle', total: 0, done: 0, bytes: 0, failures: [], localMissing: false, cached: 0, storage: null };
       }
-      if (changed) urls = null; // Reconcile URLs after rereading manifests; retain completed non-voice files.
+      // The dub selection filters the manifest (selectVoiceAssets, run below): a changed selection has to rebuild the
+      // filtered list, not just the tier view over the old one (a resumed download picks up the newly chosen dubs).
+      if (changed) { listed = null; urls = null; } // retain completed non-voice files (run filters `complete`)
       running = run().finally(() => { running = null; });
       return running;
     },

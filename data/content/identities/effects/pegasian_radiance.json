@@ -1,0 +1,39 @@
+{
+ "type": "effects",
+ "key": "天马之耀",
+ "canonicalId": "pegasian_radiance",
+ "displayName": "天马之耀",
+ "enName": "Pegasian Radiance",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "pegasian_radiance",
+   "mechanismHash": "b130e2430bea8225cf5fd9cbf2b11f4dda2894e1fa62aa205131f27b16d00ee3",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "eff_acarm156",
+     "version": "act3autochess-v3_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acgarm156",
+     "version": "act3autochess-v3_1",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "items",
+  "key": "天马之耀",
+  "canonicalId": "pegasian_radiance"
+ }
+}

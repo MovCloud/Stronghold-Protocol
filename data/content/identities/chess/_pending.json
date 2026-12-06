@@ -1,0 +1,36 @@
+[
+ {
+  "type": "chess",
+  "key": "char_4198_christ",
+  "canonicalId": null,
+  "displayName": "Miss.Christine",
+  "enName": null,
+  "pendingName": true,
+  "versions": [
+   "act3autochess-v3_1"
+  ],
+  "implementations": [
+   {
+    "suffix": "",
+    "canonicalId": null,
+    "mechanismHash": null,
+    "variants": [
+     {
+      "kind": "tier",
+      "officialId": "chess_char_2_09_a",
+      "version": "act3autochess-v3_1",
+      "home": "chess",
+      "base": null
+     },
+     {
+      "kind": "golden",
+      "officialId": "chess_char_2_09_b",
+      "version": "act3autochess-v3_1",
+      "home": "chess",
+      "base": "chess_char_2_09_a"
+     }
+    ]
+   }
+  ]
+ }
+]

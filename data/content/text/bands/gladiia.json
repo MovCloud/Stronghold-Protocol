@@ -1,0 +1,17 @@
+{
+ "type": "bands",
+ "key": "歌蕾蒂娅",
+ "canonicalId": "gladiia",
+ "displayName": "歌蕾蒂娅",
+ "enName": "Gladiia",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "band_egir",
+   "home": "bands",
+   "name": "歌蕾蒂娅"
+  }
+ }
+}

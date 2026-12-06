@@ -27,6 +27,11 @@
    "officialId": "chess_item_4_11_e_a",
    "home": "items",
    "name": "护盾无人机"
+  },
+  "act3autochess-v3_1": {
+   "officialId": "chess_item_4_07_e_a",
+   "home": "items",
+   "name": "护盾无人机"
   }
  }
 }

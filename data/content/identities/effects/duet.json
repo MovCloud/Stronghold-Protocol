@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "二重奏",
+ "canonicalId": "duet",
+ "displayName": "二重奏",
+ "enName": "Duet",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "duet",
+   "mechanismHash": "a5fea99aa59f435b623b7dd9c003751f780726b50e44d4699c5167889e8a9e02",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_76",
+     "version": "act3autochess-v3_1",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bands",
+  "key": "复奏",
+  "canonicalId": "ripresa"
+ }
+}

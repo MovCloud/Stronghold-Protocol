@@ -1,0 +1,27 @@
+{
+ "type": "bands",
+ "key": "三船光平",
+ "canonicalId": "kouhei_mifune",
+ "displayName": "三船光平",
+ "enName": "Kouhei Mifune",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "kouhei_mifune",
+   "mechanismHash": "a3bd8585fd5dc6a02ecb78e88eecc269b10c046793c988b8e5f07e49fcd6ea7b",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_sell",
+     "version": "act3autochess-v3_1",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

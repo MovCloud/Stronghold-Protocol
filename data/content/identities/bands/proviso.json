@@ -1,0 +1,27 @@
+{
+ "type": "bands",
+ "key": "但书",
+ "canonicalId": "proviso",
+ "displayName": "但书",
+ "enName": "Proviso",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "proviso",
+   "mechanismHash": "1b4391316ac31663d446bfcb57419b490b9c691b60e34510e9882fb22b7ec6c3",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_jenga",
+     "version": "act3autochess-v3_1",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

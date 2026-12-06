@@ -1,0 +1,17 @@
+{
+ "type": "effects",
+ "key": "伊比利亚驰援",
+ "canonicalId": "iberian_support",
+ "displayName": "伊比利亚驰援",
+ "enName": "Iberian Support",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "allybuff_select_7_9",
+   "home": "effects",
+   "name": "伊比利亚驰援"
+  }
+ }
+}

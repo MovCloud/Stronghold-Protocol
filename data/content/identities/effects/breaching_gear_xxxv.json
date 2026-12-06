@@ -1,0 +1,28 @@
+{
+ "type": "effects",
+ "key": "攻坚装备XXXV",
+ "canonicalId": "breaching_gear_xxxv",
+ "displayName": "攻坚装备XXXV",
+ "enName": "Breaching Gear XXXV",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "breaching_gear_xxxv",
+   "mechanismHash": "1ac46d94ff494a379d91f7e752d078ced3aa3693a03f3ad2533f46127cce48a4",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_enemy_15",
+     "version": "act3autochess-v3_1",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": null
+}

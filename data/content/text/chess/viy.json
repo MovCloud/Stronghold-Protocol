@@ -1,0 +1,17 @@
+{
+ "type": "chess",
+ "key": "char_4226_veen",
+ "canonicalId": "viy",
+ "displayName": "维伊",
+ "enName": "Viy",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "chess_char_4_04_a",
+   "home": "chess",
+   "name": "维伊"
+  }
+ }
+}

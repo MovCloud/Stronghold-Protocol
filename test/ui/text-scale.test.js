@@ -232,7 +232,7 @@ describe('文字大小: the CSS text root', () => {
     const samples = [
       ['components.css', /\.btn \{[^}]*font-size: calc\(\.18 \* var\(--t\)\)/s],
       ['screens/game.css', /\.set-row__label \{[^}]*font-size: calc\(\.18 \* var\(--t\)\)/s],
-      ['screens/game-panels.css', /\.dtext \{ font-size: calc\(\.15 \* var\(--t\)\); line-height: 1\.65;/],
+      ['screens/game-panels.css', /\.dtext \{ font-size: max\(calc\(\.15 \* var\(--t\)\), 12px\); line-height: 1\.65;/],
       ['screens/guide.css', /\.guide__tips li \{ font-size: calc\(\.18 \* var\(--utility-text, var\(--t\)\)\)/],
       // this repo's .pcard__desc keeps its own 11 px floor (the upstream .16 * --t rule is not in this stylesheet)
       ['screens/lobby.css', /\.pcard__desc \{[^}]*font-size: max\(calc\(\.17 \* var\(--t\)\), 11px\)/],

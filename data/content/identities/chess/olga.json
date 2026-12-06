@@ -1,0 +1,34 @@
+{
+ "type": "chess",
+ "key": "char_4245_alga",
+ "canonicalId": "olga",
+ "displayName": "奥尔佳",
+ "enName": "Olga",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "olga",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_char_3_26_a",
+     "version": "act3autochess-v3_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_3_26_b",
+     "version": "act3autochess-v3_1",
+     "home": "chess",
+     "base": "chess_char_3_26_a"
+    }
+   ]
+  }
+ ]
+}

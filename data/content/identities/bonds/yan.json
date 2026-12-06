@@ -9,7 +9,8 @@
   "act1autochess-v1_1",
   "act1autochess",
   "act2autochess-v2_1",
-  "act2autochess"
+  "act2autochess",
+  "act3autochess-v3_1"
  ],
  "implementations": [
   {
@@ -42,6 +43,20 @@
      "kind": "tier",
      "officialId": "yanShip",
      "version": "act2autochess",
+     "home": "bonds",
+     "base": null
+    }
+   ]
+  },
+  {
+   "suffix": "_v2",
+   "canonicalId": "yan_v2",
+   "mechanismHash": "54f9f3ebd833e192e5b5707e9d55e83c37950dd1ec55d4b95839cdb5a4bfe1ed",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "yanShip",
+     "version": "act3autochess-v3_1",
      "home": "bonds",
      "base": null
     }

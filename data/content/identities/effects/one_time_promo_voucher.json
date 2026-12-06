@@ -1,0 +1,39 @@
+{
+ "type": "effects",
+ "key": "一次性促销券",
+ "canonicalId": "one_time_promo_voucher",
+ "displayName": "一次性促销券",
+ "enName": "One-Time Promo Voucher",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "one_time_promo_voucher",
+   "mechanismHash": "52774cec01c1750784a29b994c20984bcbf8a933b19be38f50faadc919e4a563",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "eff_acarm130",
+     "version": "act3autochess-v3_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acgarm130",
+     "version": "act3autochess-v3_1",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "items",
+  "key": "一次性促销券",
+  "canonicalId": "one_time_promo_voucher"
+ }
+}

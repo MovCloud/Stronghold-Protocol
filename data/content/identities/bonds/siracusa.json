@@ -7,7 +7,8 @@
  "pendingName": false,
  "versions": [
   "act2autochess-v2_1",
-  "act2autochess"
+  "act2autochess",
+  "act3autochess-v3_1"
  ],
  "implementations": [
   {
@@ -26,6 +27,20 @@
      "kind": "tier",
      "officialId": "siracusaShip",
      "version": "act2autochess",
+     "home": "bonds",
+     "base": null
+    }
+   ]
+  },
+  {
+   "suffix": "_v2",
+   "canonicalId": "siracusa_v2",
+   "mechanismHash": "fb3ffd2d8365aec6e8954d0486286c834e130cb7d7d8d2a9626888a52fe1aae4",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "siracusaShip",
+     "version": "act3autochess-v3_1",
      "home": "bonds",
      "base": null
     }

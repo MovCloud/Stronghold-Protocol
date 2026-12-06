@@ -17,6 +17,11 @@
    "officialId": "chess_char_2_17_a",
    "home": "chess",
    "name": "折桠"
+  },
+  "act3autochess-v3_1": {
+   "officialId": "chess_char_1_01_a",
+   "home": "chess",
+   "name": "折桠"
   }
  }
 }

@@ -76,7 +76,9 @@ describe('voiceLine with the worn outfit', () => {
     assert.deepEqual(voiceLine(audioM, OP, 'place', 'native', () => 0, true, { voiceNative: { place: [] } }), { url: '/op/cn/cn_023.mp3', fallback: null }, 'an empty list falls through to the operator\'s (here: no native line → Chinese)');
     // [ASSUMED] the dub comes from the operator's trees alone: a server without the operator's English tree plays 中文
     // to a player of English, so an outfit's own English lines are not heard there — its Chinese line is
-    const noEn = { voice: audioM.voice, voiceJp: audioM.voiceJp };
+    // (this fork: an operator with a Japanese tree but not the selected dub speaks 日本語 — voicePrefs.js; the server
+    // here has no Japanese tree either, so the Chinese fallback is the rule under test)
+    const noEn = { voice: audioM.voice };
     const enOutfit = { voice: { place: '/a/cn/cn_023.mp3' }, voiceEn: { place: '/a/en/cn_023.mp3' } };
     const lang = voiceLangFor(OP, 'en', {}, { audio: noEn });
     assert.equal(lang, 'cn', 'the outfit has no say in the dub');

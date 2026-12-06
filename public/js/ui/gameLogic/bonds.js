@@ -376,20 +376,31 @@ export function bannedPerBond(bonds, bannedChess) {
 }
 
 /**
- * The two kinds of greyed bonds of a match (research 01 A2, 06 addendum D):
- *   drawn  — the per-match drawn set D (m.public drawnDisabledBonds): only operators whose EVERY bond is in D leave
- *            the pool, so these bonds stay activatable (multi-bond members, 变形同构体, 调和) — "部分盟约所含干员阵容不完整";
- *   off    — the mode's static inactive list (FUNNY): never activates this match — "本局禁用".
- * Older payloads without drawnDisabledBonds: disabledBonds minus the static list.
+ * The greyed bonds of a match (research 01 A2, 06 addendum D):
+ *   drawn  — the per-match drawn set D (m.public drawnDisabledBonds). Outside 规程 this fork also puts the mode's static
+ *            inactive list here: that list only bans operators from the pool (DECISIONS / xinhai-ai META L970), it never
+ *            switches a bond off, so both read "部分盟约所含干员阵容不完整" and stay activatable (multi-bond members,
+ *            变形同构体, 调和).
+ *   off    — empty outside 规程. In 规程 the mode's fixed inactive list is not part of the match at all (the official
+ *            briefing shows only the bonds the mode loads), so there the static list is read as 本局禁用 (owner decision
+ *            2026-12-05): the briefing leaves those bonds out, a greyed core gets the 「该核心盟约的干员无法出现」 reading
+ *            and the legend adds 「，或本模式禁用」.
+ * Older payloads without drawnDisabledBonds: disabledBonds plus the static list.
  * @param {any} pub m.public
  * @param {string[]} [staticInactive] config.modes[modeId].inactiveBondIds
+ * @param {boolean} [regulation] the season rule (pub.bondDraw === 'regulation')
  * @returns {{ drawn: Set<string>, off: Set<string> }}
  */
-export function disabledBondSets(pub, staticInactive = []) {
+export function disabledBondSets(pub, staticInactive = [], regulation = false) {
   const staticBans = Array.isArray(staticInactive) ? staticInactive : [];
   const src = Array.isArray(pub?.drawnDisabledBonds) ? pub.drawnDisabledBonds : Array.isArray(pub?.disabledBonds) ? pub.disabledBonds : [];
-  const drawn = new Set([...src, ...staticBans].filter((b) => typeof b === 'string'));
-  return { drawn, off: new Set() };
+  const drawn = new Set([...src].filter((b) => typeof b === 'string'));
+  const off = new Set();
+  for (const b of staticBans) {
+    if (typeof b !== 'string') continue;
+    (regulation ? off : drawn).add(b);
+  }
+  return { drawn, off };
 }
 
 // the official briefing's line under 核心盟约 (2026-11 规程 recordings: 规程等级1, 极速模拟, 规程等级20)

@@ -111,6 +111,9 @@ describe('the stylesheet side', () => {
     'public/css/utility-mobile.css:--utility-text:64px',
     // a font shorthand whose only value is the size of a 9 px monospace label: readability, same as font-size
     'public/css/screens/lobby.css:font:9px',
+    // the 机变 overlay's left edge sits right of the prep corner (devices.css:195): it repeats that corner's 32 px touch
+    // minimum three times over (three rows + the gap), so it is not an exact mirror of the scaled floor above it
+    'public/css/devices.css:left:32px',
   ]);
   function* cssFiles(dir) {
     for (const f of readdirSync(dir)) {

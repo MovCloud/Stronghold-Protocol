@@ -9,7 +9,8 @@
   "act1autochess-v1_1",
   "act1autochess",
   "act2autochess-v2_1",
-  "act2autochess"
+  "act2autochess",
+  "act3autochess-v3_1"
  ],
  "implementations": [
   {
@@ -42,6 +43,20 @@
      "kind": "tier",
      "officialId": "miraShip",
      "version": "act2autochess",
+     "home": "bonds",
+     "base": null
+    }
+   ]
+  },
+  {
+   "suffix": "_v2",
+   "canonicalId": "marvel_v2",
+   "mechanismHash": "628984e4281ce379ece1023d9644475236d1c1cec7b5edfc633dbe276331941d",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "miraShip",
+     "version": "act3autochess-v3_1",
      "home": "bonds",
      "base": null
     }

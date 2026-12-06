@@ -1,0 +1,59 @@
+{
+ "type": "tokens",
+ "key": "迷狂牢笼",
+ "canonicalId": "cage_of_chaos",
+ "displayName": "迷狂牢笼",
+ "enName": "Cage of Chaos",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess",
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "cage_of_chaos",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "token_10055_phatm2_mndclv",
+     "version": "act1autochess-v1_1",
+     "home": "backups.tokens",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "token_10055_phatm2_mndclv",
+     "version": "act1autochess",
+     "home": "backups.tokens",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "token_10055_phatm2_mndclv",
+     "version": "act2autochess-v2_1",
+     "home": "backups.tokens",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "token_10055_phatm2_mndclv",
+     "version": "act2autochess",
+     "home": "backups.tokens",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "token_10055_phatm2_mndclv",
+     "version": "act3autochess-v3_1",
+     "home": "tokens",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

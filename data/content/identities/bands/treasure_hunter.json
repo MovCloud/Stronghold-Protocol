@@ -1,0 +1,27 @@
+{
+ "type": "bands",
+ "key": "寻宝人",
+ "canonicalId": "treasure_hunter",
+ "displayName": "寻宝人",
+ "enName": "Treasure Hunter",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "treasure_hunter",
+   "mechanismHash": "87bd24b1a92ab4dbad34a85e503e37814594d4df38f034f8e357f6262ab4d391",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_treasure",
+     "version": "act3autochess-v3_1",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

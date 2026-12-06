@@ -1,0 +1,17 @@
+{
+ "type": "effects",
+ "key": "流动乐章",
+ "canonicalId": "flowing_movement",
+ "displayName": "流动乐章",
+ "enName": "Flowing Movement",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "aceffect_band_70",
+   "home": "effects",
+   "name": "流动乐章"
+  }
+ }
+}

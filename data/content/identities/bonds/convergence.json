@@ -1,0 +1,27 @@
+{
+ "type": "bonds",
+ "key": "聚合",
+ "canonicalId": "convergence",
+ "displayName": "聚合",
+ "enName": "Convergence",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "convergence",
+   "mechanismHash": "4d12dc21dd8ef0afb393a8bc1815fea51448e7b81a12fe071076354fd1f92bdb",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "docShip",
+     "version": "act3autochess-v3_1",
+     "home": "bonds",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

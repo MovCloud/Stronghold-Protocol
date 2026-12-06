@@ -50,17 +50,18 @@ const cx = (...p) => p.flat().filter(Boolean).join(' ');
  *   banned members (a lit bond is not in it: no ring, count or list anywhere, §37.396)
  */
 export function matchInfoModel(pub, { bonds = [], chess = () => null, mode = null, priv = null, diyData = null } = {}) {
-  const sets = disabledBondSets(pub, mode?.inactiveBondIds);
+  const regulation = pub?.bondDraw === 'regulation';
+  const sets = disabledBondSets(pub, mode?.inactiveBondIds, regulation);
   const stateOf = (id) => (sets.off.has(id) ? 'off' : sets.drawn.has(id) ? 'drawn' : null);
   const list = (Array.isArray(bonds) ? bonds : []).filter((b) => !!b && typeof b === 'object' && typeof b.bondId === 'string')
     .sort((a, b) => (a.bondOrder ?? 0) - (b.bondOrder ?? 0) || (a.identifier ?? 0) - (b.identifier ?? 0));
   const tierOf = (id) => chess(id)?.tier ?? 0;
   const banned = (Array.isArray(pub?.bannedChess) ? pub.bannedChess : []).filter((id) => typeof id === 'string' && !!chess(id))
     .sort((a, b) => tierOf(a) - tierOf(b));
-  const regulation = pub?.bondDraw === 'regulation';
   // 规程's official briefing lists only the bonds the mode loads (标准 / 极速 / 规程等级1–4 show 8 core and 10 add-on discs:
   // the mode's fixed inactive list is left out) and puts the lit discs before the greyed ones, each in the usual order
   // (BV11NW869ELq parts 3 / 5 / 10, BV12ZWP6pE7m, BV13LWM6BEvY); 盟约 shows every bond in its order, the fixed ones greyed
+  // (this fork reads the fixed list as an incomplete lineup outside 规程 — gameLogic/bonds.js disabledBondSets)
   const shown = regulation ? list.filter((b) => stateOf(b.bondId) !== 'off') : list;
   const litFirst = (arr) => (regulation ? [...arr.filter((b) => !stateOf(b.bondId)), ...arr.filter((b) => stateOf(b.bondId))] : arr);
   // Banned members are counted for greyed bonds only. 规程 bans an operator through its cores alone (§37.211: every core
@@ -162,6 +163,7 @@ export function MatchBondRow({ title, micro, bonds, model, onBond, calls = null,
   const heading = head === false ? null : head != null ? head : html`<h3 class=${cx('brief-h', hint && 'brief-h--hint')}><span>${title}</span><${MicroLabel}>${micro}</${MicroLabel}>
     ${hint ? html`<span class="brief-call__hint"><${Icon} name="info" />${hint}</span>` : null}</h3>`;
   return html`<div class=${cx('brief-bonds', hint && 'brief-bonds--call')}>
+    ${heading}
     <div class="brief-bonds__row">
       ${bonds.map((b) => {
         const state = model.stateOf(b.bondId);
@@ -176,7 +178,6 @@ export function MatchBondRow({ title, micro, bonds, model, onBond, calls = null,
               size="md" onClick=${call}
               cross=${state === 'off'} tag=${state === 'drawn' ? html`<${BondLackTag} />` : null} />
             <${BondCallMark} callers=${callers} myId=${myId} />
-            ${bannedN > 0 ? html`<span class="brief-bond__ban num"><${Icon} name="user" />${bannedN}</span>` : null}
           </div>
         <//>`;
       })}

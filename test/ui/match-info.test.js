@@ -99,11 +99,13 @@ test('MatchBondRow: greyed by state (✕ when the mode never activates it, the o
   const tipOf = (id) => [...walk(row)].find((v) => v.type === Tooltip && v.key === id);
   // §37.200: no count badge on a disc (it sat on the ✕); the count is in the tip
   assert.equal([...walk(row)].some((v) => hasClass(v, 'brief-bond__ban')), false);
-  // 奥术: switched off by the mode — greyed, ✕, no corner, no tier, tip 本局禁用
-  assert.ok(hasClass(cell('arcaneShip'), 'is-off') && !hasClass(cell('arcaneShip'), 'is-incomplete'));
+  // 奥术: on the mode's static pool-ban list. This fork never reads that list as a bond switched off (META L970,
+  // gameLogic/bonds.js disabledBondSets): it is an incomplete lineup, so the official 阵容不完整 corner and the tip with
+  // its banned count — not upstream's ✕ / 「本局禁用（该盟约不会激活）」.
+  assert.ok(hasClass(cell('arcaneShip'), 'is-off') && hasClass(cell('arcaneShip'), 'is-incomplete'));
   assert.deepEqual([disc('arcaneShip').props.disabled, disc('arcaneShip').props.active, disc('arcaneShip').props.tier], [true, false, undefined]);
-  assert.deepEqual([disc('arcaneShip').props.cross, disc('arcaneShip').props.tag], [true, null]);
-  assert.equal(tipOf('arcaneShip').props.text, '奥术：本局禁用（该盟约不会激活）');
+  assert.deepEqual([disc('arcaneShip').props.cross, disc('arcaneShip').props.tag?.type], [false, BondLackTag]);
+  assert.equal(tipOf('arcaneShip').props.text, briefingBondTip('奥术', 'drawn', m.perBond.get('arcaneShip')));
   // 坚守: drawn (D) — greyed as well, marked incomplete: the official corner instead of the ✕, the 阵容不完整 tip
   assert.ok(hasClass(cell('steadShip'), 'is-off') && hasClass(cell('steadShip'), 'is-incomplete'));
   assert.equal(disc('steadShip').props.cross, false);
@@ -140,9 +142,13 @@ test('MatchBondRow: greyed by state (✕ when the mode never activates it, the o
   assert.equal(tipOf('deputShip').props.aside, null);
 });
 
-test('MatchLegend: the grey; "或本模式禁用" only when the mode switches bonds off; no count badge to explain (§37.200)', () => {
+test('MatchLegend: the grey; no "或本模式禁用" (this fork never reads the mode list as a bond switched off); no count badge to explain (§37.200)', () => {
   const t = textOf(MatchLegend({ model: model() }));
-  assert.match(t, /^灰色：部分盟约所含干员阵容不完整（仍可通过其他盟约的干员或装备激活），或本模式禁用$/);
+  // fork decision (docs/from-forks/xinhai-ai/docs/META.md L970, gameLogic/bonds.js modeOffBonds): the mode's
+  // inactiveBondIds only bans operators from the pool, it never disables bond activation, so the legend never adds
+  // 「或本模式禁用」. Upstream asserted the two greyed kinds and this suffix.
+  assert.match(t, /^灰色：部分盟约所含干员阵容不完整（仍可通过其他盟约的干员或装备激活）$/);
+  assert.doesNotMatch(t, /或本模式禁用/);
   assert.doesNotMatch(t, /该盟约中无法出现的干员数/);
   const hard = matchInfoModel({ drawnDisabledBonds: ['sargonShip'] }, SRC('mode_multi_hard'));
   assert.doesNotMatch(textOf(MatchLegend({ model: hard })), /本模式禁用/);
@@ -310,7 +316,9 @@ test('特训敌人 tooltip at its icon (§35.18 leftover): the cell keeps the tr
   assert.match(c, /const at = \(anchor && el\.querySelector\(anchor\)\) \|\| el;/);
   assert.match(c, /rect: at\.getBoundingClientRect\(\)/);
   assert.match(c, /bounds: box \? box\.getBoundingClientRect\(\) : null, avoid: keepOff,/);
-  assert.match(c, /placeTooltip\(tipState\.rect, b, \{ placement: tipState\.placement, vw: window\.innerWidth, vh: window\.innerHeight,\n\s+bounds: tipState\.bounds, avoid: tipState\.avoid \|\| \[\] \}\)/);
+  // 显示方向 (FORK.md, ui/turnedLayout.js — a fork feature, upstream 0.4.1 has no turnedLayout.js): the tip is placed in
+  // the turned layout, so every measurement goes through layoutBox / layoutViewport. Upstream asserted the unmapped call.
+  assert.match(c, /placeTooltip\((?:ar \? layoutBox\(tipState\.rect, ar\) : tipState\.rect), (?:ar \? layoutBox\(b, ar\) : b),\n\s+\{ placement: tipState\.placement, vw: [^,]+, vh: [^,]+,\n\s+bounds: (?:ar \? layoutBox\([^)]+, ar\) : [^,]+), avoid: (?:ar \? \([^)]+\)\.map\(\(x\) => layoutBox\(x, ar\)\) : \([^)]+\)) \}\)/);
 });
 
 test('#484: missing enemy data stays readable and UI labels follow the language', () => {

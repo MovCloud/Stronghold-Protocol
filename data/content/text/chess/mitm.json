@@ -1,0 +1,17 @@
+{
+ "type": "chess",
+ "key": "char_4147_mitm",
+ "canonicalId": "mitm",
+ "displayName": "渡桥",
+ "enName": "Mitm",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "chess_char_2_17_a",
+   "home": "chess",
+   "name": "渡桥"
+  }
+ }
+}

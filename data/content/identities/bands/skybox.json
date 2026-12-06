@@ -1,0 +1,27 @@
+{
+ "type": "bands",
+ "key": "天空盒",
+ "canonicalId": "skybox",
+ "displayName": "天空盒",
+ "enName": "Skybox",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "skybox",
+   "mechanismHash": "e91cb54210dd38a76c9d70c85ec5d68c7f5fd7f93ade8389cb42bb067b52672a",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_price",
+     "version": "act3autochess-v3_1",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

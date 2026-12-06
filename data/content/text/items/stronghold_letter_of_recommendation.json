@@ -1,0 +1,17 @@
+{
+ "type": "items",
+ "key": "卫戍推荐信",
+ "canonicalId": "stronghold_letter_of_recommendation",
+ "displayName": "卫戍推荐信",
+ "enName": "Stronghold Letter of Recommendation",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "chess_item_2_08_e_a",
+   "home": "items",
+   "name": "卫戍推荐信"
+  }
+ }
+}

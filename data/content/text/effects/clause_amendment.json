@@ -1,0 +1,17 @@
+{
+ "type": "effects",
+ "key": "条文修正",
+ "canonicalId": "clause_amendment",
+ "displayName": "条文修正",
+ "enName": "Clause Amendment",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "aceffect_band_88",
+   "home": "effects",
+   "name": "条文修正"
+  }
+ }
+}

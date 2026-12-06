@@ -1,0 +1,17 @@
+{
+ "type": "effects",
+ "key": "宝藏探机",
+ "canonicalId": "treasure_detector",
+ "displayName": "宝藏探机",
+ "enName": "Treasure Detector",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "aceffect_band_100",
+   "home": "effects",
+   "name": "宝藏探机"
+  }
+ }
+}

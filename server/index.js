@@ -167,6 +167,7 @@ export async function contentAdminOptions({ dir = RUNTIME_DIR, ids = registryIds
  *   maxConnectionsPerAddr?: number, maxRoomsPerAddr?: number, maxMatchesPerAddr?: number, resyncMinGapMs?: number,
  *   heavyPerSec?: number, heavyBurst?: number, trustProxy?: 'auto' | boolean, soloReconnectWindowMs?: number,
  *   assetIndex?: boolean | { cacheFile?: string | null, delayMs?: number }, studio?: boolean,
+ *   runtimeDir?: string,
  *   matchHost?: object,
  * }} [opts]
  *   client: 'build' or 'source' — which page `/` is (default SP_CLIENT; http/static.js clientModeFromEnv);
@@ -294,7 +295,8 @@ export async function startServer(opts = {}) {
     // when one beyond 第二期下半 is enabled — the match hosts their rooms play in (counted apart from the plugin hosts)
     // 内容管理 (docs/CONTENT-ADMIN.md): the panel's runtime file decides the set when neither the option nor the
     // environment already did. versionsFrom gives the option priority, so nothing is passed when SP_VERSIONS is set.
-    contentAdmin = await contentAdminOptions({ envEnabled: String(process.env.SP_VERSIONS ?? '').trim() !== '', log });
+    contentAdmin = await contentAdminOptions({ dir: opts.runtimeDir ?? RUNTIME_DIR,
+      envEnabled: String(process.env.SP_VERSIONS ?? '').trim() !== '', log });
     const runtimeEnabled = contentAdmin.enabled && !(opts.versions && opts.versions.enabled);
     const versionCfg = versionsFrom(runtimeEnabled ? { ...opts, versions: { ...(opts.versions || {}), enabled: contentAdmin.enabled } } : opts, log);
     // 狂野模式 (docs/CONTENT-ADMIN.md §5 and §8.7): only when wild is enabled, runtime/wild.json — or the default

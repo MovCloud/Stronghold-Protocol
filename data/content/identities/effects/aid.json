@@ -9,7 +9,8 @@
   "act1autochess-v1_1",
   "act1autochess",
   "act2autochess-v2_1",
-  "act2autochess"
+  "act2autochess",
+  "act3autochess-v3_1"
  ],
  "implementations": [
   {
@@ -42,6 +43,13 @@
      "kind": "tier",
      "officialId": "bondeffect_deput",
      "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_deput",
+     "version": "act3autochess-v3_1",
      "home": "effects",
      "base": null
     }

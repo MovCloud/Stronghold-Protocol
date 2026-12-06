@@ -1,0 +1,17 @@
+{
+ "type": "effects",
+ "key": "锏的盟誓",
+ "canonicalId": "silverash_s_pledge_v2",
+ "displayName": "锏的盟誓",
+ "enName": "SilverAsh's Pledge",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "allybuff_select_2_4",
+   "home": "effects",
+   "name": "锏的盟誓"
+  }
+ }
+}

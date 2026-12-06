@@ -1,0 +1,17 @@
+{
+ "type": "effects",
+ "key": "最佳品味",
+ "canonicalId": "best_taste",
+ "displayName": "最佳品味",
+ "enName": "Best Taste",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "aceffect_band_53",
+   "home": "effects",
+   "name": "最佳品味"
+  }
+ }
+}

@@ -158,6 +158,17 @@
 .bslot .bond { --disc: .52rem; }
 .bslot .bond__name { font-size: .14rem; font-weight: 500; text-shadow: 0 1px 3px #000, 0 0 6px #000; }
 .bslot.is-open .bond__core { box-shadow: 0 0 0 2px var(--mint-400), 0 0 .2rem rgba(23, 249, 183, .6); }
+/* 本 fork 的 count/next 角标（owner request 2026-10-25）：顶栏名册条上写在圆盘下方，浮窗那一行（ui/teamPanel.js
+   FlyBonds）走圆盘的 `tag`，画在 `.bond__disc` 的右上角（`.bond__disc` 是 position:relative）。两处共用这一组规则，
+   尺寸随 --disc 缩放。`.bslot.is-off` 的「本局禁用」把它改回 static（下方），所以只有角标留在角上。 */
+.bslot__count {
+  position: absolute; top: calc(var(--disc) * -.077); right: calc(var(--disc) * .038);
+  font-size: calc(var(--disc) * .25); font-weight: 700; color: var(--text-hi);
+  background: rgba(8, 11, 10, .92); border: 1px solid var(--line-2); padding: 0 calc(var(--disc) * .077); line-height: 1.35;
+}
+.bslot__count small { color: var(--text-dim); font-size: calc(var(--disc) * .21); }
+.bslot__count.is-max { border-color: var(--mint-700); color: var(--mint-400); }
+.bond.is-active .bslot__count, .bslot.is-active .bslot__count { border-color: var(--mint-700); }
 /* a bond the mode never activates, with members (the server's `off` entry): the briefing's grey ✕ disc, the chips'
    struck name, 本局禁用 under it instead of the count */
 .bslot.is-off .bond__name { color: var(--text-dim); text-decoration: line-through; text-decoration-color: rgba(255, 84, 84, .6); }

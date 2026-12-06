@@ -1,0 +1,27 @@
+{
+ "type": "items",
+ "key": "动能单手弩",
+ "canonicalId": "kinetic_hand_crossbow",
+ "displayName": "动能单手弩",
+ "enName": "Kinetic Hand Crossbow",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "kinetic_hand_crossbow",
+   "mechanismHash": "e07949a17572246a09e5c3fcaa1ffc33de8c9b07c7e09917fb26e663ce792915",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_item_4_13_e_a",
+     "version": "act3autochess-v3_1",
+     "home": "items",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

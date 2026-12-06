@@ -1,0 +1,34 @@
+{
+ "type": "chess",
+ "key": "char_1027_greyy2",
+ "canonicalId": "greyy_the_lightningbearer",
+ "displayName": "承曦格雷伊",
+ "enName": "Greyy the Lightningbearer",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "greyy_the_lightningbearer",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_char_2_14_a",
+     "version": "act3autochess-v3_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_2_14_b",
+     "version": "act3autochess-v3_1",
+     "home": "chess",
+     "base": "chess_char_2_14_a"
+    }
+   ]
+  }
+ ]
+}

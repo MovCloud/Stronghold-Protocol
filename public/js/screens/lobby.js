@@ -1336,7 +1336,9 @@ export function AllianceSelect({ onClose, onCreate, difficulty = 'FUNNY', code, 
                 placeholder=${short ? t('同盟密钥') : t('输入同盟密钥 / 粘贴邀请链接')} placeholderShort=${t('同盟密钥')} ariaLabel=${t('同盟密钥')}
                 modalFocus=${!!focusKey} />
               <button type="button" class="ally-key__spec join-spectate" disabled=${!codeOk || !online || busy === 'spectate'} onClick=${() => onSpectate()}
-                title=${t('以观战者身份进入：不占博士席位，只能观看（每个同盟最多 {MAX_SPECTATORS} 名，模拟进行中也可进入）', { MAX_SPECTATORS: spectatorCap })}>
+                title=${spectatorCap > 0
+                  ? t('以观战者身份进入：不占博士席位，只能观看（每个同盟最多 {MAX_SPECTATORS} 名，模拟进行中也可进入）', { MAX_SPECTATORS: spectatorCap })
+                  : t('以观战者身份进入：不占博士席位，只能观看（观战人数不限，模拟进行中也可进入）')}>
                 ${busy === 'spectate' ? html`<${Spinner} size="sm" />` : html`<${Icon} name="eye" />`}${t('观战')}</button>
             </div>
             <span class="ally-recent join-foot">
@@ -1576,6 +1578,15 @@ export function LobbyScreen() {
     store.patch('ui', { huntLaunch: false });
     create('coop', { hunt: true });
   }, [huntLaunch]);
+  // [FORK] 娱乐模式 → 狂野模式 (screens/arcade.js requestWild): a co-op room on the wild content set. The version is
+  // passed explicitly because the lobby's remembered version is an official one — wild is not in the version switch,
+  // its entry is this card (ui/versionPicker.js lists official versions only).
+  const wildLaunch = useStore((s) => s.ui?.wildLaunch === true);
+  useEffect(() => {
+    if (!wildLaunch) return;
+    store.patch('ui', { wildLaunch: false });
+    create('coop', { version: 'wild' });
+  }, [wildLaunch]);
   const join = (c = code) => {
     if (queued) { toast(t('请先取消多人匹配，再加入好友同盟'), 'warn'); return; }
     // Click callbacks may pass an event; only an explicit string overrides the typed key.

@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "不融信念",
+ "canonicalId": "unmelting_faith",
+ "displayName": "不融信念",
+ "enName": "Unmelting Faith",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "unmelting_faith",
+   "mechanismHash": "2f00a5a829d1353028f2218375c224b524ef97e2611125971b9c75f6db216a2b",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_104",
+     "version": "act3autochess-v3_1",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bands",
+  "key": "耶拉",
+  "canonicalId": "kjera"
+ }
+}

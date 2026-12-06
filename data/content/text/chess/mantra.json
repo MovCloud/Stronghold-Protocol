@@ -1,0 +1,17 @@
+{
+ "type": "chess",
+ "key": "char_4204_mantra",
+ "canonicalId": "mantra",
+ "displayName": "真言",
+ "enName": "Mantra",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "chess_char_6_09_a",
+   "home": "chess",
+   "name": "真言"
+  }
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "type": "chess",
+ "key": "char_4037_demetr",
+ "canonicalId": "bellone",
+ "displayName": "贝洛内",
+ "enName": "Bellone",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "bellone",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_char_5_13_a",
+     "version": "act3autochess-v3_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_5_13_b",
+     "version": "act3autochess-v3_1",
+     "home": "chess",
+     "base": "chess_char_5_13_a"
+    }
+   ]
+  }
+ ]
+}

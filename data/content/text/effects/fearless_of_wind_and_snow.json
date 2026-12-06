@@ -1,0 +1,17 @@
+{
+ "type": "effects",
+ "key": "无惧风雪",
+ "canonicalId": "fearless_of_wind_and_snow",
+ "displayName": "无惧风雪",
+ "enName": "Fearless of Wind and Snow",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "aceffect_band_71",
+   "home": "effects",
+   "name": "无惧风雪"
+  }
+ }
+}

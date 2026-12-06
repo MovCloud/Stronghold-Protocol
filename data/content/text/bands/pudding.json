@@ -1,0 +1,17 @@
+{
+ "type": "bands",
+ "key": "布丁",
+ "canonicalId": "pudding",
+ "displayName": "布丁",
+ "enName": "Pudding",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "band_pudd",
+   "home": "bands",
+   "name": "布丁"
+  }
+ }
+}

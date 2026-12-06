@@ -9,7 +9,8 @@
   "act1autochess-v1_1",
   "act1autochess",
   "act2autochess-v2_1",
-  "act2autochess"
+  "act2autochess",
+  "act3autochess-v3_1"
  ],
  "implementations": [
   {
@@ -42,6 +43,20 @@
      "kind": "tier",
      "officialId": "band_quintus",
      "version": "act2autochess",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  },
+  {
+   "suffix": "_v2",
+   "canonicalId": "quintus_v2",
+   "mechanismHash": "1b4391316ac31663d446bfcb57419b490b9c691b60e34510e9882fb22b7ec6c3",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_mess",
+     "version": "act3autochess-v3_1",
      "home": "bands",
      "base": null
     }

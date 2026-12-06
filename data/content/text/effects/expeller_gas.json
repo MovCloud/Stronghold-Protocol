@@ -1,0 +1,17 @@
+{
+ "type": "effects",
+ "key": "驱逐者瓦斯",
+ "canonicalId": "expeller_gas",
+ "displayName": "驱逐者瓦斯",
+ "enName": "Expeller Gas",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "eff_acarm143",
+   "home": "effects",
+   "name": "驱逐者瓦斯"
+  }
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "type": "effects",
+ "key": "全场聚焦",
+ "canonicalId": "full_spotlight",
+ "displayName": "全场聚焦",
+ "enName": "Full Spotlight",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "full_spotlight",
+   "mechanismHash": "025ab572196a3c276846338b97602b5a8bf39505992cb741fff64bc7e82cffd0",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_102",
+     "version": "act3autochess-v3_1",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  },
+  {
+   "suffix": "_v2",
+   "canonicalId": "full_spotlight_v2",
+   "mechanismHash": "44cc1202a9116054405923086008bcb36d0d3f3dbfeb91c0f54f0814c77ba648",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "eff_band14",
+     "version": "act3autochess-v3_1",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bands",
+  "key": "大嘴莫布",
+  "canonicalId": "bigmouth_mob"
+ }
+}

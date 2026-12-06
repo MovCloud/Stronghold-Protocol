@@ -6,7 +6,8 @@
  "enName": "Jessica",
  "pendingName": false,
  "versions": [
-  "act2autochess"
+  "act2autochess",
+  "act3autochess-v3_1"
  ],
  "implementations": [
   {
@@ -18,6 +19,13 @@
      "kind": "tier",
      "officialId": "band_jesica",
      "version": "act2autochess",
+     "home": "bands",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "band_jesica",
+     "version": "act3autochess-v3_1",
      "home": "bands",
      "base": null
     }

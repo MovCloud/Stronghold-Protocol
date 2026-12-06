@@ -1,0 +1,17 @@
+{
+ "type": "effects",
+ "key": "谢拉格-第二方向",
+ "canonicalId": "kjerag_second_direction",
+ "displayName": "谢拉格-第二方向",
+ "enName": "Kjerag - Second Direction",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "bondeffect_kjerag_2",
+   "home": "effects",
+   "name": "谢拉格-第二方向"
+  }
+ }
+}

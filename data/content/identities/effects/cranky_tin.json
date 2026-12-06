@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "暴躁铁皮",
+ "canonicalId": "cranky_tin",
+ "displayName": "暴躁铁皮",
+ "enName": "Cranky Tin",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "cranky_tin",
+   "mechanismHash": "fbc93a249b1343cf49789b7a94f266f10915a8c4d03a2974eed8fc7445ba1674",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_103",
+     "version": "act3autochess-v3_1",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bands",
+  "key": "森蚺",
+  "canonicalId": "eunectes"
+ }
+}

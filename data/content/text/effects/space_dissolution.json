@@ -1,0 +1,17 @@
+{
+ "type": "effects",
+ "key": "消解空间",
+ "canonicalId": "space_dissolution",
+ "displayName": "消解空间",
+ "enName": "Space Dissolution",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "aceffect_band_91",
+   "home": "effects",
+   "name": "消解空间"
+  }
+ }
+}

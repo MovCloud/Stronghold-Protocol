@@ -1,0 +1,17 @@
+{
+ "type": "chess",
+ "key": "char_346_aosta",
+ "canonicalId": "aosta",
+ "displayName": "奥斯塔",
+ "enName": "Aosta",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "chess_char_2_08_a",
+   "home": "chess",
+   "name": "奥斯塔"
+  }
+ }
+}

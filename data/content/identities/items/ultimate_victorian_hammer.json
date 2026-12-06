@@ -1,0 +1,27 @@
+{
+ "type": "items",
+ "key": "终极维式重锤",
+ "canonicalId": "ultimate_victorian_hammer",
+ "displayName": "终极维式重锤",
+ "enName": "Ultimate Victorian Hammer",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "ultimate_victorian_hammer",
+   "mechanismHash": "3e150c671dea52314bac1212bb1fd3cdaa68a78b327aeea2d0cf7ba04ded0de8",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_item_6_11_e_a",
+     "version": "act3autochess-v3_1",
+     "home": "items",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

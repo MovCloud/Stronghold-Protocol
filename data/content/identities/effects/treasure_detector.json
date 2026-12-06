@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "宝藏探机",
+ "canonicalId": "treasure_detector",
+ "displayName": "宝藏探机",
+ "enName": "Treasure Detector",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "treasure_detector",
+   "mechanismHash": "b61e15eb01b0bc1950a1d0c4d61d39ff44e8fd93b5f3718b798ce2d419dc9375",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_100",
+     "version": "act3autochess-v3_1",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bands",
+  "key": "寻宝人",
+  "canonicalId": "treasure_hunter"
+ }
+}

@@ -7,7 +7,8 @@
  "pendingName": false,
  "versions": [
   "act2autochess-v2_1",
-  "act2autochess"
+  "act2autochess",
+  "act3autochess-v3_1"
  ],
  "implementations": [
   {
@@ -42,6 +43,20 @@
      "version": "act2autochess",
      "home": "chess",
      "base": "chess_char_4_11_a"
+    },
+    {
+     "kind": "tier",
+     "officialId": "chess_char_3_22_a",
+     "version": "act3autochess-v3_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_3_22_b",
+     "version": "act3autochess-v3_1",
+     "home": "chess",
+     "base": "chess_char_3_22_a"
     }
    ]
   }

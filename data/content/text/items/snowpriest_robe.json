@@ -1,0 +1,17 @@
+{
+ "type": "items",
+ "key": "雪祀之衣",
+ "canonicalId": "snowpriest_robe",
+ "displayName": "雪祀之衣",
+ "enName": "Snowpriest Robe",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "chess_item_1_07_e_a",
+   "home": "items",
+   "name": "雪祀之衣"
+  }
+ }
+}

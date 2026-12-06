@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "乌萨斯",
+ "canonicalId": "ursus",
+ "displayName": "乌萨斯",
+ "enName": "Ursus",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "ursus",
+   "mechanismHash": "e32eca0c87217b9fbea5d454a521dcb06e34ff1e27306e4762768553990eaff8",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_ursus",
+     "version": "act3autochess-v3_1",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bonds",
+  "key": "乌萨斯",
+  "canonicalId": "ursus"
+ }
+}

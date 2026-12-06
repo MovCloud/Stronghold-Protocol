@@ -3,8 +3,13 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 
 import { enemyGrade, codexEnemies, bossEnemyKeys } from '../../public/js/screens/sweep.js';
+
+const ROOT = path.join(fileURLToPath(import.meta.url), '..', '..', '..');
+const read = (p) => readFileSync(path.join(ROOT, p), 'utf8');
 
 const ENEMIES = JSON.parse(readFileSync(new URL('../../data/enemies.json', import.meta.url), 'utf8'));
 const BOSSES = JSON.parse(readFileSync(new URL('../../data/bosses.json', import.meta.url), 'utf8'));
@@ -135,7 +140,9 @@ test('装备报告 is appended only for 规程; the three 盟约 tabs stay the b
   assert.doesNotMatch(base, /装备报告/);
   assert.match(src, /const EQUIP_TAB = \{ id: 'equip', name: N_\('装备报告'\)/);
   assert.match(src, /name="shield"/);
-  assert.match(src, /equipOn \? \[\.\.\.REPORT_TABS, EQUIP_TAB\] : REPORT_TABS/);
+  // 规程 gets upstream's 装备报告; 盟约 / wild versions get this fork's 装备一览 (wild 收录全部版本 — upstream has no
+  // equipment page for them). Upstream asserted `: REPORT_TABS` alone.
+  assert.match(src, /equipOn \? \[\.\.\.REPORT_TABS, EQUIP_TAB\] : (REPORT_TABS|\[\.\.\.REPORT_TABS, ITEMS_TAB\])/);
   assert.match(src, /t\('基础效果'\)/);
   assert.match(src, /t\('进阶效果'\)/);
   assert.match(src, /itemIconUrl\(m, item\)/);

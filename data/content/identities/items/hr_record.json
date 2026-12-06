@@ -1,0 +1,27 @@
+{
+ "type": "items",
+ "key": "人事部记录",
+ "canonicalId": "hr_record",
+ "displayName": "人事部记录",
+ "enName": "HR Record",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "hr_record",
+   "mechanismHash": "e7f8f75a43887dc06815de5fedfe623b4d15bfcbd9efdc427b12ad05aeb84f24",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_item_5_09_e_a",
+     "version": "act3autochess-v3_1",
+     "home": "items",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

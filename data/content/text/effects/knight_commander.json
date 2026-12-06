@@ -1,0 +1,17 @@
+{
+ "type": "effects",
+ "key": "骑士团长",
+ "canonicalId": "knight_commander",
+ "displayName": "骑士团长",
+ "enName": "Knight Commander",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "aceffect_band_62",
+   "home": "effects",
+   "name": "骑士团长"
+  }
+ }
+}

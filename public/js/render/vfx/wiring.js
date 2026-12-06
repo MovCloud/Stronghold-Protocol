@@ -1255,8 +1255,10 @@ export class FxWiring {
     }
     if (handle || flight.rope) this.flights.add(flight);
     else this._arrive(proj, tgt, to0, t0 + hitAt, rows, src);
-    // a flying effect that ends before its flight (a skin's trail with a shorter life: 夜行烛火) still lands its hit
-    if (handle || flight.rope) setTimeout0(this.ofx, { stop: () => { if (!flight.done) finish(handle || flight.rope); } }, dur + 0.05, true);
+    // a flying effect that ends before its flight (a skin's trail with a shorter life: 夜行烛火) still lands its hit;
+    // a plain flight ends on its own track tick, so it needs no timer (the upstream vfx tests count the timers)
+    const skinFlight = fake || main !== parts.main || rope !== parts.rope;
+    if ((handle || flight.rope) && skinFlight) setTimeout0(this.ofx, { stop: () => { if (!flight.done) finish(handle || flight.rope); } }, dur + 0.05, true);
     if (o.ref && typeof o.ref === 'object') {
       // the next track tick finishes the flight at the point it has reached (its trail stops there)
       o.ref.cut = () => { if (!flight.done) flight.cut = true; };

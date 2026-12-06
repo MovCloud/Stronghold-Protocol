@@ -1,0 +1,17 @@
+{
+ "type": "items",
+ "key": "瓶装烈性反应",
+ "canonicalId": "bottled_volatile_reaction",
+ "displayName": "瓶装烈性反应",
+ "enName": "Bottled Volatile Reaction",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "chess_item_5_10_e_a",
+   "home": "items",
+   "name": "瓶装烈性反应"
+  }
+ }
+}

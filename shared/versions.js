@@ -24,6 +24,12 @@
 // The default is a code constant, never a server setting: data, rooms and logs without a version mean act2autochess.
 // The lobby's preselected version is another constant (LOBBY_DEFAULT_VERSION, 规程·序列Ⅰ since 2026-11-09) that a server
 // setting may override.
+//
+// DEFAULT_VERSION is the 参考赛季, not "what the player sees first": the research corpus (docs/research/ is act2's, see
+// docs/research/00-INDEX.md line 1), the hand-written behaviour maps keyed by the default record id, the i18n base
+// package's key space, the content identity anchors and the whole test corpus are written against it. Changing it means
+// re-deriving all of that from a new season's research — so the player-facing default is LOBBY_DEFAULT_VERSION, and the
+// two are only equal by coincidence. Switching the lobby default must never move the reference season.
 // tools/versions/<slug>.mjs holds each version's build profile (pins, adapters, expected counts). M0 built the data;
 // M2 tools bootstrap a selected version per process/worker (DESIGN §35.22.7–§35.22.9). Since M1 (DESIGN §35.23) a
 // server serves the versions it enables, plays their rooms in version match hosts, and the page loads their data
@@ -35,6 +41,21 @@ import { modeIdFor } from './constants.js';
 
 /** The version every record without one means (today's 第二期下半: act2autochess V2_2). */
 export const DEFAULT_VERSION = 'act2autochess';
+
+/** The season the cross-check layer is written against: research, behaviour maps, i18n key space, anchors, corpus. */
+export const REFERENCE_VERSION = DEFAULT_VERSION;
+
+/**
+ * The official periods in time order, oldest first — the one "newest"口径 shared by every reader: the wild merge's
+ * recency (server/content/catalog.js recencyOrder), the 名片 roster's period order (shared/cardRoster.js
+ * CARD_PERIOD_ORDER). The registry is not in this order (it lists the default first), so recency must never be read
+ * off the registry order again.
+ */
+export const PERIOD_ORDER = Object.freeze(['act1autochess@V1_1', 'act1autochess', 'act2autochess@V2_1', 'act2autochess', 'act3autochess@V3_1']);
+
+/** The official ids newest first (PERIOD_ORDER reversed): what "the newest source" means for the wild merge. */
+export const newestFirst = (ids) => [...PERIOD_ORDER].reverse().filter((id) => ids.includes(id))
+  .concat(ids.filter((id) => !PERIOD_ORDER.includes(id)));
 
 /**
  * The version a server preselects in the lobby when its configuration names none (server/http/config.js versionsFrom;
@@ -56,10 +77,12 @@ export const VERSIONS = Object.freeze([
   { id: 'act1autochess', season: 'act1autochess', family: 'covenant', label: N_('第一期下半'), roomModes: ['solo', 'coop'], dir: 'versions/act1autochess/' },
   { id: 'act1autochess@V1_1', season: 'act1autochess', family: 'covenant', label: N_('第一期上半'), roomModes: ['solo', 'coop'], dir: 'versions/act1autochess-v1_1/' },
   { id: 'act3autochess@V3_1', season: 'act3autochess', family: 'regulation', label: N_('规程·序列Ⅰ'), roomModes: ['solo', 'coop'], dir: 'versions/act3autochess-v3_1/' },
-  // 狂野模式 (docs/CONTENT-ADMIN.md §8.7): the union of the four official versions as the content panel selects it.
-  // Its season is the newest one, because the merge takes the newest config and the first-period-only branches do not
-  // apply to a union. Off by default: nothing here enables it, only runtime/versions.json or an explicit SP_VERSIONS.
-  { id: 'wild', season: 'act2autochess', family: 'covenant', label: N_('狂野模式'), roomModes: ['solo', 'coop'], dir: 'versions/wild/', synthetic: true },
+  // 狂野模式 (docs/CONTENT-ADMIN.md §8.7): the union of the five official versions as the content panel selects it;
+  // its entry is opened from the 娱乐模式 page, not from the version switch (the picker lists official versions only).
+  // Its season and family are the newest source's (规程·序列Ⅰ), because the merge takes the newest config — including
+  // its rules — and the first-period-only branches do not apply to a union. Off by default: nothing here enables it,
+  // only runtime/versions.json or an explicit SP_VERSIONS.
+  { id: 'wild', season: 'act3autochess', family: 'regulation', label: N_('狂野模式'), roomModes: ['solo', 'coop'], dir: 'versions/wild/', synthetic: true },
 ].map((v) => /** @type {VersionEntry} */ (Object.freeze({ ...v, roomModes: Object.freeze(v.roomModes) }))));
 
 /**

@@ -27,6 +27,11 @@
    "officialId": "chess_item_3_10_e_a",
    "home": "items",
    "name": "加速维式重锤"
+  },
+  "act3autochess-v3_1": {
+   "officialId": "chess_item_3_09_e_a",
+   "home": "items",
+   "name": "加速维式重锤"
   }
  }
 }

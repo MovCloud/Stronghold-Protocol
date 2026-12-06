@@ -1,0 +1,17 @@
+{
+ "type": "items",
+ "key": "汲取者之镰",
+ "canonicalId": "drainer_s_scythe",
+ "displayName": "汲取者之镰",
+ "enName": "Drainer's Scythe",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "chess_item_6_10_e_a",
+   "home": "items",
+   "name": "汲取者之镰"
+  }
+ }
+}

@@ -6,7 +6,8 @@
  "enName": "Suzuran",
  "pendingName": false,
  "versions": [
-  "act2autochess"
+  "act2autochess",
+  "act3autochess-v3_1"
  ],
  "implementations": [
   {
@@ -18,6 +19,20 @@
      "kind": "tier",
      "officialId": "band_lisa",
      "version": "act2autochess",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  },
+  {
+   "suffix": "_v2",
+   "canonicalId": "suzuran_v2",
+   "mechanismHash": "03960aaa0e55d50ffb2d224fe8ef429b3dd91ac4d230f0344053a8c19101c41e",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_gain",
+     "version": "act3autochess-v3_1",
      "home": "bands",
      "base": null
     }

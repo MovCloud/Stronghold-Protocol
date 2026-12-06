@@ -1,0 +1,46 @@
+{
+ "type": "effects",
+ "key": "消解空间",
+ "canonicalId": "space_dissolution",
+ "displayName": "消解空间",
+ "enName": "Space Dissolution",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "space_dissolution",
+   "mechanismHash": "554d5c415f07434c1e75c2623424c0cad4e6c0c35b3fdc9ba398fe04088bbe85",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "eff_band22",
+     "version": "act3autochess-v3_1",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  },
+  {
+   "suffix": "_v2",
+   "canonicalId": "space_dissolution_v2",
+   "mechanismHash": "bb3dfc93da799054b3d5393072938e51891064a14725bb6216094f00ebe5a6ea",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_91",
+     "version": "act3autochess-v3_1",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bands",
+  "key": "Misery",
+  "canonicalId": "misery"
+ }
+}

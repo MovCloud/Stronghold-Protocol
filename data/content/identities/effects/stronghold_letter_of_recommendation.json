@@ -1,0 +1,39 @@
+{
+ "type": "effects",
+ "key": "卫戍推荐信",
+ "canonicalId": "stronghold_letter_of_recommendation",
+ "displayName": "卫戍推荐信",
+ "enName": "Stronghold Letter of Recommendation",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "stronghold_letter_of_recommendation",
+   "mechanismHash": "d2471f64abd73f99d23dd8f0bccbfa9712db17dd4efa866a562d7aecc3493c0a",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "eff_acarm128",
+     "version": "act3autochess-v3_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acgarm128",
+     "version": "act3autochess-v3_1",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "items",
+  "key": "卫戍推荐信",
+  "canonicalId": "stronghold_letter_of_recommendation"
+ }
+}

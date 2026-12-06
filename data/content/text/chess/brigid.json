@@ -1,0 +1,17 @@
+{
+ "type": "chess",
+ "key": "char_4177_brigid",
+ "canonicalId": "brigid",
+ "displayName": "水灯心",
+ "enName": "Brigid",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "chess_char_3_15_a",
+   "home": "chess",
+   "name": "水灯心"
+  }
+ }
+}

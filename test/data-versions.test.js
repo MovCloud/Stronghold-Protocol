@@ -406,13 +406,17 @@ test('server/data.js: versionDataDir and getVersionData; loadData(DATA_DIR) neve
 
 const VERSION_ENV = ['SP_VERSIONS', 'SP_VERSION_DEFAULT', 'SP_MAX_VERSION_HOSTS'];
 
-/** Start a server with the version environment unset, then restore it. `extra` still wins (the `versions` option). */
+/** Start a server with the version environment unset, then restore it. `extra` still wins (the `versions` option).
+ *  The runtime documents are read from an empty directory, not the repository's runtime/: a document this machine
+ *  wrote (the panel's enable) is a setting, and "nothing set" is what these tests mean. */
 async function startVersionsServer(extra = {}) {
   const saved = VERSION_ENV.map((k) => [k, process.env[k]]);
   for (const [k] of saved) delete process.env[k];
+  const runtimeDir = mkdtempSync(join(tmpdir(), 'stronghold-versions-'));
   try {
-    return await startServer({ port: 0, host: '127.0.0.1', quiet: true, ...extra });
+    return await startServer({ port: 0, host: '127.0.0.1', quiet: true, runtimeDir, ...extra });
   } finally {
+    rmSync(runtimeDir, { recursive: true, force: true });
     for (const [k, v] of saved) {
       if (v === undefined) delete process.env[k];
       else process.env[k] = v;

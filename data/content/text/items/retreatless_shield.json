@@ -1,0 +1,17 @@
+{
+ "type": "items",
+ "key": "不退者之盾",
+ "canonicalId": "retreatless_shield",
+ "displayName": "不退者之盾",
+ "enName": "Retreatless Shield",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "chess_item_3_16_e_a",
+   "home": "items",
+   "name": "不退者之盾"
+  }
+ }
+}

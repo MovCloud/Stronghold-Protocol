@@ -1,0 +1,17 @@
+{
+ "type": "effects",
+ "key": "叙拉古-第二方向",
+ "canonicalId": "siracusa_second_direction",
+ "displayName": "叙拉古-第二方向",
+ "enName": "Siracusa - Second Direction",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "bondeffect_siracusa_2",
+   "home": "effects",
+   "name": "叙拉古-第二方向"
+  }
+ }
+}

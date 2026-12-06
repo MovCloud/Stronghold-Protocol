@@ -1,0 +1,28 @@
+{
+ "type": "effects",
+ "key": "攻坚装备LVI",
+ "canonicalId": "breaching_gear_lvi",
+ "displayName": "攻坚装备LVI",
+ "enName": "Breaching Gear LVI",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "breaching_gear_lvi",
+   "mechanismHash": "ed82b05e2c17c8aefcbbbdbd5f99b94e837e614622651296c605ba04917cf532",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_enemy_35",
+     "version": "act3autochess-v3_1",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": null
+}

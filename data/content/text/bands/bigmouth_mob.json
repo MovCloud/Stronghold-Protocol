@@ -1,0 +1,17 @@
+{
+ "type": "bands",
+ "key": "大嘴莫布",
+ "canonicalId": "bigmouth_mob",
+ "displayName": "大嘴莫布",
+ "enName": "Bigmouth Mob",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "band_evolve",
+   "home": "bands",
+   "name": "大嘴莫布"
+  }
+ }
+}

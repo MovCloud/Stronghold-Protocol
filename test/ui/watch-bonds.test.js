@@ -395,8 +395,9 @@ describe('§20.15 the strip and the popup say whose bonds they show', () => {
     assert.ok(![...walk(open)].some((x) => x.type?.name === 'BondStrip'), 'the shared strip component is not used here');
     assert.deepEqual(groups.map((g) => g.props.bonds).slice(0, 2), [players[0].bonds, players[1].bonds]);
     assert.ok(![...walk(groups[0])].some((x) => hasClass(x, 'bond__name')), 'icon only, no bond name');
-    // this fork keeps its own addition on top of the upstream shape: the count badge (owner request 2026-10-25)
-    const badge = [...walk(groups[0])].find((x) => hasClass(x, 'bslot__count'));
+    // this fork keeps its own addition on top of the upstream shape: the count badge (owner request 2026-10-25). It
+    // rides the disc's `tag` (BondDisc renders it inside .bond__disc), so walk() cannot see it — read it off props.
+    const badge = [...walk(groups[0])].map((x) => x.props?.tag).find((tag) => hasClass(tag, 'bslot__count'));
     assert.ok(badge, 'the count badge is still printed');
     assert.match(textOf(badge), /^3\/\d+$/, 'count / next threshold');
     const rows = [...walk(open)].filter((x) => hasClass(x, 'team__fly-row'));

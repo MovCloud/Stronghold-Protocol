@@ -27,6 +27,11 @@
    "officialId": "token_10031_swire2_gdtrap",
    "home": "tokens",
    "name": "香槟炸弹"
+  },
+  "act3autochess-v3_1": {
+   "officialId": "token_10031_swire2_gdtrap",
+   "home": "backups.tokens",
+   "name": "香槟炸弹"
   }
  }
 }

@@ -1,0 +1,27 @@
+{
+ "type": "bonds",
+ "key": "伊比利亚",
+ "canonicalId": "iberia",
+ "displayName": "伊比利亚",
+ "enName": "Iberia",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "iberia",
+   "mechanismHash": "11162a379e53aa8c35561d946952f48baa2b739298de11496ac6619312046972",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "iberiaShip",
+     "version": "act3autochess-v3_1",
+     "home": "bonds",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

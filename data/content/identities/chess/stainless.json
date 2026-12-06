@@ -1,0 +1,34 @@
+{
+ "type": "chess",
+ "key": "char_4072_ironmn",
+ "canonicalId": "stainless",
+ "displayName": "白铁",
+ "enName": "Stainless",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "stainless",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_char_4_15_a",
+     "version": "act3autochess-v3_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_4_15_b",
+     "version": "act3autochess-v3_1",
+     "home": "chess",
+     "base": "chess_char_4_15_a"
+    }
+   ]
+  }
+ ]
+}

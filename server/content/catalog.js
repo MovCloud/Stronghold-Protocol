@@ -9,6 +9,7 @@
 // the row falls back to the official record id, so the panel still works without the generated index.
 
 import { PICK_AUTO, PICK_OFF, PICK_TYPES, registryIds } from './config.js';
+import { newestFirst } from '../../shared/versions.js';
 import { getVersionData } from '../data.js';
 import { identityForRecord, identitySummary, registry, versionSlugOf } from './identity.js';
 
@@ -27,8 +28,13 @@ const TABLES = {
  *  each of them references exactly one. */
 const SUB_PARENTS = new Set(['bonds', 'bands', 'items']);
 
-/** Newest first: registry order, limited to the sources. `auto` resolves against this order. */
-export function recencyOrder(sources, ids = registryIds()) { return ids.filter((id) => sources.includes(id)); }
+/**
+ * Newest first: the time order (shared/versions.js PERIOD_ORDER reversed), limited to the sources — the same 口径 as
+ * the 名片 roster (CARD_PERIOD_ORDER). The registry is not newest-first (it lists the default first), so recency is no
+ * longer read off it; sources outside the period order keep their registry order at the end. `auto` resolves against
+ * this order.
+ */
+export function recencyOrder(sources, ids = registryIds()) { return newestFirst(ids.filter((id) => sources.includes(id))); }
 
 /**
  * Does the row only look like a conflict? Two sources that carry the same content with the same effect are not a

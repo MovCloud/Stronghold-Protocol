@@ -1,0 +1,94 @@
+{
+ "type": "tokens",
+ "key": "白铁™多功能平台",
+ "canonicalId": "stainless_multifunctional_platform",
+ "displayName": "白铁™多功能平台",
+ "enName": "Stainless™ Multifunctional Platform",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess",
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "stainless_multifunctional_platform",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "token_10027_ironmn_pile1",
+     "version": "act1autochess-v1_1",
+     "home": "backups.tokens",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "token_10027_ironmn_pile2",
+     "version": "act1autochess-v1_1",
+     "home": "backups.tokens",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "token_10027_ironmn_pile1",
+     "version": "act1autochess",
+     "home": "backups.tokens",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "token_10027_ironmn_pile2",
+     "version": "act1autochess",
+     "home": "backups.tokens",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "token_10027_ironmn_pile1",
+     "version": "act2autochess-v2_1",
+     "home": "backups.tokens",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "token_10027_ironmn_pile2",
+     "version": "act2autochess-v2_1",
+     "home": "backups.tokens",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "token_10027_ironmn_pile1",
+     "version": "act2autochess",
+     "home": "backups.tokens",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "token_10027_ironmn_pile2",
+     "version": "act2autochess",
+     "home": "backups.tokens",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "token_10027_ironmn_pile1",
+     "version": "act3autochess-v3_1",
+     "home": "tokens",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "token_10027_ironmn_pile2",
+     "version": "act3autochess-v3_1",
+     "home": "tokens",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

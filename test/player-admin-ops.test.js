@@ -10,6 +10,7 @@ import { join } from 'node:path';
 import http from 'node:http';
 import { credentials, atomicJson, mountPlayerAdmin, playerSnapshot } from '../server/playerAdmin.js';
 import { officialIds, registryIds } from '../server/content/config.js';
+import { recencyOrder } from '../server/content/catalog.js';
 import { startServer } from '../server/index.js';
 import { TestClient } from './helpers/wsClient.js';
 
@@ -320,7 +321,8 @@ test('内容管理: the runtime documents are read, written with CAS and audited
 
   const wild = await (await call(origin, '/admin/api/content/wild', { cookie })).json();
   assert.equal(wild.revision, 0);
-  assert.deepEqual(wild.sources, officialIds());
+  assert.deepEqual(wild.sources, recencyOrder(officialIds()),
+    'the panel lists the sources in the period order (newest first), not in registry order');
   assert.ok(wild.tables.bonds.length && wild.tables.bonds.every((r) => r.conflict), '仅显示冲突 is on by default');
   const row = wild.tables.bonds.find((r) => r.id === 'kjerag');
   assert.ok(row && row.entries.act1autochess && row.entries.act2autochess, 'the expanded row keeps one entry per source');

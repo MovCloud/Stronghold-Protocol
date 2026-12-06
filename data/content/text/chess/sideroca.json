@@ -1,0 +1,17 @@
+{
+ "type": "chess",
+ "key": "char_333_sidero",
+ "canonicalId": "sideroca",
+ "displayName": "铸铁",
+ "enName": "Sideroca",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "chess_char_2_22_a",
+   "home": "chess",
+   "name": "铸铁"
+  }
+ }
+}

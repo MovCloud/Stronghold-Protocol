@@ -9,7 +9,8 @@
   "act1autochess-v1_1",
   "act1autochess",
   "act2autochess-v2_1",
-  "act2autochess"
+  "act2autochess",
+  "act3autochess-v3_1"
  ],
  "implementations": [
   {
@@ -49,6 +50,20 @@
      "kind": "tier",
      "officialId": "sargonShip",
      "version": "act2autochess",
+     "home": "bonds",
+     "base": null
+    }
+   ]
+  },
+  {
+   "suffix": "_v3",
+   "canonicalId": "sargon_v3",
+   "mechanismHash": "bb7dc5644bdcea3f7c4a6691083b759e7d5cf905f6cc93fa20477d84534181ca",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "sargonShip",
+     "version": "act3autochess-v3_1",
      "home": "bonds",
      "base": null
     }

@@ -1,0 +1,27 @@
+{
+ "type": "bands",
+ "key": "奥达",
+ "canonicalId": "odda",
+ "displayName": "奥达",
+ "enName": "Odda",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "odda",
+   "mechanismHash": "56e774c0f0337be825aae185eb16f2549ae3b900ff054cce680417dcb49feab2",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_smith",
+     "version": "act3autochess-v3_1",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

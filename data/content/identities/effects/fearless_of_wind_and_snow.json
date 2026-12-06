@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "无惧风雪",
+ "canonicalId": "fearless_of_wind_and_snow",
+ "displayName": "无惧风雪",
+ "enName": "Fearless of Wind and Snow",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "fearless_of_wind_and_snow",
+   "mechanismHash": "87efb2201e2bc0dee0fa05f863d18fda00d76650c53ac6c526f93df37d854394",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_71",
+     "version": "act3autochess-v3_1",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bands",
+  "key": "怒潮凛冬",
+  "canonicalId": "zima_the_raging_tide"
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "type": "effects",
+ "key": "意志鼓舞",
+ "canonicalId": "inspiring_will",
+ "displayName": "意志鼓舞",
+ "enName": "Inspiring Will",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "aceffect_band_101",
+   "home": "effects",
+   "name": "意志鼓舞"
+  }
+ }
+}

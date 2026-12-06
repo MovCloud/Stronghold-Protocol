@@ -1,0 +1,17 @@
+{
+ "type": "bands",
+ "key": "三船光平",
+ "canonicalId": "kouhei_mifune",
+ "displayName": "三船光平",
+ "enName": "Kouhei Mifune",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "band_sell",
+   "home": "bands",
+   "name": "三船光平"
+  }
+ }
+}

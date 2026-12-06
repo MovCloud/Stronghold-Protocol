@@ -1,0 +1,34 @@
+{
+ "type": "items",
+ "key": "多功能补剂",
+ "canonicalId": "multipurpose_supplement",
+ "displayName": "多功能补剂",
+ "enName": "Multipurpose Supplement",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "multipurpose_supplement",
+   "mechanismHash": "11eed93d353142ea54585b3a6c2deead3c556e2c5ce2b80b929a41a885274db3",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_item_3_13_e_a",
+     "version": "act3autochess-v3_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_3_13_e_b",
+     "version": "act3autochess-v3_1",
+     "home": "items",
+     "base": "chess_item_3_13_e_a"
+    }
+   ]
+  }
+ ]
+}

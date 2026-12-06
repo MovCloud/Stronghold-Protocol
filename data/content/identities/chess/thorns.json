@@ -1,0 +1,34 @@
+{
+ "type": "chess",
+ "key": "char_293_thorns",
+ "canonicalId": "thorns",
+ "displayName": "棘刺",
+ "enName": "Thorns",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "thorns",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_char_5_04_a",
+     "version": "act3autochess-v3_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_5_04_b",
+     "version": "act3autochess-v3_1",
+     "home": "chess",
+     "base": "chess_char_5_04_a"
+    }
+   ]
+  }
+ ]
+}

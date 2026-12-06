@@ -10,6 +10,7 @@ import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadData, getData } from '../server/data.js';
+import { VERSIONS, versionSlug } from '../shared/versions.js';
 import {
   audit, codeReads, codeBuffKeys, gaps, isNeutral, parseDefault, repoSources, unknownTriggerRules, versionOnlyKeys, versionOnlyFields,
   NAME_DIRS,
@@ -20,9 +21,12 @@ const QUIET = Object.freeze({ warn() {}, error() {}, info() {} });
 const VERSION_DIRS = (() => {
   const out = [];
   const vdir = path.join(ROOT, 'data', 'versions');
+  // A synthetic version is not a build: it has no build profile and no committed data directory, so its locally
+  // generated directory is not an official version's data and is not audited (§8.7).
+  const synthetic = new Set(VERSIONS.filter((v) => v.synthetic).map((v) => versionSlug(v)));
   if (existsSync(vdir)) {
     for (const e of readdirSync(vdir, { withFileTypes: true }).sort((a, b) => a.name.localeCompare(b.name))) {
-      if (e.isDirectory() && existsSync(path.join(vdir, e.name, 'chess.json'))) out.push(path.join(vdir, e.name));
+      if (e.isDirectory() && !synthetic.has(e.name) && existsSync(path.join(vdir, e.name, 'chess.json'))) out.push(path.join(vdir, e.name));
     }
   }
   for (const d of String(process.env.SP_VERSION_DATA_DIRS || '').split(path.delimiter).filter(Boolean)) out.push(path.resolve(d));

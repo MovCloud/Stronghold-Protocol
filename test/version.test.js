@@ -43,8 +43,10 @@ test('CHANGELOG.md opens with the release version, and the README links it', () 
 });
 
 test('the release version is what players see', () => {
-  // the aggregated client has no title screen (ui/nickname.js + the lobby hub): the hub footer is where players read it
-  assert.match(read('public/js/screens/lobby.js'), /v\$\{APP_VERSION\}/, 'hub footer');
+  // the aggregated client has no title screen (ui/nickname.js + the lobby hub): the top bar's 关于 dialog
+  // (ui/about.js, About) is where players read it — the fork's old hub footer never shipped its markup (only .hub-foot
+  // styling remains), so the badge lives in the 关于 dialog
+  assert.match(read('public/js/ui/about.js'), /v\$\{APP_VERSION\}/, 'the 关于 dialog');
   assert.ok(!/PROTOCOL v1/.test(read('public/js/screens/lobby.js')), 'no protocol number posing as a version');
   // the server's entry is server/index.js; the banner and /healthz live in server/http/ (boot.js, routes.js)
   assert.match(read('server/http/boot.js'), /Stronghold Protocol: Alliance v\$\{APP_VERSION\}/, 'boot banner');

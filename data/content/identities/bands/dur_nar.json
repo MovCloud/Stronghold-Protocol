@@ -1,0 +1,27 @@
+{
+ "type": "bands",
+ "key": "坚雷",
+ "canonicalId": "dur_nar",
+ "displayName": "坚雷",
+ "enName": "Dur-nar",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "dur_nar",
+   "mechanismHash": "ee2cd51beb9e5f33f9d1d8c96b05c7629566b362de1fa03adf24b685a3f76ae7",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_limit",
+     "version": "act3autochess-v3_1",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

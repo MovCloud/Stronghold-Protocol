@@ -1,0 +1,17 @@
+{
+ "type": "chess",
+ "key": "char_4065_judge",
+ "canonicalId": "penance",
+ "displayName": "斥罪",
+ "enName": "Penance",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "chess_char_4_16_a",
+   "home": "chess",
+   "name": "斥罪"
+  }
+ }
+}

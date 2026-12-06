@@ -1,0 +1,17 @@
+{
+ "type": "chess",
+ "key": "char_4041_chnut",
+ "canonicalId": "chestnut",
+ "displayName": "褐果",
+ "enName": "Chestnut",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "chess_char_1_15_a",
+   "home": "chess",
+   "name": "褐果"
+  }
+ }
+}

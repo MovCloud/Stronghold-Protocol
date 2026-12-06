@@ -21,6 +21,11 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const load = (f) => JSON.parse(readFileSync(path.join(ROOT, 'data', f), 'utf8'));
+// a version's own items/bonds (a checkout can carry several seasons; the official cache was built from one of them)
+const season = (slug) => {
+  const v = (f) => Object.values(JSON.parse(readFileSync(path.join(ROOT, 'data', 'versions', slug, f), 'utf8')));
+  return { items: v('items.json'), bonds: v('bonds.json') };
+};
 
 // the browser data store reads the real data files from disk
 globalThis.fetch = async (url) => {
@@ -112,16 +117,23 @@ describe('§21.26 1 — 变形同构体: the pairing list (gameLogic morphPairin
     for (const r of rows) for (const it of r.items) assert.deepEqual(grantedBonds([ISO, it.id], (id) => items[id]), [r.bondId], it.name);
   });
 
-  test('the official 天赋栏 (character_table trap_1073_acarm073) lists the same 14 pairings', { skip: !existsSync(path.join(ROOT, '.cache/gamedata/excel/character_table.json')) && 'no official cache' }, () => {
+  test('the official 天赋栏 (character_table trap_1073_acarm073) lists the same pairing list as its own season', { skip: !existsSync(path.join(ROOT, '.cache/gamedata/excel/character_table.json')) && 'no official cache' }, () => {
     const ct = JSON.parse(readFileSync(path.join(ROOT, '.cache/gamedata/excel/character_table.json'), 'utf8'));
     const talent = ct[items[ISO].trapId].talents[0].candidates.at(-1).description.replace(/\\n/g, '\n');
     const pairs = [...talent.matchAll(/“([^”]+)”(?:系列装备)?→【([^】]+)】盟约/g)].map(([, item, bond]) => ({ item, bond }));
-    assert.equal(pairs.length, 14, talent);
-    const rows = morphPairings(ITEMS, BONDS);
-    assert.deepEqual(pairs.map((p) => p.bond).sort(), rows.map((r) => r.name).sort(), 'the same 14 bonds');
+    // the cache is the client one season was built from; compare with that season (the default data, else 规程·序列Ⅰ)
+    const seasons = [{ label: 'the default data', items: ITEMS, bonds: BONDS }];
+    if (existsSync(path.join(ROOT, 'data/versions/act3autochess-v3_1/items.json'))) seasons.push({ label: '规程·序列Ⅰ', ...season('act3autochess-v3_1') });
+    const match = seasons.find(({ bonds: b }) => {
+      const names = new Set(Object.values(b).map((x) => x.name));
+      return pairs.every((p) => names.has(p.bond));
+    });
+    assert.ok(match, 'the official cache belongs to a season this checkout carries');
+    const rows = morphPairings(match.items, match.bonds);
+    assert.deepEqual([...new Set(pairs.map((p) => p.bond))].sort(), rows.map((r) => r.name).sort(), `the same bonds (${match.label})`);
     for (const p of pairs) {
       const r = rows.find((x) => x.name === p.bond);
-      assert.ok(r.items.some((it) => it.name.includes(p.item)), `“${p.item}”→【${p.bond}】`);
+      assert.ok(r && r.items.some((it) => it.name.includes(p.item)), `“${p.item}”→【${p.bond}】`);
     }
   });
 

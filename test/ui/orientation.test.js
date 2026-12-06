@@ -190,7 +190,7 @@ test('[ORIENTATION] the dialog offers the step, the CSS turns the page, and ever
   assert.match(arcade, /\.arcade__title \{ margin: 0; font-size: max\(calc\(\.42 \* var\(--t\)\), 20px\);/);
   assert.match(arcade, /font-size: max\(calc\(\.16 \* var\(--t\)\), 12px\);/);
   assert.match(arcade, /font-size: max\(calc\(\.26 \* var\(--t\)\), 15px\);/);
-  assert.match(arcade, /font-size: max\(calc\(\.13 \* var\(--t\)\), 11px\);/);
+  // (the old .arcade__foot rule at max(calc(.13 * --t), 11px) left with the footer itself, commit deffe31a)
 
   for (const lang of ['en', 'ja', 'ko', 'zh-TW']) {
     const pack = JSON.parse(read(`public/i18n/${lang}.json`));

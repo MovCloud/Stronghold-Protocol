@@ -1,0 +1,37 @@
+{
+ "type": "tokens",
+ "key": "旧日残影",
+ "canonicalId": "remnants_of_days_past",
+ "displayName": "旧日残影",
+ "enName": "Remnants of Days Past",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "token_10024_ebnhlz_rcube",
+   "home": "backups.tokens",
+   "name": "旧日残影"
+  },
+  "act1autochess": {
+   "officialId": "token_10024_ebnhlz_rcube",
+   "home": "backups.tokens",
+   "name": "旧日残影"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "token_10024_ebnhlz_rcube",
+   "home": "backups.tokens",
+   "name": "旧日残影"
+  },
+  "act2autochess": {
+   "officialId": "token_10024_ebnhlz_rcube",
+   "home": "backups.tokens",
+   "name": "旧日残影"
+  },
+  "act3autochess-v3_1": {
+   "officialId": "token_10024_ebnhlz_rcube",
+   "home": "tokens",
+   "name": "旧日残影"
+  }
+ }
+}

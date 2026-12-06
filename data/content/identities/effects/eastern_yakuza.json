@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "东之极道",
+ "canonicalId": "eastern_yakuza",
+ "displayName": "东之极道",
+ "enName": "Eastern Yakuza",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "eastern_yakuza",
+   "mechanismHash": "f5be03a2db6add10222c00433e4ac7f9d4e2b72ee5498568dba3864284482646",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_105",
+     "version": "act3autochess-v3_1",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bands",
+  "key": "三船光平",
+  "canonicalId": "kouhei_mifune"
+ }
+}

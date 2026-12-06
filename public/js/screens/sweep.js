@@ -12,8 +12,8 @@
 //              精英 / 领袖, a search; per stat the official handbook's letter grade — factions.json handbookLevels, from
 //              enemy_handbook_table levelInfoList: E … SS — with the enemy's own number beside it);
 //   装备一览 — the shop's equipment (data/items.json) in I–VI sections, the same list the 干员调配 deck shows (screens/
-//              loadout.js `codexItems`: base forms only); the left: icon, name, the tier chip, 售价, 特殊获取, the base
-//              effect, for a mergeable item its 进阶 effect (the merged golden form), the flavor text and the bond it grants.
+//              loadout.js `codexItems`: base forms only) — shown on 盟约 and wild versions, where the upstream report has
+//              no equipment page (wild 收录全部版本：这份清单只能由 fork 自己维护，上游的规程装备报告覆盖不了它)
 //   装备报告 — 规程 only. Base (non-golden) EQUIP of that version's items.json, tiers 1–6, shopSortId within a tier
 //              (the same order as the official tier-4 row). The left: the icon with its tier chip, the name, 基础效果
 //              (descRaw), 进阶效果 (the goldenId record's descRaw — no block when that record is absent), then flavor.
@@ -48,11 +48,15 @@ const REPORT_TABS = [
   { id: 'bonds', name: N_('盟约报告'), icon: () => html`<${Icon} name="link" />` },
   { id: 'bands', name: N_('策略报告'), icon: () => html`<${Icon} name="rook" />` },
   { id: 'enemies', name: N_('敌方资料'), icon: () => html`<${GIcon} name="target" />` },
-  { id: 'items', name: N_('装备一览'), icon: () => html`<${Icon} name="box" />` },
 ];
 // [ASSUMED] the official tab's equipment glyph is not in this icon set; shield is the glyph equipment offers already use.
 const EQUIP_TAB = { id: 'equip', name: N_('装备报告'), icon: () => html`<${Icon} name="shield" />` };
-const TAB_IDS = new Set([...REPORT_TABS.map((x) => x.id), EQUIP_TAB.id]);
+// [FORK] 装备一览 — the equipment page for the versions the upstream report does not cover: 盟约 builds have no fourth
+// tab upstream, and wild 收录全部版本 of every season, a set the upstream 规程装备报告 can never represent. So the fourth
+// tab is the regulation version's official 装备报告, and the fork's own 装备一览 everywhere else (codexItems, the same
+// list 干员调配 shows).
+const ITEMS_TAB = { id: 'items', name: N_('装备一览'), icon: () => html`<${Icon} name="box" />` };
+const TAB_IDS = new Set([...REPORT_TABS.map((x) => x.id), EQUIP_TAB.id, ITEMS_TAB.id]);
 const EQUIP_TIERS = [1, 2, 3, 4, 5, 6];
 const MODE_NAME = { SINGLE: N_('独立模拟'), MULTI: N_('同盟模拟') };
 const RANK = { NORMAL: N_('普通'), ELITE: N_('精英'), BOSS: N_('领袖') };
@@ -117,8 +121,8 @@ export function bossEnemyKeys(boss) {
 }
 
 /**
- * 装备报告 is 规程's fourth tab. A covenant build, and data with no `config.version`, keep the three tabs.
- * The gate is the family, not a chess / band / bond id (seasons reuse ids).
+ * 装备报告 is 规程's fourth tab; a covenant or wild build, and data with no `config.version`, keep the fork's
+ * 装备一览 instead (see ITEMS_TAB). The gate is the family, not a chess / band / bond id (seasons reuse ids).
  * @param {any} config config.json
  * @returns {boolean}
  */
@@ -551,9 +555,12 @@ export function SweepReport({ onClose }) {
   // 规程's fourth tab. While its data is still loading, the registry is enough to show the tab; once the set is on
   // the page, config.version.family has to agree. A remembered 装备 stays remembered on a covenant version (the bar
   // falls back to 盟约报告) and comes back when 规程 is shown again.
-  const askedRegulation = versionById(version)?.family === 'regulation';
+  // wild is a union of every season, so the upstream 规程 report cannot represent it: its fourth tab is the fork's
+  // 装备一览 even though its registry family is 规程 (the merge inherits the newest source's family).
+  const entry = versionById(version);
+  const askedRegulation = entry?.family === 'regulation' && !entry?.synthetic;
   const equipOn = askedRegulation && (!ready || equipReportOn(data.get('config')));
-  const tabs = equipOn ? [...REPORT_TABS, EQUIP_TAB] : REPORT_TABS;
+  const tabs = equipOn ? [...REPORT_TABS, EQUIP_TAB] : [...REPORT_TABS, ITEMS_TAB];
   const [tab, setTabState] = useState(() => { const v = loadPref(TAB_PREF, 'bonds'); return TAB_IDS.has(v) ? v : 'bonds'; });
   const setTab = (v) => { setTabState(v); savePref(TAB_PREF, v); };
   const tabOn = tabs.some((x) => x.id === tab) ? tab : 'bonds';

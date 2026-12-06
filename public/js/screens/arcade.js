@@ -35,6 +35,14 @@ export const requestVersus = () => store.patch('ui', { arcade: false, versusLaun
  */
 export const requestCoopHunt = () => store.patch('ui', { arcade: false, huntLaunch: true });
 
+/**
+ * [FORK] 「狂野模式」 opens a co-op room on the wild content set (room.create { version: 'wild' }): the union of every
+ * official version, a business the upstream never planned, so its entry lives here rather than in the version switch
+ * (ui/versionPicker.js lists official versions only). Handed to the lobby (ui.wildLaunch) for the same reason; the
+ * content panel's wild enable decides whether the card is open.
+ */
+export const requestWild = () => store.patch('ui', { arcade: false, wildLaunch: true });
+
 /** The lobby's entry card (screens/lobby.js renders it beside the official modes). */
 export const ARCADE_CARD = {
   id: 'arcade', name: N_('娱乐模式'), en: 'ARCADE MODES', icon: 'dice',
@@ -50,6 +58,12 @@ export const ARCADE_MODES = [
   {
     id: 'alliancehunt', name: N_('同盟狩猎'), en: 'ALLIANCE HUNT', icon: 'users', status: 'ready',
     desc: N_('四人合作的狩猎变体：狩猎期由系统往你自己波次里投放悬赏猎物，击杀赏金记在坎诺特；主线同盟模拟保持官方规则。'),
+  },
+  {
+    // [FORK] wild is not an admin arcade switch: its entry is the content panel's enable (runtime/versions.json), so
+    // ArcadeScreen derives this card's status from welcome.versions instead of store.arcade.
+    id: 'wild', name: N_('狂野模式'), en: 'WILD MODE', icon: 'box', status: 'off',
+    desc: N_('收录全部官方版本的干员、策略、盟约与装备，规则跟随最新一期（现为规程·序列Ⅰ）。内容面板开启后从这里进入。'),
   },
   {
     id: 'contract', name: N_('危机合约'), en: 'CONTINGENCY CONTRACT', icon: 'shield', status: 'soon',
@@ -83,8 +97,12 @@ export function ArcadeScreen() {
   // The completed modes follow the admin panel (store.arcade, welcome / presence); a development card keeps its
   // 敬请期待 status and has no switch.
   const arcade = useStore((s) => s.arcade);
+  const versions = useStore((s) => s.versions);
+  const wildOn = Array.isArray(versions) && versions.some((e) => e?.id === 'wild');
   const modes = ARCADE_MODES.map((m) => {
     if (m.id === 'contract') return m;
+    // [FORK] wild follows the content panel's enable (welcome.versions), not an arcade switch of its own.
+    if (m.id === 'wild') return { ...m, status: wildOn ? 'ready' : 'off', ...(wildOn ? { onOpen: requestWild } : {}) };
     const open = arcade?.[m.id] === true;
     return {
       ...m, status: open ? 'ready' : 'off',

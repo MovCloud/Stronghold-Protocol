@@ -1,0 +1,17 @@
+{
+ "type": "bands",
+ "key": "洛洛",
+ "canonicalId": "rockrock",
+ "displayName": "洛洛",
+ "enName": "Rockrock",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "band_victoria",
+   "home": "bands",
+   "name": "洛洛"
+  }
+ }
+}

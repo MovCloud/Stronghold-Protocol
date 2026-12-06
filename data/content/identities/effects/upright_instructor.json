@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "正直教官",
+ "canonicalId": "upright_instructor",
+ "displayName": "正直教官",
+ "enName": "Upright Instructor",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "upright_instructor",
+   "mechanismHash": "0aa1df8197fa155619eabcd347a3d4a424e5f5ee826b69fec4d537ff651df244",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_87",
+     "version": "act3autochess-v3_1",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bands",
+  "key": "坚雷",
+  "canonicalId": "dur_nar"
+ }
+}

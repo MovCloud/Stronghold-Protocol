@@ -1,0 +1,17 @@
+{
+ "type": "items",
+ "key": "不退者力场",
+ "canonicalId": "retreatless_force_field",
+ "displayName": "不退者力场",
+ "enName": "Retreatless Force Field",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "chess_item_5_11_e_a",
+   "home": "items",
+   "name": "不退者力场"
+  }
+ }
+}

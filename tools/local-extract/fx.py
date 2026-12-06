@@ -3645,7 +3645,7 @@ def export_fx(ab_root, out_root, manifest, log, selection='sample', keys=None, j
         if any(u.startswith('enemy_') for u in unit_ids) else {}
     token_idx = container_index(ab_root, (TOKEN_GLOB,), root / '.cache/fx/tokens.json', jobs, log) \
         if any(not u.startswith(('char_', 'enemy_')) for u in unit_ids) else {}
-    skin_root = Path(skin_bundles).resolve() if skin_bundles and gd['skins'] else None
+    skin_root = Path(skin_bundles).resolve() if skin_bundles and gd.get('skins') else None
     skin_eff = {}
     if skin_root is not None:
         skin_eff = {k: rel for k, rel in container_index(skin_root, EFFECT_GLOBS, root / '.cache/fx/skin-effects.json',
@@ -3655,7 +3655,7 @@ def export_fx(ab_root, out_root, manifest, log, selection='sample', keys=None, j
     units, projectiles, skills, skins, referenced = crawl_units(ab_root, cabs, unit_ids, gd, eff, enemy_idx, token_idx, log,
                                                                 skin_root, skin_eff)
     timings['units'] = time.time() - t0
-    cat = [sk for v in gd['skins'].values() for sk in v]
+    cat = [sk for v in (gd.get('skins') or {}).values() for sk in v]
     if cat:
         own = [k for k, v in skins.items() if v.get('char')]
         log(f'fx: skins: {len(own)} of the catalogue\'s {len(cat)} ({cat_path}) exported, '

@@ -2957,11 +2957,15 @@ export class Lobby {
     if (crop !== BG_SHIFT_DEFAULT) next.bgShift = crop;
     if (count > 0) next.trophies = count;
     const card = Object.keys(next).length ? Object.freeze(next) : null;
-    if (sameCard(card, session.card)) return OK;
-    let bucket = this.cardBuckets.get(session);
-    if (!bucket) { bucket = new TokenBucket(CARD_CHANGES * 1000 / CARD_WINDOW_MS, CARD_CHANGES, this.now()); this.cardBuckets.set(session, bucket); }
-    if (!bucket.take(this.now())) return fail(ERR.RATE, 'card changed too often');
-    session.card = card;
+    // An unchanged card costs nothing — but the room may have taken it off the seat in the meantime (setPlugins / a
+    // version switch keep the session's card and clear the seat's, DESIGN §37.326): the page then re-sends it, and the
+    // seat has to get it back.
+    if (!sameCard(card, session.card)) {
+      let bucket = this.cardBuckets.get(session);
+      if (!bucket) { bucket = new TokenBucket(CARD_CHANGES * 1000 / CARD_WINDOW_MS, CARD_CHANGES, this.now()); this.cardBuckets.set(session, bucket); }
+      if (!bucket.take(this.now())) return fail(ERR.RATE, 'card changed too often');
+      session.card = card;
+    }
     const seat = room ? room.seatOf(session.playerId) : null;
     if (seat && !sameCard(seat.card, card)) {
       seat.card = card;

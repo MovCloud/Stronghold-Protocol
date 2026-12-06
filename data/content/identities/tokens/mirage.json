@@ -1,0 +1,59 @@
+{
+ "type": "tokens",
+ "key": "幻影",
+ "canonicalId": "mirage",
+ "displayName": "幻影",
+ "enName": "Mirage",
+ "pendingName": false,
+ "versions": [
+  "act1autochess-v1_1",
+  "act1autochess",
+  "act2autochess-v2_1",
+  "act2autochess",
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "mirage",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "token_10003_cgbird_bird",
+     "version": "act1autochess-v1_1",
+     "home": "backups.tokens",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "token_10003_cgbird_bird",
+     "version": "act1autochess",
+     "home": "backups.tokens",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "token_10003_cgbird_bird",
+     "version": "act2autochess-v2_1",
+     "home": "backups.tokens",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "token_10003_cgbird_bird",
+     "version": "act2autochess",
+     "home": "backups.tokens",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "token_10003_cgbird_bird",
+     "version": "act3autochess-v3_1",
+     "home": "tokens",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

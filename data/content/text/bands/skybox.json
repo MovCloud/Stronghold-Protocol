@@ -1,0 +1,17 @@
+{
+ "type": "bands",
+ "key": "天空盒",
+ "canonicalId": "skybox",
+ "displayName": "天空盒",
+ "enName": "Skybox",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "band_price",
+   "home": "bands",
+   "name": "天空盒"
+  }
+ }
+}

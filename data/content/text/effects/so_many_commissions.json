@@ -1,0 +1,17 @@
+{
+ "type": "effects",
+ "key": "好多委托！",
+ "canonicalId": "so_many_commissions",
+ "displayName": "好多委托！",
+ "enName": "So Many Commissions!",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "aceffect_band_72",
+   "home": "effects",
+   "name": "好多委托！"
+  }
+ }
+}

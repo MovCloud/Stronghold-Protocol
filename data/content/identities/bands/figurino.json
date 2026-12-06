@@ -1,0 +1,27 @@
+{
+ "type": "bands",
+ "key": "裁度",
+ "canonicalId": "figurino",
+ "displayName": "裁度",
+ "enName": "Figurino",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "figurino",
+   "mechanismHash": "a18cd0f01f599819bbab10adcdb7a4340ac0bb39b682f83d363588c97fde27a7",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_siracusa",
+     "version": "act3autochess-v3_1",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

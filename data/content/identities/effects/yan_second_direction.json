@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "炎-第二方向",
+ "canonicalId": "yan_second_direction",
+ "displayName": "炎-第二方向",
+ "enName": "Yan - Second Direction",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "yan_second_direction",
+   "mechanismHash": "2d033634e4676ebbdb70d6a5fc8c86923bd1d0c101d755e23ccce0de51f120d6",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_yan_2",
+     "version": "act3autochess-v3_1",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bonds",
+  "key": "炎",
+  "canonicalId": "yan"
+ }
+}

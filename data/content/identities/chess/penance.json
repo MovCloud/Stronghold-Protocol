@@ -1,0 +1,34 @@
+{
+ "type": "chess",
+ "key": "char_4065_judge",
+ "canonicalId": "penance",
+ "displayName": "斥罪",
+ "enName": "Penance",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "penance",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_char_4_16_a",
+     "version": "act3autochess-v3_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_4_16_b",
+     "version": "act3autochess-v3_1",
+     "home": "chess",
+     "base": "chess_char_4_16_a"
+    }
+   ]
+  }
+ ]
+}

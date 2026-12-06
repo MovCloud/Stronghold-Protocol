@@ -1,0 +1,34 @@
+{
+ "type": "items",
+ "key": "莱塔尼亚小鼓",
+ "canonicalId": "leithanien_snare_drum",
+ "displayName": "莱塔尼亚小鼓",
+ "enName": "Leithanien Snare Drum",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "leithanien_snare_drum",
+   "mechanismHash": "0104d897bfcc005941fdc4024e35b9def0f1dff02e9d86d2821aecd22baff5df",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_item_4_09_e_a",
+     "version": "act3autochess-v3_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_4_09_e_b",
+     "version": "act3autochess-v3_1",
+     "home": "items",
+     "base": "chess_item_4_09_e_a"
+    }
+   ]
+  }
+ ]
+}

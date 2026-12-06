@@ -1,0 +1,17 @@
+{
+ "type": "chess",
+ "key": "char_180_amgoat",
+ "canonicalId": "eyjafjalla",
+ "displayName": "艾雅法拉",
+ "enName": "Eyjafjalla",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "chess_char_4_02_a",
+   "home": "chess",
+   "name": "艾雅法拉"
+  }
+ }
+}

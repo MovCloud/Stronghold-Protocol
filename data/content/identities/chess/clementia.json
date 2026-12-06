@@ -1,0 +1,34 @@
+{
+ "type": "chess",
+ "key": "char_4231_clemnt",
+ "canonicalId": "clementia",
+ "displayName": "克莱门莎",
+ "enName": "Clementia",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "clementia",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_char_6_04_a",
+     "version": "act3autochess-v3_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_6_04_b",
+     "version": "act3autochess-v3_1",
+     "home": "chess",
+     "base": "chess_char_6_04_a"
+    }
+   ]
+  }
+ ]
+}

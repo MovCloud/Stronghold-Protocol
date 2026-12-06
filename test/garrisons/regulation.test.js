@@ -481,6 +481,7 @@ test('SERVER_CONVERT_TEMP_BOND: share one pool and convert only on entering prep
     leaked: [], perfect: true, coins: 0, layerGains: {}, killed: 0, damageDealt: 0,
     tempLayerGains: { ursusShip: 10.8, unknownBond: 3, yanShip: Infinity }, unitsEnd: [],
   });
+  both.m.phase = 'COMBAT'; // SETTLE runs in COMBAT (this fork ignores a late settle)
   both.m.settle(null, null);
   assert.deepEqual(both.ps.tempLayers, { ursusShip: 10 }, 'SETTLE preserves the pool');
   assert.equal(both.L('ursusShip'), 0, 'no conversion before the next prep');
@@ -1343,6 +1344,7 @@ test('SETTLE clears a stale temporary balance when the reported pool is empty', 
   const s = setup(71);
   t.after(() => s.m.dispose());
   s.ps.tempLayers = { ursusShip: 4 };
+  s.m.phase = 'COMBAT'; // SETTLE runs in COMBAT (this fork ignores a late settle)
   s.m.settle(null, null);
   assert.equal(s.ps.tempLayers, undefined);
 });

@@ -1,0 +1,17 @@
+{
+ "type": "effects",
+ "key": "二重奏",
+ "canonicalId": "duet",
+ "displayName": "二重奏",
+ "enName": "Duet",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "aceffect_band_76",
+   "home": "effects",
+   "name": "二重奏"
+  }
+ }
+}

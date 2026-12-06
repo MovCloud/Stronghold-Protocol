@@ -1,0 +1,27 @@
+{
+ "type": "items",
+ "key": "汲取者之心",
+ "canonicalId": "drainer_s_heart",
+ "displayName": "汲取者之心",
+ "enName": "Drainer's Heart",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "drainer_s_heart",
+   "mechanismHash": "c410918ca7d76a264a15d00c21b8f884c9e6b1ae82eaf28d6168354fcb50061a",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_item_6_09_e_a",
+     "version": "act3autochess-v3_1",
+     "home": "items",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

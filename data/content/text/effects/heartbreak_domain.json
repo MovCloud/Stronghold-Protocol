@@ -1,0 +1,17 @@
+{
+ "type": "effects",
+ "key": "溃心领域",
+ "canonicalId": "heartbreak_domain",
+ "displayName": "溃心领域",
+ "enName": "Heartbreak Domain",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "aceffect_band_107",
+   "home": "effects",
+   "name": "溃心领域"
+  }
+ }
+}

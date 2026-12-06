@@ -9,7 +9,8 @@
   "act1autochess-v1_1",
   "act1autochess",
   "act2autochess-v2_1",
-  "act2autochess"
+  "act2autochess",
+  "act3autochess-v3_1"
  ],
  "implementations": [
   {
@@ -42,6 +43,20 @@
      "kind": "tier",
      "officialId": "band_mberry",
      "version": "act2autochess",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  },
+  {
+   "suffix": "_v2",
+   "canonicalId": "mulberry_v2",
+   "mechanismHash": "8296904fa5b13782996df8a6ed4bd69e1b4b15f1a854d837eddf2d7fe6c2ad4e",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_shield",
+     "version": "act3autochess-v3_1",
      "home": "bands",
      "base": null
     }

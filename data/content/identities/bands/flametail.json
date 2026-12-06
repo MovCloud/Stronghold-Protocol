@@ -1,0 +1,27 @@
+{
+ "type": "bands",
+ "key": "焰尾",
+ "canonicalId": "flametail",
+ "displayName": "焰尾",
+ "enName": "Flametail",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "flametail",
+   "mechanismHash": "16f1393f1bf37450d79dbf95851489774c3831a7bb04e52fb8d6616c41007897",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_kazimier",
+     "version": "act3autochess-v3_1",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

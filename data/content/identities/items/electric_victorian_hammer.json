@@ -1,0 +1,34 @@
+{
+ "type": "items",
+ "key": "电流维式重锤",
+ "canonicalId": "electric_victorian_hammer",
+ "displayName": "电流维式重锤",
+ "enName": "Electric Victorian Hammer",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "electric_victorian_hammer",
+   "mechanismHash": "a17ae72e02166d3f0c832c7259d8a83099d741086c8ccc05be99fe34e9e588fe",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_item_5_07_e_a",
+     "version": "act3autochess-v3_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_5_07_e_b",
+     "version": "act3autochess-v3_1",
+     "home": "items",
+     "base": "chess_item_5_07_e_a"
+    }
+   ]
+  }
+ ]
+}

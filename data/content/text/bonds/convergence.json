@@ -1,0 +1,17 @@
+{
+ "type": "bonds",
+ "key": "聚合",
+ "canonicalId": "convergence",
+ "displayName": "聚合",
+ "enName": "Convergence",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "docShip",
+   "home": "bonds",
+   "name": "聚合"
+  }
+ }
+}

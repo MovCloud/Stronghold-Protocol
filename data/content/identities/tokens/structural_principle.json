@@ -1,0 +1,35 @@
+{
+ "type": "tokens",
+ "key": "结构性原理",
+ "canonicalId": "structural_principle",
+ "displayName": "结构性原理",
+ "enName": "Structural Principle",
+ "pendingName": false,
+ "versions": [
+  "act2autochess",
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "structural_principle",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "token_10069_mcnist_mcgraf",
+     "version": "act2autochess",
+     "home": "backups.tokens",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "token_10069_mcnist_mcgraf",
+     "version": "act3autochess-v3_1",
+     "home": "tokens",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

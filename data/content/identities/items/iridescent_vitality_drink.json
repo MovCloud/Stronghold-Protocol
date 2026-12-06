@@ -1,0 +1,34 @@
+{
+ "type": "items",
+ "key": "虹彩活血饮料",
+ "canonicalId": "iridescent_vitality_drink",
+ "displayName": "虹彩活血饮料",
+ "enName": "Iridescent Vitality Drink",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "iridescent_vitality_drink",
+   "mechanismHash": "6624ee0d941ecfde5936db492a69e29660c5c5e47c45a2914f7079b39ca98764",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_item_1_06_e_a",
+     "version": "act3autochess-v3_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_1_06_e_b",
+     "version": "act3autochess-v3_1",
+     "home": "items",
+     "base": "chess_item_1_06_e_a"
+    }
+   ]
+  }
+ ]
+}

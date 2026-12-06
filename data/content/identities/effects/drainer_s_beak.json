@@ -1,0 +1,39 @@
+{
+ "type": "effects",
+ "key": "汲取者之喙",
+ "canonicalId": "drainer_s_beak",
+ "displayName": "汲取者之喙",
+ "enName": "Drainer's Beak",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "drainer_s_beak",
+   "mechanismHash": "219f75fb068d7f85e99f9eff92221f3a72ec57d3622993b6f954e8ecac09dd77",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "eff_acarm152",
+     "version": "act3autochess-v3_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acgarm152",
+     "version": "act3autochess-v3_1",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "items",
+  "key": "汲取者之喙",
+  "canonicalId": "drainer_s_beak"
+ }
+}

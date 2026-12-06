@@ -1,0 +1,17 @@
+{
+ "type": "items",
+ "key": "多功能补剂",
+ "canonicalId": "multipurpose_supplement",
+ "displayName": "多功能补剂",
+ "enName": "Multipurpose Supplement",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "chess_item_3_13_e_a",
+   "home": "items",
+   "name": "多功能补剂"
+  }
+ }
+}

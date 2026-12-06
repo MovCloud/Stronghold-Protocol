@@ -1,0 +1,17 @@
+{
+ "type": "bands",
+ "key": "苏苏洛",
+ "canonicalId": "sussurro",
+ "displayName": "苏苏洛",
+ "enName": "Sussurro",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "band_prepfin",
+   "home": "bands",
+   "name": "苏苏洛"
+  }
+ }
+}

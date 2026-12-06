@@ -1,0 +1,17 @@
+{
+ "type": "effects",
+ "key": "佩佩的盟誓",
+ "canonicalId": "mostima_s_pledge_v2",
+ "displayName": "佩佩的盟誓",
+ "enName": "Mostima's Pledge",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "allybuff_select_2_5",
+   "home": "effects",
+   "name": "佩佩的盟誓"
+  }
+ }
+}

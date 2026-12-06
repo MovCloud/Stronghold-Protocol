@@ -765,7 +765,7 @@ export function ShopBar({ priv, editable, collapsed, refreshBusy = false, onColl
           <${CoinGlyph} class="funds__coin" />
           <b class="funds__num num">${funds}</b>
         </div>
-        <span class="funds__label">${t('金币')}</span>
+        <span class="funds__label">${t('目前资金')}</span>
         <button type="button" class="funds__collapse" onClick=${() => onCollapse(true)}><${Icon} name="close" />${t('收起')}</button>
       </div>
     </div>

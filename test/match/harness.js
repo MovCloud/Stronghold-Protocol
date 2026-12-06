@@ -24,7 +24,8 @@
 import assert from 'node:assert/strict';
 import { Match } from '../../server/match/Match.js';
 import { VirtualScheduler } from '../../server/match/scheduler.js';
-import { getData } from '../../server/data.js';
+import { getVersionData } from '../../server/data.js';
+import { REFERENCE_VERSION } from '../../shared/versions.js';
 import { FIELD, canPlace, placeClass, positionClass, tileKey } from '../../server/match/board.js';
 import { FakeBattle } from './fakeBattle.js';
 import { GEO, MAX_SEATS } from '../../shared/constants.js';
@@ -35,7 +36,11 @@ import { attachSimClients } from './simClient.js';
 import { morphSlotPolicy, ruleOption } from '../../shared/plugins/rules.js';
 import { PLAYER_CAPACITIES } from '../../shared/playerCapacity.js';
 
-export const DATA = getData({ log: { warn() {}, error() {}, info() {} } });
+// The 参考赛季 (shared/versions.js REFERENCE_VERSION): the whole content corpus (test/content/, docs/research/, the
+// behaviour maps, the i18n base package) is written against it, so the harness binds its data to the reference season
+// by name instead of implicitly through the data/ root. A new season's corpus goes in its own test/content/<season>/
+// directory rather than rewriting this one.
+export const DATA = getVersionData(REFERENCE_VERSION, { log: { warn() {}, error() {}, info() {} } });
 
 export function makeMatch(o = {}) {
   const mode = o.mode ?? 'coop';

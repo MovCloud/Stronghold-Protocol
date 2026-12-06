@@ -1,0 +1,27 @@
+{
+ "type": "tokens",
+ "key": "全自动造型仪",
+ "canonicalId": "full_auto_modeler",
+ "displayName": "全自动造型仪",
+ "enName": "Full Auto Modeler",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "full_auto_modeler",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "token_10018_robrta_mach",
+     "version": "act3autochess-v3_1",
+     "home": "tokens",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

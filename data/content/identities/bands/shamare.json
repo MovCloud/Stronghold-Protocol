@@ -7,7 +7,8 @@
  "pendingName": false,
  "versions": [
   "act2autochess-v2_1",
-  "act2autochess"
+  "act2autochess",
+  "act3autochess-v3_1"
  ],
  "implementations": [
   {
@@ -26,6 +27,20 @@
      "kind": "tier",
      "officialId": "band_vodfox",
      "version": "act2autochess",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  },
+  {
+   "suffix": "_v2",
+   "canonicalId": "shamare_v2",
+   "mechanismHash": "0a324ab758e7e8b159246ea4e8df9bbb8ebf341ee28617a3b0d5ed2062697215",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_substitute",
+     "version": "act3autochess-v3_1",
      "home": "bands",
      "base": null
     }

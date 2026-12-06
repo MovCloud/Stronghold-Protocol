@@ -1,0 +1,17 @@
+{
+ "type": "bands",
+ "key": "Mechanist",
+ "canonicalId": "mechanist",
+ "displayName": "Mechanist",
+ "enName": "Mechanist",
+ "nameSource": "display",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "band_equipment",
+   "home": "bands",
+   "name": "Mechanist"
+  }
+ }
+}

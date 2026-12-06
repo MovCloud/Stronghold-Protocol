@@ -146,11 +146,12 @@ const ally = (props) => AllianceSelect({
   onJoin: () => {}, onSpectate: () => {}, recent: [], marks: [], focusKey: true, ...props,
 });
 
-test('选择同盟方式: the 观战 hint names the server\'s spectator seats (welcome.maxSpectators, GitHub #76), else 2', () => {
+test('选择同盟方式: the 观战 hint names the server\'s spectator seats (welcome.maxSpectators, GitHub #76); this fork\'s default is unlimited', () => {
   const tip = (props) => byClass(ally(props), 'join-spectate')[0].props.title;
-  assert.ok(tip({}).includes('最多 2 名'), tip({}));
+  // this fork keeps MAX_SPECTATORS = 0: a room without a configured cap takes any number of spectators
+  assert.ok(tip({}).includes('观战人数不限'), tip({}));
   assert.ok(tip({ maxSpectators: 6 }).includes('最多 6 名'), tip({ maxSpectators: 6 }));
-  assert.ok(tip({ maxSpectators: 0 }).includes('最多 2 名'), 'an unusable number keeps the default');
+  assert.ok(tip({ maxSpectators: 0 }).includes('观战人数不限'), 'an unusable number keeps the default (unlimited)');
 });
 
 test('选择同盟方式: 创建同盟 creates the room at once at the remembered difficulty (changed in the room); the test-room box in test mode', () => {

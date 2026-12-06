@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "萨尔贡-第二方向",
+ "canonicalId": "sargon_second_direction",
+ "displayName": "萨尔贡-第二方向",
+ "enName": "Sargon - Second Direction",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "sargon_second_direction",
+   "mechanismHash": "adaebc48468e563b96637ffa10fa5dadb42bf31ad2ef9012614370bf0ac5bb25",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_sargon_2",
+     "version": "act3autochess-v3_1",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bonds",
+  "key": "萨尔贡",
+  "canonicalId": "sargon"
+ }
+}

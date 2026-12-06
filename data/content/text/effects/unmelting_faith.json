@@ -1,0 +1,17 @@
+{
+ "type": "effects",
+ "key": "不融信念",
+ "canonicalId": "unmelting_faith",
+ "displayName": "不融信念",
+ "enName": "Unmelting Faith",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "aceffect_band_104",
+   "home": "effects",
+   "name": "不融信念"
+  }
+ }
+}

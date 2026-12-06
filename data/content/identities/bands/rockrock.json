@@ -1,0 +1,27 @@
+{
+ "type": "bands",
+ "key": "洛洛",
+ "canonicalId": "rockrock",
+ "displayName": "洛洛",
+ "enName": "Rockrock",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "rockrock",
+   "mechanismHash": "0e91c69d48abf6085afbebcf639d3ce9d37758b61f9472f77bee5bb5a3932b8c",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_victoria",
+     "version": "act3autochess-v3_1",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

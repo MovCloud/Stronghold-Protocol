@@ -1,0 +1,27 @@
+{
+ "type": "bands",
+ "key": "风丸",
+ "canonicalId": "kazemaru",
+ "displayName": "风丸",
+ "enName": "Kazemaru",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "kazemaru",
+   "mechanismHash": "187ccfbe9d0b792e9cb430b43b2b1ca9653fc3c16412930ba9808b718425fbed",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_transfer",
+     "version": "act3autochess-v3_1",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

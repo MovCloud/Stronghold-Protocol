@@ -53,19 +53,19 @@ test('人工层是 append-only：anchors 已经冻结的 canonicalId 不会被�
 });
 
 test('锚定覆盖面板能选的每一个来源，包括记录在 data/ 根而不是 data/versions/ 的默认版本', () => {
-  assert.deepEqual(ANCHOR, ['act1autochess-v1_1', 'act1autochess', 'act2autochess-v2_1', 'act2autochess']);
+  assert.deepEqual(ANCHOR, ['act1autochess-v1_1', 'act1autochess', 'act2autochess-v2_1', 'act2autochess', 'act3autochess-v3_1']);
   assert.deepEqual(reg.meta.anchor, ANCHOR);
   assert.deepEqual(reg.meta.types, TYPES);
   assert.ok(ANCHOR.includes(DEFAULT_VERSION), 'the default version has no data/versions/ directory');
 });
 
 test('§8 acceptance counts over the whole registry', () => {
-  assert.equal(reg.meta.count, 605);
-  assert.deepEqual(reg.meta.byType, { bands: 41, bonds: 23, chess: 152, effects: 270, items: 62, tokens: 57 });
-  assert.deepEqual(reg.meta.multiImplementation, { bands: 6, bonds: 3, chess: 0, effects: 31, items: 10, tokens: 0 });
-  assert.deepEqual(reg.meta.slugCollisions, { bands: 0, bonds: 0, chess: 0, effects: 2, items: 1, tokens: 0 });
-  assert.deepEqual(reg.meta.sharedImplementation, { bands: 2, bonds: 0, chess: 0, effects: 18, items: 3, tokens: 0 });
-  assert.deepEqual(reg.meta.homeConflicts, { bands: 0, bonds: 0, chess: 0, effects: 0, items: 0, tokens: 9 });
+  assert.equal(reg.meta.count, 863);
+  assert.deepEqual(reg.meta.byType, { bands: 71, bonds: 27, chess: 219, effects: 393, items: 94, tokens: 59 });
+  assert.deepEqual(reg.meta.multiImplementation, { bands: 18, bonds: 9, chess: 0, effects: 63, items: 19, tokens: 0 });
+  assert.deepEqual(reg.meta.slugCollisions, { bands: 0, bonds: 0, chess: 0, effects: 10, items: 1, tokens: 0 });
+  assert.deepEqual(reg.meta.sharedImplementation, { bands: 5, bonds: 0, chess: 0, effects: 25, items: 5, tokens: 0 });
+  assert.deepEqual(reg.meta.homeConflicts, { bands: 0, bonds: 0, chess: 0, effects: 0, items: 0, tokens: 23 });
   assert.deepEqual(reg.meta.variantKinds, ['tier', 'golden', 'bounty', 'fusion']);
 });
 
@@ -90,9 +90,13 @@ test('§8.1: only a different implementation sharing an English name is a collis
   assert.equal(reg.byKey['items:博士投影'].canonicalId, 'doctor_hologram_v2');
   assert.equal(reg.byKey['effects:博士投影'].canonicalId, 'doctor_hologram_v2');
   assert.equal(reg.byKey['effects:“神秘顾客”'].canonicalId, 'mystery_customer_v2');
-  const suffixed = TYPES.flatMap((t) => Object.values(reg.byKey).filter((row) => row.type === t))
-    .filter((row) => row.canonicalId && row.canonicalId.endsWith('_v2'));
+  const suffixed = Object.values(reg.byKey).filter((row) => row.canonicalId && /_v\d+$/.test(row.canonicalId));
   assert.equal(suffixed.length, reg.meta.slugCollisions.items + reg.meta.slugCollisions.effects);
+  // 人工层冻结的、与 slug 不同的 canonicalId 不算冲突（升华 sublimation、补给 resupply、命结之秘 knot_s_secret）：
+  // 它不是被别的身份挤下去的，所以也没有后缀可言。
+  for (const addr of ['effects:升华', 'effects:补给', 'effects:命结之秘']) {
+    assert.equal(reg.byKey[addr].implementations[0].suffix, '', addr);
+  }
 });
 
 test('a revision inside a version family changes text only, so it stays one implementation (§3.6, §4.5)', () => {
@@ -110,16 +114,20 @@ test('a revision inside a version family changes text only, so it stays one impl
 
 test('golden variants always point back to the base record of the same identity (§4.4)', () => {
   const variants = Object.values(reg.byKey).flatMap((row) => row.implementations.flatMap((impl) => impl.variants));
-  assert.equal(variants.length, 2982);
-  assert.equal(variants.filter((v) => v.kind === 'golden').length, 635);
-  assert.ok(variants.filter((v) => v.kind === 'golden').every((v) => v.base));
+  assert.equal(variants.length, 3994);
+  assert.equal(variants.filter((v) => v.kind === 'golden').length, 829);
+  // 自引用：baseId 指向记录自身的 golden 变体不是一条边（规程·序列Ⅰ 的 5 条 items 就是这样，数据原样保留）。
+  assert.equal(variants.filter((v) => v.kind === 'golden' && v.base).length, 824);
+  assert.equal(variants.filter((v) => v.kind === 'golden' && !v.base).length, reg.relationStats.selfBase);
 });
 
 test('§7 P5（关系显化）：合成关系是边，不是变体字段，当前全部落在同一个身份内', () => {
   // variants[] 是同一身份下的记录，每条只有一个 base，装不下跨身份的合成关系，所以边单独成表（data/content/relations.json）。
   const golden = Object.values(reg.byKey).flatMap((row) => row.implementations.flatMap((impl) => impl.variants))
     .filter((v) => v.kind === 'golden');
-  assert.equal(reg.relations.length, golden.length, '每一条 golden 变体都有一条边，没有丢');
+  assert.equal(reg.relations.length, golden.length - reg.relationStats.selfBase,
+    '每一条 golden 变体都有一条边，自引用（baseId 指向自身）除外');
+  assert.equal(reg.relationStats.selfBase, 5, '5 条 golden 变体的 baseId 指向自身，只计数不生成边');
   assert.ok(reg.relations.every((e) => reg.byRecord[e.from] && reg.byRecord[e.to]), '每条边都解析到身份');
   assert.ok(reg.relations.every((e) => reg.byRecord[e.from] === reg.byRecord[e.to]),
     '§4.4：精锐与基础记录同名，所以边在同一个身份内 —— 还没有跨身份的合成关系');
@@ -133,7 +141,7 @@ test('tokens have two sources, and a name that appears in both is a home conflic
   const home = Object.values(reg.byKey).filter((row) => row.type === 'tokens')
     .filter((row) => new Set(row.implementations.flatMap((impl) => impl.variants.map((v) => v.home))).size > 1)
     .map((row) => row.key).sort();
-  assert.equal(home.length, 9);
+  assert.equal(home.length, 23);
   assert.ok(home.includes('狼群') && home.includes('夜灯'));
   for (const type of TYPES) {
     if (type === 'tokens') continue;
@@ -146,9 +154,9 @@ test('tokens have two sources, and a name that appears in both is a home conflic
 test('the text layer is separate from the identity layer: names come from the dictionary, not from the row (§6)', () => {
   assert.equal(text.meta.count, reg.meta.count);
   const sum = (counts) => Object.values(counts ?? {}).reduce((n, x) => n + x, 0);
-  assert.equal(sum(text.meta.pendingName), 33);
+  assert.equal(sum(text.meta.pendingName), 23);
   assert.equal(sum(text.meta.nameDrift), 0);
-  assert.equal(pendingNames().length, 33);
+  assert.equal(pendingNames().length, 23);
   assert.ok(pendingNames().every((row) => row.type === 'tokens'));
   assert.equal(driftReport().length, 0);
   // 上游改名只影响索引指向的那条记录：文本按 canonicalId 存，锚定名不动。
@@ -221,19 +229,19 @@ test('P4: an effect is read through the row that references it, so it carries a 
   assert.deepEqual(multi.parents, ['duck_lord', 'mystery_customer']);
   assert.equal(identityByCanonicalId('w_bounty', 'effects', reg).parent, null, 'an effect nothing references has no parent');
   const rows = Object.values(byKey).filter((r) => r.type === 'effects');
-  assert.equal(rows.filter((r) => r.parent).length, 125);
+  assert.equal(rows.filter((r) => r.parent).length, 198);
   assert.equal(rows.filter((r) => r.parents?.length > 1).length, 2);
-  assert.equal(rows.filter((r) => !r.parent).length, 145);
+  assert.equal(rows.filter((r) => !r.parent).length, 195);
 });
 
 test('the panel view filters by type and pages with a limit', () => {
   // conflictOnly is the panel's 仅显示多实现: the rows the mapping table has to decide about (§4.1).
-  assert.equal(identityView(contentFilter({ type: 'items' }), { log: quiet }).total, 10);
+  assert.equal(identityView(contentFilter({ type: 'items' }), { log: quiet }).total, 19);
   const all = identityView(contentFilter({ conflictOnly: '0' }), { log: quiet });
-  assert.equal(all.total, 605);
+  assert.equal(all.total, 863);
   assert.equal(all.shown, IDENTITY_ROW_LIMIT);
   const items = identityView(contentFilter({ type: 'items', conflictOnly: '0' }), { log: quiet });
-  assert.equal(items.total, 62);
+  assert.equal(items.total, 94);
   assert.ok(items.rows.every((row) => row.type === 'items'));
   // The view speaks the registry id, not the directory slug the artifact stores.
   assert.ok(items.rows.every((row) => row.versions.every((v) => versionById(v)?.id === v)));

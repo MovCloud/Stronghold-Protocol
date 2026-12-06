@@ -1,0 +1,34 @@
+{
+ "type": "chess",
+ "key": "char_4098_vvana",
+ "canonicalId": "viviana",
+ "displayName": "薇薇安娜",
+ "enName": "Viviana",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "viviana",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_char_5_11_a",
+     "version": "act3autochess-v3_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_5_11_b",
+     "version": "act3autochess-v3_1",
+     "home": "chess",
+     "base": "chess_char_5_11_a"
+    }
+   ]
+  }
+ ]
+}

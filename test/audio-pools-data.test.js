@@ -59,9 +59,9 @@ test('every generated attack/hit reference resolves to a valid pool and its sele
   // The four-version art union adds nine references to installed sounds and 46 official pool records; the online
   // regeneration of 2026-11-03 (DESIGN §37.93) adds the attack / hit files of 16 第一期 operators and 2 enemies (+37).
   // 规程's local AudioClips and pinned new bank names extend the five-version union.
-  // 0.4.1 merge: the regenerated manifest (2026-12-02, refreshed official audio index) adds mode-bank slots on 13
-  // operators, and this fork's 丰川祥子 (char_4182_oblvns) contributes her three attack/hit references.
-  assert.equal(refs, 1293);
+  // 0.4.1 merge: this fork's 丰川祥子 (char_4182_oblvns) contributes her three attack/hit references; the 13 operators
+  // whose mode slots a regeneration without the local fx index duplicated are back on their mode list (feedback6).
+  assert.equal(refs, 1278);
   assert.equal(Object.keys(pools).length, 1269);
   const p = pools[units.char_4064_mlynar.attackPools[2]];
   assert.equal(p.sounds['player/p_imp/p_imp_loyalsword_h.mp3'].delay, 0.1);

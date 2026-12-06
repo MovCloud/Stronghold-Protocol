@@ -1,0 +1,34 @@
+{
+ "type": "chess",
+ "key": "char_180_amgoat",
+ "canonicalId": "eyjafjalla",
+ "displayName": "艾雅法拉",
+ "enName": "Eyjafjalla",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "eyjafjalla",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_char_4_02_a",
+     "version": "act3autochess-v3_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_4_02_b",
+     "version": "act3autochess-v3_1",
+     "home": "chess",
+     "base": "chess_char_4_02_a"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "type": "bands",
+ "key": "车尔尼",
+ "canonicalId": "czerny",
+ "displayName": "车尔尼",
+ "enName": "Czerny",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "czerny",
+   "mechanismHash": "8dcb14993e7029f3e206e205cdd138e171b81fe304e236cfb6b2cab27438cfb5",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_lethania",
+     "version": "act3autochess-v3_1",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

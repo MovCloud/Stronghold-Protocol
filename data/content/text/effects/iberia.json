@@ -1,0 +1,17 @@
+{
+ "type": "effects",
+ "key": "伊比利亚",
+ "canonicalId": "iberia",
+ "displayName": "伊比利亚",
+ "enName": "Iberia",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "bondeffect_iberia",
+   "home": "effects",
+   "name": "伊比利亚"
+  }
+ }
+}

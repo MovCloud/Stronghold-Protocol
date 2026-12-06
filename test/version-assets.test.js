@@ -6,7 +6,7 @@ import path from 'node:path';
 import { assetCoverage } from '../tools/assets/coverage.mjs';
 import { addManifestEntries, presentationUnion, versionAssetData, versionAssetJobs, versionAudioData } from '../tools/assets/versions.mjs';
 import { localFxIndexPath } from '../tools/assets/cache.mjs';
-import { VERSIONS } from '../shared/versions.js';
+import { VERSIONS, officialVersions } from '../shared/versions.js';
 import { loadProfile, pinnedShaOf } from '../tools/versions/profiles.mjs';
 import { sourceOfProfile } from '../tools/versions/sources.mjs';
 import { fxFixture } from './helpers/fxFixtures.js';
@@ -18,7 +18,7 @@ const PY = ['python3', 'python'].find((bin) => spawnSync(bin, ['--version']).sta
 
 test('every official version declares comparable pictures, models, clips, icons and scenes without installed art', () => {
   const result = assetCoverage({ root, local: { groups: {} } });
-  assert.equal(result.versions.length, VERSIONS.length);
+  assert.equal(result.versions.length, officialVersions(VERSIONS).length, 'wild is synthetic: no build profile, no coverage row');
   assert.deepEqual(result.missing.filter((r) => r.version !== 'act3autochess@V3_1'), []);
   // The updated client has an effect-only cocoon without an icon and dynamic boards without baked scene art.
   assert.deepEqual(result.missing.filter((r) => r.version === 'act3autochess@V3_1').map((r) => [r.id, r.missing]), [
@@ -44,7 +44,7 @@ test('coverage fails for missing earlier-version pictures, model, skill icon, en
 
 test('presentation union retains the operators behind reused chess ids and their skills', () => {
   const sets = versionAssetData(root), all = presentationUnion(sets);
-  assert.equal(Object.keys(all.operators).length, 269);
+  assert.equal(Object.keys(all.operators).length, 270, '269 official + 丰川祥子 (the fork\'s own-dub collab operator)');
   assert.ok(all.operators.char_198_blackd.skills.some((s) => s.skillId === 'skchr_blackd_2'));
   assert.ok(all.enemies.enemy_1254_lypa);
   assert.ok(all.bands.band_zumama);

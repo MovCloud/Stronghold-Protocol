@@ -1,0 +1,27 @@
+{
+ "type": "items",
+ "key": "不退者卫护系统",
+ "canonicalId": "retreatless_guard_system",
+ "displayName": "不退者卫护系统",
+ "enName": "Retreatless Guard System",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "retreatless_guard_system",
+   "mechanismHash": "203bd7ffc5266c8a946a276b3c06e6a6b9d656c794622720e1b6d7f3986bb160",
+   "variants": [
+    {
+     "kind": "golden",
+     "officialId": "chess_item_6_06_e_a",
+     "version": "act3autochess-v3_1",
+     "home": "items",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

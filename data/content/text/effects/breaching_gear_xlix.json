@@ -1,0 +1,17 @@
+{
+ "type": "effects",
+ "key": "攻坚装备XLIX",
+ "canonicalId": "breaching_gear_xlix",
+ "displayName": "攻坚装备XLIX",
+ "enName": "Breaching Gear XLIX",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "aceffect_enemy_28",
+   "home": "effects",
+   "name": "攻坚装备XLIX"
+  }
+ }
+}

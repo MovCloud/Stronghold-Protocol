@@ -1,0 +1,17 @@
+{
+ "type": "effects",
+ "key": "补给线VI",
+ "canonicalId": "supply_route_vi",
+ "displayName": "补给线VI",
+ "enName": "Supply Route VI",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "aceffect_enemy_2_3",
+   "home": "effects",
+   "name": "补给线VI"
+  }
+ }
+}

@@ -1,0 +1,95 @@
+[
+ {
+  "type": "bands",
+  "key": "Mechanist",
+  "canonicalId": null,
+  "displayName": "Mechanist",
+  "enName": "Mechanist",
+  "nameSource": "display",
+  "pendingName": false,
+  "drift": null,
+  "versions": {
+   "act3autochess-v3_1": {
+    "officialId": "band_equipment",
+    "home": "bands",
+    "name": "Mechanist"
+   }
+  }
+ },
+ {
+  "type": "bands",
+  "key": "Misery",
+  "canonicalId": null,
+  "displayName": "Misery",
+  "enName": "Misery",
+  "nameSource": "display",
+  "pendingName": false,
+  "drift": null,
+  "versions": {
+   "act3autochess-v3_1": {
+    "officialId": "band_breakaway",
+    "home": "bands",
+    "name": "Misery"
+   }
+  }
+ },
+ {
+  "type": "bands",
+  "key": "Pith",
+  "canonicalId": null,
+  "displayName": "Pith",
+  "enName": "Pith",
+  "nameSource": "display",
+  "pendingName": false,
+  "drift": null,
+  "versions": {
+   "act1autochess": {
+    "officialId": "band_pith",
+    "home": "bands",
+    "name": "Pith"
+   },
+   "act2autochess-v2_1": {
+    "officialId": "band_pith",
+    "home": "bands",
+    "name": "Pith"
+   },
+   "act2autochess": {
+    "officialId": "band_pith",
+    "home": "bands",
+    "name": "Pith"
+   },
+   "act3autochess-v3_1": {
+    "officialId": "band_pith",
+    "home": "bands",
+    "name": "Pith"
+   }
+  }
+ },
+ {
+  "type": "bands",
+  "key": "Touch",
+  "canonicalId": null,
+  "displayName": "Touch",
+  "enName": "Touch",
+  "nameSource": "display",
+  "pendingName": false,
+  "drift": null,
+  "versions": {
+   "act2autochess-v2_1": {
+    "officialId": "band_amedic",
+    "home": "bands",
+    "name": "Touch"
+   },
+   "act2autochess": {
+    "officialId": "band_amedic",
+    "home": "bands",
+    "name": "Touch"
+   },
+   "act3autochess-v3_1": {
+    "officialId": "band_amedic",
+    "home": "bands",
+    "name": "Touch"
+   }
+  }
+ }
+]

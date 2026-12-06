@@ -16,7 +16,7 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { ANCHOR, CONTENT_DIR, TYPES, readJson, readLayer } from './build-identity.mjs';
+import { ANCHOR, CONTENT_DIR, TYPES, isLatin, readJson, readLayer } from './build-identity.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
 const USAGE = 'Usage: node tools/content/build-text.mjs [--check]';
@@ -62,8 +62,11 @@ export function buildText({ reg, names, dictionary = {}, operators = {}, overrid
       const latest = Object.keys(versions).sort((a, b) => orderIndex(b) - orderIndex(a))[0];
       const current = versions[latest]?.name ?? '';
       const decided = dictionary[`${type}:${key}`] ?? overrides.pendingName?.[`${type}:${key}`] ?? null;
-      const enName = decided ?? (type === 'chess' ? (operators[key]?.en ?? names[id.displayName] ?? null) : (names[id.displayName] ?? null));
-      const nameSource = decided ? 'dictionary' : (type === 'chess' && operators[key]?.en) ? 'operators' : (names[id.displayName] ? 'i18n' : 'pending');
+      // 拉丁显示名不需要字典条目（test/i18n-data.test.js「a Latin name needs no entry」）：显示名本身就是英文名。
+      const latin = isLatin(id.displayName);
+      const enName = decided ?? (type === 'chess' ? (operators[key]?.en ?? names[id.displayName] ?? null) : (names[id.displayName] ?? null)) ?? (latin ? id.displayName : null);
+      const nameSource = decided ? 'dictionary' : (type === 'chess' && operators[key]?.en) ? 'operators'
+        : (names[id.displayName] ? 'i18n' : latin ? 'display' : 'pending');
       if (!enName) stats.pending[type] += 1;
       // §3.4：锚定名不重算。上游改名只报告 drift，不移动 canonicalId，也不改文本层的 displayName。
       const drift = id.displayName !== current ? { anchored: id.displayName, current } : null;
@@ -92,6 +95,7 @@ export function buildText({ reg, names, dictionary = {}, operators = {}, overrid
       policy: {
         anchor: 'displayName 冻结在 data/content/anchors.json，上游改名只作为 drift 记录（§3.4）',
         copy: '文本层不复制上游文本：只存锚定名 + 各版本当前名的引用',
+        name: '显示名本身已是英文（无汉字）的身份直接用它自己（source=display），字典里不需要条目',
       },
     },
     text,

@@ -1,0 +1,17 @@
+{
+ "type": "effects",
+ "key": "全力熔铸",
+ "canonicalId": "full_force_forging",
+ "displayName": "全力熔铸",
+ "enName": "Full-Force Forging",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "aceffect_band_77",
+   "home": "effects",
+   "name": "全力熔铸"
+  }
+ }
+}

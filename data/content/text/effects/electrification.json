@@ -1,0 +1,17 @@
+{
+ "type": "effects",
+ "key": "电气化！",
+ "canonicalId": "electrification",
+ "displayName": "电气化！",
+ "enName": "Electrification!",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "aceffect_band_86",
+   "home": "effects",
+   "name": "电气化！"
+  }
+ }
+}

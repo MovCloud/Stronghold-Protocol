@@ -9,7 +9,8 @@
   "act1autochess-v1_1",
   "act1autochess",
   "act2autochess-v2_1",
-  "act2autochess"
+  "act2autochess",
+  "act3autochess-v3_1"
  ],
  "implementations": [
   {
@@ -43,6 +44,13 @@
      "officialId": "token_10056_angel2_target",
      "version": "act2autochess",
      "home": "tokens",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "token_10056_angel2_target",
+     "version": "act3autochess-v3_1",
+     "home": "backups.tokens",
      "base": null
     }
    ]

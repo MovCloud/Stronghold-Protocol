@@ -422,3 +422,36 @@
 - 标题导入按完整 SHA-256 检查预缓存：已有相同内容时不重复写入，记入 `/sp-imported-borrowed.json` 并在结果里显示「复用」；预缓存清理时删除该借用索引。预缓存扫描把标题导入索引中的 URL/别名计为已缓存，在线补齐不会重复下载。
 - 原因：v0.3.1 合并后线上出现两个 worker 互相替换、预缓存动作 10 秒超时、全量导入收尾 `Operation too large`；用户要求修好并选择两套入口相互识别兼容。
 - 依据：用户 2026-10-18 报告与选择。本条补充 D016、D025、D038；不改变目录 schema、素材内容与准入规则。
+
+## D040
+
+**生效：参考赛季与大厅默认版本是两个概念，必须分开；默认版本推进为规程只推进大厅默认，不移动参考赛季。**
+
+- `REFERENCE_VERSION`（当前 `act2autochess`）是交叉校验层所依据的赛季：`docs/research/` 根、按默认记录 id 键的行为映射表、i18n 基础包键空间、内容身份锚点与整个测试语料都按它写。`LOBBY_DEFAULT_VERSION`（当前 `act3autochess@V3_1`）是玩家首先看到的版本。两者当前只是巧合相等。
+- 换参考赛季等于按新赛季的 research 重新推导，会一次性波及校验层与语料；换大厅默认绝不能移动参考赛季。运行时代码本身是赛季无关的：数据带 `config.version` 时走 effectId（跨赛季含义稳定），`DEFAULT_ITEM_KEYS` 只在数据没有 `config.version` 时使用。
+- 数据与 research 冲突时以 fork 的 research 为准重建版本数据。0.4.1 合并后 `docs/research/02-bonds.json` 取 fork 版，而 committed `data/versions/act3autochess-v3_1/` 是上游按它自己的 research 构建的，`egirShip`（5 人档复活顺序、5000 流失是否受 DEF）与 `miraShip`（华法琳 3/27 补丁方向）实质不一致，已按 fork research 重建 act3。
+- 依据：用户 2026-12-02 决策（参考赛季保持 act2、大厅默认用 act3；act3 以 fork research 为准重建）。
+
+## D041
+
+**生效：测试语料按赛季分目录，现有 `test/content/` 就是参考赛季的语料；新赛季写自己的目录，不重写参考赛季的语料。**
+
+- 本轮只立约定，不做物理移动：`test/content/` 的 190 个文件全部按参考赛季写死 id，物理移动会连带改 `tools/ci-shards.mjs` 分片表和 `ci.yml` 矩阵（`test/ci-shards.test.js` 断言分片是矩阵的精确划分）。
+- `test/match/harness.js` 的数据显式绑定 `REFERENCE_VERSION`，不再隐式依赖 `data/` 根；新赛季的语料写到 `test/content/<season>/`。
+- 依据：用户 2026-12-02 选择「先立约定，不物理移动」。
+
+## D042
+
+**生效：狂野模式的入口在娱乐模式卡片，不在版本切换；S.W.E.E.P. 的第四页签按版本条件显示，wild 的装备页只能由 fork 自己维护。**
+
+- wild 是 fork 维护的全收录业务模式（收录全部官方版本的干员、策略、盟约与装备，规则跟随最新一期），入口是娱乐模式卡片，状态由内容面板的启用（`runtime/versions.json`）决定；版本选择器与大厅默认版本列表排除 synthetic 版本。
+- S.W.E.E.P. 第四页签：上游的规程装备报告只在真正的规程版本显示；wild 虽然注册表 family 是规程，但它是跨赛季合集，上游的装备报告覆盖不了它，所以 wild 与盟约版本显示 fork 自己的装备一览（`codexItems`）。
+- 依据：用户 2026-12-02 决策。
+
+## D043
+
+**生效：i18n 上游优先、去重；版本包按版本生成，离线只能复用基础包时明确标注为复用。**
+
+- `tools/build-wild-i18n.mjs` 把基础包与各官方版本包合并成 wild 包，同一中文叶子取上游文本、重复项去重，支持 `--check`。
+- `tools/build-version-i18n.mjs` 新增 `--reuse-only`：没有 Terra 缓存时只用基础包（参考赛季）的 zh→目标语言映射生成版本包，meta 记 `reuseOnly` 且不声明社区翻译。当前 act1、act1@V1_1、act2@V2_1 的包由此生成（en 30%、ja 33%、ko 31%、zh-TW 28%），覆盖率低于带 Terra 的 act3 包；联网后可用 `--refresh` 补齐。
+- 依据：用户 2026-12-02 选择「只用离线 reuseMap」。

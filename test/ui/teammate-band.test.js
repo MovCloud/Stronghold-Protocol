@@ -23,10 +23,12 @@ describe('flyOpRec — the record the 盟约 flyout draws an on-field operator w
     assert.equal(flyOpRec({ id: 'chess_char_1_01_a' }, isChess), null);
   });
   test('a char id: a record carrying that char id as its art key, plus the elite bit', () => {
+    // `name` is upstream's addition (the record always carries a display name, falling back to the char id); this fork's
+    // assertion predates it — see test/ui/team-flyout.test.js, which requires the same fallback.
     assert.deepEqual(flyOpRec({ id: 'char_498_inside', golden: 1 }, isChess),
-      { charId: 'char_498_inside', assets: { avatar: 'char_498_inside' }, isGolden: true });
+      { charId: 'char_498_inside', name: 'char_498_inside', assets: { avatar: 'char_498_inside' }, isGolden: true });
     assert.deepEqual(flyOpRec({ id: 'char_498_inside' }, isChess),
-      { charId: 'char_498_inside', assets: { avatar: 'char_498_inside' }, isGolden: false });
+      { charId: 'char_498_inside', name: 'char_498_inside', assets: { avatar: 'char_498_inside' }, isGolden: false });
   });
 });
 
@@ -56,7 +58,7 @@ describe('the drawer shows the watched player\'s 策略 while scouting', () => {
     const drawer = read('public/js/ui/enemyDrawer.js');
     assert.match(drawer, /const band = \(bandId \|\| priv\?\.bandId\) \? data\.lookup\('bands', bandId \|\| priv\.bandId\) : null/);
     // The string is i18n-wrapped: the label goes through t() with the owner as an argument.
-    assert.match(drawer, /bandOwner \? t\('\{0\} 的策略', \{ 0: \(bandOwner\) \?\? '' \}\) : t\('我的策略'\)/);
+    assert.match(drawer, /bandOwner \? t\('\{bandOwner\} 的策略', \{ bandOwner \}\) : t\('我的策略'\)/);
     const panel = read('public/js/ui/detailPanel.js');
     assert.doesNotMatch(panel, /key="band"/, 'no 策略 section on the detail card');
     assert.doesNotMatch(panel, /'band'/, "CHESS_SECTIONS has no 'band' block");

@@ -1,0 +1,39 @@
+{
+ "type": "effects",
+ "key": "乌萨斯呼吸器",
+ "canonicalId": "ursus_respirator",
+ "displayName": "乌萨斯呼吸器",
+ "enName": "Ursus Respirator",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "ursus_respirator",
+   "mechanismHash": "d7bf35e119614225ea513208bf4cd331ebd9e66dfb5cadc1baec973065f2e975",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "eff_acarm138",
+     "version": "act3autochess-v3_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acgarm138",
+     "version": "act3autochess-v3_1",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "items",
+  "key": "乌萨斯呼吸器",
+  "canonicalId": "ursus_respirator"
+ }
+}

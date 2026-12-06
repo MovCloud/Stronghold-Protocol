@@ -1,0 +1,34 @@
+{
+ "type": "chess",
+ "key": "char_333_sidero",
+ "canonicalId": "sideroca",
+ "displayName": "铸铁",
+ "enName": "Sideroca",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "sideroca",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_char_2_22_a",
+     "version": "act3autochess-v3_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_2_22_b",
+     "version": "act3autochess-v3_1",
+     "home": "chess",
+     "base": "chess_char_2_22_a"
+    }
+   ]
+  }
+ ]
+}

@@ -335,7 +335,8 @@ test('notice catalogue hint reaches health and welcome, and is omitted when abse
     const plugins = { hasNotices: () => present, unofficial: () => 0 };
     const lobby = { plugins, stats: () => ({}) };
     const health = healthReport({ startedAt: Date.now(), network: { connectionCount: 0 }, registry: { size: 0 }, lobby, content: { cs } });
-    const welcome = Lobby.prototype.welcomeInfo.call({ vanilla: { cs }, plugins });
+    // this fork's welcome also carries the 娱乐模式 switches (welcome.arcade)
+    const welcome = Lobby.prototype.welcomeInfo.call({ vanilla: { cs }, plugins, arcadeInfo: () => ({}) });
     assert.deepEqual(health.content, { vanilla: cs, sets: 0, ...(present ? { notices: true } : {}) });
     assert.deepEqual(welcome.content, { vanilla: cs, ...(present ? { notices: true } : {}) });
   }

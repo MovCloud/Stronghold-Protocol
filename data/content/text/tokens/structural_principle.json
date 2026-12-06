@@ -1,0 +1,22 @@
+{
+ "type": "tokens",
+ "key": "结构性原理",
+ "canonicalId": "structural_principle",
+ "displayName": "结构性原理",
+ "enName": "Structural Principle",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act2autochess": {
+   "officialId": "token_10069_mcnist_mcgraf",
+   "home": "backups.tokens",
+   "name": "结构性原理"
+  },
+  "act3autochess-v3_1": {
+   "officialId": "token_10069_mcnist_mcgraf",
+   "home": "tokens",
+   "name": "结构性原理"
+  }
+ }
+}

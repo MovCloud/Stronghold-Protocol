@@ -1,0 +1,37 @@
+{
+ "type": "tokens",
+ "key": "迷狂牢笼",
+ "canonicalId": "cage_of_chaos",
+ "displayName": "迷狂牢笼",
+ "enName": "Cage of Chaos",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "token_10055_phatm2_mndclv",
+   "home": "backups.tokens",
+   "name": "迷狂牢笼"
+  },
+  "act1autochess": {
+   "officialId": "token_10055_phatm2_mndclv",
+   "home": "backups.tokens",
+   "name": "迷狂牢笼"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "token_10055_phatm2_mndclv",
+   "home": "backups.tokens",
+   "name": "迷狂牢笼"
+  },
+  "act2autochess": {
+   "officialId": "token_10055_phatm2_mndclv",
+   "home": "backups.tokens",
+   "name": "迷狂牢笼"
+  },
+  "act3autochess-v3_1": {
+   "officialId": "token_10055_phatm2_mndclv",
+   "home": "tokens",
+   "name": "迷狂牢笼"
+  }
+ }
+}

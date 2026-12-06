@@ -115,9 +115,10 @@ test('a guest cannot switch when the host is the only other human and is disconn
 });
 
 test('full spectator seats refuse a role change without freeing the player seat', (t) => {
-  const { lobby, room, host, join, player } = setup(t);
+  // an explicit cap: this fork's default is unlimited (MAX_SPECTATORS = 0), so a "full" strip needs a configured one
+  const { lobby, room, host, join, player } = setup(t, 'coop', { maxSpectators: 2 });
   const guest = join('Guest');
-  for (let i = 0; i < MAX_SPECTATORS; i++) ok(lobby.spectate(player(`Watcher${i}`), { code: room.code }));
+  for (let i = 0; i < 2; i++) ok(lobby.spectate(player(`Watcher${i}`), { code: room.code }));
   const seat = room.seatOf(guest.playerId);
   const refused = lobby.spectate(guest, { code: room.code });
   assert.equal(refused.error, ERR.ROOM_FULL);
@@ -127,7 +128,7 @@ test('full spectator seats refuse a role change without freeing the player seat'
   assert.equal(outside.error, ERR.ROOM_FULL);
   assert.equal(outside.detail, 'no free spectator seat');
   assert.equal(room.seatOf(guest.playerId), seat);
-  assert.equal(room.spectators.length, MAX_SPECTATORS);
+  assert.equal(room.spectators.length, 2);
   assert.equal(room.hostId, host.playerId);
 });
 
@@ -159,7 +160,9 @@ test('the spectate button and the error text use the same online-human and full-
   assert.equal(spectateSwitchReason(room, facts([seat('h', true)]), 'h'), '至少保留一名参赛博士');
   assert.equal(spectateSwitchReason(room, facts([seat('h', true), seat('g', true)]), 'h'), '');
   assert.equal(spectateSwitchReason({ ...room, inMatch: true }, facts([seat('h', true), seat('g', true)]), 'h'), '模拟已开始');
-  assert.equal(spectateSwitchReason(room, facts([seat('h', true), seat('g', true)], [{ playerId: 's1' }, { playerId: 's2' }]), 'h'), '观战席已满');
+  // a room with no cap (this fork's default: unlimited seats) is never full
+  assert.equal(spectateSwitchReason(room, facts([seat('h', true), seat('g', true)], [{ playerId: 's1' }, { playerId: 's2' }]), 'h'), '');
+  assert.equal(spectateSwitchReason({ ...room, maxSpectators: 2 }, facts([seat('h', true), seat('g', true)], [{ playerId: 's1' }, { playerId: 's2' }]), 'h'), '观战席已满');
   assert.equal(describeError({ code: ERR.NOT_READY, detail: 'at least one player must remain seated' }), '至少保留一名参赛博士');
   assert.equal(describeError({ code: ERR.ROOM_FULL, detail: 'no free spectator seat' }), '观战席已满');
   assert.equal(describeError({ code: ERR.ROOM_FULL, detail: 'solo room' }), '房间已满');
@@ -199,15 +202,13 @@ test('becomeSpectator respects a configured cap of 4', (t) => {
   assert.equal(spectateSwitchReason(wide, facts(humans, [1, 2, 3, 4].map((n) => ({ playerId: `s${n}` }))), 'h'), '观战席已满');
 });
 
-test('a spectator cap of 0 keeps the default two seats', (t) => {
+test('a spectator cap of 0 means unlimited seats (this fork\'s default)', (t) => {
+  assert.equal(MAX_SPECTATORS, 0, 'the fork keeps the default at 0 = no cap');
   const { lobby, room, player } = setup(t, 'coop', { maxSpectators: 0 });
   assert.equal(room.maxSpectators, MAX_SPECTATORS);
   assert.equal(room.toState().maxSpectators, undefined, 'the default is left out of room.state');
   assert.equal(lobby.welcomeInfo().maxSpectators, undefined, 'and out of the welcome');
   assert.equal(lobby.opts.maxSpectators, undefined);
-  for (let i = 0; i < MAX_SPECTATORS; i++) ok(lobby.spectate(player(`Watcher${i}`), { code: room.code }));
-  const refused = lobby.spectate(player('Extra'), { code: room.code });
-  assert.equal(refused.error, ERR.ROOM_FULL);
-  assert.equal(refused.detail, 'no free spectator seat');
-  assert.equal(room.spectators.length, MAX_SPECTATORS);
+  for (let i = 0; i < 5; i++) ok(lobby.spectate(player(`Watcher${i}`), { code: room.code }));
+  assert.equal(room.spectators.length, 5, 'no cap refuses nobody');
 });

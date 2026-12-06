@@ -51,7 +51,7 @@ import { PHASE } from '../../../shared/constants.js';
 import { html, Icon, Tooltip, Fragment, BondDisc } from './components.js';
 import { PlayerAvatar, Sprite, LpTower, GIcon, LocalSprite, UnitThumb, BandIcon, RichText } from './gameComponents.js';
 import { EmoteBubble } from './emotes.js';
-import { STATUS_META, sortedPlayers, teamFrameIds, activeBubbles, sortBonds, nextThreshold, stripBondList } from './gameLogic.js';
+import { STATUS_META, sortedPlayers, teamFrameIds, activeBubbles, nextThreshold, stripBondList, bondCountCap } from './gameLogic.js';
 import { MissTag, uniteRemaining } from './hud.js';
 import { WinStreakBadge, BossDamageBadge, avatarBadgeTips } from './avatarBadges.js';
 import { localAsset, data } from '../data.js';
@@ -62,6 +62,7 @@ import { uniteRelayKey } from '../battle/observe.js';
 import { PHONE_QUERY, rosterPools, rosterStartsOpen, teamDensity, teamEmoteMode, teamPanelLayout } from './teamLayout.js';
 import { useMedia } from './device.js';
 import { useStore } from '../store.js';
+import { bondDisplay } from './bondStrip.js';
 import { BondPlanTag } from './bondPlan.js';
 import { bondIconUrl } from './assetUrls.js';
 import { toast } from './toasts.js';
@@ -392,9 +393,16 @@ export function charName(id, chess = () => data.get('chess')) {
  * @param {(id: string) => string|null} [nameOf] display name (defaults to charName)
  * @returns {any} a chess-shaped record, or null
  */
-export function flyOpRec(u, lookup = (id) => data.lookup('chess', id), nameOf = charName) {
+export function flyOpRec(u, lookup = (id) => data.lookup('chess', id), nameOf = charName, chess = () => data.get('chess')) {
   if (!u?.id || lookup(u.id)) return null;
-  return { charId: u.id, name: nameOf(u.id) || u.id, assets: { avatar: u.id }, isGolden: !!u.golden };
+  let tier = null;
+  for (const rec of Object.values(chess() || {})) {
+    if (rec?.charId !== u.id) continue;
+    if (u.golden && rec.isGolden) { tier = rec.tier; break; }
+    if (tier == null) tier = rec.tier;
+  }
+  return { charId: u.id, name: nameOf(u.id) || u.id, assets: { avatar: u.id }, isGolden: !!u.golden,
+    ...(tier != null ? { tier } : {}) };
 }
 
 /** The chess id behind a flyout operator (the charId `boardOps` sends): the same id the 干员详情 card opens with, so
@@ -421,7 +429,17 @@ export function flyOpChessId(u, lookup = (id) => data.lookup('chess', id), chess
  * 模式下读 runner 的棋盘，否则读 meta 的。
  * 导出供测试使用。
  */
-export function flyOpsFor({ myId, priv = null, field = null, players = null, cc = false, runner = null }) {
+export function flyOpsFor({ myId, priv = null, field = null, players = null, cc = false, runner = null,
+  lookup = (id) => data.lookup('chess', id), fused = fusedItemIds() }) {
+  // A field entry is not a full chess record, so the golden bit comes from the lookup (the strip's rule): the entry's
+  // own golden, else the chess record's — a runner entry carries no golden flag and would otherwise lose m.peek's
+  // `golden: 1` through mergeFlyOps. An item id becomes its kind flag (eq: 0 a normal item, 1 a fused one), the same
+  // rule as server/match/match/views.js.
+  const entry = (u, id) => {
+    const golden = !!u.golden || (typeof u.defId === 'string' && !!lookup(u.defId)?.isGolden);
+    const eq = Array.isArray(u.items) ? u.items.map((it) => (fused.has(typeof it === 'string' ? it : it?.id) ? 1 : 0)) : [];
+    return { id, ...(golden ? { golden: 1 } : {}), ...(eq.length ? { eq } : {}) };
+  };
   const out = {};
   const own = priv?.boardOps;
   if (Array.isArray(own) && own.length) out[myId] = own;
@@ -441,7 +459,7 @@ export function flyOpsFor({ myId, priv = null, field = null, players = null, cc 
       if (!u || u.kind !== 'op' || (u.ownerId && u.ownerId !== pid)) continue;
       if (u.area && u.area !== 'board') continue;
       const id = u.avatar || u.diy?.charId || u.defId || u.id;
-      if (id) ops.push({ id, ...(u.golden ? { golden: 1 } : {}) });
+      if (id) ops.push(entry(u, id));
     }
     if (ops.length) out[pid] = ops;
   }
@@ -468,29 +486,32 @@ export function mergeFlyOps(base, peek) {
 }
 
 /**
- * 浮窗里一个座位的盟约：只有图标，不写名字、不显示「尚未激活盟约」—— 浮窗不复用 BondStrip（PR #922 批注，
- * 评审反对复用共享组件的意见）。本 fork 在这套形状之上保留自己的追加（owner request 2026-10-25）：`count/next`
- * 角标，队友那一行仍能看出每条盟约走到哪一步。角标沿用 `.bslot` / `.bslot__count`，与顶栏名册条共享定位规则
- * （css/game.css）。`size="sm"` 是上游的，保留：圆盘与棋盘上方的盟约条同尺寸（owner request 2026-11-12），
- * 浮窗一行读起来就像那条名册条。只有干员缩略图与策略图标按 css `--fly-ico` 画得更大。
+ * 浮窗里一个座位的盟约：上游的形状 —— 每个盟约就是名册条同一个圆盘（bondDisplay 解析，圆盘与 tooltip 完全一致），
+ * 不写名字、不显示「尚未激活盟约」—— 浮窗不复用 BondStrip（PR #922 批注，评审反对复用共享组件的意见）。
+ * 本 fork 在这个形状之上保留自己的追加（owner request 2026-10-25）：`count/next` 角标，队友那一行仍能看出每条
+ * 盟约走到哪一步。角标走圆盘的 `tag`（components.js：画在 `.bond__disc` 的角上，取代 ✕），沿用 css 的
+ * `.bslot__count` 定位规则（css/screens/bond.css）。`showName=${false}` 也是本 fork 的（同一请求：浮窗一行只有图标）。
+ * `size="sm"` 是上游的，保留：圆盘与棋盘上方的盟约条同尺寸（owner request 2026-11-12），浮窗一行读起来就像那条
+ * 名册条。只有干员缩略图与策略图标按 css `--fly-ico` 画得更大。
  * @param {{ bonds?: any[] | null, ownerId: any, onBond?: ((bondId: string, ownerId: any) => void) | null,
  *   layersDisabled?: boolean }} props
  */
-function FlyBonds({ bonds, ownerId, onBond = null, layersDisabled = false }) {
+export function FlyBonds({ bonds, ownerId, onBond = null, layersDisabled = false }) {
   const m = data.get('assets');
-  const list = sortBonds(Array.isArray(bonds) ? bonds : [], (id) => data.lookup('bonds', id)).filter((b) => !b.off);
+  const list = flyBondList(bonds);
   return list.map((b) => {
-    const rec = data.lookup('bonds', b.bondId);
-    const th = Array.isArray(b.thresholds) && b.thresholds.length ? b.thresholds : rec?.thresholds || [];
-    const next = nextThreshold(b.count ?? 0, th);
+    const { record: rec, thresholds: th, count, tier, phased, tempLayers, total } = bondDisplay(b.bondId, b);
     const name = rec?.name || b.bondId;
-    const title = `${name} ${b.count ?? 0}/${next ?? th[th.length - 1] ?? '-'}${b.harmony > 0 ? t('（含调和 +{harmony}）', { harmony: b.harmony }) : ''}`;
-    return html`<span key=${b.bondId} class=${cx('bslot', b.active && 'is-active')} data-bond=${b.bondId}>
-      <${BondDisc} name=${name} icon=${bondIconUrl(m, b.bondId)} layers=${rec?.noStack ? undefined : b.layers ?? 0}
-        tier=${b.tier ?? 0} maxTier=${Math.max(1, th.length)} active=${!!b.active} size="sm" showName=${false}
-        layersDisabled=${layersDisabled} title=${title} onClick=${onBond ? () => onBond(b.bondId, ownerId) : undefined} />
-      <span class=${cx('bslot__count', 'num', next == null && 'is-max')}>${b.count ?? 0}<small>/${next ?? th[th.length - 1] ?? '-'}</small></span>
-    </span>`;
+    const cap = bondCountCap(th);
+    const title = `${name} ${count}/${cap ?? '-'}${b.harmony > 0 ? t('（含调和 +{harmony}）', { harmony: b.harmony }) : ''}`;
+    // the fork's badge: the next threshold, not the popup's denominator (the strip's tooltip uses bondCountCap above)
+    const next = nextThreshold(count, th);
+    return html`<${BondDisc} key=${b.bondId} name=${name} icon=${bondIconUrl(m, b.bondId)}
+      layers=${rec?.noStack ? undefined : total} tier=${tier} members=${count} minCount=${th[0] ?? 0}
+      active=${!!b.active} phased=${phased} size="sm" showName=${false} layersDisabled=${layersDisabled} title=${title}
+      class=${tempLayers > 0 ? 'has-temp-layers' : null}
+      tag=${html`<span class=${cx('bslot__count', 'num', next == null && 'is-max')}>${count}<small>/${next ?? th[th.length - 1] ?? '-'}</small></span>`}
+      onClick=${onBond ? () => onBond(b.bondId, ownerId) : undefined} />`;
   });
 }
 
@@ -506,22 +527,27 @@ function FlyBonds({ bonds, ownerId, onBond = null, layersDisabled = false }) {
  * @param {{ ops?: Array<{ id: string, golden?: number }> | null,
  *   onOp?: ((u: { id: string, golden?: number }) => void) | null }} props
  */
-function FlyOps({ ops, onOp = null }) {
+export function FlyOps({ ops, onOp = null }) {
   const list = Array.isArray(ops) ? ops : [];
-  const body = list.length ? list.map((u, i) => {
+  const fused = fusedItemIds();
+  return list.length ? list.map((u, i) => {
     const rec = flyOpRec(u);
-    const thumb = html`<${UnitThumb} key=${`${u.id}:${i}`} kind="chess" id=${u.id} rec=${rec} golden=${!!u.golden} />`;
-    if (!onOp) return thumb;
+    const bars = Array.isArray(u.eq) && u.eq.length
+      ? html`<span class=${cx('team__fly-eq', u.eq.length > 3 && 'is-many')} aria-hidden="true">${
+          u.eq.map((f, j) => html`<i key=${j} class=${f ? 'is-fused' : ''}></i>`)}</span>`
+      : null;
+    const thumb = html`<${UnitThumb} kind="chess" id=${u.id} rec=${rec} golden=${!!u.golden} />`;
+    if (!onOp) return html`<span key=${`${u.id}:${i}`} class="team__fly-opcell">${bars}${thumb}</span>`;
     return html`<button key=${`${u.id}:${i}`} type="button" class="team__fly-opbtn"
-      aria-label=${t('{name} 的干员卡', { name: rec?.name || u.id })}
+      aria-label=${t('{name} 的干员卡{eq}', { name: rec?.name || u.id,
+        eq: Array.isArray(u.eq) && u.eq.length ? t(' · {n} 件装备', { n: u.eq.length }) : '' })}
       onClick=${() => {
         // An id with no chess record cannot open the card (a 补位 body that this version's data does not carry). Say so
         // in the non-blocking toast instead of leaving a button that silently ignores the tap (owner request 2026-11-12).
         if (flyOpChessId(u)) onOp(u);
         else toast(t('找不到这名干员的图鉴记录，无法打开干员卡'), 'warn');
-      }}>${thumb}</button>`;
+      }}>${bars}${thumb}</button>`;
   }) : null;
-  return cell('team__fly-ops', body);
 }
 
 /**
@@ -568,8 +594,8 @@ function BandPopup({ band, onClose }) {
  *  读起来是三个盒子，某个座位没有干员时那一格不能塌成背景，否则展开后那一行只剩圆盘、格子边缘消失。
  *  透明只属于卡池间隔（`.team__fly-pool`）：它是独立元素、本来就没有底色，靠的是窗口自身无填充，所以 spacer 仍读作
  *  卡池之间的分隔线（owner request 2026-10-25：横着一条线就是同一个座位）。 */
-function cell(cls, body) {
-  return html`<div class=${cx('team__fly-cell', cls)}>
+function cell(cls, body, empty = false) {
+  return html`<div class=${cx('team__fly-cell', cls, empty && 'is-empty')}>
     <div class="team__fly-track">${body}</div></div>`;
 }
 
@@ -615,7 +641,8 @@ export function BondsFlyout({ players, myId, open, onToggle, onBond = null, flyO
            nothing, rather than 「尚未激活盟约」 which reads as if the opponent had none to share. -->
       ${cell('team__fly-bonds', p.hidden ? null : html`<${FlyBonds} bonds=${seatBonds?.[p.playerId] ?? p.bonds} ownerId=${p.playerId}
         layersDisabled=${layersDisabled} onBond=${onBond && !dead ? (id) => onBond(id, p.playerId) : null} />`)}
-      <${FlyOps} ops=${flyOps?.[p.playerId] || null} onOp=${onOp && !dead ? (u) => onOp(u, p) : null} />
+      ${cell('team__fly-ops', FlyOps({ ops: flyOps?.[p.playerId] || null, onOp: onOp && !dead ? (u) => onOp(u, p) : null }),
+        !flyOps?.[p.playerId]?.length)}
       <${FlyBand} bandId=${p.bandId}
         onOpen=${onBandPick && !dead ? (id, el) => onBandPick(id, p.name || p.playerId, el) : null} />
     </section>`;
@@ -720,7 +747,7 @@ export function TeamPanel({ pub, myId, watching, onWatch, roster, emoteTtl = 300
     if (!bondsOpen) return undefined;
     const onDown = (e) => {
       const target = e.target;
-      if (target instanceof Element && target.closest('.team, .bpop, .dpanel')) return;
+      if (target instanceof Element && target.closest('.team, .bpop, .bpop-nav, .dpanel')) return;
       setBondsOpen(false);
     };
     document.addEventListener('pointerdown', onDown, true);

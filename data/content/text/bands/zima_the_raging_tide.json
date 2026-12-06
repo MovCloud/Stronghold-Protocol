@@ -1,0 +1,17 @@
+{
+ "type": "bands",
+ "key": "怒潮凛冬",
+ "canonicalId": "zima_the_raging_tide",
+ "displayName": "怒潮凛冬",
+ "enName": "Zima the Raging Tide",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "band_ursus",
+   "home": "bands",
+   "name": "怒潮凛冬"
+  }
+ }
+}

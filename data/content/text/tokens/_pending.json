@@ -13,6 +13,11 @@
     "officialId": "token_10071_aglna2_agairp",
     "home": "backups.tokens",
     "name": "“一会儿见！”"
+   },
+   "act3autochess-v3_1": {
+    "officialId": "token_10071_aglna2_agairp",
+    "home": "backups.tokens",
+    "name": "“一会儿见！”"
    }
   }
  },
@@ -37,6 +42,11 @@
     "name": "“应急承重小组”"
    },
    "act2autochess": {
+    "officialId": "token_10061_nasti_nstbld",
+    "home": "backups.tokens",
+    "name": "“应急承重小组”"
+   },
+   "act3autochess-v3_1": {
     "officialId": "token_10061_nasti_nstbld",
     "home": "backups.tokens",
     "name": "“应急承重小组”"
@@ -72,38 +82,11 @@
     "officialId": "token_10020_ling_soul3",
     "home": "backups.tokens",
     "name": "“弦惊”"
-   }
-  }
- },
- {
-  "type": "tokens",
-  "key": "“打字机”",
-  "canonicalId": null,
-  "displayName": "“打字机”",
-  "enName": null,
-  "nameSource": "pending",
-  "pendingName": true,
-  "drift": null,
-  "versions": {
-   "act1autochess-v1_1": {
-    "officialId": "token_10026_bgsnow_subbow",
-    "home": "backups.tokens",
-    "name": "“打字机”"
    },
-   "act1autochess": {
-    "officialId": "token_10026_bgsnow_subbow",
+   "act3autochess-v3_1": {
+    "officialId": "token_10020_ling_soul3",
     "home": "backups.tokens",
-    "name": "“打字机”"
-   },
-   "act2autochess-v2_1": {
-    "officialId": "token_10026_bgsnow_subbow",
-    "home": "backups.tokens",
-    "name": "“打字机”"
-   },
-   "act2autochess": {
-    "officialId": "token_10026_bgsnow_subbow",
-    "home": "backups.tokens",
-    "name": "“打字机”"
+    "name": "“弦惊”"
    }
   }
  },
@@ -136,6 +119,11 @@
     "officialId": "token_10020_ling_soul1",
     "home": "backups.tokens",
     "name": "“清平”"
+   },
+   "act3autochess-v3_1": {
+    "officialId": "token_10020_ling_soul1",
+    "home": "backups.tokens",
+    "name": "“清平”"
    }
   }
  },
@@ -163,6 +151,11 @@
     "officialId": "token_10060_nasti_nstchr",
     "home": "backups.tokens",
     "name": "“监工专员”"
+   },
+   "act3autochess-v3_1": {
+    "officialId": "token_10060_nasti_nstchr",
+    "home": "backups.tokens",
+    "name": "“监工专员”"
    }
   }
  },
@@ -187,6 +180,11 @@
     "name": "“质检专员”"
    },
    "act2autochess": {
+    "officialId": "token_10059_nasti_nstdef",
+    "home": "backups.tokens",
+    "name": "“质检专员”"
+   },
+   "act3autochess-v3_1": {
     "officialId": "token_10059_nasti_nstdef",
     "home": "backups.tokens",
     "name": "“质检专员”"
@@ -222,6 +220,11 @@
     "officialId": "token_10020_ling_soul2",
     "home": "backups.tokens",
     "name": "“逍遥”"
+   },
+   "act3autochess-v3_1": {
+    "officialId": "token_10020_ling_soul2",
+    "home": "backups.tokens",
+    "name": "“逍遥”"
    }
   }
  },
@@ -236,6 +239,11 @@
   "drift": null,
   "versions": {
    "act2autochess": {
+    "officialId": "token_10070_aphris_pc",
+    "home": "backups.tokens",
+    "name": "中继器"
+   },
+   "act3autochess-v3_1": {
     "officialId": "token_10070_aphris_pc",
     "home": "backups.tokens",
     "name": "中继器"
@@ -271,70 +279,11 @@
     "officialId": "token_10025_doroth_recttp",
     "home": "backups.tokens",
     "name": "共振装置"
-   }
-  }
- },
- {
-  "type": "tokens",
-  "key": "工程蓄水炮",
-  "canonicalId": null,
-  "displayName": "工程蓄水炮",
-  "enName": null,
-  "nameSource": "pending",
-  "pendingName": true,
-  "drift": null,
-  "versions": {
-   "act1autochess-v1_1": {
-    "officialId": "token_10009_weedy_cannon",
-    "home": "backups.tokens",
-    "name": "工程蓄水炮"
    },
-   "act1autochess": {
-    "officialId": "token_10009_weedy_cannon",
+   "act3autochess-v3_1": {
+    "officialId": "token_10025_doroth_recttp",
     "home": "backups.tokens",
-    "name": "工程蓄水炮"
-   },
-   "act2autochess-v2_1": {
-    "officialId": "token_10009_weedy_cannon",
-    "home": "backups.tokens",
-    "name": "工程蓄水炮"
-   },
-   "act2autochess": {
-    "officialId": "token_10009_weedy_cannon",
-    "home": "backups.tokens",
-    "name": "工程蓄水炮"
-   }
-  }
- },
- {
-  "type": "tokens",
-  "key": "幻影",
-  "canonicalId": null,
-  "displayName": "幻影",
-  "enName": null,
-  "nameSource": "pending",
-  "pendingName": true,
-  "drift": null,
-  "versions": {
-   "act1autochess-v1_1": {
-    "officialId": "token_10003_cgbird_bird",
-    "home": "backups.tokens",
-    "name": "幻影"
-   },
-   "act1autochess": {
-    "officialId": "token_10003_cgbird_bird",
-    "home": "backups.tokens",
-    "name": "幻影"
-   },
-   "act2autochess-v2_1": {
-    "officialId": "token_10003_cgbird_bird",
-    "home": "backups.tokens",
-    "name": "幻影"
-   },
-   "act2autochess": {
-    "officialId": "token_10003_cgbird_bird",
-    "home": "backups.tokens",
-    "name": "幻影"
+    "name": "共振装置"
    }
   }
  },
@@ -349,6 +298,11 @@
   "drift": null,
   "versions": {
    "act2autochess": {
+    "officialId": "token_10068_kalts2_mtship",
+    "home": "backups.tokens",
+    "name": "战术锚点"
+   },
+   "act3autochess-v3_1": {
     "officialId": "token_10068_kalts2_mtship",
     "home": "backups.tokens",
     "name": "战术锚点"
@@ -384,6 +338,11 @@
     "officialId": "token_10051_radian_tower1",
     "home": "backups.tokens",
     "name": "戴乌"
+   },
+   "act3autochess-v3_1": {
+    "officialId": "token_10051_radian_tower1",
+    "home": "backups.tokens",
+    "name": "戴乌"
    }
   }
  },
@@ -401,70 +360,11 @@
     "officialId": "token_10066_closur_ourbase",
     "home": "backups.tokens",
     "name": "指挥中心"
-   }
-  }
- },
- {
-  "type": "tokens",
-  "key": "旧日残影",
-  "canonicalId": null,
-  "displayName": "旧日残影",
-  "enName": null,
-  "nameSource": "pending",
-  "pendingName": true,
-  "drift": null,
-  "versions": {
-   "act1autochess-v1_1": {
-    "officialId": "token_10024_ebnhlz_rcube",
-    "home": "backups.tokens",
-    "name": "旧日残影"
    },
-   "act1autochess": {
-    "officialId": "token_10024_ebnhlz_rcube",
-    "home": "backups.tokens",
-    "name": "旧日残影"
-   },
-   "act2autochess-v2_1": {
-    "officialId": "token_10024_ebnhlz_rcube",
-    "home": "backups.tokens",
-    "name": "旧日残影"
-   },
-   "act2autochess": {
-    "officialId": "token_10024_ebnhlz_rcube",
-    "home": "backups.tokens",
-    "name": "旧日残影"
-   }
-  }
- },
- {
-  "type": "tokens",
-  "key": "本能的召唤",
-  "canonicalId": null,
-  "displayName": "本能的召唤",
-  "enName": null,
-  "nameSource": "pending",
-  "pendingName": true,
-  "drift": null,
-  "versions": {
-   "act1autochess-v1_1": {
-    "officialId": "token_10054_phatm2_encdool",
-    "home": "backups.tokens",
-    "name": "本能的召唤"
-   },
-   "act1autochess": {
-    "officialId": "token_10054_phatm2_encdool",
-    "home": "backups.tokens",
-    "name": "本能的召唤"
-   },
-   "act2autochess-v2_1": {
-    "officialId": "token_10054_phatm2_encdool",
-    "home": "backups.tokens",
-    "name": "本能的召唤"
-   },
-   "act2autochess": {
-    "officialId": "token_10054_phatm2_encdool",
-    "home": "backups.tokens",
-    "name": "本能的召唤"
+   "act3autochess-v3_1": {
+    "officialId": "token_10066_closur_ourbase",
+    "home": "tokens",
+    "name": "指挥中心"
    }
   }
  },
@@ -497,6 +397,11 @@
     "officialId": "token_10053_radian_tower3",
     "home": "backups.tokens",
     "name": "桑特拉"
+   },
+   "act3autochess-v3_1": {
+    "officialId": "token_10053_radian_tower3",
+    "home": "backups.tokens",
+    "name": "桑特拉"
    }
   }
  },
@@ -519,38 +424,28 @@
     "officialId": "token_10064_wang_stone1",
     "home": "backups.tokens",
     "name": "棋子"
+   },
+   "act3autochess-v3_1": {
+    "officialId": "token_10064_wang_stone1",
+    "home": "backups.tokens",
+    "name": "棋子"
    }
   }
  },
  {
   "type": "tokens",
-  "key": "此面向敌",
+  "key": "樱桃三号",
   "canonicalId": null,
-  "displayName": "此面向敌",
+  "displayName": "樱桃三号",
   "enName": null,
   "nameSource": "pending",
   "pendingName": true,
   "drift": null,
   "versions": {
-   "act1autochess-v1_1": {
-    "officialId": "token_10008_cqbw_box",
-    "home": "backups.tokens",
-    "name": "此面向敌"
-   },
-   "act1autochess": {
-    "officialId": "token_10008_cqbw_box",
-    "home": "backups.tokens",
-    "name": "此面向敌"
-   },
-   "act2autochess-v2_1": {
-    "officialId": "token_10008_cqbw_box",
-    "home": "backups.tokens",
-    "name": "此面向敌"
-   },
-   "act2autochess": {
-    "officialId": "token_10008_cqbw_box",
-    "home": "backups.tokens",
-    "name": "此面向敌"
+   "act3autochess-v3_1": {
+    "officialId": "token_10037_mitm_trshrb",
+    "home": "tokens",
+    "name": "樱桃三号"
    }
   }
  },
@@ -583,6 +478,11 @@
     "officialId": "token_10034_ray_sndbst",
     "home": "backups.tokens",
     "name": "沙地兽"
+   },
+   "act3autochess-v3_1": {
+    "officialId": "token_10034_ray_sndbst",
+    "home": "backups.tokens",
+    "name": "沙地兽"
    }
   }
  },
@@ -605,55 +505,6 @@
     "officialId": "token_10065_demetr_dmtpos",
     "home": "backups.tokens",
     "name": "牵绊"
-   }
-  }
- },
- {
-  "type": "tokens",
-  "key": "白铁™多功能平台",
-  "canonicalId": null,
-  "displayName": "白铁™多功能平台",
-  "enName": null,
-  "nameSource": "pending",
-  "pendingName": true,
-  "drift": null,
-  "versions": {
-   "act1autochess-v1_1": {
-    "officialId": "token_10027_ironmn_pile1",
-    "home": "backups.tokens",
-    "name": "白铁™多功能平台"
-   },
-   "act1autochess": {
-    "officialId": "token_10027_ironmn_pile1",
-    "home": "backups.tokens",
-    "name": "白铁™多功能平台"
-   },
-   "act2autochess-v2_1": {
-    "officialId": "token_10027_ironmn_pile1",
-    "home": "backups.tokens",
-    "name": "白铁™多功能平台"
-   },
-   "act2autochess": {
-    "officialId": "token_10027_ironmn_pile1",
-    "home": "backups.tokens",
-    "name": "白铁™多功能平台"
-   }
-  }
- },
- {
-  "type": "tokens",
-  "key": "结构性原理",
-  "canonicalId": null,
-  "displayName": "结构性原理",
-  "enName": null,
-  "nameSource": "pending",
-  "pendingName": true,
-  "drift": null,
-  "versions": {
-   "act2autochess": {
-    "officialId": "token_10069_mcnist_mcgraf",
-    "home": "backups.tokens",
-    "name": "结构性原理"
    }
   }
  },
@@ -686,102 +537,11 @@
     "officialId": "token_10052_radian_tower2",
     "home": "backups.tokens",
     "name": "赛柯"
-   }
-  }
- },
- {
-  "type": "tokens",
-  "key": "迷狂牢笼",
-  "canonicalId": null,
-  "displayName": "迷狂牢笼",
-  "enName": null,
-  "nameSource": "pending",
-  "pendingName": true,
-  "drift": null,
-  "versions": {
-   "act1autochess-v1_1": {
-    "officialId": "token_10055_phatm2_mndclv",
-    "home": "backups.tokens",
-    "name": "迷狂牢笼"
    },
-   "act1autochess": {
-    "officialId": "token_10055_phatm2_mndclv",
+   "act3autochess-v3_1": {
+    "officialId": "token_10052_radian_tower2",
     "home": "backups.tokens",
-    "name": "迷狂牢笼"
-   },
-   "act2autochess-v2_1": {
-    "officialId": "token_10055_phatm2_mndclv",
-    "home": "backups.tokens",
-    "name": "迷狂牢笼"
-   },
-   "act2autochess": {
-    "officialId": "token_10055_phatm2_mndclv",
-    "home": "backups.tokens",
-    "name": "迷狂牢笼"
-   }
-  }
- },
- {
-  "type": "tokens",
-  "key": "重构体",
-  "canonicalId": null,
-  "displayName": "重构体",
-  "enName": null,
-  "nameSource": "pending",
-  "pendingName": true,
-  "drift": null,
-  "versions": {
-   "act1autochess-v1_1": {
-    "officialId": "token_10050_monstr_prosts",
-    "home": "backups.tokens",
-    "name": "重构体"
-   },
-   "act1autochess": {
-    "officialId": "token_10050_monstr_prosts",
-    "home": "backups.tokens",
-    "name": "重构体"
-   },
-   "act2autochess-v2_1": {
-    "officialId": "token_10050_monstr_prosts",
-    "home": "backups.tokens",
-    "name": "重构体"
-   },
-   "act2autochess": {
-    "officialId": "token_10050_monstr_prosts",
-    "home": "backups.tokens",
-    "name": "重构体"
-   }
-  }
- },
- {
-  "type": "tokens",
-  "key": "铁钳号·原型机",
-  "canonicalId": null,
-  "displayName": "铁钳号·原型机",
-  "enName": null,
-  "nameSource": "pending",
-  "pendingName": true,
-  "drift": null,
-  "versions": {
-   "act1autochess-v1_1": {
-    "officialId": "token_10027_ironmn_pile3",
-    "home": "backups.tokens",
-    "name": "铁钳号·原型机"
-   },
-   "act1autochess": {
-    "officialId": "token_10027_ironmn_pile3",
-    "home": "backups.tokens",
-    "name": "铁钳号·原型机"
-   },
-   "act2autochess-v2_1": {
-    "officialId": "token_10027_ironmn_pile3",
-    "home": "backups.tokens",
-    "name": "铁钳号·原型机"
-   },
-   "act2autochess": {
-    "officialId": "token_10027_ironmn_pile3",
-    "home": "backups.tokens",
-    "name": "铁钳号·原型机"
+    "name": "赛柯"
    }
   }
  },
@@ -811,6 +571,11 @@
     "name": "镜中虚影"
    },
    "act2autochess": {
+    "officialId": "token_10007_phatom_twin",
+    "home": "backups.tokens",
+    "name": "镜中虚影"
+   },
+   "act3autochess-v3_1": {
     "officialId": "token_10007_phatom_twin",
     "home": "backups.tokens",
     "name": "镜中虚影"
@@ -846,6 +611,11 @@
     "officialId": "token_10035_wisdel_wward",
     "home": "backups.tokens",
     "name": "魂灵之影"
+   },
+   "act3autochess-v3_1": {
+    "officialId": "token_10035_wisdel_wward",
+    "home": "backups.tokens",
+    "name": "魂灵之影"
    }
   }
  },
@@ -875,6 +645,11 @@
     "name": "龙腾.A"
    },
    "act2autochess": {
+    "officialId": "token_10005_mgllan_drone3",
+    "home": "backups.tokens",
+    "name": "龙腾.A"
+   },
+   "act3autochess-v3_1": {
     "officialId": "token_10005_mgllan_drone3",
     "home": "backups.tokens",
     "name": "龙腾.A"
@@ -910,6 +685,11 @@
     "officialId": "token_10005_mgllan_drone1",
     "home": "backups.tokens",
     "name": "龙腾.F"
+   },
+   "act3autochess-v3_1": {
+    "officialId": "token_10005_mgllan_drone1",
+    "home": "backups.tokens",
+    "name": "龙腾.F"
    }
   }
  },
@@ -939,6 +719,11 @@
     "name": "龙腾.L"
    },
    "act2autochess": {
+    "officialId": "token_10005_mgllan_drone2",
+    "home": "backups.tokens",
+    "name": "龙腾.L"
+   },
+   "act3autochess-v3_1": {
     "officialId": "token_10005_mgllan_drone2",
     "home": "backups.tokens",
     "name": "龙腾.L"

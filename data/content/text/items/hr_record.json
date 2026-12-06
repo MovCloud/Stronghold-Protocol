@@ -1,0 +1,17 @@
+{
+ "type": "items",
+ "key": "人事部记录",
+ "canonicalId": "hr_record",
+ "displayName": "人事部记录",
+ "enName": "HR Record",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "chess_item_5_09_e_a",
+   "home": "items",
+   "name": "人事部记录"
+  }
+ }
+}

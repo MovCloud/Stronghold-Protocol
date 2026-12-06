@@ -1,0 +1,34 @@
+{
+ "type": "items",
+ "key": "一次性促销券",
+ "canonicalId": "one_time_promo_voucher",
+ "displayName": "一次性促销券",
+ "enName": "One-Time Promo Voucher",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "one_time_promo_voucher",
+   "mechanismHash": "52774cec01c1750784a29b994c20984bcbf8a933b19be38f50faadc919e4a563",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_item_4_15_e_a",
+     "version": "act3autochess-v3_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_4_15_e_b",
+     "version": "act3autochess-v3_1",
+     "home": "items",
+     "base": "chess_item_4_15_e_a"
+    }
+   ]
+  }
+ ]
+}

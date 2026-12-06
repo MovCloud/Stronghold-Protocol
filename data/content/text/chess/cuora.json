@@ -27,6 +27,11 @@
    "officialId": "chess_char_3_16_a",
    "home": "chess",
    "name": "蛇屠箱"
+  },
+  "act3autochess-v3_1": {
+   "officialId": "chess_char_2_12_a",
+   "home": "chess",
+   "name": "蛇屠箱"
   }
  }
 }

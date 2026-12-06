@@ -1,0 +1,34 @@
+{
+ "type": "chess",
+ "key": "char_400_weedy",
+ "canonicalId": "weedy",
+ "displayName": "温蒂",
+ "enName": "Weedy",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "weedy",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_char_4_05_a",
+     "version": "act3autochess-v3_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_4_05_b",
+     "version": "act3autochess-v3_1",
+     "home": "chess",
+     "base": "chess_char_4_05_a"
+    }
+   ]
+  }
+ ]
+}

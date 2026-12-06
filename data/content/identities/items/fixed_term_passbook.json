@@ -1,0 +1,27 @@
+{
+ "type": "items",
+ "key": "定期存折",
+ "canonicalId": "fixed_term_passbook",
+ "displayName": "定期存折",
+ "enName": "Fixed-Term Passbook",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "fixed_term_passbook",
+   "mechanismHash": "1a6c92cefe692a1e32b493aa5a115514f708c666adc1a0aa71b5fa223bb04b55",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_item_3_15_e_a",
+     "version": "act3autochess-v3_1",
+     "home": "items",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

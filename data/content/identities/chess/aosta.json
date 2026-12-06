@@ -1,0 +1,34 @@
+{
+ "type": "chess",
+ "key": "char_346_aosta",
+ "canonicalId": "aosta",
+ "displayName": "奥斯塔",
+ "enName": "Aosta",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "aosta",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_char_2_08_a",
+     "version": "act3autochess-v3_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_2_08_b",
+     "version": "act3autochess-v3_1",
+     "home": "chess",
+     "base": "chess_char_2_08_a"
+    }
+   ]
+  }
+ ]
+}

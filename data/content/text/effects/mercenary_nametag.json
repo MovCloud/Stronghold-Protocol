@@ -1,0 +1,17 @@
+{
+ "type": "effects",
+ "key": "佣兵名牌",
+ "canonicalId": "mercenary_nametag",
+ "displayName": "佣兵名牌",
+ "enName": "Mercenary Nametag",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "eff_acarm141",
+   "home": "effects",
+   "name": "佣兵名牌"
+  }
+ }
+}

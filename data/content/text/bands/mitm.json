@@ -1,0 +1,17 @@
+{
+ "type": "bands",
+ "key": "渡桥",
+ "canonicalId": "mitm",
+ "displayName": "渡桥",
+ "enName": "Mitm",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "band_high",
+   "home": "bands",
+   "name": "渡桥"
+  }
+ }
+}

@@ -9,7 +9,8 @@
   "act1autochess-v1_1",
   "act1autochess",
   "act2autochess-v2_1",
-  "act2autochess"
+  "act2autochess",
+  "act3autochess-v3_1"
  ],
  "implementations": [
   {
@@ -42,6 +43,20 @@
      "kind": "tier",
      "officialId": "kjeragShip",
      "version": "act2autochess",
+     "home": "bonds",
+     "base": null
+    }
+   ]
+  },
+  {
+   "suffix": "_v2",
+   "canonicalId": "kjerag_v2",
+   "mechanismHash": "65493bf02032d67c3e42e6fe958fc081de621b47b4e904a0cd15283c29af31b5",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "kjeragShip",
+     "version": "act3autochess-v3_1",
      "home": "bonds",
      "base": null
     }

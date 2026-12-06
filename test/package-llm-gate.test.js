@@ -15,6 +15,7 @@ import {
 import { llmIntegrationEnabled, llmIntegrationEnabledNow, LLM_IGNORED_LOG, releaseIgnoresExternalAi, EXTERNAL_BOT } from '../server/match/llmGate.js';
 import { BOT_STRATEGIES, getBotStrategy } from '../server/match/botStrategies.js';
 import { TestClient } from './helpers/wsClient.js';
+import { link } from './helpers/links.js';
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -89,7 +90,7 @@ test('a packaged server boots and plays a bot match while ignoring external-AI s
   const stage = fs.mkdtempSync(path.join(os.tmpdir(), 'sp-llm-release-'));
   // tools/assets is a real server import (studio, plugin packer). Link only that directory:
   // a link of tools/ itself would let omitLlmFromRelease delete the checkout's tools/ai.
-  const links = ['shared', 'data', 'public', 'packs', 'plugins', 'node_modules', 'schemas', 'tools/assets'];
+  const links = ['shared', 'data', 'public', 'packs', 'plugins', 'node_modules', 'schemas', 'tools/assets', 'deploy'];
   const saved = {
     SP_BOT_STRATEGY: process.env.SP_BOT_STRATEGY,
     SP_BOT_STRATEGY_SEATS: process.env.SP_BOT_STRATEGY_SEATS,
@@ -106,7 +107,7 @@ test('a packaged server boots and plays a bot match while ignoring external-AI s
     fs.mkdirSync(path.join(stage, 'tools'), { recursive: true });
     for (const name of links) {
       const from = path.join(ROOT, name);
-      if (fs.existsSync(from)) fs.symlinkSync(from, path.join(stage, name));
+      if (fs.existsSync(from)) link(from, path.join(stage, name));
     }
     omitLlmFromRelease(stage);
     for (const rel of LLM_RELEASE_EXCLUDE) {

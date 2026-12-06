@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "叙拉古-第二方向",
+ "canonicalId": "siracusa_second_direction",
+ "displayName": "叙拉古-第二方向",
+ "enName": "Siracusa - Second Direction",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "siracusa_second_direction",
+   "mechanismHash": "81e73ecbd98b1b57780afca62283f0d4b768f116198f84dd77c3804abeeeb0cc",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_siracusa_2",
+     "version": "act3autochess-v3_1",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bonds",
+  "key": "叙拉古",
+  "canonicalId": "siracusa"
+ }
+}

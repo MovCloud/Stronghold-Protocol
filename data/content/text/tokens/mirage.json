@@ -1,0 +1,37 @@
+{
+ "type": "tokens",
+ "key": "幻影",
+ "canonicalId": "mirage",
+ "displayName": "幻影",
+ "enName": "Mirage",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act1autochess-v1_1": {
+   "officialId": "token_10003_cgbird_bird",
+   "home": "backups.tokens",
+   "name": "幻影"
+  },
+  "act1autochess": {
+   "officialId": "token_10003_cgbird_bird",
+   "home": "backups.tokens",
+   "name": "幻影"
+  },
+  "act2autochess-v2_1": {
+   "officialId": "token_10003_cgbird_bird",
+   "home": "backups.tokens",
+   "name": "幻影"
+  },
+  "act2autochess": {
+   "officialId": "token_10003_cgbird_bird",
+   "home": "backups.tokens",
+   "name": "幻影"
+  },
+  "act3autochess-v3_1": {
+   "officialId": "token_10003_cgbird_bird",
+   "home": "tokens",
+   "name": "幻影"
+  }
+ }
+}

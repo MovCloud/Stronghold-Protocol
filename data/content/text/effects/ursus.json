@@ -1,0 +1,17 @@
+{
+ "type": "effects",
+ "key": "乌萨斯",
+ "canonicalId": "ursus",
+ "displayName": "乌萨斯",
+ "enName": "Ursus",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "bondeffect_ursus",
+   "home": "effects",
+   "name": "乌萨斯"
+  }
+ }
+}

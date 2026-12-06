@@ -9,7 +9,8 @@
   "act1autochess-v1_1",
   "act1autochess",
   "act2autochess-v2_1",
-  "act2autochess"
+  "act2autochess",
+  "act3autochess-v3_1"
  ],
  "implementations": [
   {
@@ -42,6 +43,20 @@
      "kind": "tier",
      "officialId": "bondeffect_mira",
      "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  },
+  {
+   "suffix": "_v2",
+   "canonicalId": "marvel_v2",
+   "mechanismHash": "98de6954e353ba7d86deb6c0f758c6bc043b7853fb4ad669e52ba2f14ca908ee",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_mira",
+     "version": "act3autochess-v3_1",
      "home": "effects",
      "base": null
     }

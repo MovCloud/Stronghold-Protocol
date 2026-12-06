@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "黑白相易",
+ "canonicalId": "black_and_white_exchange",
+ "displayName": "黑白相易",
+ "enName": "Black and White Exchange",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "black_and_white_exchange",
+   "mechanismHash": "419428d270c9e2258cf126950d3da6163944cf867a0717011c3ea795b182be07",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_83",
+     "version": "act3autochess-v3_1",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bands",
+  "key": "望",
+  "canonicalId": "wang"
+ }
+}

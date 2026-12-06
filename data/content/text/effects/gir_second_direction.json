@@ -1,0 +1,17 @@
+{
+ "type": "effects",
+ "key": "阿戈尔-第二方向",
+ "canonicalId": "gir_second_direction",
+ "displayName": "阿戈尔-第二方向",
+ "enName": "Ægir - Second Direction",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "bondeffect_egir_2",
+   "home": "effects",
+   "name": "阿戈尔-第二方向"
+  }
+ }
+}

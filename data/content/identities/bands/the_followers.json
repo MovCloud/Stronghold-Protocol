@@ -1,0 +1,27 @@
+{
+ "type": "bands",
+ "key": "“追随者们”",
+ "canonicalId": "the_followers",
+ "displayName": "“追随者们”",
+ "enName": "'The Followers'",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "the_followers",
+   "mechanismHash": "2644b781f497e1872f6a486fe04d44d3c21f897df26b09ff0b7ac8a12153d096",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_random",
+     "version": "act3autochess-v3_1",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "type": "chess",
+ "key": "char_4177_brigid",
+ "canonicalId": "brigid",
+ "displayName": "水灯心",
+ "enName": "Brigid",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "brigid",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_char_3_15_a",
+     "version": "act3autochess-v3_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_3_15_b",
+     "version": "act3autochess-v3_1",
+     "home": "chess",
+     "base": "chess_char_3_15_a"
+    }
+   ]
+  }
+ ]
+}

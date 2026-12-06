@@ -1,0 +1,27 @@
+{
+ "type": "items",
+ "key": "动能轰击弩",
+ "canonicalId": "kinetic_bombardment_crossbow",
+ "displayName": "动能轰击弩",
+ "enName": "Kinetic Bombardment Crossbow",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "kinetic_bombardment_crossbow",
+   "mechanismHash": "a82d3ead0c26af6a92afe8465360855f02f02717e5dd518499cb0d24cb40c9a2",
+   "variants": [
+    {
+     "kind": "golden",
+     "officialId": "chess_item_6_08_e_a",
+     "version": "act3autochess-v3_1",
+     "home": "items",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

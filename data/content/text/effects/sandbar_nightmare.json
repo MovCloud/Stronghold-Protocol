@@ -1,0 +1,17 @@
+{
+ "type": "effects",
+ "key": "沙洲梦魇",
+ "canonicalId": "sandbar_nightmare",
+ "displayName": "沙洲梦魇",
+ "enName": "Sandbar Nightmare",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "aceffect_band_69",
+   "home": "effects",
+   "name": "沙洲梦魇"
+  }
+ }
+}

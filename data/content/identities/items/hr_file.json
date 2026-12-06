@@ -9,7 +9,8 @@
   "act1autochess-v1_1",
   "act1autochess",
   "act2autochess-v2_1",
-  "act2autochess"
+  "act2autochess",
+  "act3autochess-v3_1"
  ],
  "implementations": [
   {
@@ -72,6 +73,20 @@
      "version": "act2autochess",
      "home": "items",
      "base": "chess_item_6_08_e_a"
+    }
+   ]
+  },
+  {
+   "suffix": "_v2",
+   "canonicalId": "hr_file_v2",
+   "mechanismHash": "945d7293c8d2f2165f4ff1f5ec2b44a71914277ffbf7cfafdc02c35669c21594",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_item_6_02_e_a",
+     "version": "act3autochess-v3_1",
+     "home": "items",
+     "base": null
     }
    ]
   }

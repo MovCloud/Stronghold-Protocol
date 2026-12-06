@@ -1,0 +1,17 @@
+{
+ "type": "bands",
+ "key": "耶拉",
+ "canonicalId": "kjera",
+ "displayName": "耶拉",
+ "enName": "Kjera",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "band_kjerag2",
+   "home": "bands",
+   "name": "耶拉"
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "谢拉格-第二方向",
+ "canonicalId": "kjerag_second_direction",
+ "displayName": "谢拉格-第二方向",
+ "enName": "Kjerag - Second Direction",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "kjerag_second_direction",
+   "mechanismHash": "d938252487c84f23ba10c1da4f32de600debd399ac2904e2441cfa43bf1be380",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "bondeffect_kjerag_2",
+     "version": "act3autochess-v3_1",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bonds",
+  "key": "谢拉格",
+  "canonicalId": "kjerag"
+ }
+}

@@ -118,8 +118,17 @@ git merge --no-commit --no-ff v0.4.1
 - 大厅进规程房间、单人 / 同盟各跑一局；团队速查侧栏可用。
 - 精简包与镜像打包通过；六挂载 `docker run` 部署回归（`docs/operations/DEPLOY.md`）。
 
+### 6.1 验收结果（2026-12-05，本工作树）
+
+全量 `node tools/test-run.mjs`：13365 项中仅剩 2 项失败，均为本地资产/环境限制，不是合并代码问题，在有完整资产与游戏客户端的环境应通过：
+
+- `test/assets.test.js`「every manifest path exists on disk」：`data/assets.json` 的 outfit 2899、皮肤 106、SFX 38 个文件本地不存在。outfit 的抓取器不在本仓库（作者私有管线产物），`tools/fetch-assets.mjs` 无法生成；outfit 是 fork 独有功能，其清单条目保留。
+- `test/feedback1d-models.test.js`「the committed metadata is what the extracted models parse to」：本地 `public/assets/local/spine/enemy` 是旧抽取（atlas 为 `pma: true`），提交的元数据是 `pma: false`；需用游戏客户端重跑 `tools/local-extract` 对齐。
+
+另：本轮结论是主 `data/` 保持 act2autochess（`REFERENCE_VERSION`），不按 act3 重建；依赖官方缓存的测试改为按「缓存所属赛季」比较。
+
 ## 7. 本轮不做
 
-- 不改 wild 的 `season`，不把规程并入 wild 合成。
+- 合并阶段不改 wild 的 `season`、不把规程并入 wild 合成；合并完成后已另起任务完成（wild 的 `season` 取最新一期 `act3autochess`、family 继承最新来源，入口在娱乐模式卡片，见 DECISIONS D042）。
 - 不恢复标题页。
 - 不单独合 0.4.0。

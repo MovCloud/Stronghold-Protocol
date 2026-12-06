@@ -1,0 +1,17 @@
+{
+ "type": "effects",
+ "key": "瓶装烈性反应",
+ "canonicalId": "bottled_volatile_reaction",
+ "displayName": "瓶装烈性反应",
+ "enName": "Bottled Volatile Reaction",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "eff_acarm158",
+   "home": "effects",
+   "name": "瓶装烈性反应"
+  }
+ }
+}

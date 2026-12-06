@@ -1,0 +1,27 @@
+{
+ "type": "items",
+ "key": "驱逐者瓦斯",
+ "canonicalId": "expeller_gas",
+ "displayName": "驱逐者瓦斯",
+ "enName": "Expeller Gas",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "expeller_gas",
+   "mechanismHash": "801ce3adfe30b5ae787c8c2d332c6f8218dd190a6e4a0ee928d29a4ba0906536",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_item_5_12_e_a",
+     "version": "act3autochess-v3_1",
+     "home": "items",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

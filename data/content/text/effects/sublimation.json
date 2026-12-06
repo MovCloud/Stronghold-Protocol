@@ -3,7 +3,7 @@
  "key": "升华",
  "canonicalId": "sublimation",
  "displayName": "升华",
- "enName": "Sublimation",
+ "enName": "Promotion",
  "nameSource": "i18n",
  "pendingName": false,
  "drift": null,
@@ -24,6 +24,11 @@
    "name": "升华"
   },
   "act2autochess": {
+   "officialId": "allybuff_select_6",
+   "home": "effects",
+   "name": "升华"
+  },
+  "act3autochess-v3_1": {
    "officialId": "allybuff_select_6",
    "home": "effects",
    "name": "升华"

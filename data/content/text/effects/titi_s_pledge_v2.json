@@ -1,0 +1,17 @@
+{
+ "type": "effects",
+ "key": "远牙的盟誓",
+ "canonicalId": "titi_s_pledge_v2",
+ "displayName": "远牙的盟誓",
+ "enName": "Titi's Pledge",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "allybuff_select_2_6",
+   "home": "effects",
+   "name": "远牙的盟誓"
+  }
+ }
+}

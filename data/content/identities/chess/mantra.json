@@ -1,0 +1,34 @@
+{
+ "type": "chess",
+ "key": "char_4204_mantra",
+ "canonicalId": "mantra",
+ "displayName": "真言",
+ "enName": "Mantra",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "mantra",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_char_6_09_a",
+     "version": "act3autochess-v3_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_6_09_b",
+     "version": "act3autochess-v3_1",
+     "home": "chess",
+     "base": "chess_char_6_09_a"
+    }
+   ]
+  }
+ ]
+}

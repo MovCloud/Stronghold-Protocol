@@ -558,14 +558,18 @@ describe('static http server (real repository roots)', () => {
 describe('websocket lobby', () => {
   let srv;
   let pool;
+  let runtimeDir = null;
   const cap = captureLog();
 
   before(async () => {
     // The healthz case below pins the unset default (every official version). Read that, then put the environment back.
+    // The 内容管理 runtime file (runtime/versions.json, written by the panel / a local run) also decides the enabled set:
+    // an empty runtime directory keeps this server on the unset default (tests are decoupled from local run state).
     const saved = ['SP_VERSIONS', 'SP_VERSION_DEFAULT', 'SP_MAX_VERSION_HOSTS'].map((k) => [k, process.env[k]]);
     for (const [k] of saved) delete process.env[k];
+    runtimeDir = fs.mkdtempSync(path.join(os.tmpdir(), 'sp-runtime-'));
     try {
-      srv = await startServer({ port: 0, host: '127.0.0.1', log: cap.log, MatchClass: Match });
+      srv = await startServer({ port: 0, host: '127.0.0.1', log: cap.log, MatchClass: Match, runtimeDir });
     } finally {
       for (const [k, v] of saved) {
         if (v === undefined) delete process.env[k];
@@ -577,6 +581,7 @@ describe('websocket lobby', () => {
   afterEach(async () => { await pool.closeAll(); });
   after(async () => {
     await srv?.close();
+    if (runtimeDir) fs.rmSync(runtimeDir, { recursive: true, force: true });
     assert.deepEqual(cap.errors, [], 'no server errors logged');
   });
 
@@ -1265,7 +1270,9 @@ describe('websocket lobby', () => {
         assert.equal(sess.roomCode, room.code);
       }
       // spectator seats: capped, none in solo rooms, never also a player (here or elsewhere), never the host
-      assert.ok(room.spectators.length <= (srv.lobby.opts.maxSpectators ?? MAX_SPECTATORS), `room ${room.code} spectator cap`);
+      // 0 seats = no cap (this fork's MAX_SPECTATORS): the invariant only bites a configured cap
+      const specCap = srv.lobby.opts.maxSpectators ?? MAX_SPECTATORS;
+      if (specCap > 0) assert.ok(room.spectators.length <= specCap, `room ${room.code} spectator cap`);
       if (room.mode === 'solo') assert.equal(room.spectators.length, 0, 'no spectator seat in a solo room');
       for (const sp of room.spectators) {
         assert.ok(!seen.has(sp.playerId), 'a spectator is seated (or spectating) twice');

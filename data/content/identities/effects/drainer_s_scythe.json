@@ -1,0 +1,39 @@
+{
+ "type": "effects",
+ "key": "汲取者之镰",
+ "canonicalId": "drainer_s_scythe",
+ "displayName": "汲取者之镰",
+ "enName": "Drainer's Scythe",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "drainer_s_scythe",
+   "mechanismHash": "6315e366745f8ffda8b9e71ca5b547e5332c6d77833d511a56abc9f0502c2c4f",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "eff_acarm154",
+     "version": "act3autochess-v3_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acgarm154",
+     "version": "act3autochess-v3_1",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "items",
+  "key": "汲取者之镰",
+  "canonicalId": "drainer_s_scythe"
+ }
+}

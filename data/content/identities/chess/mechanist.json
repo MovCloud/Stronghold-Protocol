@@ -1,0 +1,34 @@
+{
+ "type": "chess",
+ "key": "char_4230_mcnist",
+ "canonicalId": "mechanist",
+ "displayName": "机械师",
+ "enName": "Mechanist",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "mechanist",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_char_6_15_a",
+     "version": "act3autochess-v3_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_6_15_b",
+     "version": "act3autochess-v3_1",
+     "home": "chess",
+     "base": "chess_char_6_15_a"
+    }
+   ]
+  }
+ ]
+}

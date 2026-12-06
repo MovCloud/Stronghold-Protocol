@@ -1,0 +1,17 @@
+{
+ "type": "effects",
+ "key": "自发制造",
+ "canonicalId": "spontaneous_manufacturing",
+ "displayName": "自发制造",
+ "enName": "Spontaneous Manufacturing",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "aceffect_band_66",
+   "home": "effects",
+   "name": "自发制造"
+  }
+ }
+}

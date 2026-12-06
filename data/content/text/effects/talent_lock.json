@@ -1,0 +1,17 @@
+{
+ "type": "effects",
+ "key": "人才锁定",
+ "canonicalId": "talent_lock",
+ "displayName": "人才锁定",
+ "enName": "Talent Lock",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "aceffect_band_74",
+   "home": "effects",
+   "name": "人才锁定"
+  }
+ }
+}

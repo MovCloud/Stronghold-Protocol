@@ -349,7 +349,9 @@ describe('the drag moves the renderer follows (pieceDragMove)', () => {
       assert.ok(h.c.dragging);
       for (const [x, y] of [[410, 390], [450, 350], [495, 305]]) assert.deepEqual(at(x, y), { target: { area: 'board', row: 9, col: 4 }, legal: true }, `${pointerType}: anywhere on (9,4)`);
       assert.deepEqual(at(450, 150), { target: { area: 'board', row: 11, col: 4 }, legal: false }, `${pointerType}: an illegal tile`);
-      assert.deepEqual(at(550, 450), { target: { area: 'temp', idx: 1 }, legal: false }, `${pointerType}: a temp slot`);
+      // a temp slot is a drop target when the model's canPlace allows the temp row (upstream 0.4.1's isLegal asks it;
+      // here the harness's canPlace allows everything but (11,4))
+      assert.deepEqual(at(550, 450), { target: { area: 'temp', idx: 1 }, legal: true }, `${pointerType}: a temp slot`);
       assert.deepEqual(at(250, 950), { target: null, legal: false }, `${pointerType}: over the shop bar (DOM over the canvas)`);
       assert.deepEqual(at(350, 250), { target: { area: 'board', row: 10, col: 3 }, legal: true });
       h.ev('pointerUp', 350, 250, { pointerType });

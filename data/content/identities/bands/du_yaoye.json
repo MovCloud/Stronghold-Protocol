@@ -9,7 +9,8 @@
   "act1autochess-v1_1",
   "act1autochess",
   "act2autochess-v2_1",
-  "act2autochess"
+  "act2autochess",
+  "act3autochess-v3_1"
  ],
  "implementations": [
   {
@@ -49,6 +50,20 @@
      "kind": "tier",
      "officialId": "band_duyaoy",
      "version": "act2autochess",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  },
+  {
+   "suffix": "_v3",
+   "canonicalId": "du_yaoye_v3",
+   "mechanismHash": "1743b48d552025470cce12022ff5f053b100b049906d6927741b54b92050ea8d",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_yan",
+     "version": "act3autochess-v3_1",
      "home": "bands",
      "base": null
     }

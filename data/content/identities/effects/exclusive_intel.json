@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "专享情报",
+ "canonicalId": "exclusive_intel",
+ "displayName": "专享情报",
+ "enName": "Exclusive Intel",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "exclusive_intel",
+   "mechanismHash": "ce1c2e3a5f214895f7f8dbb88b534f15240fdb3cf61f60aede1a48520b5cf193",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_106",
+     "version": "act3autochess-v3_1",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bands",
+  "key": "渡桥",
+  "canonicalId": "mitm"
+ }
+}

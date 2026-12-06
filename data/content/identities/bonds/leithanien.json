@@ -1,0 +1,27 @@
+{
+ "type": "bonds",
+ "key": "莱塔尼亚",
+ "canonicalId": "leithanien",
+ "displayName": "莱塔尼亚",
+ "enName": "Leithanien",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "leithanien",
+   "mechanismHash": "534ba50c4f18b0a14270ae47d4166648eaba056d77763a03191005e4db3bd69e",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "lethaniaShip",
+     "version": "act3autochess-v3_1",
+     "home": "bonds",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

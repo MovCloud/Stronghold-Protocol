@@ -1,0 +1,17 @@
+{
+ "type": "bands",
+ "key": "引星棘刺",
+ "canonicalId": "thorns_the_lodestar",
+ "displayName": "引星棘刺",
+ "enName": "Thorns the Lodestar",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "band_iberia",
+   "home": "bands",
+   "name": "引星棘刺"
+  }
+ }
+}

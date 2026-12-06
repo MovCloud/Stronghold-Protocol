@@ -1,0 +1,17 @@
+{
+ "type": "bands",
+ "key": "妮芙",
+ "canonicalId": "nymph",
+ "displayName": "妮芙",
+ "enName": "Nymph",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "band_dance",
+   "home": "bands",
+   "name": "妮芙"
+  }
+ }
+}

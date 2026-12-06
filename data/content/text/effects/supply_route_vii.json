@@ -1,0 +1,17 @@
+{
+ "type": "effects",
+ "key": "补给线VII",
+ "canonicalId": "supply_route_vii",
+ "displayName": "补给线VII",
+ "enName": "Supply Route VII",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "aceffect_enemy_2_4",
+   "home": "effects",
+   "name": "补给线VII"
+  }
+ }
+}

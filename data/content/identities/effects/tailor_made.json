@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "量体裁衣",
+ "canonicalId": "tailor_made",
+ "displayName": "量体裁衣",
+ "enName": "Tailor-Made",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "tailor_made",
+   "mechanismHash": "a7ddc805cf9fe15f1e0dc5c4b1ba1431dc73721d4b19cc84d5e8326f13f4fb85",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_65",
+     "version": "act3autochess-v3_1",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bands",
+  "key": "裁度",
+  "canonicalId": "figurino"
+ }
+}

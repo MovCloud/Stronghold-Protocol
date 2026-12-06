@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "纸片替身",
+ "canonicalId": "paper_substitute",
+ "displayName": "纸片替身",
+ "enName": "Paper Substitute",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "paper_substitute",
+   "mechanismHash": "2ba272cc2f345ae57ea9fad94ccc70e0dcdb19f2bb112218fc7291c8703bd8ac",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_92",
+     "version": "act3autochess-v3_1",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bands",
+  "key": "风丸",
+  "canonicalId": "kazemaru"
+ }
+}

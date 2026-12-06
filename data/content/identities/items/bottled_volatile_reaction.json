@@ -1,0 +1,34 @@
+{
+ "type": "items",
+ "key": "瓶装烈性反应",
+ "canonicalId": "bottled_volatile_reaction",
+ "displayName": "瓶装烈性反应",
+ "enName": "Bottled Volatile Reaction",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "bottled_volatile_reaction",
+   "mechanismHash": "a3d8edf9c1bae89d5264cc248be3687861a6ef4f71ad11d8530d27761ca15c4a",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_item_5_10_e_a",
+     "version": "act3autochess-v3_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_5_10_e_b",
+     "version": "act3autochess-v3_1",
+     "home": "items",
+     "base": "chess_item_5_10_e_a"
+    }
+   ]
+  }
+ ]
+}

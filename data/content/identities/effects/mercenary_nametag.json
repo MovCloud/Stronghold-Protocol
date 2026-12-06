@@ -1,0 +1,39 @@
+{
+ "type": "effects",
+ "key": "佣兵名牌",
+ "canonicalId": "mercenary_nametag",
+ "displayName": "佣兵名牌",
+ "enName": "Mercenary Nametag",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "mercenary_nametag",
+   "mechanismHash": "bbe5c2a6e02478f560cff13be3fe7b871ed5eec7bfdec5f4470327b928163f39",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "eff_acarm141",
+     "version": "act3autochess-v3_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acgarm141",
+     "version": "act3autochess-v3_1",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "items",
+  "key": "佣兵名牌",
+  "canonicalId": "mercenary_nametag"
+ }
+}

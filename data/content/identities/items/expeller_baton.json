@@ -1,0 +1,27 @@
+{
+ "type": "items",
+ "key": "驱逐者警棍",
+ "canonicalId": "expeller_baton",
+ "displayName": "驱逐者警棍",
+ "enName": "Expeller Baton",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "expeller_baton",
+   "mechanismHash": "f8243a91ccbf9ef29da2350a268c7ca0c0fd7b4eb925c713db1e48db529b5459",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_item_4_12_e_a",
+     "version": "act3autochess-v3_1",
+     "home": "items",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

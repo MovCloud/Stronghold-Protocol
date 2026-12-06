@@ -1,0 +1,27 @@
+{
+ "type": "bands",
+ "key": "怒潮凛冬",
+ "canonicalId": "zima_the_raging_tide",
+ "displayName": "怒潮凛冬",
+ "enName": "Zima the Raging Tide",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "zima_the_raging_tide",
+   "mechanismHash": "ca83ad7dd96303a2e200a33c0f3441298bdbd86d0e1d1164744bbfc22a494b7b",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_ursus",
+     "version": "act3autochess-v3_1",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

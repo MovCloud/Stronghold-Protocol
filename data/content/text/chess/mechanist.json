@@ -1,0 +1,17 @@
+{
+ "type": "chess",
+ "key": "char_4230_mcnist",
+ "canonicalId": "mechanist",
+ "displayName": "机械师",
+ "enName": "Mechanist",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "chess_char_6_15_a",
+   "home": "chess",
+   "name": "机械师"
+  }
+ }
+}

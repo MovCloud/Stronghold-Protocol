@@ -1,0 +1,17 @@
+{
+ "type": "items",
+ "key": "汲取者之心",
+ "canonicalId": "drainer_s_heart",
+ "displayName": "汲取者之心",
+ "enName": "Drainer's Heart",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "chess_item_6_09_e_a",
+   "home": "items",
+   "name": "汲取者之心"
+  }
+ }
+}

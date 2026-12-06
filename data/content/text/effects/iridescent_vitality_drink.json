@@ -1,0 +1,17 @@
+{
+ "type": "effects",
+ "key": "虹彩活血饮料",
+ "canonicalId": "iridescent_vitality_drink",
+ "displayName": "虹彩活血饮料",
+ "enName": "Iridescent Vitality Drink",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "eff_acarm126",
+   "home": "effects",
+   "name": "虹彩活血饮料"
+  }
+ }
+}

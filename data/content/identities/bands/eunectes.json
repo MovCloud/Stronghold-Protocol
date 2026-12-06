@@ -7,7 +7,8 @@
  "pendingName": false,
  "versions": [
   "act1autochess-v1_1",
-  "act1autochess"
+  "act1autochess",
+  "act3autochess-v3_1"
  ],
  "implementations": [
   {
@@ -26,6 +27,20 @@
      "kind": "tier",
      "officialId": "band_zumama",
      "version": "act1autochess",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  },
+  {
+   "suffix": "_v2",
+   "canonicalId": "eunectes_v2",
+   "mechanismHash": "d919c4142ca0e510c1755441a1b83aff13cb6f2a5258acef6497414f9f80da67",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_mech",
+     "version": "act3autochess-v3_1",
      "home": "bands",
      "base": null
     }

@@ -19,7 +19,7 @@ import { useEffect, useRef, useState } from '../../vendor/hooks.module.js';
 import { html, Button, Icon, Modal, Spinner } from './components.js';
 import { useStore } from '../store.js';
 import { contentSet, lobbyPreview, retryContentSet } from '../content.js';
-import { DEFAULT_VERSION, VERSION_PERIODS, lobbyVersion, periodLine, serverDefaultVersion, setLobbyVersion, versionContentStatus, versionLabel } from '../versions.js';
+import { DEFAULT_VERSION, VERSION_PERIODS, lobbyVersion, periodLine, serverDefaultVersion, setLobbyVersion, versionById, versionContentStatus, versionLabel } from '../versions.js';
 import { getLang, t } from '../../../shared/i18n.js';
 
 const cx = (...p) => p.flat().filter(Boolean).join(' ');
@@ -64,7 +64,9 @@ export function versionLoadText(c, id, previewCs = null) {
  *   editable?: boolean, busy?: boolean, onPick: (id: string) => void, onClose: () => void, note?: string|null }} props
  */
 export function VersionPicker({ mode, versions, current, serverDefault, roomMode = null, editable = true, busy = false, onPick, onClose, note = null }) {
-  const list = Array.isArray(versions) ? versions : [];
+  // [FORK] the switch lists official versions only: 狂野模式 is a synthetic union, its entry is the 娱乐模式 card
+  // (screens/arcade.js), not a version here.
+  const list = (Array.isArray(versions) ? versions : []).filter((v) => !versionById(v?.id)?.synthetic);
   // Only warn about Chinese game text when this UI language is not Chinese and the version has no i18n pack for it yet.
   const lang = getLang();
   const chineseTexts = lang !== 'zh';

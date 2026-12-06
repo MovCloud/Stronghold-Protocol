@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "流动乐章",
+ "canonicalId": "flowing_movement",
+ "displayName": "流动乐章",
+ "enName": "Flowing Movement",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "flowing_movement",
+   "mechanismHash": "7611c0546914ff92180a3987c05559cbebf60a3beb4c3490c9aec41122c15085",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_70",
+     "version": "act3autochess-v3_1",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bands",
+  "key": "车尔尼",
+  "canonicalId": "czerny"
+ }
+}

@@ -190,12 +190,19 @@ test('the real data: all four sources merge clean, the cross-table summons are s
   }
 
   // One source never has an id in both tables, so a shared identity only shows up when the sources disagree about the
-  // home. These 11 are the ids the 主轴 records in both tables; before P3 the merge refused them as conflicts.
+  // home. These 26 are the ids the 主轴 records in both tables (11 from the covenant periods, 15 added by 规程·序列Ⅰ);
+  // before P3 the merge refused them as conflicts.
   const all = runReal(ids);
   assert.deepEqual(all.report.shared, [
-    'token_10012_rosmon_shield', 'token_10015_dusk_drgn', 'token_10019_nearl2_sword', 'token_10028_vigil_wolf',
-    'token_10029_slent2_protrb', 'token_10032_jesca2_jckshd', 'token_10043_necras_skeltn',
-    'token_10057_svash2_eagle1', 'token_10057_svash2_eagle2', 'token_10057_svash2_eagle3', 'token_10058_sbell2_icetgt',
+    'token_10003_cgbird_bird', 'token_10008_cqbw_box', 'token_10009_weedy_cannon',
+    'token_10012_rosmon_shield', 'token_10015_dusk_drgn', 'token_10019_nearl2_sword',
+    'token_10024_ebnhlz_rcube', 'token_10026_bgsnow_subbow',
+    'token_10027_ironmn_pile1', 'token_10027_ironmn_pile2', 'token_10027_ironmn_pile3',
+    'token_10028_vigil_wolf', 'token_10029_slent2_protrb', 'token_10031_swire2_gdtrap',
+    'token_10032_jesca2_jckshd', 'token_10043_necras_skeltn', 'token_10050_monstr_prosts',
+    'token_10054_phatm2_encdool', 'token_10055_phatm2_mndclv', 'token_10056_angel2_target',
+    'token_10057_svash2_eagle1', 'token_10057_svash2_eagle2', 'token_10057_svash2_eagle3',
+    'token_10058_sbell2_icetgt', 'token_10066_closur_ourbase', 'token_10069_mcnist_mcgraf',
   ]);
   assert.ok(all.report.shared.every((id) => all.data.tokens[id] && all.data.backups.tokens[id]), 'both records survive in the merged set');
 });

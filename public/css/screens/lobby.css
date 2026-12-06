@@ -1720,7 +1720,6 @@ button.ally-card:hover:not(:disabled) { border-color: rgba(93, 240, 198, .6); }
   background: repeating-linear-gradient(135deg, rgba(226, 65, 44, .13) 0 .06rem, transparent .06rem .2rem), linear-gradient(160deg, rgba(48, 18, 14, .95), rgba(13, 11, 10, .97));
   border-color: rgba(232, 223, 196, .34);
 }
-.lobby-hub[data-season="act3autochess"] .hub-entry__group { color: rgba(232, 223, 196, .74); }
 .lobby-hub[data-season="act3autochess"] .hub-ach:hover, .lobby-hub[data-season="act3autochess"] .hub-ach:focus-visible { border-color: rgba(255, 91, 65, .4); }
 .lobby-hub[data-season="act3autochess"] .hub-ach__mark .emblem__svg circle.is-accent { fill: var(--reg-red-hi); }
 /* 同盟模拟 is the lit card: cream with red 斜纹 and ink text, as the season's cream lockups */

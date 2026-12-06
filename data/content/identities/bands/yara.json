@@ -1,0 +1,27 @@
+{
+ "type": "bands",
+ "key": "雅拉",
+ "canonicalId": "yara",
+ "displayName": "雅拉",
+ "enName": "Yara",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "yara",
+   "mechanismHash": "e8a68062c43733e88edabde5b896009239ae586ea3ac2dc09c98604b9b9219bf",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_support",
+     "version": "act3autochess-v3_1",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "精巧设计",
+ "canonicalId": "ingenious_design",
+ "displayName": "精巧设计",
+ "enName": "Ingenious Design",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "ingenious_design",
+   "mechanismHash": "cdf57932358a02b7befb144628356518206e0850fe902966019f3fbae4cdeef4",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_78",
+     "version": "act3autochess-v3_1",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bands",
+  "key": "Mechanist",
+  "canonicalId": "mechanist"
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "type": "items",
+ "key": "灵巧涡轮手套",
+ "canonicalId": "agile_turbine_gloves",
+ "displayName": "灵巧涡轮手套",
+ "enName": "Agile Turbine Gloves",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "chess_item_2_10_e_a",
+   "home": "items",
+   "name": "灵巧涡轮手套"
+  }
+ }
+}

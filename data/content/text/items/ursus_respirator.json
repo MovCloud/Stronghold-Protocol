@@ -1,0 +1,17 @@
+{
+ "type": "items",
+ "key": "乌萨斯呼吸器",
+ "canonicalId": "ursus_respirator",
+ "displayName": "乌萨斯呼吸器",
+ "enName": "Ursus Respirator",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "chess_item_3_12_e_a",
+   "home": "items",
+   "name": "乌萨斯呼吸器"
+  }
+ }
+}

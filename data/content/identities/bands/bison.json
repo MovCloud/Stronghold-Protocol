@@ -1,0 +1,27 @@
+{
+ "type": "bands",
+ "key": "拜松",
+ "canonicalId": "bison",
+ "displayName": "拜松",
+ "enName": "Bison",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "bison",
+   "mechanismHash": "7a9a1748965bf1049803e4b3bb0c941093d3836e4156487122fc29f7af0d3a7e",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_closeout",
+     "version": "act3autochess-v3_1",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

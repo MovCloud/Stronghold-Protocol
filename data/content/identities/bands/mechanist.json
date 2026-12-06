@@ -1,0 +1,27 @@
+{
+ "type": "bands",
+ "key": "Mechanist",
+ "canonicalId": "mechanist",
+ "displayName": "Mechanist",
+ "enName": "Mechanist",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "mechanist",
+   "mechanismHash": "e12afba04e1bf33e414fe24581cc8f192f794bb83f00636ab98538b8679d317f",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_equipment",
+     "version": "act3autochess-v3_1",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

@@ -9,7 +9,8 @@
   "act1autochess-v1_1",
   "act1autochess",
   "act2autochess-v2_1",
-  "act2autochess"
+  "act2autochess",
+  "act3autochess-v3_1"
  ],
  "implementations": [
   {
@@ -72,6 +73,27 @@
      "version": "act2autochess",
      "home": "items",
      "base": "chess_item_3_04_e_a"
+    }
+   ]
+  },
+  {
+   "suffix": "_v2",
+   "canonicalId": "yanese_dagger_v2",
+   "mechanismHash": "fae0711c2776969345f9bbc883dad662daa55221a15844ed81dd31ad4849ad43",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_item_3_03_e_a",
+     "version": "act3autochess-v3_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_3_03_e_b",
+     "version": "act3autochess-v3_1",
+     "home": "items",
+     "base": "chess_item_3_03_e_a"
     }
    ]
   }

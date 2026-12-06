@@ -1,0 +1,17 @@
+{
+ "type": "effects",
+ "key": "乌萨斯驰援",
+ "canonicalId": "ursine_support",
+ "displayName": "乌萨斯驰援",
+ "enName": "Ursine Support",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "allybuff_select_7_6",
+   "home": "effects",
+   "name": "乌萨斯驰援"
+  }
+ }
+}

@@ -205,7 +205,9 @@ test('wiring: a flyout disc opens its popup as `from: \'fly\'`, a spectator seat
   assert.match(game, /bondPopupNav\(bondOpen, /);
   // the flyout rows and their arrows read the popup's entries (playerBonds with the popup's live / temporary layers)
   assert.match(game, /playerBonds\(\{ pub, priv, myId, ownerId: p\.playerId, live: liveLayers, temporary: tempLayersSnapshot \}\)/);
-  assert.match(game, /popupView\(\{ open: bondOpen, pub, priv, myId, field, units: popOps, live: liveLayers, temporary: tempLayersSnapshot \}\)/);
+  // `|| spawnedOps` is this fork's addition (the event buffer's late-spawned operators feed the popup when the runner
+  // has no ops for that player — test/ui/watch-bonds.test.js §20.15 wiring, fork-modified); upstream passes popOps alone.
+  assert.match(game, /popupView\(\{ open: bondOpen, pub, priv, myId, field, units: popOps \|\| spawnedOps, live: liveLayers, temporary: tempLayersSnapshot \}\)/);
   assert.match(game, /seatBonds: flyBonds \}\)/);
   assert.match(game, /seatBonds=\$\{flyBonds\}/);
   assert.match(game, /typeof p\.playerId === 'string' && p\.alive !== false\)/, 'no flyBonds row for an eliminated seat');

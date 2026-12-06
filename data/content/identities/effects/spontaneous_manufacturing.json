@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "自发制造",
+ "canonicalId": "spontaneous_manufacturing",
+ "displayName": "自发制造",
+ "enName": "Spontaneous Manufacturing",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "spontaneous_manufacturing",
+   "mechanismHash": "929ff2b883485867b31e3d6a9e017e632105778eda82b9c015441c3f3836c5b7",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_66",
+     "version": "act3autochess-v3_1",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bands",
+  "key": "洛洛",
+  "canonicalId": "rockrock"
+ }
+}

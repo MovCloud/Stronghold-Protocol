@@ -1,0 +1,17 @@
+{
+ "type": "effects",
+ "key": "攻坚装备XL",
+ "canonicalId": "breaching_gear_xl",
+ "displayName": "攻坚装备XL",
+ "enName": "Breaching Gear XL",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "aceffect_enemy_19",
+   "home": "effects",
+   "name": "攻坚装备XL"
+  }
+ }
+}

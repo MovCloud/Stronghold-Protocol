@@ -1,0 +1,17 @@
+{
+ "type": "bands",
+ "key": "但书",
+ "canonicalId": "proviso",
+ "displayName": "但书",
+ "enName": "Proviso",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "band_jenga",
+   "home": "bands",
+   "name": "但书"
+  }
+ }
+}

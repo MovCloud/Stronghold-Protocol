@@ -1,0 +1,28 @@
+{
+ "type": "effects",
+ "key": "攻坚装备XVII",
+ "canonicalId": "breaching_gear_xvii",
+ "displayName": "攻坚装备XVII",
+ "enName": "Breaching Gear XVII",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "breaching_gear_xvii",
+   "mechanismHash": "0e519d084ff0d06f3a7aa04d571ba5d8b6e4619de7d574eb8d4ebf7e674c5f0f",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_enemy_8",
+     "version": "act3autochess-v3_1",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": null
+}

@@ -1,0 +1,17 @@
+{
+ "type": "effects",
+ "key": "定期存折",
+ "canonicalId": "fixed_term_passbook",
+ "displayName": "定期存折",
+ "enName": "Fixed-Term Passbook",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "eff_acarm129",
+   "home": "effects",
+   "name": "定期存折"
+  }
+ }
+}

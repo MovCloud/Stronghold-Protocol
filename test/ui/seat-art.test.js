@@ -244,9 +244,10 @@ test('room.css: the seat cards and the picker follow 文字大小, no !important
   const sizes = [...block.matchAll(/font-size:\s*([^;}]+)[;}]/g)].map((m) => m[1].trim());
   assert.ok(sizes.length >= 30, sizes.join(' | '));
   // (a capped size still follows 文字大小 below the cap — §35.18 review: the room's big button, and on a short screen the
-  // seat cards, the top bar's text, the status line, 独立模拟's briefing and the picker's names)
+  // seat cards, the top bar's text, the status line, 独立模拟's briefing and the picker's names; a `max(--t-based, px)`
+  // is the fork's readability floor — the 卡面 picker's labels and the 多人匹配 queue's lines)
   const STEP_CAP = /^calc\((\d+)px \+ var\(--t-step\)( \/ 2)?\)$/;
-  for (const v of sizes) assert.match(v, /^(calc\(\.\d+ \* var\(--t\)\)|min\(calc\(\.\d+ \* var\(--t\)\), (\.\d+rem|\d+px|calc\(\d+px \+ var\(--t-step\)( \/ 2)?\))\))$/, v);
+  for (const v of sizes) assert.match(v, /^(calc\(\.\d+ \* var\(--t\)\)|min\(calc\(\.\d+ \* var\(--t\)\), (\.\d+rem|\d+px|calc\(\d+px \+ var\(--t-step\)( \/ 2)?\))\)|max\(calc\(\.\d+ \* var\(--t\)\), \d+px\))$/, v);
   const caps = sizes.filter((v) => v.startsWith('min('));
   assert.ok(caps.length >= 19, `the GoButton's label, rook and mark, and the short screen's caps (${caps.length})`);
   // the short screen's px caps keep the text readable (11–20 px at 中) and still grow above 中 (+ --t-step, theme.css;
@@ -473,7 +474,7 @@ test('cardGroups: 第二期下半\'s room, then 规程, 第二期上半, 第一�
   const others = rosterOperators(ROSTER, { exclude: new Set(room.map((c) => c.charId)) });
   const groups = cardGroups(room, others, 'act2autochess');
   assert.deepEqual(groups.map((g) => g.key), ['room', 'act3autochess@V3_1', 'act2autochess@V2_1', 'act1autochess']);
-  assert.deepEqual(groups.map((g) => g.ops.length), [187, 42, 6, 15]);
+  assert.deepEqual(groups.map((g) => g.ops.length), [188, 42, 6, 15]);
   assert.deepEqual(groups.map((g) => g.version), ['act2autochess', 'act3autochess@V3_1', 'act2autochess@V2_1', 'act1autochess']);
   const ids = groups.flatMap((g) => g.ops.map((c) => c.charId));
   assert.equal(new Set(ids).size, ids.length, 'each operator once');
@@ -501,7 +502,7 @@ test('cardGroups: 第二期下半\'s room, then 规程, 第二期上半, 第一�
   assert.ok(skadi.periods.includes('act2autochess') && skadi.periods.includes('act3autochess@V3_1'), skadi.periods.join());
   const g3 = cardGroups(hiddenRoom, hiddenOthers, 'act2autochess');
   assert.equal(g3.find((g) => g.ops.some((c) => c.charId === 'char_263_skadi'))?.key, 'room');
-  assert.deepEqual(g3.map((g) => g.ops.length), [187, 42, 6, 15], 'the other groups as they were');
+  assert.deepEqual(g3.map((g) => g.ops.length), [188, 42, 6, 15], 'the other groups as they were');
   // empty groups go: no others, an empty room (the data still loading)
   assert.deepEqual(cardGroups(room, [], 'act2autochess').map((g) => g.key), ['room']);
   assert.deepEqual(cardGroups([], [], 'act2autochess'), []);

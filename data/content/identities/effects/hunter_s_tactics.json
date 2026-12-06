@@ -1,0 +1,46 @@
+{
+ "type": "effects",
+ "key": "猎人战法",
+ "canonicalId": "hunter_s_tactics",
+ "displayName": "猎人战法",
+ "enName": "Hunter's Tactics",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "hunter_s_tactics",
+   "mechanismHash": "533de709b12329adea87bd1bcd6a922c6bfb32dccc0b25cc6f8bf00f2d727c9a",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_67",
+     "version": "act3autochess-v3_1",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  },
+  {
+   "suffix": "_v2",
+   "canonicalId": "hunter_s_tactics_v2",
+   "mechanismHash": "e418a5836e04e365665882c98711f3289f913b83176972eb8b7c6f63fd8cdfde",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_68",
+     "version": "act3autochess-v3_1",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bands",
+  "key": "歌蕾蒂娅",
+  "canonicalId": "gladiia"
+ }
+}

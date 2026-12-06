@@ -1029,7 +1029,7 @@
   padding: .02rem .02rem .06rem; overflow-x: auto; overflow-y: hidden; scrollbar-width: thin;
 }
 
-.cardpick__looks-label { flex: none; font-size: max(.12rem, 9px); color: var(--text-lo); letter-spacing: .06em; }
+.cardpick__looks-label { flex: none; font-size: max(calc(.12 * var(--t)), 9px); color: var(--text-lo); letter-spacing: .06em; }
 
 .cardpick__look {
   flex: 0 0 auto; width: .62rem; display: flex; flex-direction: column;
@@ -1049,7 +1049,7 @@
 
 .cardpick__look .cardpick__name {
   height: .18rem; line-height: .18rem; margin-top: .03rem; text-align: center;
-  font-size: max(.11rem, 9px); white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  font-size: max(calc(.11 * var(--t)), 9px); white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
 }
 
 .cardpick__look.is-on { border-color: var(--mint-400); box-shadow: 0 0 0 1px var(--mint-400); }

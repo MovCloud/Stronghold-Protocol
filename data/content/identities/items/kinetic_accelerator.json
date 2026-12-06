@@ -1,0 +1,27 @@
+{
+ "type": "items",
+ "key": "动能加速器",
+ "canonicalId": "kinetic_accelerator",
+ "displayName": "动能加速器",
+ "enName": "Kinetic Accelerator",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "kinetic_accelerator",
+   "mechanismHash": "c00351a66943f6449346b2b4b1aa9db4e40e8d085b30be8b908260f94d215de0",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_item_6_07_e_a",
+     "version": "act3autochess-v3_1",
+     "home": "items",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

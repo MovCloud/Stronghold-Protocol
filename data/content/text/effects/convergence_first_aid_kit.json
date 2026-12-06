@@ -1,0 +1,17 @@
+{
+ "type": "effects",
+ "key": "聚合急救箱",
+ "canonicalId": "convergence_first_aid_kit",
+ "displayName": "聚合急救箱",
+ "enName": "Convergence First Aid Kit",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "eff_acarm136",
+   "home": "effects",
+   "name": "聚合急救箱"
+  }
+ }
+}

@@ -68,10 +68,11 @@ test('a real 标准 match: 奥术 operators are buyable, three on the board acti
   const arc = priv.bonds.find((b) => b.bondId === 'arcaneShip');
   assert.ok(arc && !arc.off && arc.active && arc.count === 3);
   const off = modeOffBonds(getMode(m.modeId));
-  // without the mode's off set the chip would read the new entry as an ordinary inactive bond (在场 3/2，未激活: the
-  // first threshold in a 盟约 period, §37.342)
+  // Under this fork the mode's pool-ban list never switches a bond off, so `off` is empty and both chips read the entry
+  // as it is: 奥术 is active with three members on the board (the 盟约 period has no numeral, §37.342). Upstream asserted
+  // the would-be 「在场 3/2，未激活」 reading, which needs an entry the mode never activates.
   const bare = chipOf(BondChips({ bondIds: DATA.chess[members[0]].bonds, bonds: priv.bonds }), 'arcaneShip');
-  assert.match(bare.props.title, /在场 3\/2，未激活/);
+  assert.match(bare.props.title, /在场 3\/2，已激活/);
   const chip = chipOf(BondChips({ bondIds: DATA.chess[members[0]].bonds, bonds: priv.bonds, off }), 'arcaneShip');
   assert.ok(!hasClass(chip, 'is-off') && hasClass(chip, 'is-active'));
   assert.match(chip.props.title, /已激活/);

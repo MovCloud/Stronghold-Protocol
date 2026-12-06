@@ -1,0 +1,17 @@
+{
+ "type": "effects",
+ "key": "莱塔尼亚",
+ "canonicalId": "leithanien",
+ "displayName": "莱塔尼亚",
+ "enName": "Leithanien",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "bondeffect_lethania",
+   "home": "effects",
+   "name": "莱塔尼亚"
+  }
+ }
+}

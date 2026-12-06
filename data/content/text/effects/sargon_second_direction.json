@@ -1,0 +1,17 @@
+{
+ "type": "effects",
+ "key": "萨尔贡-第二方向",
+ "canonicalId": "sargon_second_direction",
+ "displayName": "萨尔贡-第二方向",
+ "enName": "Sargon - Second Direction",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "bondeffect_sargon_2",
+   "home": "effects",
+   "name": "萨尔贡-第二方向"
+  }
+ }
+}

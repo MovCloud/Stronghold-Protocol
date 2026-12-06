@@ -1,0 +1,17 @@
+{
+ "type": "effects",
+ "key": "动能单手弩",
+ "canonicalId": "kinetic_hand_crossbow",
+ "displayName": "动能单手弩",
+ "enName": "Kinetic Hand Crossbow",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "eff_acarm150",
+   "home": "effects",
+   "name": "动能单手弩"
+  }
+ }
+}

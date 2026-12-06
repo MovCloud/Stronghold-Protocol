@@ -1,0 +1,17 @@
+{
+ "type": "effects",
+ "key": "汲取者之心",
+ "canonicalId": "drainer_s_heart",
+ "displayName": "汲取者之心",
+ "enName": "Drainer's Heart",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "eff_acarm153",
+   "home": "effects",
+   "name": "汲取者之心"
+  }
+ }
+}

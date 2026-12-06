@@ -7,7 +7,8 @@
  "pendingName": false,
  "versions": [
   "act2autochess-v2_1",
-  "act2autochess"
+  "act2autochess",
+  "act3autochess-v3_1"
  ],
  "implementations": [
   {
@@ -40,6 +41,27 @@
      "kind": "tier",
      "officialId": "eff_acgarm124",
      "version": "act2autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  },
+  {
+   "suffix": "_v2",
+   "canonicalId": "identification_device_v2",
+   "mechanismHash": "052e4439bc69ae1157f5425665221257d7f088a32d8cc2808656604e77c9738d",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "eff_acarm124",
+     "version": "act3autochess-v3_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acgarm124",
+     "version": "act3autochess-v3_1",
      "home": "effects",
      "base": null
     }

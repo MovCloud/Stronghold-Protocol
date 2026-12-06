@@ -1,0 +1,17 @@
+{
+ "type": "effects",
+ "key": "暴躁铁皮",
+ "canonicalId": "cranky_tin",
+ "displayName": "暴躁铁皮",
+ "enName": "Cranky Tin",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "aceffect_band_103",
+   "home": "effects",
+   "name": "暴躁铁皮"
+  }
+ }
+}

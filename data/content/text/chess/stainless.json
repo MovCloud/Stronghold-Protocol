@@ -1,0 +1,17 @@
+{
+ "type": "chess",
+ "key": "char_4072_ironmn",
+ "canonicalId": "stainless",
+ "displayName": "白铁",
+ "enName": "Stainless",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "chess_char_4_15_a",
+   "home": "chess",
+   "name": "白铁"
+  }
+ }
+}

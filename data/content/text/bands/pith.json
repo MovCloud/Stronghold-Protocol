@@ -4,7 +4,7 @@
  "canonicalId": "pith",
  "displayName": "Pith",
  "enName": "Pith",
- "nameSource": "i18n",
+ "nameSource": "display",
  "pendingName": false,
  "drift": null,
  "versions": {
@@ -19,6 +19,11 @@
    "name": "Pith"
   },
   "act2autochess": {
+   "officialId": "band_pith",
+   "home": "bands",
+   "name": "Pith"
+  },
+  "act3autochess-v3_1": {
    "officialId": "band_pith",
    "home": "bands",
    "name": "Pith"

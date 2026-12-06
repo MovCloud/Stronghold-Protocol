@@ -1,0 +1,17 @@
+{
+ "type": "effects",
+ "key": "攻坚装备XLVI",
+ "canonicalId": "breaching_gear_xlvi",
+ "displayName": "攻坚装备XLVI",
+ "enName": "Breaching Gear XLVI",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "aceffect_enemy_25",
+   "home": "effects",
+   "name": "攻坚装备XLVI"
+  }
+ }
+}

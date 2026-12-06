@@ -1,0 +1,17 @@
+{
+ "type": "effects",
+ "key": "驮兽储蓄罐",
+ "canonicalId": "beast_of_burden_piggy_bank",
+ "displayName": "驮兽储蓄罐",
+ "enName": "Beast of Burden Piggy Bank",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "eff_acarm157",
+   "home": "effects",
+   "name": "驮兽储蓄罐"
+  }
+ }
+}

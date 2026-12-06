@@ -4,7 +4,7 @@
  "canonicalId": "touch",
  "displayName": "Touch",
  "enName": "Touch",
- "nameSource": "i18n",
+ "nameSource": "display",
  "pendingName": false,
  "drift": null,
  "versions": {
@@ -14,6 +14,11 @@
    "name": "Touch"
   },
   "act2autochess": {
+   "officialId": "char_613_acmedc",
+   "home": "tokens",
+   "name": "Touch"
+  },
+  "act3autochess-v3_1": {
    "officialId": "char_613_acmedc",
    "home": "tokens",
    "name": "Touch"

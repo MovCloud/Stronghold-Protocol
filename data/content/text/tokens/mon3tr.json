@@ -4,7 +4,7 @@
  "canonicalId": "mon3tr",
  "displayName": "Mon3tr",
  "enName": "Mon3tr",
- "nameSource": "i18n",
+ "nameSource": "display",
  "pendingName": false,
  "drift": null,
  "versions": {
@@ -24,6 +24,11 @@
    "name": "Mon3tr"
   },
   "act2autochess": {
+   "officialId": "token_10002_kalts_mon3tr",
+   "home": "backups.tokens",
+   "name": "Mon3tr"
+  },
+  "act3autochess-v3_1": {
    "officialId": "token_10002_kalts_mon3tr",
    "home": "backups.tokens",
    "name": "Mon3tr"

@@ -27,6 +27,11 @@
    "officialId": "chess_item_5_04_e_a",
    "home": "items",
    "name": "信标"
+  },
+  "act3autochess-v3_1": {
+   "officialId": "chess_item_5_02_e_a",
+   "home": "items",
+   "name": "信标"
   }
  }
 }

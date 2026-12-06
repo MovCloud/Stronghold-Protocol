@@ -1,0 +1,17 @@
+{
+ "type": "effects",
+ "key": "投机骰子",
+ "canonicalId": "opportunist_s_dice",
+ "displayName": "投机骰子",
+ "enName": "Opportunist's Dice",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "eff_acarm139",
+   "home": "effects",
+   "name": "投机骰子"
+  }
+ }
+}

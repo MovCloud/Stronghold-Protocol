@@ -1,0 +1,27 @@
+{
+ "type": "bonds",
+ "key": "乌萨斯",
+ "canonicalId": "ursus",
+ "displayName": "乌萨斯",
+ "enName": "Ursus",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "ursus",
+   "mechanismHash": "b4651040c0ecdc7297516964a5141f4b32f7bd8d9d1c364ef12a2eab9bb9da7a",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "ursusShip",
+     "version": "act3autochess-v3_1",
+     "home": "bonds",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

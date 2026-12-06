@@ -1,0 +1,27 @@
+{
+ "type": "bands",
+ "key": "耶拉",
+ "canonicalId": "kjera",
+ "displayName": "耶拉",
+ "enName": "Kjera",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "kjera",
+   "mechanismHash": "2bdf1f4d68711237abbf923fdaeb30bba35ab56ad9efdd25a1c44b050a5ade58",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_kjerag2",
+     "version": "act3autochess-v3_1",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

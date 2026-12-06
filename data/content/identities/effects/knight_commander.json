@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "骑士团长",
+ "canonicalId": "knight_commander",
+ "displayName": "骑士团长",
+ "enName": "Knight Commander",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "knight_commander",
+   "mechanismHash": "19e7b602798467b8891e515f32026a8b7acac079786b6a17987c36c533f7d990",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_62",
+     "version": "act3autochess-v3_1",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bands",
+  "key": "焰尾",
+  "canonicalId": "flametail"
+ }
+}

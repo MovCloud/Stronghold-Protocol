@@ -1,0 +1,34 @@
+{
+ "type": "chess",
+ "key": "char_4226_veen",
+ "canonicalId": "viy",
+ "displayName": "维伊",
+ "enName": "Viy",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "viy",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_char_4_04_a",
+     "version": "act3autochess-v3_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_4_04_b",
+     "version": "act3autochess-v3_1",
+     "home": "chess",
+     "base": "chess_char_4_04_a"
+    }
+   ]
+  }
+ ]
+}

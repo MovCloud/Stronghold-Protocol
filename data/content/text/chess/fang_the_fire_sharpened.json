@@ -1,0 +1,17 @@
+{
+ "type": "chess",
+ "key": "char_1036_fang2",
+ "canonicalId": "fang_the_fire_sharpened",
+ "displayName": "历阵锐枪芬",
+ "enName": "Fang the Fire-Sharpened",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "chess_char_3_21_a",
+   "home": "chess",
+   "name": "历阵锐枪芬"
+  }
+ }
+}

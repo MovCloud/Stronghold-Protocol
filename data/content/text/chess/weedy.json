@@ -1,0 +1,17 @@
+{
+ "type": "chess",
+ "key": "char_400_weedy",
+ "canonicalId": "weedy",
+ "displayName": "温蒂",
+ "enName": "Weedy",
+ "nameSource": "operators",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "chess_char_4_05_a",
+   "home": "chess",
+   "name": "温蒂"
+  }
+ }
+}

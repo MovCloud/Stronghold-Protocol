@@ -1,0 +1,17 @@
+{
+ "type": "bands",
+ "key": "寻宝人",
+ "canonicalId": "treasure_hunter",
+ "displayName": "寻宝人",
+ "enName": "Treasure Hunter",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "band_treasure",
+   "home": "bands",
+   "name": "寻宝人"
+  }
+ }
+}

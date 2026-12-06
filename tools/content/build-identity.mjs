@@ -24,7 +24,7 @@ import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { canonicalJson } from '../../shared/plugins/identity.js';
 import { sha256Hex } from '../../shared/sha256.js';
-import { DEFAULT_VERSION, VERSIONS, officialVersions, versionSlug } from '../../shared/versions.js';
+import { DEFAULT_VERSION, PERIOD_ORDER, VERSIONS, officialVersions, versionById, versionSlug } from '../../shared/versions.js';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
 export const CONTENT_DIR = resolve(ROOT, 'data', 'content');
@@ -32,10 +32,12 @@ const USAGE = 'Usage: node tools/content/build-identity.mjs [--check]';
 
 /** 按时间的锚定顺序：同一版本族内最早的子版本锚定显示名与实现后缀（§4.5）。`act2autochess` 是默认版本，它的记录在
  * `data/` 根而不是 `data/versions/`（shared/versions.js 的 dir 为空），所以 readJson 需要单独处理它。
- * 顺序从 shared/versions.js 的注册表反推（newest-first 反转为 oldest-first），不自己列版本：上游新增一个版本后重跑
- * 生成器就会把它纳入索引，已锚定的 canonicalId 不会因此移动。合成版本（wild）不在这里：它是这些版本的并集产物，
- * 不是索引的来源（§8.7）。 */
-export const ANCHOR = officialVersions(VERSIONS).map((v) => versionSlug(v)).reverse();
+ * 顺序取 shared/versions.js 的 PERIOD_ORDER（oldest-first），不从注册表反推：注册表把默认版本排在最前，反推出来的
+ * 顺序不是时间序，会让最新一期抢先锚定显示名与实现后缀（与 §4.5 相悖）。注册表里不在 PERIOD_ORDER 的版本追加在末尾，
+ * 上游新增一个版本后重跑生成器就会把它纳入索引，已锚定的 canonicalId 不会因此移动。合成版本（wild）不在这里：它是
+ * 这些版本的并集产物，不是索引的来源（§8.7）。 */
+export const ANCHOR = PERIOD_ORDER.map((id) => versionSlug(versionById(id)))
+  .concat(officialVersions(VERSIONS).filter((v) => !PERIOD_ORDER.includes(v.id)).map((v) => versionSlug(v)));
 
 /** 生成顺序（§5）。 */
 export const TYPES = ['chess', 'bonds', 'items', 'bands', 'tokens', 'effects'];
@@ -94,6 +96,9 @@ const sortKeys = (o) => Object.fromEntries(Object.entries(o).sort((a, b) => (a[0
 const byKey = (a, b) => (a.key < b.key ? -1 : a.key > b.key ? 1 : 0);
 const orderIndex = (v) => ANCHOR.indexOf(v);
 
+/** 显示名本身已是英文（一个汉字都没有）的身份：它自己就是英文名，字典里不需要条目（test/i18n-data.test.js「a Latin name needs no entry」）。 */
+export const isLatin = (s) => !/[\u4e00-\u9fff]/.test(String(s ?? ''));
+
 /**
  * 身份表。readJson(version, name) 读一个版本的记录集。
  * @param {{ names: Record<string, string>, operators?: Record<string, any>, readJson: (version: string, name: string) => any,
@@ -109,8 +114,10 @@ export function buildRegistry({ names, operators = {}, readJson, anchors = {}, o
         if (!id) return;
         const base = String(rec.baseId ?? '');
         const copies = Number.isInteger(rec.upgradeNum) ? rec.upgradeNum : null;
+        // 自引用：精锐记录的 baseId 指向它自己（规程·序列Ⅰ 的 5 条 items 就是这样，数据原样保留）。它不是一条边，
+        // 所以 base 置空、另记 selfBase，§7 P5 的边数口径是「golden 变体数 − 自引用数」。
         rows.push({ type, version, home, key: id, name: String(rec.name ?? ''), officialId: key,
-          base: base && base !== key ? base : null, copies, kind: kindOf(rec), hash: mechanismHash(rec) });
+          base: base && base !== key ? base : null, selfBase: !!base && base === key, copies, kind: kindOf(rec), hash: mechanismHash(rec) });
       };
       for (const [key, rec] of Object.entries(readJson(version, type) ?? {})) push(rec, type, key);
       if (type === 'tokens') for (const [key, rec] of Object.entries(readJson(version, 'backups')?.tokens ?? {})) push(rec, 'backups.tokens', key);
@@ -143,7 +150,8 @@ export function buildRegistry({ names, operators = {}, readJson, anchors = {}, o
       // 显示名一旦锚定就不再重算（§3.4）：上游改名只作为 drift 记录，不移动 canonicalId。
       if (anchor?.displayName) id.displayName = anchor.displayName;
       id.enName = overrides.pendingName?.[`${type}:${id.key}`]
-        ?? (type === 'chess' ? (operators[id.key]?.en ?? names[id.displayName] ?? null) : (names[id.displayName] ?? null));
+        ?? (type === 'chess' ? (operators[id.key]?.en ?? names[id.displayName] ?? null) : (names[id.displayName] ?? null))
+        ?? (isLatin(id.displayName) ? id.displayName : null);
       id.slug = slugOf(id.enName);
     }
   }
@@ -191,10 +199,13 @@ export function buildRegistry({ names, operators = {}, readJson, anchors = {}, o
           // 排在第一位的就是赢得这个 canonicalId 的实现（chess 没有 mechanismHash，§3.110，每个身份只有一个实现）；
           // 其余实现拿剩下的后缀。
           impl.canonicalId = impl === id.ordered[0] ? id.baseSlug : alloc();
-          impl.suffix = impl.canonicalId ? impl.canonicalId.slice(slug.length) : '';
+          // 后缀只在「这个 id 是从 slug 顺延来的」时存在；人工层冻结的 canonicalId 不是 slug 的变体，没有后缀可言。
+          impl.suffix = impl.canonicalId && impl.canonicalId.startsWith(slug) ? impl.canonicalId.slice(slug.length) : '';
         }
-        // §8.1：只有「不同实现共享同一个英文名」才算冲突——继承同一实现的展示名不算。
-        if (id.baseSlug !== slug) collisions[type] += 1;
+        // §8.1：只有「不同实现共享同一个英文名」才算冲突——继承同一实现的展示名不算，人工层冻结的、与 slug 不同的
+        // canonicalId（升华 sublimation、补给 resupply、命结之秘 knot_s_secret）也不算：它不是被别的身份挤下去的，
+        // 而是人工层当初就锚定了一个非 slug 派生的 id。冲突的判据是「这个 id 是它自己 slug 的 _vN 变体」。
+        if (id.baseSlug !== slug && id.baseSlug.startsWith(`${slug}_v`)) collisions[type] += 1;
       }
     }
   }
@@ -323,12 +334,14 @@ export function buildRegistry({ names, operators = {}, readJson, anchors = {}, o
       copies: copiesByRecord[to] });
   }
   edges.sort((a, b) => (a.type < b.type ? -1 : a.type > b.type ? 1 : (a.from < b.from ? -1 : a.from > b.from ? 1 : 0)));
-  const relationStats = { count: edges.length, byKind: {}, crossIdentity: 0, unresolved: unresolvedEdges.sort() };
+  // selfBase：baseId 指向记录自身的 golden 变体（数据原样保留，不生成边）。边数 = golden 变体数 − selfBase。
+  const relationStats = { count: edges.length, byKind: {}, crossIdentity: 0, selfBase: 0, unresolved: unresolvedEdges.sort() };
   for (const kind of VARIANT_KINDS) relationStats.byKind[kind] = 0;
   for (const e of edges) {
     relationStats.byKind[e.kind] += 1;
     if (e.fromIdentity !== e.toIdentity) relationStats.crossIdentity += 1;
   }
+  for (const row of rows) if (row.selfBase && row.kind === 'golden') relationStats.selfBase += 1;
 
   return {
     meta: {

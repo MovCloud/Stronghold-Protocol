@@ -1,0 +1,27 @@
+{
+ "type": "bands",
+ "key": "望",
+ "canonicalId": "wang",
+ "displayName": "望",
+ "enName": "Wang",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "wang",
+   "mechanismHash": "9a215e6fc38eddec7e18b7819991d3ac192d624a079e2812c5ed156e03923641",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_yan2",
+     "version": "act3autochess-v3_1",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

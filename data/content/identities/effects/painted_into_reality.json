@@ -7,7 +7,8 @@
  "pendingName": false,
  "versions": [
   "act1autochess-v1_1",
-  "act1autochess"
+  "act1autochess",
+  "act3autochess-v3_1"
  ],
  "implementations": [
   {
@@ -26,6 +27,20 @@
      "kind": "tier",
      "officialId": "aceffect_band_45",
      "version": "act1autochess",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  },
+  {
+   "suffix": "_v2",
+   "canonicalId": "painted_into_reality_v2",
+   "mechanismHash": "3edad684fc498e58f9c62ac6b0f6f88f7655f57539e454e7a55b31e1b7720afc",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_96",
+     "version": "act3autochess-v3_1",
      "home": "effects",
      "base": null
     }

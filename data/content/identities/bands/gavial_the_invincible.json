@@ -1,0 +1,27 @@
+{
+ "type": "bands",
+ "key": "百炼嘉维尔",
+ "canonicalId": "gavial_the_invincible",
+ "displayName": "百炼嘉维尔",
+ "enName": "Gavial the Invincible",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "gavial_the_invincible",
+   "mechanismHash": "8296904fa5b13782996df8a6ed4bd69e1b4b15f1a854d837eddf2d7fe6c2ad4e",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_survive",
+     "version": "act3autochess-v3_1",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

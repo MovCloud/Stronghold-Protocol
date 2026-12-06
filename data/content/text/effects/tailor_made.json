@@ -1,0 +1,17 @@
+{
+ "type": "effects",
+ "key": "量体裁衣",
+ "canonicalId": "tailor_made",
+ "displayName": "量体裁衣",
+ "enName": "Tailor-Made",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "aceffect_band_65",
+   "home": "effects",
+   "name": "量体裁衣"
+  }
+ }
+}

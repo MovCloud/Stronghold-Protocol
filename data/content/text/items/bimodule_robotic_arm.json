@@ -27,6 +27,11 @@
    "officialId": "chess_item_5_03_e_a",
    "home": "items",
    "name": "双模机械臂"
+  },
+  "act3autochess-v3_1": {
+   "officialId": "chess_item_5_01_e_a",
+   "home": "items",
+   "name": "双模机械臂"
   }
  }
 }

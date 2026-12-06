@@ -1,0 +1,17 @@
+{
+ "type": "effects",
+ "key": "天马之耀",
+ "canonicalId": "pegasian_radiance",
+ "displayName": "天马之耀",
+ "enName": "Pegasian Radiance",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "eff_acarm156",
+   "home": "effects",
+   "name": "天马之耀"
+  }
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "type": "items",
+ "key": "动能加速器",
+ "canonicalId": "kinetic_accelerator",
+ "displayName": "动能加速器",
+ "enName": "Kinetic Accelerator",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "chess_item_6_07_e_a",
+   "home": "items",
+   "name": "动能加速器"
+  }
+ }
+}

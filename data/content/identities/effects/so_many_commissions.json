@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "好多委托！",
+ "canonicalId": "so_many_commissions",
+ "displayName": "好多委托！",
+ "enName": "So Many Commissions!",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "so_many_commissions",
+   "mechanismHash": "40fbe53398dfbd4f136b0ef60bb8f679c731406d7add1a7355746a371cfbdb6f",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_72",
+     "version": "act3autochess-v3_1",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bands",
+  "key": "“追随者们”",
+  "canonicalId": "the_followers"
+ }
+}

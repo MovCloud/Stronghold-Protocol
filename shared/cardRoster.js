@@ -24,6 +24,8 @@
  * that file stays outside the typecheck slice (jsconfig.json), and a shared/ module importing it would pull it in.
  * @param {unknown} v
  */
+import { PERIOD_ORDER } from './versions.js';
+
 const isOfficialCharId = (v) => typeof v === 'string' && v.length <= 64 && /^char_[0-9]+_[A-Za-z0-9_]+$/.test(v);
 
 /** The data file's basename (data/card-roster.json, getData() key). */
@@ -31,10 +33,11 @@ export const CARD_ROSTER = 'card-roster';
 /** The roster file format parseCardRoster reads. */
 export const CARD_ROSTER_FORMAT = 1;
 /**
- * The official periods in time order, oldest first (shared/versions.js VERSIONS lists them by another order: the
- * default first). A row's `periods` follow it; the picker groups the other periods newest first.
+ * The official periods in time order, oldest first — the single source is shared/versions.js PERIOD_ORDER (the registry
+ * lists them by another order: the default first). A row's `periods` follow it; the picker groups the other periods
+ * newest first.
  */
-export const CARD_PERIOD_ORDER = Object.freeze(['act1autochess@V1_1', 'act1autochess', 'act2autochess@V2_1', 'act2autochess', 'act3autochess@V3_1']);
+export const CARD_PERIOD_ORDER = PERIOD_ORDER;
 
 /**
  * Is a chess record a card candidate: a visible operator record of the shop pool (no 自选 slot, no hidden preset)?

@@ -1,0 +1,39 @@
+{
+ "type": "effects",
+ "key": "不退者之盾",
+ "canonicalId": "retreatless_shield",
+ "displayName": "不退者之盾",
+ "enName": "Retreatless Shield",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "retreatless_shield",
+   "mechanismHash": "3475d8fc58ed3b7cba4d6886a8a9b7753d261e873d9e106fd2b0f3e94895ea41",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "eff_acarm146",
+     "version": "act3autochess-v3_1",
+     "home": "effects",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "eff_acgarm146",
+     "version": "act3autochess-v3_1",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "items",
+  "key": "不退者之盾",
+  "canonicalId": "retreatless_shield"
+ }
+}

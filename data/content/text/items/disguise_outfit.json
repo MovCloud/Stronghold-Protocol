@@ -27,6 +27,11 @@
    "officialId": "chess_item_4_04_e_a",
    "home": "items",
    "name": "伪装服"
+  },
+  "act3autochess-v3_1": {
+   "officialId": "chess_item_4_03_e_a",
+   "home": "items",
+   "name": "伪装服"
   }
  }
 }

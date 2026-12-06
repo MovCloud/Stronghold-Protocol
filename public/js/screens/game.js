@@ -2125,7 +2125,7 @@ function MatchScreen() {
   // 「同盟盟约速查」：按观众裁剪的干员名单。m.public 不携带 boardOps（PR #922 批注）：自己的座位取 m.private，
   // 屏上战场里的队友取该场的 units，其余来自 peek（g.peek / m.peek）——状态通道，与 g.watch 的战场流分离、
   // 常开、除自己外所有座位。屏上的战场优先（mergeFlyOps）。
-  const flyOps = mergeFlyOps(flyOpsFor({ myId, priv, field, players: pub?.players, cc, runner: battleRunner }), peek);
+  const flyOps = mergeFlyOps(flyOpsFor({ myId, priv, field, players, cc, runner: battleRunner }), peek);
   // 阶段边界（server/match/match/peek.js）：浮窗只是对本回合准备 / 战斗窗口的瞥一眼 —— 回合或阶段变化时收起（teamPanel.js），
   // 服务端在同一道边界结束订阅。用它自己的 key（不是横幅的 phaseKey）：联防的一波会推进横幅的标识，但不会推进
   // peek 的回合 / 阶段窗口。
@@ -2260,7 +2260,7 @@ function MatchScreen() {
       <${TeamPanel} pub=${pub} myId=${myId} watching=${watchingNow} roster=${roster} emoteTtl=${bubbleMs} onWatch=${watchPlayer} cap=${gd.config?.lpCapPerRound ?? 10} uniteLocal=${uniteLocal}
         spMarks=${sp ? spMarks(sp, { solo }) : null} onBond=${(id, ownerId) => openBond(id, ownerId, 'fly')}
         flyOps=${flyOps} layersDisabled=${layersDisabled} phaseKey=${peekPhaseKey} online=${conn.status === 'online'}
-        onFlyToggle=${actions.peek}
+        onFlyToggle=${spectator ? null : actions.peek}
         onOp=${(u, p) => {
           const id = flyOpChessId(u);
           if (id) setDetail({ kind: 'chess', id, foreign: p?.playerId !== myId, owner: p?.playerId ?? null, tap: ++cardTap.current });

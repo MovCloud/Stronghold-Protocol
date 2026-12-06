@@ -1,0 +1,27 @@
+{
+ "type": "items",
+ "key": "天马之耀",
+ "canonicalId": "pegasian_radiance",
+ "displayName": "天马之耀",
+ "enName": "Pegasian Radiance",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "pegasian_radiance",
+   "mechanismHash": "b130e2430bea8225cf5fd9cbf2b11f4dda2894e1fa62aa205131f27b16d00ee3",
+   "variants": [
+    {
+     "kind": "golden",
+     "officialId": "chess_item_6_12_e_a",
+     "version": "act3autochess-v3_1",
+     "home": "items",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

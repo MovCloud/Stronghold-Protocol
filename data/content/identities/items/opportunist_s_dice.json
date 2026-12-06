@@ -1,0 +1,27 @@
+{
+ "type": "items",
+ "key": "投机骰子",
+ "canonicalId": "opportunist_s_dice",
+ "displayName": "投机骰子",
+ "enName": "Opportunist's Dice",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "opportunist_s_dice",
+   "mechanismHash": "69ea3fcd0e29317a201b432842b3a92645c6afb0bf071748d47abc4be9769930",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_item_5_06_e_a",
+     "version": "act3autochess-v3_1",
+     "home": "items",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

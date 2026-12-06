@@ -1,0 +1,17 @@
+{
+ "type": "effects",
+ "key": "驱逐者防暴装备",
+ "canonicalId": "expeller_riot_gear",
+ "displayName": "驱逐者防暴装备",
+ "enName": "Expeller Riot Gear",
+ "nameSource": "i18n",
+ "pendingName": false,
+ "drift": null,
+ "versions": {
+  "act3autochess-v3_1": {
+   "officialId": "eff_acarm145",
+   "home": "effects",
+   "name": "驱逐者防暴装备"
+  }
+ }
+}

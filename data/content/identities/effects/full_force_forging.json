@@ -1,0 +1,32 @@
+{
+ "type": "effects",
+ "key": "全力熔铸",
+ "canonicalId": "full_force_forging",
+ "displayName": "全力熔铸",
+ "enName": "Full-Force Forging",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "full_force_forging",
+   "mechanismHash": "dae5e324bb1ccb148354b9ec51a765a7a6be4aeb986c71558d266d29c4e7ae28",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "aceffect_band_77",
+     "version": "act3autochess-v3_1",
+     "home": "effects",
+     "base": null
+    }
+   ]
+  }
+ ],
+ "parent": {
+  "type": "bands",
+  "key": "奥达",
+  "canonicalId": "odda"
+ }
+}

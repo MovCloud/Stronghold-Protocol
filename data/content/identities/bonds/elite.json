@@ -7,7 +7,8 @@
  "pendingName": false,
  "versions": [
   "act2autochess-v2_1",
-  "act2autochess"
+  "act2autochess",
+  "act3autochess-v3_1"
  ],
  "implementations": [
   {
@@ -26,6 +27,13 @@
      "kind": "tier",
      "officialId": "suntShip",
      "version": "act2autochess",
+     "home": "bonds",
+     "base": null
+    },
+    {
+     "kind": "tier",
+     "officialId": "suntShip",
+     "version": "act3autochess-v3_1",
      "home": "bonds",
      "base": null
     }

@@ -1,0 +1,34 @@
+{
+ "type": "chess",
+ "key": "char_4055_bgsnow",
+ "canonicalId": "poz_mka",
+ "displayName": "鸿雪",
+ "enName": "Pozëmka",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "poz_mka",
+   "mechanismHash": null,
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_char_5_23_a",
+     "version": "act3autochess-v3_1",
+     "home": "chess",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_char_5_23_b",
+     "version": "act3autochess-v3_1",
+     "home": "chess",
+     "base": "chess_char_5_23_a"
+    }
+   ]
+  }
+ ]
+}

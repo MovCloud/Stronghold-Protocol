@@ -1,0 +1,34 @@
+{
+ "type": "items",
+ "key": "雪祀之衣",
+ "canonicalId": "snowpriest_robe",
+ "displayName": "雪祀之衣",
+ "enName": "Snowpriest Robe",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "snowpriest_robe",
+   "mechanismHash": "887d43c8a39b6fa7b309f38dd47a26371af725418d28b8c78b6afc6a55fe5e03",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "chess_item_1_07_e_a",
+     "version": "act3autochess-v3_1",
+     "home": "items",
+     "base": null
+    },
+    {
+     "kind": "golden",
+     "officialId": "chess_item_1_07_e_b",
+     "version": "act3autochess-v3_1",
+     "home": "items",
+     "base": "chess_item_1_07_e_a"
+    }
+   ]
+  }
+ ]
+}

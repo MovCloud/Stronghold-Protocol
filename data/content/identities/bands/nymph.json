@@ -1,0 +1,27 @@
+{
+ "type": "bands",
+ "key": "妮芙",
+ "canonicalId": "nymph",
+ "displayName": "妮芙",
+ "enName": "Nymph",
+ "pendingName": false,
+ "versions": [
+  "act3autochess-v3_1"
+ ],
+ "implementations": [
+  {
+   "suffix": "",
+   "canonicalId": "nymph",
+   "mechanismHash": "d00b7b65ba99fd31a0334728caca6897f8e186f7f46f67a2728ecf013b628c20",
+   "variants": [
+    {
+     "kind": "tier",
+     "officialId": "band_dance",
+     "version": "act3autochess-v3_1",
+     "home": "bands",
+     "base": null
+    }
+   ]
+  }
+ ]
+}

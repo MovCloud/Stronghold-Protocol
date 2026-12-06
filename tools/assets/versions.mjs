@@ -17,7 +17,8 @@ const AUDIO_PROFILES = [];
 if (existsSync(profilesUrl) && existsSync(sourcesUrl)) {
   const { loadProfile, pinnedShaOf } = await import(profilesUrl.href);
   const { sourceOfProfile } = await import(sourcesUrl.href);
-  for (const v of VERSIONS.filter((v) => v.family === 'regulation')) {
+  // wild is synthetic: it has no tools/versions/<slug>.mjs profile (its data is merged from the official builds)
+  for (const v of VERSIONS.filter((v) => !v.synthetic && v.family === 'regulation')) {
     const { entry, profile } = await loadProfile(v.id);
     const sha = pinnedShaOf(profile, 'excel/audio_data.json');
     if (sha) AUDIO_PROFILES.push({ entry, tag: sourceOfProfile(profile).cacheTag(sha) });
@@ -188,7 +189,7 @@ export function seasonMusicSpec(root, opts = {}) {
   if (Array.isArray(opts.versions)) versions = opts.versions;
   else {
     versions = [];
-    for (const v of VERSIONS) {
+    for (const v of officialVersions(VERSIONS)) {
       if (v.season === DEFAULT_VERSION) continue;
       const file = join(root, 'data', v.dir, 'waves.json');
       if (!existsSync(file)) continue;
