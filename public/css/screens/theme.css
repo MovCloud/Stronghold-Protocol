@@ -337,36 +337,10 @@
 .tscr-vo__stop { display: block; width: .2rem; height: .2rem; background: currentColor; }
 .tscr-vo__name { min-width: 0; overflow-wrap: break-word; text-wrap: balance; }
 
-/* ---- the 规程 lobby's 更换主题 (bottom left; the recording: the tools in grey brackets, the name under them) ------- */
-.theme-entry {
-  position: absolute; left: .36rem; bottom: .3rem; z-index: 2;
-  display: flex; flex-direction: column; align-items: center; gap: .05rem;
-  min-width: max(1.1rem, 32px, calc(44px * var(--sp-ui, 1)));
-  padding: .04rem .06rem;
-  border: 0; background: none; color: #f2f2f2;
-  cursor: var(--sp-cursor-pointer, pointer);
-  animation: tr-rise 440ms var(--tr-ease, ease-out) 300ms backwards;
-}
-.theme-entry__box { position: relative; display: grid; place-items: center; width: .97rem; height: .8rem; }
-/* the left column stands above it (every lobby with the entry, data-extras): it ends where the entry begins and scrolls
-   when its cards and the tips do not fit — a long tip at 特大 in an 800×600 – 1100×530 window ran under 「更换主题」
-   (the label sweep, §37.406). The reserve is the entry's own height (padding, box, gap, a line of its label) less the
-   stage's padding it stands in, plus the column's gap. */
-.lobby-hub[data-extras] .hub-side {
-  margin-bottom: calc(1.02rem + .312 * var(--t));
-  overflow-y: auto; overscroll-behavior: contain; scrollbar-width: none;
-}
-.lobby-hub[data-extras] .hub-side::-webkit-scrollbar { display: none; }
-.lobby-hub[data-extras] .hub-side > * { flex: none; }
-.theme-entry__glyph { width: .56rem; height: .56rem; fill: #f4f4f4; filter: drop-shadow(0 .02rem .04rem rgba(0, 0, 0, .7)); }
-.theme-entry__brk { position: absolute; left: 0; top: .02rem; bottom: .02rem; width: .1rem; border: .025rem solid #8d8f8f; border-right: 0; }
-.theme-entry__brk--r { left: auto; right: 0; border: .025rem solid #8d8f8f; border-left: 0; }
-.theme-entry__label { font-size: calc(.26 * var(--t)); line-height: 1.2; white-space: nowrap; text-shadow: 0 .02rem .06rem rgba(0, 0, 0, .85); }
-.theme-entry:hover .theme-entry__glyph, .theme-entry:focus-visible .theme-entry__glyph { fill: #fff; filter: drop-shadow(0 0 .08rem rgba(93, 240, 198, .7)); }
-.theme-entry:focus-visible { outline: 2px solid #eef0ef; outline-offset: 2px; }
+/* ---- the 规程 lobby's 更换主题 entry was removed: 设置 → 外观 → 更换主题 is the one way in --------------- */
 
 @media (prefers-reduced-motion: reduce) {
-  .tscr, .tscr__preview, .tscr-fx__pic, .tscr-vo__art, .theme-entry { animation: none; }
+  .tscr, .tscr__preview, .tscr-fx__pic, .tscr-vo__art { animation: none; }
 }
 
 /* ---- short screens (≤ 520 px tall: a phone held sideways, 1rem = 40–48 px) ------------------------------------- */
@@ -400,6 +374,4 @@
   .tscr-vo__side { right: calc(var(--sa-r, 0px) + .22rem); top: calc(var(--sa-t, 0px) + .16rem); bottom: calc(var(--sa-b, 0px) + .16rem); width: 3.7rem; }
   .tscr-vo__list { gap: .1rem; }
   .tscr-vo__row { min-height: 44px; font-size: min(calc(.3 * var(--t)), calc(14px + var(--t-step))); }
-  .theme-entry { left: .3rem; bottom: .16rem; }
-  .theme-entry__label { font-size: min(calc(.26 * var(--t)), calc(12px + var(--t-step))); }
 }

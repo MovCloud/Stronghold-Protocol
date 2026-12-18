@@ -54,7 +54,7 @@
 // screens described above (the two cards, 选择模拟协议 with its numbered cells, 干员调配, no 协议数据库).
 // Every 盟约 version (§37.406, the owner's request of 2026-11-30), outside 经典界面 too: a 协议数据库 tile under 成就统计
 // in the hub's own style (its window shows 卫戍百科 for 盟约; a plate of the right column on short screens) and the
-// bottom-left 更换主题 (ThemeEntry) — 经典界面 keeps the earlier lobby without either.
+// bottom-left 更换主题 was removed: 设置 → 外观 → 更换主题 is the one entry (经典界面 keeps the earlier lobby).
 // Texts go through t() (docs/I18N.md); the module-level tables hold msgids (N_) translated where they are shown, the
 // config.json mode texts come localized from data.js.
 
@@ -63,8 +63,7 @@ import { ResumeMatchButton, resumeLocalMatch } from '../ui/resumeMatch.js';
 import { Emblem } from '../ui/emblem.js';
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from '../../vendor/hooks.module.js';
 import { DIFFICULTIES, DIFFICULTY_NAMES, DIFFICULTY_COLORS, ROOM_CODE_LEN, MAX_SEATS, MAX_SPECTATORS, spectatorSeatLimit, NAME_MAX_LEN, PLAYBACK, modeIdFor, ERR } from '../../../shared/constants.js';
-import { ARCADE_CARD, openArcade } from './arcade.js';
-import { html, Fragment, confirmDialog, Button, Icon, MicroLabel, Modal, PingPill, Spinner, DifficultyIcon, TextField, AvatarFrame, doctorNo, Tooltip, BackPlate } from '../ui/components.js';
+import { ARCADE_CARD, openArcade, ARCADE_MODES, requestVersus, requestCoopHunt, requestWild } from './arcade.js';import { html, Fragment, confirmDialog, Button, Icon, MicroLabel, Modal, PingPill, Spinner, DifficultyIcon, TextField, AvatarFrame, doctorNo, Tooltip, BackPlate } from '../ui/components.js';
 import { Sprite, Img } from '../ui/gameComponents.js';
 import { uiUrl, chessPortraitUrl, medalIconUrl } from '../ui/assetUrls.js';
 import { cardOperators, cardContext, cardAvatarUrl, lookUrl, randomCardPick, seatOperator, seatCardSkin } from '../ui/seatArt.js';
@@ -92,8 +91,7 @@ import { SweepReport } from './sweep.js';
 import { ProtocolDbPlate, ProtocolDatabase } from './protocolDb.js';
 import { AllianceBackdrop, useLobbyArt } from '../ui/allianceScene.js';
 import { RegulationBackdrop, REGULATION, REGULATION_ART } from '../ui/regulationBackdrop.js';
-import { ThemeEntry } from './themeScreen.js';
-import { RegModeGlyph, RegCrosshair, ModeChoiceIcon, RegHolo, RegSimSwitch, RegSlab, OUTER } from '../ui/regulationLobby.js';
+import { RegModeGlyph, RegCrosshair, ModeChoiceIcon, RegHolo, RegSimSwitch, RegSlab, ArcadeModeSlab, OUTER } from '../ui/regulationLobby.js';
 import { LoadoutButton } from './loadout.js';
 import { useLeave } from '../ui/transitions.js';
 import { net, identity } from '../net.js';
@@ -712,16 +710,21 @@ export const SIM_KIND_PREF = 'lobby.simKind';
  * ui/regulationLobby.js draws the switch and the slabs.
  * @param {{ sim: 'solo' | 'coop', onSim: (v: 'solo' | 'coop') => void, onOpen: (k: string) => void }} props
  */
-export function RegulationEntries({ sim, onSim, onOpen }) {
+export function RegulationEntries({ sim, onSim, onOpen, arcadeModes = [] }) {
   const solo = sim === 'solo';
+  const arcadeTab = sim === 'arcade';
   // (an alphabetic script sets the slabs' names smaller: 「Simulation」 is ~5.5em, the slab's name keeps ~4.3em)
   return html`<section class="hub-entries hub-entries--reg" aria-label=${t('模拟方式')} data-sim=${sim} data-script=${scriptOf(t('卫戍协议'))}>
-    <${RegSimSwitch} value=${sim} onChange=${onSim} labels=${{ solo: tc('simKind', '个人模拟'), coop: tc('simKind', '联合模拟'), group: t('模拟方式') }} />
+    <${RegSimSwitch} value=${sim} onChange=${onSim} labels=${{ solo: tc('simKind', '个人模拟'), coop: tc('simKind', '联合模拟'), arcade: t('娱乐模式'), group: t('模拟方式') }} />
     <div class="reg-slabs" key=${sim}>
-      ${solo ? [
-        html`<${RegSlab} key="fast" kind="fast" name=${t('极速模拟')} onClick=${() => onOpen('fast')} />`,
-        html`<${RegSlab} key="solo" kind="solo" name=${t('独立模拟')} primary=${true} mode="solo" onClick=${() => onOpen('solo')} />`,
-      ] : html`<${RegSlab} kind="ally" name=${t('同盟模拟')} primary=${true} mode="coop" onClick=${() => onOpen('ally')} />`}
+      ${arcadeTab
+        ? arcadeModes.map((m) => html`<${ArcadeModeSlab} key=${m.id} mode=${m} onClick=${m.onClick} />`)
+        : solo ? [
+          html`<${RegSlab} key="fast" kind="fast" name=${t('极速模拟')} onClick=${() => onOpen('fast')} />`,
+          html`<${RegSlab} key="solo" kind="solo" name=${t('独立模拟')} primary=${true} mode="solo" onClick=${() => onOpen('solo')} />`,
+        ] : [
+          html`<${RegSlab} key="ally" kind="ally" name=${t('同盟模拟')} primary=${true} mode="coop" onClick=${() => onOpen('ally')} />`,
+        ]}
     </div>
   </section>`;
 }
@@ -1440,8 +1443,8 @@ export function LobbyScreen() {
   const [allyOpen, setAllyOpen] = useState(false);
   const [soloOpen, setSoloOpen] = useState(false);
   const [regOpen, setRegOpen] = useState(/** @type {null | 'fast' | 'solo'} */ (null));
-  // 规程's 个人模拟 | 联合模拟 switch (RegulationEntries), remembered in this browser
-  const [sim, setSim] = useState(() => (loadPref(SIM_KIND_PREF, 'coop') === 'solo' ? 'solo' : 'coop'));
+  // 规程's 个人模拟 | 联合模拟 | 娱乐模式 switch (RegulationEntries), remembered in this browser
+  const [sim, setSim] = useState(() => { const v = loadPref(SIM_KIND_PREF, 'coop'); return v === 'solo' || v === 'arcade' ? v : 'coop'; });
   // 设置「经典界面」: the remake's earlier 规程 screens (§37.398)
   const classicUi = useSettings().classicUi === true;
   const [code, setCode] = useState('');
@@ -1473,6 +1476,15 @@ export function LobbyScreen() {
   // one, or the server's fallback when the version lacks it (the pref is only overwritten when the player picks)
   const versions = useStore((s) => s.versions);
   const maxSpectators = useStore((s) => s.maxSpectators);
+  // the 娱乐模式 tab's entries: the arcade page's modes, with the same status rules (admin per-mode switch; wild follows
+  // the content panel's enable) and the launches the page hands back to this screen. 敬请期待 modes stay on the arcade
+  // page only, so the row fits on one line; 狩猎模拟 drops its "2V2" here for the same reason (the page keeps it)
+  const arcadeStatus = useStore((s) => s.arcade);
+  const arcadeModes = ARCADE_MODES.filter((m) => m.status !== 'soon').map((m) => {
+    if (m.id === 'wild') return { ...m, status: Array.isArray(versions) && versions.some((e) => e?.id === 'wild') ? 'ready' : 'off', onClick: requestWild };
+    const open = arcadeStatus?.[m.id] === true;
+    return { ...m, ...(m.id === 'hunt2v2' ? { name: N_('狩猎模拟') } : {}), status: open ? 'ready' : 'off', onClick: m.id === 'hunt2v2' ? requestVersus : requestCoopHunt };
+  });
   const version = useStore(lobbyVersion);
   const preview = useStore((s) => s, Object.is, lobbyPreview);
   const previewCs = (!preview.version || preview.version === version) && preview.content?.vanilla === false ? preview.content.cs : null;
@@ -1674,8 +1686,7 @@ export function LobbyScreen() {
           ${extras ? html`<${ProtocolDbPlate} compact=${true} look=${official ? 'regulation' : 'covenant'} onOpen=${() => setDbOpen(true)} />` : null}
         </div>
       </aside>
-      ${extras ? html`<${ThemeEntry} />` : null}
-      ${official ? html`<${RegulationEntries} sim=${sim} onSim=${pickSim} onOpen=${openReg} />` : html`<section class="hub-entries" aria-label=${t('模拟方式')}>
+      ${official ? html`<${RegulationEntries} sim=${sim} onSim=${pickSim} onOpen=${openReg} arcadeModes=${arcadeModes} />` : html`<section class="hub-entries" aria-label=${t('模拟方式')}>
         ${queued && sheet !== 'match' ? html`<div class="matchmaking-hud brackets hub-searching" role="status">
             <div class="matchmaking-hud__info">
               <${Spinner} size="sm" />

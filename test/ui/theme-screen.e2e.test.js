@@ -59,10 +59,20 @@ describe('更换主题 (headless Chrome)', { skip: !ENABLED && 'set SP_E2E=1 and
     await c.click(`.tscr-fx__btn[data-effect="${n}"]`);
   }
 
+  /** Open the theme screen the one way in: 设置 → 外观 → 更换主题 (the lobby's bottom-left entry was removed). */
+  async function openTheme(c) {
+    await c.click('.lobby-settings');
+    await c.page.waitForSelector('.settings-modal', { timeout: 5000 });
+    await c.click('.settings-modal button', '外观', { optional: true, timeout: 3000 });
+    await c.page.waitForSelector('[data-testid="ui-theme-page"]', { timeout: 5000 });
+    await c.page.evaluate(() => document.querySelector('[data-testid="theme-screen-settings"]')?.scrollIntoView({ block: 'center' }));
+    await c.click('[data-testid="theme-screen-settings"]');
+  }
+
   test('the lobby entry, 乌萨斯齐心团\'s preview, 效果预览, 卫戍语音 and 设置主题', { timeout: 180000, skip: !PACKS && 'the local official theme groups are not installed' }, async () => {
     const c = await lobby();
     try {
-      await c.click('[data-testid="theme-screen-open"]');
+      await openTheme(c);
       await c.page.waitForSelector('.tscr[data-view="browse"]', { timeout: 10000 });
       const open = await c.page.evaluate(() => ({
         ids: [...document.querySelectorAll('.tscr__item')].map((e) => e.dataset.themeId),
@@ -156,7 +166,7 @@ describe('更换主题 (headless Chrome)', { skip: !ENABLED && 'set SP_E2E=1 and
   test('可露希尔, when installed here: its shop trap picture stands on the board at the official place, under the HUD and the banners', { timeout: 120000, skip: !CLOSUR && 'the local 可露希尔 group is not installed (never needed)' }, async () => {
     const c = await lobby();
     try {
-      await c.click('[data-testid="theme-screen-open"]');
+      await openTheme(c);
       await c.page.waitForSelector('.tscr[data-view="browse"]', { timeout: 10000 });
       await c.click('.tscr__item[data-theme-id="ac_s_closur"]');
       await c.click('[data-testid="theme-effects"]');
@@ -196,7 +206,7 @@ describe('更换主题 (headless Chrome)', { skip: !ENABLED && 'set SP_E2E=1 and
       await c.page.reload({ waitUntil: 'domcontentloaded' });
       await c.page.waitForSelector('.lobby-screen, .title-login', { timeout: 30000 });
       if (await c.exists('.title-login')) await c.enter('凯尔希');
-      await c.click('[data-testid="theme-screen-open"]');
+      await openTheme(c);
       await c.click('.tscr__item[data-theme-id="ac_n_iron"]');
       await c.click('[data-testid="theme-effects"]');
       await c.page.waitForFunction(() => document.querySelectorAll('.tscr-fx__btn').length === 9, { timeout: 15000 });
@@ -226,7 +236,7 @@ describe('更换主题 (headless Chrome)', { skip: !ENABLED && 'set SP_E2E=1 and
     writeFileSync(junkPath, zipStored([{ name: 'readme.txt', data: Buffer.from('not a theme') }]));
     const c = await lobby();
     try {
-      await c.click('[data-testid="theme-screen-open"]');
+      await openTheme(c);
       await c.page.waitForSelector('.tscr[data-view="browse"] [data-testid="theme-screen-import"]', { timeout: 10000 });
       const input = await c.page.$('[data-testid="theme-screen-import-zip"]');
       await input.uploadFile(zipPath);
@@ -292,13 +302,14 @@ describe('更换主题 (headless Chrome)', { skip: !ENABLED && 'set SP_E2E=1 and
       await c.page.keyboard.press('Escape');
       await c.page.waitForFunction(() => !document.querySelector('.tscr'), { timeout: 5000 });
 
-      // 经典界面: the lobby keeps the earlier screens, without the entry
-      assert.equal(await c.exists('[data-testid="theme-screen-open"]'), true);
+      // 经典界面: the lobby keeps the earlier screens; the theme screen stays reachable from 设置, with no lobby entry
+      assert.equal(await c.exists('[data-testid="theme-screen-open"]'), false);
       await openAppearance();
       await c.page.evaluate(() => document.querySelector('[data-testid="classic-ui"]')?.scrollIntoView({ block: 'center' }));
       await c.click('[data-testid="classic-ui"]');
       await c.page.keyboard.press('Escape');
-      await c.page.waitForFunction(() => !document.querySelector('[data-testid="theme-screen-open"]'), { timeout: 5000 });
+      await c.page.waitForSelector('.lobby-settings', { timeout: 5000 });
+      assert.equal(await c.exists('[data-testid="theme-screen-open"]'), false);
       assert.deepEqual(c.problems, []);
     } finally {
       await c.close();
@@ -308,7 +319,7 @@ describe('更换主题 (headless Chrome)', { skip: !ENABLED && 'set SP_E2E=1 and
   test('a phone held sideways (844 × 390): the screen, its bar and the effect list fit, taps ≥ 44 px', { timeout: 120000 }, async () => {
     const c = await lobby({ w: 844, h: 390 });
     try {
-      await c.click('[data-testid="theme-screen-open"]');
+      await openTheme(c);
       await c.page.waitForSelector('.tscr[data-view="browse"]', { timeout: 10000 });
       const layout = await c.page.evaluate(() => {
         const r = (s) => document.querySelector(s)?.getBoundingClientRect() || null;

@@ -773,10 +773,9 @@ describe('hub lobby (real server, headless Chrome)', { skip: !ENABLED && 'set SP
         assert.deepEqual(await page.evaluate(() => {
           const ach = document.querySelector('.hub-side .hub-ach'), tile = document.querySelector('.hub-side [data-testid="db-tile"]');
           return { next: ach?.nextElementSibling === tile, yellow: !!document.querySelector('[data-testid="db-plate"]'),
-            theme: !!document.querySelector('[data-testid="theme-screen-open"]'),
             short: getComputedStyle(document.querySelector('[data-testid="db-plate-short"]')).display,
             shortLook: document.querySelector('[data-testid="db-plate-short"]')?.dataset.look };
-        }), { next: true, yellow: false, theme: true, short: 'none', shortLook: 'covenant' }, `${version}: the hub's own tile, not 规程's plate`);
+        }), { next: true, yellow: false, short: 'none', shortLook: 'covenant' }, `${version}: the hub's own tile, not 规程's plate`);
         await press(page, '[data-testid="db-tile"]');
         await page.waitForSelector('.modal__box.pdb .pdb-wiki', { visible: true });
         assert.deepEqual(await page.evaluate(() => ({ family: document.querySelector('.pdb__panel')?.dataset.family, switch: !!document.querySelector('.pdb-switch'),
@@ -795,8 +794,7 @@ describe('hub lobby (real server, headless Chrome)', { skip: !ENABLED && 'set SP
     const { ctx, page } = await open({ version: 'act2autochess', settings: { classicUi: true } });
     try {
       await page.waitForSelector('.hub-side .hub-ach', { visible: true, timeout: 30000 });
-      assert.deepEqual(await page.evaluate(() => ({ tile: !!document.querySelector('[data-testid="db-tile"], [data-testid="db-plate-short"]'),
-        theme: !!document.querySelector('[data-testid="theme-screen-open"]') })), { tile: false, theme: false }, '经典界面: the earlier lobby');
+      assert.deepEqual(await page.evaluate(() => ({ tile: !!document.querySelector('[data-testid="db-tile"], [data-testid="db-plate-short"]') })), { tile: false }, '经典界面: the earlier lobby');
     } finally { await ctx.close(); }
   });
 

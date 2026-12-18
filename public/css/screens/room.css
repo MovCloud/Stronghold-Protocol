@@ -249,9 +249,11 @@
 .rs .rs-top {
   flex: none;
   display: flex;
+  flex-wrap: wrap;
   align-items: flex-start;
   justify-content: space-between;
   gap: .2rem;
+  row-gap: .08rem;
   height: auto;
   padding: .16rem .3rem 0 .22rem;
   background: none;
@@ -307,7 +309,10 @@
 
 .rs-tools { display: flex; gap: .08rem; margin-left: .1rem; }
 
-.rs-top__right { display: flex; align-items: center; gap: .14rem; }
+/* the plates keep their own width in a narrow window: without this the 物资调配处 button squeezes 「仅限 1 名博士」 to
+   one glyph a line (a vertical strip), and the row instead wraps inside the block rather than running off the screen */
+.rs-top__right { display: flex; align-items: center; flex: none; flex-wrap: wrap; justify-content: flex-end; width: max-content; max-width: 100%; gap: .14rem; }
+.rs-top__right > * { flex: none; }
 
 .rs .rs-loadout {
   --pl-ink: #222b28;
@@ -388,7 +393,7 @@
 
 .rs-key__link .icon { width: 60%; height: 60%; }
 
-.rs-key--solo { gap: .1rem; padding-right: .2rem; font-size: calc(.16 * var(--t)); color: #b7bdbb; }
+.rs-key--solo { flex: none; gap: .1rem; padding-right: .2rem; font-size: calc(.16 * var(--t)); color: #b7bdbb; white-space: nowrap; }
 /* beside a longer title (规程: 「Regulation Level 1」 and the version on two lines) 「SINGLE OPERATOR / 1 Doctor only」
    wraps at 大 / 特大 in an 800–960 px window: the plate grows with it instead of cutting the second line */
 .rs-key--solo { height: auto; min-height: max(.56rem, 32px, calc(34px * var(--sp-ui, 1))); padding-block: 2px; }
@@ -400,17 +405,29 @@
   min-height: 0;
   display: flex;
   align-items: stretch;
-  justify-content: center;
+  /* an expanded 8–20 seat row overflows sideways: `center` puts the first seat left of the scroll origin, where neither
+     the drag nor the scrollbar reaches it (the owner: 第一个人无法看到). `safe center` keeps the centring for a row that
+     fits and falls back to the start once it overflows; flex-start is the fallback for browsers without `safe` */
+  justify-content: flex-start;
+  justify-content: safe center;
   gap: max(.3rem, 2.2vw);
   padding: .3rem .4rem .1rem;
   overflow-x: auto;
   overflow-y: hidden;
   scrollbar-width: thin;
+  cursor: grab;
 }
+
+/* ui/dragScroll.js requires the row to show the grabbing cursor while a drag is in progress */
+.rs-seats.is-dragging { cursor: grabbing; user-select: none; }
 
 /* ---- 2V2 (狩猎模拟): the four seats read as two teams, each pair under its own label ------------------------------- */
 
 .rs-seats--versus { gap: max(.5rem, 3vw); }
+
+/* an expanded room (8–20 seats) must start at the first seat: centring a row wider than the screen puts its left end at
+   a negative offset, outside the scroll range, so the first seat can neither be seen nor dragged to (owner's report) */
+.rs--big .rs-seats { justify-content: flex-start; }
 
 .rs-tgroup { flex: none; display: flex; flex-direction: column; gap: .08rem; min-width: 0; }
 
@@ -423,7 +440,9 @@
 .rs-tgroup__seats { flex: 1 1 auto; min-height: 0; display: flex; gap: max(.3rem, 2.2vw); }
 
 .rseat {
-  --w: min(18vw, 3.4rem, calc((100vw - 1.6rem) / var(--n, 4) - .3rem));
+  /* a floor so an expanded 8–20 seat room still overflows sideways (ui/dragScroll.js drags it): dividing the viewport by
+     --n alone shrank every card into one screen and left nothing to drag */
+  --w: max(1.8rem, min(18vw, 3.4rem, calc((100vw - 1.6rem) / var(--n, 4) - .3rem)));
   position: relative;
   isolation: isolate; /* keep the card's controls below top-bar dialogs after its entry animation (#888) */
   flex: none;

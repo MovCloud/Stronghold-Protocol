@@ -3,10 +3,11 @@
 // battlefield, the bottom-right switch and the entry slabs. Presentational only — screens/lobby.js owns the state
 // (RegulationProtocol, RegulationEntries) and css/screens/lobby.css the look (.rp-*, .reg-*). 设置「经典界面」 (classicUi)
 // keeps the remake's earlier screens instead. Every [ASSUMED] below is eyeballed from that recording.
-import { html } from './components.js';
+import { html, Icon } from './components.js';
 import { useState } from '../../vendor/hooks.module.js';
 import { data, localAsset } from '../data.js';
 import { ProtocolScene } from './protocolScene.js';
+import { t } from '../../../shared/i18n.js';
 
 /** The local-client group of the official outer-UI sprites (tools/local-extract: data/local-assets.json `ui/outer`). */
 export const OUTER = 'ui/outer';
@@ -175,24 +176,30 @@ export function RegHolo({ difficulty, fallbackArt = null }) {
 /** A small standing figure (the switch's 个人 / 联合 marks; the 独立模拟 slab's bracketed doctor). */
 const figure = (x) => html`<g transform=${`translate(${x} 0)`}><rect x="-3.2" y="1" width="6.4" height="6" rx="1.4" /><path d="M-4.6 8.4h9.2v8.6h-2v7h-5.2v-7h-2z" /></g>`;
 
+/** The 娱乐模式 mark of the switch: the arcade page's own die (components.js Icon `dice`, its points knocked out by the
+ *  even-odd rule), scaled from 24 to 18 units for this 32×25 box — a filled round square read as a plain box before. */
+const diceMark = () => html`<path transform="translate(-9 3.5) scale(.75)" fill-rule="evenodd" d="M5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zm0 2v14h14V5zm3 2a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3zm8 0a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3zm-4 4a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3zm-4 4a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3zm8 0a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3z" />`;
+
 /**
- * The 个人模拟 | 联合模拟 switch above the two entries (2:58–3:00): a dark capsule, the chosen half a light pill with dark
- * text, a figure (one / four) before each name. A radio group: ←/→ move the choice. [ASSUMED: the sizes]
- * @param {{ value: 'solo' | 'coop', onChange: (v: 'solo' | 'coop') => void, labels: { solo: string, coop: string, group: string } }} props
+ * The 个人模拟 | 联合模拟 | 娱乐模式 switch above the entries (2:58–3:00): a dark capsule, the chosen third a light pill
+ * with dark text, a figure (one / four) or the arcade die before each name. A radio group: ←/→ move the choice.
+ * @param {{ value: 'solo' | 'coop' | 'arcade', onChange: (v: 'solo' | 'coop' | 'arcade') => void, labels: { solo: string, coop: string, arcade: string, group: string } }} props
  */
 export function RegSimSwitch({ value, onChange, labels }) {
-  const opts = [['solo', labels.solo, [0]], ['coop', labels.coop, [-12, -4, 4, 12]]];
+  const opts = [['solo', labels.solo, [0]], ['coop', labels.coop, [-12, -4, 4, 12]], ['arcade', labels.arcade, null]];
+  const ids = opts.map(([id]) => id);
   const onKey = (e) => {
     if (!['ArrowLeft', 'ArrowRight', 'ArrowUp', 'ArrowDown'].includes(e.key)) return;
     e.preventDefault();
-    const next = value === 'solo' ? 'coop' : 'solo';
+    const dir = e.key === 'ArrowLeft' || e.key === 'ArrowUp' ? -1 : 1;
+    const next = ids[(ids.indexOf(value) + dir + ids.length) % ids.length];
     onChange(next);
     e.currentTarget.parentElement?.querySelector(`[data-sim="${next}"]`)?.focus();
   };
   return html`<div class="reg-switch" role="radiogroup" aria-label=${labels.group} data-testid="reg-sim-switch" data-value=${value}>
     ${opts.map(([id, name, xs]) => html`<button key=${id} type="button" role="radio" class=${`reg-switch__opt${value === id ? ' is-on' : ''}`} data-sim=${id}
         aria-checked=${value === id ? 'true' : 'false'} tabIndex=${value === id ? 0 : -1} onClick=${() => onChange(id)} onKeyDown=${onKey}>
-      <svg class="reg-switch__mark" viewBox="-16 0 32 25" aria-hidden="true" focusable="false">${xs.map(figure)}</svg>
+      <svg class="reg-switch__mark" viewBox="-16 0 32 25" aria-hidden="true" focusable="false">${xs ? xs.map(figure) : diceMark()}</svg>
       <span>${name}</span>
     </button>`)}
   </div>`;
@@ -209,6 +216,12 @@ const SLAB_ICONS = {
   solo: () => html`<circle class="reg-slab__line" cx="32" cy="32" r="24" /><circle class="reg-slab__line reg-slab__line--thick" cx="32" cy="32" r="15" />
     <circle class="reg-slab__ink" cx="32" cy="32" r="8" /><path class="reg-slab__ink" d="M10 32l-8-5v10z" /><path class="reg-slab__line" d="M47 32h60" />
     <path class="reg-slab__ink" d="M47 32l9-5v10z" />`,
+  // 娱乐模式 (the fork's page of 2V2 / 同盟狩猎 / 狂野): a die in a ring, drawn to the other slabs' weight
+  arcade: () => html`<circle class="reg-slab__line" cx="32" cy="32" r="24" />
+    <rect class="reg-slab__line" x="21" y="21" width="22" height="22" rx="4" />
+    <circle class="reg-slab__ink" cx="27" cy="27" r="2.6" /><circle class="reg-slab__ink" cx="37" cy="27" r="2.6" />
+    <circle class="reg-slab__ink" cx="32" cy="32" r="2.6" />
+    <circle class="reg-slab__ink" cx="27" cy="37" r="2.6" /><circle class="reg-slab__ink" cx="37" cy="37" r="2.6" />`,
 };
 
 /**
@@ -216,7 +229,7 @@ const SLAB_ICONS = {
  * 搜寻队友 left out, §37.402) 同盟模拟 bright teal with dark ink and text (`primary`); 独立模拟 carries the bracketed doctor,
  * the bright slabs the STRONGHOLD PROTOCOL line at their top. Keeps the `.mode-card` hook (data-mode solo / coop) of the
  * classic entries.
- * @param {{ kind: 'fast' | 'solo' | 'ally', name: string, primary?: boolean, mode?: string | null, title?: string, onClick: () => void }} props
+ * @param {{ kind: 'fast' | 'solo' | 'ally' | 'arcade', name: string, primary?: boolean, mode?: string | null, title?: string, onClick: () => void }} props
  */
 export function RegSlab({ kind, name, primary = false, mode = null, title = '', onClick }) {
   return html`<button type="button" class=${`reg-slab reg-slab--${kind}${primary ? ' is-primary' : ''}${mode ? ' mode-card' : ''}`} data-mode=${mode || undefined}
@@ -226,5 +239,24 @@ export function RegSlab({ kind, name, primary = false, mode = null, title = '', 
     ${kind === 'solo' ? html`<svg class="reg-slab__doc" viewBox="-14 -2 28 30" aria-hidden="true" focusable="false"><path class="reg-slab__brk" d="M-9 0h-3v26h3M9 0h3v26h-3" />${figure(0)}</svg>` : null}
     <svg class="reg-slab__icon" viewBox=${primary ? '0 0 130 64' : '0 0 64 64'} aria-hidden="true" focusable="false">${SLAB_ICONS[kind]()}</svg>
     <span class="reg-slab__name">${name}</span>
+  </button>`;
+}
+
+const ARCADE_STATUS = { ready: '开放中', off: '暂未开放', soon: '敬请期待' };
+
+/**
+ * One 娱乐模式 entry, in the same slab frame as 极速/独立/同盟 (the third tab's row): the arcade mode's own glyph, its
+ * state as a small badge, locked while it cannot open (the arcade page's per-mode switch, or the content panel's wild
+ * enable). Sizes follow the other slabs.
+ * @param {{ mode: { id: string, name: any, icon: string, status: 'ready' | 'off' | 'soon' }, onClick?: () => void }} props
+ */
+export function ArcadeModeSlab({ mode, onClick }) {
+  const ready = mode.status === 'ready';
+  return html`<button type="button" class=${`reg-slab reg-slab--arcade${ready ? '' : ' is-locked'}`} data-slab=${mode.id}
+      data-mode=${mode.id} disabled=${!ready} aria-disabled=${!ready || null} title=${t(mode.name)} onClick=${ready ? onClick : null}>
+    <span class="reg-slab__deco" aria-hidden="true"></span>
+    <span class="reg-slab__icon reg-slab__icon--glyph" aria-hidden="true"><${Icon} name=${mode.icon} /></span>
+    <span class="reg-slab__name">${t(mode.name)}</span>
+    <span class=${`reg-slab__badge reg-slab__badge--${mode.status}`}>${t(ARCADE_STATUS[mode.status] || mode.status)}</span>
   </button>`;
 }

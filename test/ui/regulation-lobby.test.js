@@ -26,7 +26,7 @@ const { ladderModes, offeredDifficulties } = await import('../../public/js/versi
 const { Modal } = await import('../../public/js/ui/components.js');
 const { DIFFICULTIES } = await import('../../shared/constants.js');
 
-const EXPAND = new Set(['BackPlate', 'LadderList', 'RegSimSwitch', 'RegSlab', 'RegModeGlyph', 'RegCrosshair', 'ModeChoiceIcon']);
+const EXPAND = new Set(['BackPlate', 'LadderList', 'RegSimSwitch', 'RegSlab', 'ArcadeModeSlab', 'RegModeGlyph', 'RegCrosshair', 'ModeChoiceIcon']);
 function* walk(v) {
   if (Array.isArray(v)) { for (const x of v) yield* walk(x); return; }
   if (!v || typeof v !== 'object') return;
@@ -177,7 +177,7 @@ test('the 个人模拟 | 联合模拟 switch and its slabs: 极速模拟 + 独�
   const sims = [];
   const coop = RegulationEntries({ sim: 'coop', onSim: (v) => sims.push(v), onOpen: (k) => opened.push(k) });
   const radios = find(coop, (v) => v.props?.role === 'radio');
-  assert.deepEqual(radios.map((r) => [r.props['data-sim'], r.props['aria-checked'], textOf(r)]), [['solo', 'false', '个人模拟'], ['coop', 'true', '联合模拟']]);
+  assert.deepEqual(radios.map((r) => [r.props['data-sim'], r.props['aria-checked'], textOf(r)]), [['solo', 'false', '个人模拟'], ['coop', 'true', '联合模拟'], ['arcade', 'false', '娱乐模式']]);
   assert.equal(find(coop, (v) => v.props?.role === 'radiogroup').length, 1);
   radios[0].props.onClick();
   assert.deepEqual(sims, ['solo']);
@@ -199,13 +199,22 @@ test('the 个人模拟 | 联合模拟 switch and its slabs: 极速模拟 + 独�
   opt.props.onKeyDown({ key: 'ArrowRight', preventDefault: () => {}, currentTarget: { parentElement: { querySelector: () => ({ focus: () => {} }) } } });
   assert.deepEqual(changed, ['coop']);
   assert.equal(SIM_KIND_PREF, 'lobby.simKind');
-  assert.match(LOBBY, /loadPref\(SIM_KIND_PREF, 'coop'\) === 'solo' \? 'solo' : 'coop'/, '联合模拟 at first, as the recording opens');
+  assert.match(LOBBY, /const v = loadPref\(SIM_KIND_PREF, 'coop'\); return v === 'solo' \|\| v === 'arcade' \? v : 'coop';/, '联合模拟 at first, as the recording opens; 娱乐模式 is remembered too');
   assert.match(LOBBY, /const pickSim = \(v\) => \{ setSim\(v\); savePref\(SIM_KIND_PREF, v\); \};/);
   assert.ok(RegSlab({ kind: 'fast', name: 'x', onClick: () => {} }).props.class.includes('reg-slab--fast'));
+  // the 娱乐模式 tab lists the arcade page's modes as slabs, locked while they cannot open
+  const modes = [
+    { id: 'hunt2v2', name: '狩猎模拟 2V2', icon: 'sword', status: 'ready', onClick: () => {} },
+    { id: 'contract', name: '危机合约', icon: 'shield', status: 'soon' },
+  ];
+  const arcadeTab = RegulationEntries({ sim: 'arcade', onSim: () => {}, onOpen: () => {}, arcadeModes: modes });
+  const arcadeSlabs = find(arcadeTab, (v) => v.type === 'button' && hasClass(v, 'reg-slab'));
+  assert.deepEqual(arcadeSlabs.map((b) => [b.props['data-slab'], b.props.disabled === true]), [['hunt2v2', false], ['contract', true]]);
+  assert.deepEqual(byClass(arcadeTab, 'reg-slab__badge').map((b) => String(b.props.children)), ['开放中', '敬请期待']);
 });
 
 test('the lobby wires the official entries: 极速模拟 its one row, 独立模拟 the remembered 规程等级; no 搜寻队友 and no AI fill; 物资调配处 in the lobby and the room', () => {
-  assert.match(LOBBY, /\$\{official \? html`<\$\{RegulationEntries\} sim=\$\{sim\} onSim=\$\{pickSim\} onOpen=\$\{openReg\} \/>` : html`<section class="hub-entries"/);
+  assert.match(LOBBY, /\$\{official \? html`<\$\{RegulationEntries\} sim=\$\{sim\} onSim=\$\{pickSim\} onOpen=\$\{openReg\} arcadeModes=\$\{arcadeModes\} \/>` : html`<section class="hub-entries"/);
   assert.match(LOBBY, /const regLadder = regOpen === 'fast' \? quick : levels;/);
   assert.match(LOBBY, /const levelMode = levels\?\.length \? ladderPick\(levels, ladderMode, shownSolo\) : null;/);
   assert.match(LOBBY, /onCreate=\$\{\(\) => create\('solo', \{ modeId: regMode \}\)\}/);

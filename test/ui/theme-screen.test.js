@@ -229,11 +229,11 @@ test('the goal plate: banner/game_start played by its _showAnim with our words f
   assert.match(src, /scale = SCALE \}\) \{/, 'PrefabBanner and RegGameStart take a scale (the preview draws the plate at 0.8)');
 });
 
-test('wiring: the lobby entry in every version outside 经典界面, 设置 → 界面主题\'s button, the host, the stylesheet', () => {
+test('wiring: 设置 → 界面主题\'s button, the host, the stylesheet', () => {
   const lobby = read('public/js/screens/lobby.js');
-  assert.match(lobby, /import \{ ThemeEntry \} from '\.\/themeScreen\.js';/);
-  // 规程 and every 盟约 version (§37.406), not with 经典界面 (extras = !classicUi)
-  assert.match(lobby, /\$\{extras \? html`<\$\{ThemeEntry\} \/>` : null\}/, 'every version outside 经典界面');
+  // the lobby's bottom-left entry was removed: 设置 → 外观 → 更换主题 is the one way in
+  assert.doesNotMatch(lobby, /ThemeEntry/, 'no lobby entry');
+  assert.doesNotMatch(lobby, /theme-screen-open/, 'its test anchor is gone too');
   assert.match(lobby, /const extras = !classicUi;/);
   const settings = read('public/js/ui/settings.js');
   assert.match(settings, /<\$\{ThemeSection\} activeId=\$\{s\.uiTheme \|\| ''\} onOpenScreen=\$\{\(\) => \{ onClose\?\.\(\); openThemeScreen\(\); \}\} \/>/,
@@ -266,7 +266,8 @@ test('the stylesheet: an overlay like 干员调配, the phone block, reduced mot
   const css = read('public/css/screens/theme.css');
   assert.match(css, /\.tscr \{\s*position: fixed; inset: 0; z-index: 55;/);
   assert.match(css, /@media \(max-height: 520px\) \{/);
-  assert.match(css, /@media \(prefers-reduced-motion: reduce\) \{\s*\.tscr, \.tscr__preview, \.tscr-fx__pic, \.tscr-vo__art, \.theme-entry \{ animation: none; \}/);
+  assert.match(css, /@media \(prefers-reduced-motion: reduce\) \{\s*\.tscr, \.tscr__preview, \.tscr-fx__pic, \.tscr-vo__art \{ animation: none; \}/);
+  assert.doesNotMatch(css, /\.theme-entry/, 'the removed lobby entry leaves no styles');
   assert.doesNotMatch(css, /container-type|@container|cq[whib]\b/, 'Firefox ESR 115 / Safari 15 have no container queries');
   assert.match(css, /contain: layout paint; \/\* the banners' fixed \.mpop fills this stage, not the screen \*\//);
   // the size floors themselves: test/ui/ui-size.test.js
